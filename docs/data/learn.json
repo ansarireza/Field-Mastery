@@ -1,64 +1,64 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "lessons": [
   {
-   "id": "fb1da06f22",
-   "date": "2026-11-28",
-   "term": "Relational values of nature",
-   "area": "Nature contributions to people",
-   "kind": "concept",
-   "definition": "Relational values are the meaningful bonds and responsibilities that people have with nature, beyond mere usefulness or monetary worth.",
-   "plain": "Instead of just looking at nature as a resource that provides goods, or something with an intrinsic right to exist, relational values focus on the cultural identity, shared meaning, and deep connections people form with their local environment.",
-   "example": "In an urban neighborhood of Kabul, residents may deeply value a local garden not just for cooling the air, but as a sacred space for community gatherings and family history.",
-   "connects": "It connects plural valuation and environmental justice to how different communities experience and benefit from urban nature.",
-   "why_phd": "It helps explain why formal urban plans often fail if they ignore local cultural attachments and community bonds to the land.",
+   "id": "b94f368bab",
+   "date": "2026-11-29",
+   "term": "Mainstreaming biodiversity in policy",
+   "area": "Conservation policy",
+   "kind": "policy",
+   "definition": "Mainstreaming biodiversity means integrating nature conservation into regular urban planning and development policies.",
+   "plain": "Instead of treating nature as a separate extra, this approach makes protecting wildlife and green spaces a normal part of building cities. It helps local governments include ecosystems in everyday laws, housing projects, and land-use choices.",
+   "example": "In a growing city like Kabul, protecting local hillsides and green valleys within official municipal rules to safeguard natural habitats.",
+   "connects": "It links ecosystem service supply with governance and environmental planning.",
+   "why_phd": "Vital for turning ecological data into actual policy tools for cities like Kabul.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What are relational values of nature?",
-     "a": "The meaningful bonds, cultural identity, and responsibilities people share with nature."
+     "q": "What is mainstreaming biodiversity?",
+     "a": "Integrating nature conservation into regular urban planning and policies."
     },
     {
-     "q": "How do they differ from material benefits?",
-     "a": "They focus on relationships and cultural meaning rather than physical goods or money."
+     "q": "Why is this important for urban planning?",
+     "a": "It ensures that protecting ecosystems is part of everyday municipal decisions."
     }
    ],
-   "search": "relational values urban nature"
+   "search": "mainstreaming biodiversity urban policy"
   },
   {
-   "id": "0a7d3861d6",
-   "date": "2026-11-28",
-   "term": "Spatial multicriteria decision analysis",
+   "id": "b5baa4a70e",
+   "date": "2026-11-29",
+   "term": "Confusion matrix",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Spatial multicriteria decision analysis combines geographic data with values to rank land-use options for planning.",
-   "plain": "Imagine you have a map and several competing ideas for a city, like building parks or houses. Spatial multicriteria decision analysis helps planners combine different types of data—like environmental needs and social values—to score and rank which areas are best suited for each use.",
-   "example": "In a dry Global South city, planners use this method to rank where new green spaces should go to cool the city and protect water.",
-   "connects": "It connects scenario comparison, environmental planning, and mapping urban ecosystem service supply and demand.",
-   "why_phd": "It helps you turn complex environmental and social trade-offs into clear, transparent spatial options for decision-makers.",
+   "definition": "A confusion matrix is a table that compares map classification categories against actual ground reference data.",
+   "plain": "Imagine checking how accurate a land-cover map is. A confusion matrix compares what your computer model says (like built-up area versus green space) with what is actually there on the ground, showing where the map gets things right and where it gets confused.",
+   "example": "In Kabul, a confusion matrix tests a satellite map by comparing 100 random points against actual field data to see how often bare soil is wrongly called built-up land.",
+   "connects": "It is essential for land-change validation and checking the accuracy of remote sensing maps used in urban studies.",
+   "why_phd": "You must prove your land-cover maps are reliable before using them to model ecosystem services or plan urban changes.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What two main elements does this spatial analysis combine?",
-     "a": "Geographic data and stakeholder values or criteria."
+     "q": "What does a confusion matrix compare?",
+     "a": "It compares map classifications against real ground reference data."
     },
     {
-     "q": "Why is this method useful in environmental planning?",
-     "a": "It helps rank and choose the best land-use options when facing competing demands."
+     "q": "Why is this matrix important for remote sensing?",
+     "a": "It measures how accurate a land-cover map is by showing correct and incorrect classifications."
     }
    ],
-   "search": "spatial multicriteria decision analysis urban planning"
+   "search": "accuracy assessment confusion matrix land cover"
   }
  ],
- "total_learned": 56,
+ "total_learned": 58,
  "path": {
   "stage": "Developing",
   "next_topics": [
-   "Mainstreaming biodiversity in policy",
    "Panaceas and institutional diversity",
    "Common pool resource management",
    "Stated preference valuation techniques",
-   "Environmental justice movements"
+   "Environmental justice movements",
+   "Deforestation trajectory analysis"
   ],
   "stages": [
    "Foundation: understand concepts",

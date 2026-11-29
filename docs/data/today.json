@@ -1,269 +1,196 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "summary": [
-  "Studies examine ecosystem services, land-cover changes, and environmental planning in various global regions.",
-  "Research covers topics like carbon sequestration, urban expansion destroying farmland, and waste services."
+  "Building greenery retrofits show environmental studies dominate over social assessments.",
+  "Harvesting impacts Iberian forests by reducing carbon and deadwood while boosting species."
  ],
  "items": [
   {
-   "id": "W7238780452",
-   "title": "Persistent Bundle Transitions and Nonlinear Environmental Associations of Ecosystem Services in the Zhangjiakou–Chengde Region, China",
-   "headline": "Ecosystem services and shifts in China from 2001 to 2024",
+   "id": "W7240074374",
+   "title": "Building-integrated greenery retrofits: A scoping review of life-cycle coverage, temporal approaches, cross-domain relationships and reported assessment uses",
+   "headline": "Review of building greenery retrofit assessment evidence",
    "bullets": [
-    "Analyzed trends and bundles of water yield, NEP, sand fixation, and soil conservation.",
-    "Found most areas fell into a carbon sequestration and soil conservation bundle.",
-    "Helps target environmental monitoring and management using spatial machine learning."
+    "Mapped 313 studies on building greenery retrofits across assessment domains and life-cycle stages.",
+    "Found that environmental studies predominated, while social assessments appeared less often.",
+    "Helps researchers identify evidence gaps to support whole-life retrofit planning decisions."
    ],
    "plain": {
-    "question": "How did nature's benefits change over time and what drove those patterns in this region?",
-    "method": "Used computer models, maps, and statistical tools to track changes from 2001 to 2024.",
-    "finding": "Water, carbon, and soil benefits mostly went up, while sand fixation stayed flat regionally.",
-    "why": "It shows how environmental benefits shift, helping managers protect ecosystems better."
+    "question": "How are benefits and burdens of adding plants to existing buildings assessed?",
+    "method": "Searched two databases and reviewed 313 studies on greenery retrofits.",
+    "finding": "Environmental checks were common, but social and long-term maintenance studies were rare.",
+    "why": "This helps researchers see missing evidence for better building decisions."
    },
    "full": {
-    "explainer": "This paper looks at how different benefits provided by nature—such as water yield, net ecosystem productivity, sand fixation, and soil conservation—changed between 2001 and 2024 in the Zhangjiakou-Chengde region of China. The researchers used trend analysis, grouping methods, and advanced spatial machine learning to see how these benefits group together into bundles. They found that most of the area was dominated by carbon sequestration and soil conservation bundles. Over the study period, modeled water yield, productivity, soil conservation, and an overall ecosystem service index increased significantly, while sand fixation showed no major regional trend. The study also tested which environmental factors mattered most, finding that annual precipitation, temperature, and slope played top roles for different services. By testing alternative data inputs and checking model behavior, the authors showed how specific environmental thresholds, like vegetation greenness and soil density, relate to predicted nature benefits.",
+    "explainer": "Decisions about adding plants to existing buildings depend on how their benefits and burdens are measured, but past reviews rarely connect these assessments from before installation to after use. This paper presents a scoping review that looks at how greenery retrofits have been assessed. The researchers searched databases in three stages and analyzed 313 studies based on their assessment type, research methods, and life cycle coverage. They found that environmental assessments appeared in every period, while economic, technical, and social assessments were less common. Most studies focused on the use stage rather than multi-year calculations covering maintenance and end of life. Also, pre-retrofit appraisals were reported more often than post-installation uses. Simulations were the most common method, while post-installation studies mostly used field observations. Future studies are encouraged to connect predictions with real observations after installation and to study maintenance and replacement stages more closely.",
     "caveats": [
-     "Sand fixation showed no significant regional trend overall.",
-     "Persistent transitions covered only 3.29% of the common valid area under the rule.",
-     "Certain models lacked calculation-related predictors to test predictive skill."
+     "Future external scenarios were less frequent and none covered maintenance, replacement, or end of life.",
+     "Not stated whether informal settlements or Kabul were specifically examined."
     ],
     "jargon": [
      {
-      "term": "Net ecosystem productivity",
-      "definition": "The total amount of carbon dioxide taken up by plants minus what is released back."
+      "term": "scoping review",
+      "definition": "A broad research method to map existing literature and identify key concepts and gaps in a field."
      },
      {
-      "term": "Ecosystem service bundles",
-      "definition": "Sets of multiple benefits from nature that repeatedly appear together across space."
-     },
-     {
-      "term": "SHAP",
-      "definition": "A method to explain machine learning model predictions by showing how much each factor contributes."
-     },
-     {
-      "term": "ALE",
-      "definition": "A tool that shows how a single input variable affects a machine learning model's predictions."
+      "term": "pre-retrofit appraisal",
+      "definition": "An evaluation of a building and its options before making physical changes or additions."
      }
     ],
-    "fit": "Demonstrates spatial modeling, bundling, and driver analysis for ecosystem services, useful for scenario and planning work."
+    "fit": "Connects to environmental planning and urban nature access, though it focuses on buildings rather than broader urban land-cover change."
    },
    "thesis": {
-    "why": "It offers spatial statistical methods and machine learning approaches like XGBoost, SHAP, and ALE to evaluate environmental services and service bundles over time.",
-    "action": "Check how they handled spatial validation and machine learning interpretations to see if they apply to urban or semi-arid data.",
+    "why": "Provides methodological context on tracking green interventions across life cycles and temporal approaches.",
+    "action": "Check how life-cycle coverage and pre/post-installation evaluations apply to urban green infrastructure.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How well do building-scale greenery assessment methods transfer to wider urban ecosystem service planning?",
+    "evidence": "The abstract focuses entirely on building-integrated greenery retrofits and building-scale decisions.",
+    "limit": "The abstract does not establish how building retrofit assessments scale up to urban ecosystems or Kabul.",
+    "check": "Verify if the full paper discusses city-scale environmental planning or just building structures."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+   "source": {
+    "url": "https://doi.org/10.1016/j.rineng.2026.114396",
+    "doi": "https://doi.org/10.1016/j.rineng.2026.114396",
+    "venue": "Results in Engineering",
+    "date": "2026-11-26",
+    "authors": [
+     "Hsin-Yi Kung",
+     "Chien-Jou Yang"
+    ],
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7115005865",
+   "title": "Harvesting effects on forest condition indicators across Iberian forests: Implications for the EU Nature Restoration Regulation",
+   "headline": "Harvesting impacts Iberian forest condition indicators",
+   "bullets": [
+    "Assessed trends in Iberian forest condition indicators since the 1980s using inventory plots.",
+    "Found that harvesting reduced carbon and deadwood but increased native species proportions.",
+    "Highlights how management practices influence restoration goals under EU regulations."
+   ],
+   "plain": {
+    "question": "How do tree harvesting and management affect forest health over time?",
+    "method": "Analyzed tens of thousands of forest inventory plots in Spain since the 1980s.",
+    "finding": "Forest health indicators generally improved over time, while harvesting reduced carbon stocks.",
+    "why": "Helps policymakers understand how forest harvesting impacts nature restoration goals."
+   },
+   "full": {
+    "explainer": "Forest degradation threatens biodiversity and climate regulation worldwide. To understand large-scale impacts, this study assessed how tree harvesting affects forest condition indicators across Iberian forests since the 1980s. Using data from over 46,000 plots in the Spanish Forest Inventory, researchers looked at trends in carbon stocks, structural diversity, species diversity, native species dominance, and standing deadwood. They evaluated how these trends were influenced by stand diversity, protection status, origin, and region. Overall, forest condition indicators increased over time as stands developed without harvesting disturbances. When harvesting occurred, it was generally linked to reductions in carbon stocks, structural diversity, and standing deadwood. However, it also helped increase the proportion of native species in certain forest types. High harvesting intensity harmed carbon and structure, while medium intensity boosted tree diversity. The authors suggest that careful, low-intensity harvesting could help meet restoration goals, but clear thresholds are needed to separate true restoration from natural forest growth.",
+    "caveats": [
+     "Data is limited to Iberian forests and Spanish Forest Inventory plots.",
+     "Only short-term trends of harvesting intensity were evaluated.",
+     "Not stated for other global regions or non-forest urban ecosystems."
+    ],
+    "jargon": [
+     {
+      "term": "Forest condition indicators",
+      "definition": "Metrics like carbon stocks and diversity used to assess the health and status of forests."
+     },
+     {
+      "term": "Standing deadwood",
+      "definition": "Dead trees still standing upright, which provide important habitats for various species."
+     },
+     {
+      "term": "Biogeographical region",
+      "definition": "A large area characterized by distinct regional climates and associated plant and animal communities."
+     }
+    ],
+    "fit": "Shows how land management and harvesting alter environmental indicators over time, relevant for landscape change and planning."
+   },
+   "thesis": {
+    "why": "Connects to tracking land-cover and land-condition changes over time, though it focuses on European forests rather than urban ecosystems in the Global South.",
+    "action": "Check how the study handles long-term spatial data validation and indicator selection.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Can findings from managed Iberian forests be applied to semi-arid urban and peri-urban environments in the Global South?",
+    "evidence": "The abstract examines temperate and Mediterranean forests in Spain using large-scale national inventory plots, which differ greatly from arid, conflict-affected urban settings.",
+    "limit": "The abstract does not provide data on urban green spaces, urban cooling, or water yields.",
+    "check": "Verify if the statistical methods for tracking indicator trends over time can be adapted for urban vegetation mapping."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "source": {
+    "url": "https://doi.org/10.1111/1365-2664.70672",
+    "doi": "https://doi.org/10.1111/1365-2664.70672",
+    "venue": "Journal of Applied Ecology",
+    "date": "2026-11-28",
+    "authors": [
+     "Pedro Rebollo",
+     "Paloma Ruiz‐Benito",
+     "Enrique Andivia",
+     "Julen Astigarraga",
+     "Miguel Angel Zavala",
+     "Susanne Suvanto"
+    ],
+    "n_authors": 7,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7239405747",
+   "title": "Forecasting natural grassland area using a parsimonious random walk model: a time series analysis of Uruguay",
+   "headline": "Simple random walk model forecasts grassland decline",
+   "bullets": [
+    "Used a random walk with drift model to forecast temperate natural grassland area in Uruguay.",
+    "Found that a simple model predicted grassland area as well or better than complex models.",
+    "Shows aggregate annual area provides good temporal forecasts without spatial details."
+   ],
+   "plain": {
+    "question": "Can a very simple model accurately predict future changes in natural grassland areas?",
+    "method": "The researchers used a simple statistical time series model to forecast yearly changes.",
+    "finding": "The simple model forecasted future grassland area very well, matching complex models.",
+    "why": "It shows we can predict total area changes over time without needing complex spatial maps."
+   },
+   "full": {
+    "explainer": "Temperate natural grasslands around the world are poorly protected and often shrink due to farming and tree plantations. In Uruguay, this loss of grassland happens in a steady, ongoing pattern over time. Because of this smooth decline, the researchers wanted to see if a very simple statistical approach could predict future grassland areas without needing complicated maps. They tested a method called a random walk with drift, which bases future guesses on the most recent data and an average rate of annual change. They compared this simple approach against other forecasting tools, including basic naive guesses and more complex models. Their tests showed that the simple random walk model performed very well, producing very small error rates across different forecast periods. It worked better than basic methods and matched or beat more complex models. The authors concluded that past trends in total area hold strong predictive power, meaning simple temporal models can offer reliable forecasts of grassland dynamics without requiring detailed spatial land use data.",
+    "caveats": [
+     "The model does not predict the exact spatial location of future grassland losses.",
+     "Forecast uncertainty increases as the prediction horizon gets longer."
+    ],
+    "jargon": [
+     {
+      "term": "Random Walk with Drift",
+      "definition": "A statistical model where future values change from the last known state plus a steady average trend."
+     },
+     {
+      "term": "Rolling-origin validation",
+      "definition": "A method to test forecast accuracy by repeatedly making predictions using growing historical datasets."
+     },
+     {
+      "term": "ARIMA models",
+      "definition": "Autoregressive Integrated Moving Average models used for analyzing and forecasting time series data."
+     }
+    ],
+    "fit": "Demonstrates temporal modeling of land-cover change without spatial details, relevant to land-cover change methods."
+   },
+   "thesis": {
+    "why": "It tests temporal modeling of land-cover change, offering a simpler alternative or complement to spatially explicit land-change validation.",
+    "action": "Check if time-series forecasting could complement your spatial scenario comparisons.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Can machine learning algorithms like XGBoost reliably isolate the true environmental drivers of ecosystem services without overfitting spatial data?",
-    "evidence": "The study used spatially validated XGBoost with SHAP and ALE to rank drivers and show non-linear associations like the decline in water yield at high NDVI.",
-    "limit": "The abstract does not establish whether the modeled outputs reflect actual field observations or direct measurements of biodiversity.",
-    "check": "Verify how spatial autocorrelation was handled during cross-validation to ensure the machine learning models did not overfit."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1016/j.gloenvcha.2017.08.004",
-   "source": {
-    "url": "https://doi.org/10.3390/su182311911",
-    "doi": "https://doi.org/10.3390/su182311911",
-    "venue": "Sustainability",
-    "date": "2026-11-23",
-    "authors": [
-     "Kexin Tang",
-     "Runping Wang",
-     "Mingxuan Yi",
-     "Dongming Zhang",
-     "建功 尤",
-     "Liwei Zhou"
-    ],
-    "n_authors": 8,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7238838956",
-   "title": "Ecosystem-Centred Accounting: An Accountability Framework for Collective Nature Stewardship",
-   "headline": "Ecosystem-Centred Accounting Framework Proposed",
-   "bullets": [
-    "Created an ecosystem-centred accounting framework for collective nature stewardship.",
-    "Showed current accounting tools fail to manage shared ecological concerns.",
-    "Provides tools for inter-organisational dialogue, negotiation, and restoration."
-   ],
-   "plain": {
-    "question": "How can interdependent groups coordinate to manage and restore shared natural ecosystems effectively?",
-    "method": "Built a theoretical synthesis and an accounting framework with eight accounts, tested in four French field experiments.",
-    "finding": "Standard business and government accounting tools fail to drive positive ecological outcomes for shared nature.",
-    "why": "It helps diverse groups negotiate, govern, and take action together to restore nature."
-   },
-   "full": {
-    "explainer": "As nature recovery becomes a major priority, current tools used by businesses and governments to assess impacts or account for natural capital are not working. They fail to address the core problem: how to organize collective stewardship for shared environmental concerns at the social-ecosystem level. This book introduces an actionable framework for collective, ecosystem-centred accounting. Based on a decade of research, the author reframes this as a management accounting issue to support inter-organisational strategic action. The book builds theoretical foundations called strategic compositionism, presents an Ecosystem-Centred Accounting Framework with eight interconnected accounts, and tests these ideas across four field experiments in France. Finally, it discusses scaling up these methods and connecting them with other biodiversity initiatives. The book targets researchers, students, practitioners, and policymakers dealing with collective ecosystem governance.",
-    "caveats": [
-     "Field experiments were limited to France.",
-     "Specific numerical results of the field experiments are not stated in the abstract."
-    ],
-    "jargon": [
-     {
-      "term": "Natural capital accounting",
-      "definition": "Methods to measure and report on stocks and flows of natural resources and ecosystem services."
-     },
-     {
-      "term": "Strategic compositionism",
-      "definition": "A theoretical synthesis developed in the book as the foundation for the accounting approach."
-     }
-    ],
-    "fit": "Offers governance and accounting tools for collective ecosystem stewardship, relevant to environmental planning and stakeholder management."
-   },
-   "thesis": {
-    "why": "It focuses on governance and collective stewardship of shared ecosystems, which relates to environmental planning and stakeholder coordination.",
-    "action": "Check if the accounting framework can be adapted for urban green-blue infrastructure governance in data-scarce settings.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How transferable is an accounting framework tested primarily in France to data-scarce and conflict-affected settings in the Global South?",
-    "evidence": "The abstract notes the framework was tested across four contrasting field experiments in France, but does not mention testing elsewhere.",
-    "limit": "It is not established whether the framework works in informal settlements or conflict-affected cities like Kabul.",
-    "check": "Review the details of the four French field experiments to see what socio-political conditions were assumed."
+    "question": "How useful is a temporal forecast for environmental planning if it lacks spatial details?",
+    "evidence": "The abstract states that the parsimonious model provides an interpretable forecast of grassland dynamics, but does not predict the spatial location of future losses.",
+    "limit": "We cannot establish how non-spatial temporal forecasts can guide local urban or environmental planning interventions.",
+    "check": "Verify whether the full paper discusses how temporal forecasts can be paired with spatial planning."
    },
    "relevance": 2,
    "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.4324/9781003591184",
-    "doi": "https://doi.org/10.4324/9781003591184",
-    "venue": "Routledge eBooks",
-    "date": "2026-11-23",
-    "authors": [
-     "Clément Feger"
-    ],
-    "n_authors": 1,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7239374419",
-   "title": "Drought sensitivity in rangelands dominated by perennial plants is linked to forage aptitude",
-   "headline": "Drought sensitivity linked to forage aptitude in rangelands",
-   "bullets": [
-    "Studied how droughts affect rangelands dominated by perennial plants.",
-    "Found that vegetation sensitivity to drought increases with aridity.",
-    "Helps understand how water limitation impacts key ecosystem processes."
-   ],
-   "plain": {
-    "question": "How does drought affect rangeland plants in dry areas?",
-    "method": "Controlled experiments and reviewing plant traits.",
-    "finding": "Plants in drier places are actually more sensitive to drought.",
-    "why": "It helps us see how dry places handle water shortages."
-   },
-   "full": {
-    "explainer": "As droughts become more common and severe, scientists want to know how vegetation responds to water shortages. This paper looks at rangelands dominated by perennial plants, which are plants that live for more than one year. Controlled experiments show that plants in very dry places become more sensitive to drought as aridity increases. This might seem surprising because plants in dry regions usually have traits that help them resist dry conditions. However, the study explains that drought simply makes the harsh conditions that already limit plant growth even worse. Additionally, these dry ecosystems feature different types of plants living together that use resources in contrasting ways. Understanding this helps us see how droughts reduce the ability of rangelands to provide forage, keep biodiversity alive, and sustain important ecosystem processes.",
-    "caveats": [
-     "Controlled experiments show patterns, but full geographic scope is not stated.",
-     "Exact plant species are not stated beyond perennial plants."
-    ],
-    "jargon": [
-     {
-      "term": "rangelands",
-      "definition": "Land with native vegetation grazed by domestic animals or wildlife."
-     },
-     {
-      "term": "perennial plants",
-      "definition": "Plants that live for more than two years."
-     },
-     {
-      "term": "aridity",
-      "definition": "A severe lack of available water in a region's climate."
-     },
-     {
-      "term": "ecosystem processes",
-      "definition": "The physical, chemical, and biological actions that happen within an ecosystem."
-     }
-    ],
-    "fit": "Connects to rangeland vegetation, ecosystem processes, and plant resource use, though it focuses on dry rangelands rather than urban Kabul."
-   },
-   "thesis": {
-    "why": "Provides baseline knowledge on vegetation sensitivity to water limitation, which relates broadly to water and plant health in semi-arid environments.",
-    "action": "Check if the controlled experiment methods or plant resource-use ideas apply to urban fringe rangelands.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How do controlled experiments on rangeland plants translate to complex urban or semi-arid environments?",
-    "evidence": "The abstract relies on controlled experiments to show that drought sensitivity increases with aridity in perennial rangelands.",
-    "limit": "The abstract does not mention urban areas, human settlements, or specific spatial planning applications.",
-    "check": "Verify if the full paper discusses scaling these plant responses up to broader regional environments."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.1017/dry.2026.10063",
-    "doi": "https://doi.org/10.1017/dry.2026.10063",
-    "venue": "Cambridge Prisms Drylands",
+    "url": "https://doi.org/10.20935/acadenvsci8660",
+    "doi": "https://doi.org/10.20935/acadenvsci8660",
+    "venue": "Academia Environmental Sciences and Sustainability",
     "date": "2026-11-24",
     "authors": [
-     "Viviana F. Bondaruk",
-     "Roberto Fernández",
-     "Gastón R. Oñatibia",
-     "Laura Yahdjian"
-    ],
-    "n_authors": 4,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7240220133",
-   "title": "Urban Expansion and Peri-urban Farmland and Livelihood Sustainability in Sheger City Ethiopia",
-   "headline": "Urban expansion destroys farmland in Sheger City",
-   "bullets": [
-    "Used satellite images and surveys of 393 households from 2003 to 2023.",
-    "Found built-up areas grew massively while cropland dropped by 13.4% recently.",
-    "Shows urban growth harms food security and livelihood stability in the Global South."
-   ],
-   "plain": {
-    "question": "How does rapid city growth affect farms and livelihoods near cities?",
-    "method": "Looked at satellite pictures from 2003 to 2023 and asked 393 households questions.",
-    "finding": "City buildings grew hugely while farm land shrank, hurting food and farming.",
-    "why": "It shows farming is no longer safe for making a living near expanding cities."
-   },
-   "full": {
-    "explainer": "This paper looks at how fast-growing cities in developing countries change the land around them and affect the people who live there. The researchers studied Sheger City, which sits on the edge of Addis Ababa in Ethiopia. By looking at satellite pictures taken between 2003 and 2023, along with surveys from 393 local households, interviews, and group talks, they tracked how the landscape changed over time. The results show massive growth in city buildings, which grew more than forty times larger, mostly by taking over farm land and grass land. Cropland alone dropped significantly in recent years. The authors found that both planned and unplanned settlements, combined with weak land rules, caused these shifts. As farm lands shrink, local people face major problems producing crops and keeping livestock, which makes them much more vulnerable to running out of food. Overall, the study proves that farming on the edge of growing cities is becoming a very shaky way to survive, pointing to an urgent need for better land rules and protection for rural communities.",
-    "caveats": [
-     "Household surveys rely on self-reported data which has inherent limits.",
-     "Exact causal mechanisms between governance and land change are not fully detailed."
-    ],
-    "jargon": [
-     {
-      "term": "Peri-urban",
-      "definition": "The transition zone where urban and rural areas meet and mix."
-     },
-     {
-      "term": "LULC dynamics",
-      "definition": "Changes in how land is covered and used over a period of time."
-     },
-     {
-      "term": "Tenure protection",
-      "definition": "Legal safeguards that secure people's rights to land and property."
-     }
-    ],
-    "fit": "It connects by examining peri-urban land-cover change, informal settlements, and livelihood vulnerabilities in the Global South."
-   },
-   "thesis": {
-    "why": "It connects to urban expansion, land-cover change, and peri-urban agriculture in the Global South, offering insights into livelihood vulnerabilities.",
-    "action": "Check how they integrated household survey data with multi-temporal remote sensing.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Does the study prove that formal versus informal settlement expansion drives different livelihood outcomes?",
-    "evidence": "The abstract mentions that changes are associated with formal and informal settlement expansion and weak land governance, but does not separate their specific effects.",
-    "limit": "It cannot be established from the abstract whether formal or informal settlements caused greater farmland loss or livelihood vulnerability.",
-    "check": "Verify if the full text separates the impacts of formal versus informal expansion on specific types of agricultural losses."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.21203/rs.3.rs-11443882/v1",
-    "doi": "https://doi.org/10.21203/rs.3.rs-11443882/v1",
-    "venue": "Research Square",
-    "date": "2026-11-27",
-    "authors": [
-     "Faris Edris Lemma"
+     "Hugo Fort"
     ],
     "n_authors": 1,
     "open_access": true,
@@ -271,199 +198,58 @@
    }
   },
   {
-   "id": "W7240088759",
-   "title": "Beyond the luxury effect: Scale-dependent associations between socioeconomic inequality and urban bird diversity across six global cities",
-   "headline": "Wealth and inequality affect bird diversity differently",
+   "id": "W7240563458",
+   "title": "Surrounding the Walls: Peripheral Urbanisation and the Dynamics of Informal Economy Near the Kilinto Special Economic Zone, Ethiopia",
+   "headline": "SEZs spark informal urban growth on city peripheries",
    "bullets": [
-    "Analyzed wealth, inequality, and bird diversity in six global cities using spatial models",
-    "Found luxury effects in some cities, and that high inequality can weaken the luxury effect",
-    "Shows city-social links vary by scale and are not universal across the globe"
+    "Examined informal economy dynamics around the Kilinto Special Economic Zone in Addis Ababa.",
+    "Found that industrial zones drive peripheral urbanisation and spark small informal businesses.",
+    "Shows industrial enclaves are actually territorial formations reshaping urban edges."
    ],
    "plain": {
-    "question": "How do money and income gaps relate to bird variety in big cities?",
-    "method": "They looked at bird records from people and maps in six cities at four different grid sizes.",
-    "finding": "Richer areas had more birds in some cities, but income gaps changed this pattern in others.",
-    "why": "It proves that city nature and social inequality link up in complex, non-universal ways."
+    "question": "How do industrial zones affect the areas and towns built right outside their walls?",
+    "method": "Studied the area around the Kilinto Special Economic Zone on the edge of Addis Ababa.",
+    "finding": "Industrial zones drive informal shops and housing growth in surrounding areas.",
+    "why": "It proves that factories change cities far beyond their own fenced borders."
    },
    "full": {
-    "explainer": "Biodiversity in cities is often tied to human wealth, a pattern known as the luxury effect. Most studies on this come from the Global North, leaving it unclear how wealth and income inequality shape nature elsewhere. To test this, researchers looked at six large cities, including three in the Global South: Bogota, Cape Town, Sydney, Mexico City, London, and Los Angeles. They used bird records gathered by citizens alongside spatial models across four different spatial resolutions, ranging from 250 to 2000 meters, to see how absolute wealth and the Gini coefficient of inequality relate to bird diversity. The results showed that a luxury effect exists in London and Cape Town, as well as through neighboring wealth in Los Angeles. However, in London, this effect gets weaker as inequality rises. Meanwhile, in Bogota and Mexico City, inequality stayed in the best models at fine scales, sometimes showing nonlinear links. Sydney showed no clear pattern at all. Ultimately, the ties between wealth, inequality, and birds are not universal or fixed by scale, meaning multi-city studies depend heavily on the scale of social data used.",
+    "explainer": "Special Economic Zones are popular industrial tools in Africa, but researchers often ignore what happens outside their walls. This paper looks at the Kilinto Special Economic Zone on the edge of Addis Ababa, Ethiopia. It explores how these industrial sites change nearby areas by shifting migration, housing, and daily economic life. Even though these zones are meant to be enclosed production spaces, the study shows they actually cause a broader process of peripheral urbanisation. Workers attracted by factory jobs create livelihoods outside the gates. Small businesses like bazaars, street vendors, repair shops, tailors, and carpentry workshops pop up because they rely on the movement of workers and wages from the zone. Ultimately, the article argues that we should not view these economic zones as isolated islands. Instead, they are deeply connected parts of unequal urban economies that actively reshape the edges of African cities.",
     "caveats": [
-     "Sydney showed no consistent pattern",
-     "Results depend on the granularity of socioeconomic data used",
-     "Not stated how other ecosystem services besides bird diversity are affected"
+     "The study focuses specifically on the Kilinto Special Economic Zone in Addis Ababa.",
+     "Not stated: exact quantitative measurements of migration flows or income figures."
     ],
     "jargon": [
      {
-      "term": "Luxury effect",
-      "definition": "The pattern where higher biodiversity is found in wealthier neighborhoods."
+      "term": "Special Economic Zones",
+      "definition": "Spatially bounded sites of industrial production designed to boost industrial policy."
      },
      {
-      "term": "Gini coefficient",
-      "definition": "A standard statistical measure of economic inequality."
-     },
-     {
-      "term": "Spatial regression models",
-      "definition": "Statistical tools that analyze data while accounting for geographic locations and distances."
-     },
-     {
-      "term": "Granularity",
-      "definition": "The level of detail or scale at which data is gathered and analyzed."
+      "term": "Peripheral urbanisation",
+      "definition": "Urban expansion and reorganization happening on the outer edges or borders of cities."
      }
     ],
-    "fit": "Connects to Global South urban research, habitat quality, and social-ecological systems by testing how social inequality shapes urban nature."
+    "fit": "Connects to Global South urban contexts, informal settlements, and how large developments reshape urban peripheries."
    },
    "thesis": {
-    "why": "Connects to habitat quality and social-ecological systems in the Global South, showing how social metrics relate to urban biodiversity outcomes across diverse contexts.",
-    "action": "Check how the authors handled spatial resolution differences between Global North and South cities.",
+    "why": "It connects to informal settlements and peripheral urbanisation in the Global South, offering insight into how economic drivers shape city edges outside formal plans.",
+    "action": "Check how informal economic activities relate to spatial land-cover changes on urban fringes.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Does income inequality directly cause changes in bird diversity, or are other underlying factors responsible?",
-    "evidence": "The abstract notes that inequality was retained in models at fine resolutions and that inequality can weaken the luxury effect, but it relies on spatial regression without proving direct causation.",
-    "limit": "Causal effects of settlement status, wealth, or inequality on bird diversity cannot be established from this abstract.",
-    "check": "Verify if the full paper tests for confounding physical habitat variables or if the spatial models only show correlations."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.32942/x2bm4f",
-    "doi": "https://doi.org/10.32942/x2bm4f",
-    "venue": "EcoEvoRxiv",
-    "date": "2026-11-26",
-    "authors": [
-     "Rodrigo Mutis",
-     "Juan Rocha"
-    ],
-    "n_authors": 2,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7239786784",
-   "title": "THE INFLUENCE OF URBAN FORESTS ON URBAN PROPERTY VALUES: A SYSTEMATIC REVIEW",
-   "headline": "Urban forests usually raise property values",
-   "bullets": [
-    "Reviewed research on how urban green spaces affect property sale or rental values.",
-    "Found mostly positive effects, though some effects were negative or mixed.",
-    "Shows green spaces influence real estate based on local conditions and management."
-   ],
-   "plain": {
-    "question": "How do urban trees and green spaces affect the sale and rental prices of city properties?",
-    "method": "A systematic review searching databases like Scopus and Web of Science for studies from 2007 to 2025.",
-    "finding": "Green spaces mostly increase property values, but results can sometimes be negative or mixed.",
-    "why": "It helps planners understand the economic impacts of adding nature into cities."
-   },
-   "full": {
-    "explainer": "This paper looks at how urban forests, trees, and green spaces change the prices of homes and rentals in cities. The authors searched major scientific databases for studies published between 2007 and 2025. They followed a structured review process to analyze past research. Most of the studies they found took place in the United States, China, and Australia, meaning there is less research from the Global South. Researchers in these studies mostly used property valuation models alongside tools like geographic data and satellite images. The overall results show that urban green spaces usually increase property values. However, the effects are not always positive. Sometimes, green spaces can lead to negative or mixed results due to issues like safety, maintenance, pests, and green gentrification, which is when new green areas make housing too expensive for local residents. The paper concludes that nature boosts property prices when people see it as safe, useful, and well-connected to the city, but the exact outcome depends heavily on local context and city planning.",
-    "caveats": [
-     "Most analyzed studies are concentrated in the United States, China, and Australia, with fewer from the Global South.",
-     "Effects on property values can be negative, ambiguous, or context-dependent rather than universally positive."
-    ],
-    "jargon": [
-     {
-      "term": "Hedonic pricing models",
-      "definition": "A statistical method used to estimate the value of specific environmental traits on property prices."
-     },
-     {
-      "term": "Green gentrification",
-      "definition": "When adding green spaces raises living costs and pushes out lower-income residents."
-     },
-     {
-      "term": "NDVI",
-      "definition": "A satellite-based index used to measure the amount of green vegetation in an area."
-     }
-    ],
-    "fit": "Connects economic valuation of urban green spaces to planning, noting a lack of studies in the Global South."
-   },
-   "thesis": {
-    "why": "It connects urban nature to human economic benefits, highlighting socio-spatial inequality and green gentrification in data-scarce settings.",
-    "action": "Check if the review discusses property value impacts in semi-arid or conflict-affected regions.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How can property value findings from wealthy nations apply to data-scarce cities in the Global South?",
-    "evidence": "The abstract notes a geographic concentration of studies in the US, China, and Australia, with a lower presence in the Global South.",
-    "limit": "The abstract does not provide specific data or examples from cities like Kabul or similar contexts.",
-    "check": "Verify whether any studies from the Global South were included in the final review pool."
+    "question": "How do you systematically prove that the informal businesses depend directly on the zone rather than general city growth?",
+    "evidence": "The abstract asserts that small-scale activities depend directly on the circulation of workers, wages, and mobility generated by the zone.",
+    "limit": "The abstract does not provide the specific empirical data or methods used to isolate the zone's economic impact from broader city trends.",
+    "check": "Review the full paper's methodology section to see how the authors measured the direct link between the industrial zone and informal growth."
    },
    "relevance": 3,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.54899/dcs.v23i101.124",
-    "doi": "https://doi.org/10.54899/dcs.v23i101.124",
-    "venue": "Derecho y cambio social.",
-    "date": "2026-11-24",
+    "url": "https://doi.org/10.1111/geoj.70146",
+    "doi": "https://doi.org/10.1111/geoj.70146",
+    "venue": "Geographical Journal",
+    "date": "2026-11-27",
     "authors": [
-     "Pedro Paulo Novaes de Mendonça",
-     "Álvaro Nogueira de Souza",
-     "Maria de Fátima de Brito Lima",
-     "Maísa Santos Joaquim",
-     "Éder Pereira Miguel",
-     "Ricardo de Oliveira Gaspar"
-    ],
-    "n_authors": 6,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7240043493",
-   "title": "Keel-flowered legumes as pollinator resources and providers of ecosystem services in agricultural landscapes",
-   "headline": "Legumes support pollinators in farm landscapes",
-   "bullets": [
-    "Synthesized knowledge on legume floral traits and pollinator diversity",
-    "Found specialized keel flowers need specific bees for pollination",
-    "Helps integrate pollinator support with agricultural productivity"
-   ],
-   "plain": {
-    "question": "How do specialized legume flowers affect bees and ecosystem services in farms?",
-    "method": "A literature review synthesizing current knowledge on plant traits and pollinators.",
-    "finding": "Legumes provide vital resources for specific bees, depending on traits and timing.",
-    "why": "It shows how to use legumes in farming systems to support pollinators."
-   },
-   "full": {
-    "explainer": "Intensive farming and habitat loss are causing pollinators to decline around the world. Many important agricultural plants, such as alfalfa and clovers, have specialized flowers called keel flowers. These flowers require mechanical force to open, meaning only medium- to large-bodied bees, like certain wild bees, can access their pollen and nectar. This review paper looks at how these unique flower structures connect to pollinator variety, numbers, and effectiveness. It explores how the value of these plants depends on traits, timing, and resource abundance. The paper also discusses ways to use legumes in farming through pastures, cover crops, and crop rotations to boost pollinator resources and support pollination services. Additionally, it considers natural enemies and pest control within these systems. Finally, the authors point out key knowledge gaps in legume pollination ecology and suggest ways to mix pollinator support with crop production.",
-    "caveats": [
-     "Specific quantitative results are not stated.",
-     "Exact geographical locations of studies are not stated."
-    ],
-    "jargon": [
-     {
-      "term": "keel-flowered legumes",
-      "definition": "Legume plants with specialized flower petals that enclose reproductive parts and require force to open."
-     },
-     {
-      "term": "flowering phenology",
-      "definition": "The timing of biological events in plants, specifically when flowers bloom over time."
-     },
-     {
-      "term": "habitat fragmentation",
-      "definition": "The breaking up of large natural habitats into smaller, isolated patches."
-     }
-    ],
-    "fit": "Provides context on how specific plant traits support beneficial organisms in managed landscapes, relevant to habitat quality."
-   },
-   "thesis": {
-    "why": "It offers broader context on how floral resources and landscape management affect ecosystem services like pollination.",
-    "action": "Check if the review discusses metrics or spatial configurations applicable to urban nature access.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How do specific agricultural management practices directly alter pollinator access to floral resources across different spatial scales?",
-    "evidence": "The abstract mentions integrating legumes into agricultural systems via pastures, cover crops, and semi-natural habitats.",
-    "limit": "The abstract does not provide empirical data or measurable effect sizes for these agricultural integration methods.",
-    "check": "Verify if the full paper provides spatial or landscape-level metrics that could inform urban green infrastructure design."
-   },
-   "relevance": 2,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.3389/fevo.2026.1974258",
-    "doi": "https://doi.org/10.3389/fevo.2026.1974258",
-    "venue": "Frontiers in Ecology and Evolution",
-    "date": "2026-11-26",
-    "authors": [
-     "Deniz Aygören Uluer"
+     "Kauê Lopes dos Santos"
     ],
     "n_authors": 1,
     "open_access": true,
@@ -471,170 +257,69 @@
    }
   },
   {
-   "id": "W7239729457",
-   "title": "Geodiversity Ecosystem Services in the Chapada Do Araripe, UNESCO World Heritage Tentative Site",
-   "headline": "Geodiversity units shape abiotic ecosystem service supply",
+   "id": "W7240216709",
+   "title": "Five decades of climatic extremes and divergent adaptation in semi-arid landscapes of Tanzania",
+   "headline": "Climate extremes and divergent adaptation in Tanzania",
    "bullets": [
-    "Identified Homogeneous Units of Geodiversity and assessed abiotic ecosystem services.",
-    "Found exceptional units under sub-humid climate and relief offer greater service supply.",
-    "Shows how landscape variables and relief determine regulation and support services."
+    "Used weather data and community timelines to study climate extremes in Tanzania.",
+    "Found mixed drought patterns and district-specific community responses.",
+    "Shows vulnerability depends on resource access, needing tailored policies."
    ],
    "plain": {
-    "question": "How do physical landscape types provide nature benefits in a special region?",
-    "method": "Used maps, literature, and field questionnaires to study the area.",
-    "finding": "Certain landscape units with specific climate and relief offer more benefits.",
-    "why": "It helps us understand how physical features support vital ecological services."
+    "question": "How did climate extremes and community responses vary across four districts in Tanzania over five decades?",
+    "method": "We used a mix of numerical climate index data and local historical timelines from communities.",
+    "finding": "Different areas experienced unique wet and dry patterns and used very different survival strategies.",
+    "why": "It shows that people's ability to adapt depends heavily on their resources and available choices."
    },
    "full": {
-    "explainer": "This paper looks at how the physical features of the earth—such as rocks, land shape, and climate—provide benefits to society. These benefits are known as ecosystem services. The researchers studied a special place called Chapada do Araripe, which is a UNESCO World Heritage tentative site. They grouped similar physical landscape features together into what they call Homogeneous Units of Geodiversity. By using existing maps, previous studies, and a field questionnaire, they measured the abiotic (non-living) ecosystem services provided by each of these units. Their results show that the exceptional units, especially those influenced by a sub-humid climate and the shape of the land, provide a much greater supply of these benefits. Specifically, the relationship between the shape of the land and the local climate controls how many services are supplied, particularly those related to regulation and support. This helps us see how the physical foundation of a landscape supports human well-being.",
+    "explainer": "This paper looks at how climate extremes played out over fifty decades in four distinct districts of Tanzania, combining numerical weather records with local community stories from 1970 to 2023. The authors used a climate index to track droughts and heavy rainfall, discovering that each district faced very different weather patterns. Some areas saw wild swings between wet and dry, while others suffered through long, severe droughts. When comparing the weather data with what local people remembered, the records only partly matched up, and no clear ten-year cycle was found. The ways communities adapted to these hardships also varied a lot based on what resources and rules they had. Some places managed to diversify their livelihoods or use irrigation, while others had to rely on extreme measures like eating unusual foods or facing increased crime. Ultimately, the study shows that how vulnerable a community is depends not just on the weather hazard itself, but on having the assets and choices needed to respond effectively.",
     "caveats": [
-     "Study focuses on abiotic ecosystem services in a specific protected tentative site.",
-     "Relies on a field questionnaire and cartographic survey for assessment."
+     "Agreement between community-recalled events and instrumental data varied across districts.",
+     "A ten-year periodic cycle was not established by the study."
     ],
     "jargon": [
      {
-      "term": "Geodiversity",
-      "definition": "The natural variety of geological, geomorphological, and physical features in the environment."
+      "term": "SPEI",
+      "definition": "Standardized Precipitation Evapotranspiration Index, a tool used to measure drought and wet conditions."
      },
      {
-      "term": "Homogeneous Units of Geodiversity (HUGs)",
-      "definition": "Areas sharing similar physical landscape variables from geological and climatic perspectives."
-     },
-     {
-      "term": "Abiotic ecosystem services",
-      "definition": "Benefits to society provided by non-living natural elements like geology, relief, and climate."
+      "term": "Spatial heterogeneity",
+      "definition": "Variation or differences across physical locations or space."
      }
     ],
-    "fit": "Connects to environmental planning and ecosystem service supply by evaluating how physical landscape units drive regulation and support services."
+    "fit": "Provides global south context on climate vulnerability, adaptation strategies, and the gap between instrumental data and local knowledge."
    },
    "thesis": {
-    "why": "It shows how physical landscape units and climate determine abiotic ecosystem service supply, offering a perspective on non-living natural benefits that can inform planning.",
-    "action": "Check how the study defines and measures abiotic ecosystem services using questionnaires.",
+    "why": "It highlights how vulnerability and adaptation depend on local resource access and institutional settings, echoing broader themes of environmental planning.",
+    "action": "Check how the study handles the partial divergence between instrumental data and qualitative community timelines.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How reliable is a questionnaire-based assessment for quantifying physical ecosystem services?",
-    "evidence": "The abstract states that a field questionnaire was used to assess the abiotic ecosystem services using the proposed method.",
-    "limit": "The abstract does not explain the exact metrics, criteria, or numerical values used in the questionnaire to quantify the services.",
-    "check": "Verify the exact questions and scoring system used in the field questionnaire to measure service supply."
+    "question": "How do you reconcile the gaps between instrumental data and community memory when planning?",
+    "evidence": "The abstract notes that community-recalled event years only partly overlap with instrumental periods and agreement varies across districts.",
+    "limit": "The abstract does not provide a definitive method for resolving discrepancies between quantitative climate indices and qualitative local memory.",
+    "check": "Verify how the authors weigh meteorological data against qualitative timelines in their final conclusions."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.21203/rs.3.rs-11677482/v1",
-    "doi": "https://doi.org/10.21203/rs.3.rs-11677482/v1",
-    "venue": "Research Square",
-    "date": "2026-11-25",
-    "authors": [
-     "Francisco Hermínio Ramalho de Araújo",
-     "Marco Túlio Mendonça Diniz",
-     "Marcelo Alves Souza",
-     "Carlito Alves do Nascimento",
-     "Allysson Pontes Pinheiro",
-     "Marcelo Martins de Moura-Fé"
-    ],
-    "n_authors": 6,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7240263325",
-   "title": "Diverse waste services in urban India: materiality, value and risk",
-   "headline": "Non-state waste services in urban India",
-   "bullets": [
-    "Examined non-state waste practices in urban India handling low-value and risky waste.",
-    "Found that waste practices driven by necessity, care, and responsibility fill gaps.",
-    "Highlights diverse economies and hybrid models combating urban waste crises."
-   ],
-   "plain": {
-    "question": "How do non-state actors handle difficult waste in fast-growing Indian cities?",
-    "method": "Studied non-state delivered services and practices tackling waste with low economic value.",
-    "finding": "Waste practices driven by necessity, care, and responsibility fill infrastructural gaps.",
-    "why": "It shows how diverse economies help combat urban waste crises when public bodies fail."
-   },
-   "full": {
-    "explainer": "In fast-growing cities across the Global South, urban waste management systems are under heavy strain because cities generate large volumes of waste. Officially, local public bodies or municipalities are supposed to manage waste, provide infrastructure, and enforce rules. However, in practice, these official bodies are often limited or failing. This failure has caused a fast-growing and diversifying waste service sector. This sector includes informal waste pickers, non-governmental organisations, and entrepreneurs trying to extract value from waste. However, not all waste is easily recycled or reformed. This paper focuses on non-state services and practices in urban India that deal with waste that does not yield much economic value and may involve risks. It highlights how heterogeneous infrastructure configurations and diverse economies help fight the waste crisis. The findings show that waste practices driven by necessity, care, and responsibility step in to fill infrastructural gaps. These practices form an important part of basic urban services and often rely on hybrid organisational models.",
-    "caveats": [
-     "Geographic scope is limited to urban India.",
-     "Focuses specifically on waste that does not yield much economic value and involves risks."
-    ],
-    "jargon": [
-     {
-      "term": "heterogeneous infrastructure configurations",
-      "definition": "Mixed or varied systems of physical structures and facilities providing public services."
-     },
-     {
-      "term": "hybrid organisational models",
-      "definition": "Organisational structures that combine different types of entities, such as public and non-state actors."
-     }
-    ],
-    "fit": "Connects to Global South urban contexts, infrastructural gaps, and diverse economies relevant to urban basic services."
-   },
-   "thesis": {
-    "why": "It provides context on non-state basic service delivery and infrastructural gaps in the Global South, expanding understanding of urban management beyond ecosystem services.",
-    "action": "Check if the paper discusses connections between urban waste practices and environmental quality or green infrastructure.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How do these non-state waste practices quantitatively impact local environmental quality or ecosystem services?",
-    "evidence": "The abstract discusses how non-state actors handle low-value, risky waste and fill infrastructural gaps using diverse economies and hybrid models.",
-    "limit": "The abstract does not provide measurable data on environmental outcomes, ecosystem services, or spatial land-cover changes.",
-    "check": "Verify whether the full text links waste management practices to specific environmental planning outcomes or spatial indicators."
-   },
-   "relevance": 2,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1080/23792949.2026.2757225",
-    "doi": "https://doi.org/10.1080/23792949.2026.2757225",
-    "venue": "Area Development and Policy",
+    "url": "https://doi.org/10.3389/fclim.2026.1997962",
+    "doi": "https://doi.org/10.3389/fclim.2026.1997962",
+    "venue": "Frontiers in Climate",
     "date": "2026-11-27",
     "authors": [
-     "Trisanki Saikia",
-     "Julia Affolderbach"
+     "Joel K. Nobert",
+     "Noah M. Pauline",
+     "Joseph Perfect Mrema",
+     "Catherine  Aloyce Masao",
+     "Edmund Bwanduruko Mabhuye",
+     "Charlotte Anne Nakakaawa-Jjunju"
     ],
-    "n_authors": 2,
+    "n_authors": 6,
     "open_access": true,
     "basis": "abstract"
    }
   }
  ],
- "more": [
-  {
-   "title": "A landscape-based cultural ecosystem service analytical framework (L-CESAF) for mediterranean agricultural…",
-   "url": "https://doi.org/10.3389/fenvs.2026.1924570",
-   "venue": "Frontiers in Environmental Science",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "Water-Sensitive Urban Design in Sub-Saharan African Secondary Cities: Institutional Barriers, Informality,…",
-   "url": "https://doi.org/10.53941/ubs.2027.100001",
-   "venue": "Urban and Building Science",
-   "date": "2026-11-27"
-  },
-  {
-   "title": "A transferable framework for integrating shared socioeconomic pathways into hybrid urban growth models:…",
-   "url": "https://doi.org/10.1016/j.landusepol.2026.108431",
-   "venue": "Land Use Policy",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "The aridity niche of eucalypt species is strongly predicted by petiole xylem area to leaf area ratio and…",
-   "url": "https://doi.org/10.1111/nph.71780",
-   "venue": "New Phytologist",
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Algal and Cyanobacterial Regrowth in Household Rooftop Water Storage Tanks under Hot-Arid Conditions:…",
-   "url": "https://doi.org/10.67499/jcls.v9i2.256",
-   "venue": "UPI Journal of Chemical and Life Sciences",
-   "date": "2026-11-21"
-  },
-  {
-   "title": "Leaf trait variations reveal contrasting resource use strategies of Persian oak across five climatic zones",
-   "url": "https://doi.org/10.1016/j.gecco.2026.e04525",
-   "venue": "Global Ecology and Conservation",
-   "date": "2026-11-21"
-  }
- ]
+ "more": []
 }
