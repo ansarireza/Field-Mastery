@@ -1,64 +1,138 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "summary": [
-  "Building greenery retrofits show environmental studies dominate over social assessments.",
-  "Harvesting impacts Iberian forests by reducing carbon and deadwood while boosting species."
+  "Conceptual ambiguity causes coordination hurdles and strategic planning flexibility.",
+  "Human-nature bonds are tied to diverse lived experiences and resistance.",
+  "Small weight shifts changed map classes for nearly one-fifth of cells."
  ],
  "items": [
   {
-   "id": "W7240074374",
-   "title": "Building-integrated greenery retrofits: A scoping review of life-cycle coverage, temporal approaches, cross-domain relationships and reported assessment uses",
-   "headline": "Review of building greenery retrofit assessment evidence",
+   "id": "W4411852743",
+   "title": "Why Ecosystem Services Struggle to Take Root in Planning Practice: Ambiguity, Discretion, and Policy Comprehension",
+   "headline": "Why ecosystem services struggle in planning practice",
    "bullets": [
-    "Mapped 313 studies on building greenery retrofits across assessment domains and life-cycle stages.",
-    "Found that environmental studies predominated, while social assessments appeared less often.",
-    "Helps researchers identify evidence gaps to support whole-life retrofit planning decisions."
+    "Analyzed 36 interviews and documents to see how Swedish officials interpret ecosystem policy.",
+    "Found that conceptual ambiguity causes both coordination hurdles and strategic planning flexibility.",
+    "Highlights how frontline interpretation and municipal discretion shape environmental governance."
    ],
    "plain": {
-    "question": "How are benefits and burdens of adding plants to existing buildings assessed?",
-    "method": "Searched two databases and reviewed 313 studies on greenery retrofits.",
-    "finding": "Environmental checks were common, but social and long-term maintenance studies were rare.",
-    "why": "This helps researchers see missing evidence for better building decisions."
+    "question": "Why is it hard to use nature's benefits in city planning?",
+    "method": "We did 36 interviews and studied official documents across different government levels in Sweden.",
+    "finding": "Vague terms make coordination tough, but they also let local planners adapt ideas to fit their goals.",
+    "why": "Understanding how officials interpret rules helps us bridge the gap between policy and real-world action."
    },
    "full": {
-    "explainer": "Decisions about adding plants to existing buildings depend on how their benefits and burdens are measured, but past reviews rarely connect these assessments from before installation to after use. This paper presents a scoping review that looks at how greenery retrofits have been assessed. The researchers searched databases in three stages and analyzed 313 studies based on their assessment type, research methods, and life cycle coverage. They found that environmental assessments appeared in every period, while economic, technical, and social assessments were less common. Most studies focused on the use stage rather than multi-year calculations covering maintenance and end of life. Also, pre-retrofit appraisals were reported more often than post-installation uses. Simulations were the most common method, while post-installation studies mostly used field observations. Future studies are encouraged to connect predictions with real observations after installation and to study maintenance and replacement stages more closely.",
+    "explainer": "Even though international and national goals look great on paper, using the ecosystem services approach in everyday spatial planning is still very difficult. This study looks at why this integration is so uneven by studying how public officials at national, regional, and local levels in Sweden understand and act on these policies. By looking at 36 semi-structured interviews and official documents, the research introduces a lens called policy comprehension. This lens shows how workers translate abstract ideas into real practices through three parts: how clearly things are defined, how much operational leeway there is, and how much personal discretion workers have. The findings reveal that conceptual vagueness is a major part of governing ecosystem services. While vague terms and overlapping words make coordination messy, they also give local actors the flexibility to match ecosystem concepts with local priorities and political goals. Furthermore, different agencies frame these ideas differently, which trickles down to municipal levels where administrative cultures vary. High municipal discretion means ecosystem services are often sidelined for traditional concepts.",
     "caveats": [
-     "Future external scenarios were less frequent and none covered maintenance, replacement, or end of life.",
-     "Not stated whether informal settlements or Kabul were specifically examined."
+     "The study is based on research conducted in Sweden.",
+     "Findings rely on 36 semi-structured interviews and document analysis."
     ],
     "jargon": [
      {
-      "term": "scoping review",
-      "definition": "A broad research method to map existing literature and identify key concepts and gaps in a field."
+      "term": "Ecosystem services",
+      "definition": "Benefits that humans freely gain from the natural environment and properly functioning ecosystems."
      },
      {
-      "term": "pre-retrofit appraisal",
-      "definition": "An evaluation of a building and its options before making physical changes or additions."
+      "term": "Policy comprehension",
+      "definition": "An analytical lens highlighting how implementers interpret and translate abstract ideas into practice."
+     },
+     {
+      "term": "Discretion",
+      "definition": "The freedom and latitude of municipal actors to decide how to act or interpret policies."
      }
     ],
-    "fit": "Connects to environmental planning and urban nature access, though it focuses on buildings rather than broader urban land-cover change."
+    "fit": "Shows how abstract environmental policies face interpretive barriers and municipal discretion, a key challenge in urban planning governance."
    },
    "thesis": {
-    "why": "Provides methodological context on tracking green interventions across life cycles and temporal approaches.",
-    "action": "Check how life-cycle coverage and pre/post-installation evaluations apply to urban green infrastructure.",
+    "why": "It shows how institutional actors interpret and negotiate ecosystem policies, informing how planning frameworks get adopted or sidelined.",
+    "action": "Check how local discretion shapes policy translation in data-scarce settings.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How well do building-scale greenery assessment methods transfer to wider urban ecosystem service planning?",
-    "evidence": "The abstract focuses entirely on building-integrated greenery retrofits and building-scale decisions.",
-    "limit": "The abstract does not establish how building retrofit assessments scale up to urban ecosystems or Kabul.",
-    "check": "Verify if the full paper discusses city-scale environmental planning or just building structures."
+    "question": "Does conceptual ambiguity universally help local actors adapt policies, or does it depend on administrative capacity?",
+    "evidence": "The abstract states that ambiguity generates flexibility to align with local priorities, but also notes it hinders coordination and coherence.",
+    "limit": "The abstract does not establish whether these findings hold outside of Sweden or in resource-constrained settings.",
+    "check": "Verify how different administrative cultures and resource levels moderated the outcomes in the full paper."
    },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+   "relevance": 3,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1016/j.rineng.2026.114396",
-    "doi": "https://doi.org/10.1016/j.rineng.2026.114396",
-    "venue": "Results in Engineering",
-    "date": "2026-11-26",
+    "url": "https://doi.org/10.1002/eet.70168",
+    "doi": "https://doi.org/10.1002/eet.70168",
+    "venue": "Environmental Policy and Governance",
+    "date": "2026-11-28",
     "authors": [
-     "Hsin-Yi Kung",
-     "Chien-Jou Yang"
+     "Annelie Sjölander‐Lindqvist",
+     "Ingegärd Eliasson",
+     "Petra Adolfsson",
+     "Susanne Fredholm"
+    ],
+    "n_authors": 4,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7239771653",
+   "title": "Human–nature bonds: relational mobilizations and anticolonial ecologies",
+   "headline": "Relational ties drive environmental action and resistance",
+   "bullets": [
+    "Argued for relational environmental action and anticolonial ecologies.",
+    "Showed human-nature bonds are tied to diverse lived experiences and resistance.",
+    "Links onto-epistemic justice to defending nature on the ground."
+   ],
+   "plain": {
+    "question": "How do human-nature relationships shape environmental action and defence?",
+    "method": "The authors reviewed and argued using a human-nature bonds approach.",
+    "finding": "Defending nature involves relational ties and community resistance.",
+    "why": "It shows that protecting nature requires understanding people's deep bonds with it."
+   },
+   "full": {
+    "explainer": "This paper looks at how people relate to nature, especially when they are defending their land or facing environmental conflicts. It argues that mainstream biodiversity economics needs to embrace 'relational environmental action' and 'anticolonial ecologies.' This means recognizing that human-nature relationships are built on diverse worldviews, knowledges, and lived experiences. When communities protect nature on the ground, their actions are often tied to deep relational bonds that sustain their resistance against contested environmental changes. While biodiversity economics is starting to value these different perspectives for achieving justice, the paper emphasizes that on-the-ground defense of nature is inseparable from these community-based ties and resistances.",
+    "caveats": [
+     "not stated"
+    ],
+    "jargon": [
+     {
+      "term": "relational values",
+      "definition": "Values that come from meaningful relationships between people and nature."
+     },
+     {
+      "term": "ontologies",
+      "definition": "Different ways of understanding what exists in the world."
+     },
+     {
+      "term": "epistemologies",
+      "definition": "Different ways of knowing and acquiring knowledge."
+     },
+     {
+      "term": "anticolonial ecologies",
+      "definition": "Environmental frameworks that challenge colonial power structures and ways of thinking."
+     }
+    ],
+    "fit": "Connects to plural values and governance in the Global South, linking community resistance and diverse worldviews to environmental planning."
+   },
+   "thesis": {
+    "why": "It addresses plural values and environmental justice, expanding the student's learning on social-ecological systems and governance in the Global South.",
+    "action": "Check if the paper discusses practical integration of plural values into spatial planning models.",
+    "relationship": "supports"
+   },
+   "critical": {
+    "question": "How can qualitative relational bonds be integrated into spatial planning tools like InVEST?",
+    "evidence": "The abstract stresses that biophysical transformations are tied to ontological and relational ties, but offers no spatial methods.",
+    "limit": "The abstract does not provide empirical data, case studies, or quantitative methods to measure relational bonds.",
+    "check": "Verify if the full paper offers concrete frameworks for applying these ideas to urban planning."
+   },
+   "relevance": 3,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "source": {
+    "url": "https://doi.org/10.1016/j.cosust.2026.101742",
+    "doi": "https://doi.org/10.1016/j.cosust.2026.101742",
+    "venue": "Current Opinion in Environmental Sustainability",
+    "date": "2026-11-25",
+    "authors": [
+     "Ksenija Hanaček",
+     "Joan Martínez Alier"
     ],
     "n_authors": 2,
     "open_access": true,
@@ -66,256 +140,125 @@
    }
   },
   {
-   "id": "W7115005865",
-   "title": "Harvesting effects on forest condition indicators across Iberian forests: Implications for the EU Nature Restoration Regulation",
-   "headline": "Harvesting impacts Iberian forest condition indicators",
+   "id": "W7239873740",
+   "title": "From biodiversity to human well-being: cascade modeling and challenges",
+   "headline": "Cascade modeling links biodiversity to human well-being",
    "bullets": [
-    "Assessed trends in Iberian forest condition indicators since the 1980s using inventory plots.",
-    "Found that harvesting reduced carbon and deadwood but increased native species proportions.",
-    "Highlights how management practices influence restoration goals under EU regulations."
+    "Reviewed how cascade modeling connects biodiversity to human well-being.",
+    "Not stated in the abstract text provided.",
+    "Highlights key challenges in modeling the path from nature to people."
    ],
    "plain": {
-    "question": "How do tree harvesting and management affect forest health over time?",
-    "method": "Analyzed tens of thousands of forest inventory plots in Spain since the 1980s.",
-    "finding": "Forest health indicators generally improved over time, while harvesting reduced carbon stocks.",
-    "why": "Helps policymakers understand how forest harvesting impacts nature restoration goals."
+    "question": "How do we link nature to human well-being using models?",
+    "method": "Not stated",
+    "finding": "Not stated",
+    "why": "It helps us understand the path from biodiversity to benefits for people."
    },
    "full": {
-    "explainer": "Forest degradation threatens biodiversity and climate regulation worldwide. To understand large-scale impacts, this study assessed how tree harvesting affects forest condition indicators across Iberian forests since the 1980s. Using data from over 46,000 plots in the Spanish Forest Inventory, researchers looked at trends in carbon stocks, structural diversity, species diversity, native species dominance, and standing deadwood. They evaluated how these trends were influenced by stand diversity, protection status, origin, and region. Overall, forest condition indicators increased over time as stands developed without harvesting disturbances. When harvesting occurred, it was generally linked to reductions in carbon stocks, structural diversity, and standing deadwood. However, it also helped increase the proportion of native species in certain forest types. High harvesting intensity harmed carbon and structure, while medium intensity boosted tree diversity. The authors suggest that careful, low-intensity harvesting could help meet restoration goals, but clear thresholds are needed to separate true restoration from natural forest growth.",
+    "explainer": "This paper looks at how we can model the connection between biodiversity and human well-being. It focuses on cascade modeling, which traces the path from natural features all the way to the benefits people receive. The study highlights the various challenges involved in this process. By examining these connections, researchers can better understand how changes in the natural environment affect human lives. However, the abstract does not provide specific details about the exact methods used or the final results found in the study. Overall, it serves as a conceptual overview of the modeling challenges in moving from ecological data to human benefits.",
     "caveats": [
-     "Data is limited to Iberian forests and Spanish Forest Inventory plots.",
-     "Only short-term trends of harvesting intensity were evaluated.",
-     "Not stated for other global regions or non-forest urban ecosystems."
+     "not stated"
     ],
     "jargon": [
      {
-      "term": "Forest condition indicators",
-      "definition": "Metrics like carbon stocks and diversity used to assess the health and status of forests."
-     },
-     {
-      "term": "Standing deadwood",
-      "definition": "Dead trees still standing upright, which provide important habitats for various species."
-     },
-     {
-      "term": "Biogeographical region",
-      "definition": "A large area characterized by distinct regional climates and associated plant and animal communities."
+      "term": "cascade modeling",
+      "definition": "A method tracking how nature's features turn into benefits for people."
      }
     ],
-    "fit": "Shows how land management and harvesting alter environmental indicators over time, relevant for landscape change and planning."
+    "fit": "Connects to tracking ecosystem services and benefits for urban environmental planning."
    },
    "thesis": {
-    "why": "Connects to tracking land-cover and land-condition changes over time, though it focuses on European forests rather than urban ecosystems in the Global South.",
-    "action": "Check how the study handles long-term spatial data validation and indicator selection.",
+    "why": "It addresses the ecosystem service cascade, a core foundational topic in the student's learning goals regarding nature's contributions to people.",
+    "action": "Check the full paper for specific modeling challenges related to urban ecosystem service flows.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Can findings from managed Iberian forests be applied to semi-arid urban and peri-urban environments in the Global South?",
-    "evidence": "The abstract examines temperate and Mediterranean forests in Spain using large-scale national inventory plots, which differ greatly from arid, conflict-affected urban settings.",
-    "limit": "The abstract does not provide data on urban green spaces, urban cooling, or water yields.",
-    "check": "Verify if the statistical methods for tracking indicator trends over time can be adapted for urban vegetation mapping."
+    "question": "What specific challenges does the paper identify in cascade modeling?",
+    "evidence": "The abstract mentions cascade modeling and challenges in its title and text, but gives no details.",
+    "limit": "The abstract lacks any specific methods, findings, or challenge details.",
+    "check": "Verify what specific modeling hurdles the authors discuss in the full text."
    },
    "relevance": 2,
    "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1111/1365-2664.70672",
-    "doi": "https://doi.org/10.1111/1365-2664.70672",
-    "venue": "Journal of Applied Ecology",
-    "date": "2026-11-28",
+    "url": "https://doi.org/10.1016/j.cosust.2026.101746",
+    "doi": "https://doi.org/10.1016/j.cosust.2026.101746",
+    "venue": "Current Opinion in Environmental Sustainability",
+    "date": "2026-11-25",
     "authors": [
-     "Pedro Rebollo",
-     "Paloma Ruiz‐Benito",
-     "Enrique Andivia",
-     "Julen Astigarraga",
-     "Miguel Angel Zavala",
-     "Susanne Suvanto"
+     "Chenxu Wang",
+     "Chenxu Wang",
+     "Bojie Fu"
     ],
-    "n_authors": 7,
-    "open_access": true,
+    "n_authors": 3,
+    "open_access": false,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7239405747",
-   "title": "Forecasting natural grassland area using a parsimonious random walk model: a time series analysis of Uruguay",
-   "headline": "Simple random walk model forecasts grassland decline",
+   "id": "W7240547147",
+   "title": "Weight sensitivity and class boundaries in a GIS ecological-constraint model: Evidence from Anshun, southwest China",
+   "headline": "Weight changes alter spatial planning maps",
    "bullets": [
-    "Used a random walk with drift model to forecast temperate natural grassland area in Uruguay.",
-    "Found that a simple model predicted grassland area as well or better than complex models.",
-    "Shows aggregate annual area provides good temporal forecasts without spatial details."
+    "Tested how weight and cutoff changes affect an ecological-constraint map.",
+    "Small weight shifts changed classes for nearly one-fifth of map cells.",
+    "Shows how technical settings alter maps used for environmental planning."
    ],
    "plain": {
-    "question": "Can a very simple model accurately predict future changes in natural grassland areas?",
-    "method": "The researchers used a simple statistical time series model to forecast yearly changes.",
-    "finding": "The simple model forecasted future grassland area very well, matching complex models.",
-    "why": "It shows we can predict total area changes over time without needing complex spatial maps."
+    "question": "How do choices in computer planning models change map results?",
+    "method": "The researchers tested changing weights and cutoff rules in a spatial model in China.",
+    "finding": "Changing the weights shifted map classes for nearly half of the cells.",
+    "why": "It proves that small model settings heavily change environmental planning maps."
    },
    "full": {
-    "explainer": "Temperate natural grasslands around the world are poorly protected and often shrink due to farming and tree plantations. In Uruguay, this loss of grassland happens in a steady, ongoing pattern over time. Because of this smooth decline, the researchers wanted to see if a very simple statistical approach could predict future grassland areas without needing complicated maps. They tested a method called a random walk with drift, which bases future guesses on the most recent data and an average rate of annual change. They compared this simple approach against other forecasting tools, including basic naive guesses and more complex models. Their tests showed that the simple random walk model performed very well, producing very small error rates across different forecast periods. It worked better than basic methods and matched or beat more complex models. The authors concluded that past trends in total area hold strong predictive power, meaning simple temporal models can offer reliable forecasts of grassland dynamics without requiring detailed spatial land use data.",
+    "explainer": "When planners make maps to protect the environment, they combine different computer data using weights and cutoff rules. This paper looks at how much those maps change when you tweak the rules or weights. The authors tested a planning model in Anshun, China, by changing criteria weights and cutoffs. They found that even small tweaks caused a large portion of the map to change its classification. Cells sitting right near the borders of different classes were the most unstable and prone to changing. They also compared their model scores with Habitat Quality outputs from the InVEST tool, finding that the agreement between them changed drastically depending on the settings chosen. In short, the choices planners make about weights and cutoffs have a massive impact on the final map, which can alter where protection is placed.",
     "caveats": [
-     "The model does not predict the exact spatial location of future grassland losses.",
-     "Forecast uncertainty increases as the prediction horizon gets longer."
+     "Tested only in a specific 32.62 square kilometer area in Anshun, China.",
+     "Not stated whether findings apply universally to all global urban planning settings.",
+     "Not stated how stakeholder values influenced the chosen weights."
     ],
     "jargon": [
      {
-      "term": "Random Walk with Drift",
-      "definition": "A statistical model where future values change from the last known state plus a steady average trend."
+      "term": "Spatial multi-criteria models",
+      "definition": "Computer models that combine different geographic data layers to calculate scores for planning."
      },
      {
-      "term": "Rolling-origin validation",
-      "definition": "A method to test forecast accuracy by repeatedly making predictions using growing historical datasets."
+      "term": "Modal filter",
+      "definition": "A smoothing tool used on maps to clean up scattered pixel classifications."
      },
      {
-      "term": "ARIMA models",
-      "definition": "Autoregressive Integrated Moving Average models used for analyzing and forecasting time series data."
+      "term": "InVEST",
+      "definition": "A software toolkit used to map and value ecosystem services provided by nature."
+     },
+     {
+      "term": "Spearman rho",
+      "definition": "A statistical measure of how well two ranked sets of data correspond to each other."
      }
     ],
-    "fit": "Demonstrates temporal modeling of land-cover change without spatial details, relevant to land-cover change methods."
+    "fit": "Connects directly to spatial modelling, scenario comparison, and uncertainty assessment for environmental planning."
    },
    "thesis": {
-    "why": "It tests temporal modeling of land-cover change, offering a simpler alternative or complement to spatially explicit land-change validation.",
-    "action": "Check if time-series forecasting could complement your spatial scenario comparisons.",
+    "why": "It provides crucial methodological insights on how weight perturbations and classification rules introduce uncertainty in spatial models and InVEST comparisons.",
+    "action": "Examine how the paper measures sensitivity and apply similar uncertainty tests to your spatial models.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How useful is a temporal forecast for environmental planning if it lacks spatial details?",
-    "evidence": "The abstract states that the parsimonious model provides an interpretable forecast of grassland dynamics, but does not predict the spatial location of future losses.",
-    "limit": "We cannot establish how non-spatial temporal forecasts can guide local urban or environmental planning interventions.",
-    "check": "Verify whether the full paper discusses how temporal forecasts can be paired with spatial planning."
+    "question": "How can planners trust ecological-constraint maps if tiny weight shifts alter nearly half the map?",
+    "evidence": "The abstract notes that 18.85% of cells changed class under small ±20% scenarios, rising to 48.05% under a ±50% test.",
+    "limit": "The abstract does not establish which set of weights or cutoffs produces the most ecologically accurate map on the ground.",
+    "check": "Verify how the authors recommend choosing baseline weights to minimize arbitrary map errors."
    },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.20935/acadenvsci8660",
-    "doi": "https://doi.org/10.20935/acadenvsci8660",
-    "venue": "Academia Environmental Sciences and Sustainability",
-    "date": "2026-11-24",
-    "authors": [
-     "Hugo Fort"
-    ],
-    "n_authors": 1,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7240563458",
-   "title": "Surrounding the Walls: Peripheral Urbanisation and the Dynamics of Informal Economy Near the Kilinto Special Economic Zone, Ethiopia",
-   "headline": "SEZs spark informal urban growth on city peripheries",
-   "bullets": [
-    "Examined informal economy dynamics around the Kilinto Special Economic Zone in Addis Ababa.",
-    "Found that industrial zones drive peripheral urbanisation and spark small informal businesses.",
-    "Shows industrial enclaves are actually territorial formations reshaping urban edges."
-   ],
-   "plain": {
-    "question": "How do industrial zones affect the areas and towns built right outside their walls?",
-    "method": "Studied the area around the Kilinto Special Economic Zone on the edge of Addis Ababa.",
-    "finding": "Industrial zones drive informal shops and housing growth in surrounding areas.",
-    "why": "It proves that factories change cities far beyond their own fenced borders."
-   },
-   "full": {
-    "explainer": "Special Economic Zones are popular industrial tools in Africa, but researchers often ignore what happens outside their walls. This paper looks at the Kilinto Special Economic Zone on the edge of Addis Ababa, Ethiopia. It explores how these industrial sites change nearby areas by shifting migration, housing, and daily economic life. Even though these zones are meant to be enclosed production spaces, the study shows they actually cause a broader process of peripheral urbanisation. Workers attracted by factory jobs create livelihoods outside the gates. Small businesses like bazaars, street vendors, repair shops, tailors, and carpentry workshops pop up because they rely on the movement of workers and wages from the zone. Ultimately, the article argues that we should not view these economic zones as isolated islands. Instead, they are deeply connected parts of unequal urban economies that actively reshape the edges of African cities.",
-    "caveats": [
-     "The study focuses specifically on the Kilinto Special Economic Zone in Addis Ababa.",
-     "Not stated: exact quantitative measurements of migration flows or income figures."
-    ],
-    "jargon": [
-     {
-      "term": "Special Economic Zones",
-      "definition": "Spatially bounded sites of industrial production designed to boost industrial policy."
-     },
-     {
-      "term": "Peripheral urbanisation",
-      "definition": "Urban expansion and reorganization happening on the outer edges or borders of cities."
-     }
-    ],
-    "fit": "Connects to Global South urban contexts, informal settlements, and how large developments reshape urban peripheries."
-   },
-   "thesis": {
-    "why": "It connects to informal settlements and peripheral urbanisation in the Global South, offering insight into how economic drivers shape city edges outside formal plans.",
-    "action": "Check how informal economic activities relate to spatial land-cover changes on urban fringes.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How do you systematically prove that the informal businesses depend directly on the zone rather than general city growth?",
-    "evidence": "The abstract asserts that small-scale activities depend directly on the circulation of workers, wages, and mobility generated by the zone.",
-    "limit": "The abstract does not provide the specific empirical data or methods used to isolate the zone's economic impact from broader city trends.",
-    "check": "Review the full paper's methodology section to see how the authors measured the direct link between the industrial zone and informal growth."
-   },
-   "relevance": 3,
+   "relevance": 4,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1111/geoj.70146",
-    "doi": "https://doi.org/10.1111/geoj.70146",
-    "venue": "Geographical Journal",
-    "date": "2026-11-27",
+    "url": "https://doi.org/10.31223/x5qv5f",
+    "doi": "https://doi.org/10.31223/x5qv5f",
+    "venue": "EarthArXiv (California Digital Library)",
+    "date": "2026-11-28",
     "authors": [
-     "Kauê Lopes dos Santos"
+     "Yihan Gan"
     ],
     "n_authors": 1,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7240216709",
-   "title": "Five decades of climatic extremes and divergent adaptation in semi-arid landscapes of Tanzania",
-   "headline": "Climate extremes and divergent adaptation in Tanzania",
-   "bullets": [
-    "Used weather data and community timelines to study climate extremes in Tanzania.",
-    "Found mixed drought patterns and district-specific community responses.",
-    "Shows vulnerability depends on resource access, needing tailored policies."
-   ],
-   "plain": {
-    "question": "How did climate extremes and community responses vary across four districts in Tanzania over five decades?",
-    "method": "We used a mix of numerical climate index data and local historical timelines from communities.",
-    "finding": "Different areas experienced unique wet and dry patterns and used very different survival strategies.",
-    "why": "It shows that people's ability to adapt depends heavily on their resources and available choices."
-   },
-   "full": {
-    "explainer": "This paper looks at how climate extremes played out over fifty decades in four distinct districts of Tanzania, combining numerical weather records with local community stories from 1970 to 2023. The authors used a climate index to track droughts and heavy rainfall, discovering that each district faced very different weather patterns. Some areas saw wild swings between wet and dry, while others suffered through long, severe droughts. When comparing the weather data with what local people remembered, the records only partly matched up, and no clear ten-year cycle was found. The ways communities adapted to these hardships also varied a lot based on what resources and rules they had. Some places managed to diversify their livelihoods or use irrigation, while others had to rely on extreme measures like eating unusual foods or facing increased crime. Ultimately, the study shows that how vulnerable a community is depends not just on the weather hazard itself, but on having the assets and choices needed to respond effectively.",
-    "caveats": [
-     "Agreement between community-recalled events and instrumental data varied across districts.",
-     "A ten-year periodic cycle was not established by the study."
-    ],
-    "jargon": [
-     {
-      "term": "SPEI",
-      "definition": "Standardized Precipitation Evapotranspiration Index, a tool used to measure drought and wet conditions."
-     },
-     {
-      "term": "Spatial heterogeneity",
-      "definition": "Variation or differences across physical locations or space."
-     }
-    ],
-    "fit": "Provides global south context on climate vulnerability, adaptation strategies, and the gap between instrumental data and local knowledge."
-   },
-   "thesis": {
-    "why": "It highlights how vulnerability and adaptation depend on local resource access and institutional settings, echoing broader themes of environmental planning.",
-    "action": "Check how the study handles the partial divergence between instrumental data and qualitative community timelines.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How do you reconcile the gaps between instrumental data and community memory when planning?",
-    "evidence": "The abstract notes that community-recalled event years only partly overlap with instrumental periods and agreement varies across districts.",
-    "limit": "The abstract does not provide a definitive method for resolving discrepancies between quantitative climate indices and qualitative local memory.",
-    "check": "Verify how the authors weigh meteorological data against qualitative timelines in their final conclusions."
-   },
-   "relevance": 2,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.3389/fclim.2026.1997962",
-    "doi": "https://doi.org/10.3389/fclim.2026.1997962",
-    "venue": "Frontiers in Climate",
-    "date": "2026-11-27",
-    "authors": [
-     "Joel K. Nobert",
-     "Noah M. Pauline",
-     "Joseph Perfect Mrema",
-     "Catherine  Aloyce Masao",
-     "Edmund Bwanduruko Mabhuye",
-     "Charlotte Anne Nakakaawa-Jjunju"
-    ],
-    "n_authors": 6,
     "open_access": true,
     "basis": "abstract"
    }

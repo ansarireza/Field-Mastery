@@ -1,64 +1,64 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "lessons": [
   {
-   "id": "b94f368bab",
-   "date": "2026-11-29",
-   "term": "Mainstreaming biodiversity in policy",
-   "area": "Conservation policy",
-   "kind": "policy",
-   "definition": "Mainstreaming biodiversity means integrating nature conservation into regular urban planning and development policies.",
-   "plain": "Instead of treating nature as a separate extra, this approach makes protecting wildlife and green spaces a normal part of building cities. It helps local governments include ecosystems in everyday laws, housing projects, and land-use choices.",
-   "example": "In a growing city like Kabul, protecting local hillsides and green valleys within official municipal rules to safeguard natural habitats.",
-   "connects": "It links ecosystem service supply with governance and environmental planning.",
-   "why_phd": "Vital for turning ecological data into actual policy tools for cities like Kabul.",
+   "id": "a63885a02d",
+   "date": "2026-11-30",
+   "term": "Panaceas and institutional diversity",
+   "area": "Socioecological systems",
+   "kind": "classic_idea",
+   "definition": "Panaceas are simple, universal policy fixes that fail because social-ecological systems are complex and diverse.",
+   "plain": "A panacea is a one-size-fits-all rule applied everywhere. Elinor Ostrom warned against this because cities and ecosystems are too diverse. Instead, we need institutional diversity, meaning rules tailored to local social and ecological realities.",
+   "example": "Applying a strict Western park management rule to informal hillside settlements in Kabul fails because local communities rely on communal grazing and water sharing.",
+   "connects": "It connects to governance and managing common resources by showing why rigid environmental plans often fail in diverse cities.",
+   "why_phd": "It stops you from assuming a successful green policy from one city will automatically work in Kabul's unique informal settlements.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is mainstreaming biodiversity?",
-     "a": "Integrating nature conservation into regular urban planning and policies."
+     "q": "What is a panacea in environmental planning?",
+     "a": "A simple, universal policy fix that is incorrectly assumed to work everywhere."
     },
     {
-     "q": "Why is this important for urban planning?",
-     "a": "It ensures that protecting ecosystems is part of everyday municipal decisions."
+     "q": "Why is institutional diversity important?",
+     "a": "It matches local rules to the actual social and ecological conditions of a place."
     }
    ],
-   "search": "mainstreaming biodiversity urban policy"
+   "search": "institutional diversity socioecological systems panaceas"
   },
   {
-   "id": "b5baa4a70e",
-   "date": "2026-11-29",
-   "term": "Confusion matrix",
+   "id": "8c99a04efa",
+   "date": "2026-11-30",
+   "term": "Spatial mismatch",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "A confusion matrix is a table that compares map classification categories against actual ground reference data.",
-   "plain": "Imagine checking how accurate a land-cover map is. A confusion matrix compares what your computer model says (like built-up area versus green space) with what is actually there on the ground, showing where the map gets things right and where it gets confused.",
-   "example": "In Kabul, a confusion matrix tests a satellite map by comparing 100 random points against actual field data to see how often bare soil is wrongly called built-up land.",
-   "connects": "It is essential for land-change validation and checking the accuracy of remote sensing maps used in urban studies.",
-   "why_phd": "You must prove your land-cover maps are reliable before using them to model ecosystem services or plan urban changes.",
+   "definition": "Spatial mismatch is the geographical disconnection between where ecosystem services are supplied and where people demand them.",
+   "plain": "Spatial mismatch happens when nature's benefits, like cooling green spaces, are located far away from the communities that actually need them. In many cities, poor or informal areas lack access to these services even if they exist elsewhere.",
+   "example": "In a Global South city, wealthy districts may have parks providing cooling, while crowded informal settlements have no green space and suffer from extreme heat.",
+   "connects": "It links ecosystem service supply, demand, and environmental justice by showing unequal access to nature.",
+   "why_phd": "Vital for Kabul to prove that mapping only nature supply is not enough; you must evaluate actual human access and equity.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does a confusion matrix compare?",
-     "a": "It compares map classifications against real ground reference data."
+     "q": "What is spatial mismatch in urban ecosystem services?",
+     "a": "The geographical gap between where ecosystem services are supplied and where people demand them."
     },
     {
-     "q": "Why is this matrix important for remote sensing?",
-     "a": "It measures how accurate a land-cover map is by showing correct and incorrect classifications."
+     "q": "Why does this matter for environmental planning in cities like Kabul?",
+     "a": "It ensures that green-blue infrastructure benefits vulnerable populations rather than just existing on paper."
     }
    ],
-   "search": "accuracy assessment confusion matrix land cover"
+   "search": "spatial mismatch urban ecosystem services"
   }
  ],
- "total_learned": 58,
+ "total_learned": 60,
  "path": {
-  "stage": "Developing",
+  "stage": "Advanced",
   "next_topics": [
-   "Panaceas and institutional diversity",
    "Common pool resource management",
    "Stated preference valuation techniques",
    "Environmental justice movements",
-   "Deforestation trajectory analysis"
+   "Deforestation trajectory analysis",
+   "Ecosystem services and poverty alleviation"
   ],
   "stages": [
    "Foundation: understand concepts",

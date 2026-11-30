@@ -1,37 +1,44 @@
 {
- "week": "2026-W48",
+ "week": "2026-W49",
  "current": {
-  "name": "Ashkan Afshin",
-  "institution": "University of Washington, Institute for Health Metrics and Evaluation",
-  "headline": "Ashkan Afshin at University of Washington studies global health, diseases, and nutrition.",
+  "name": "David Moher",
+  "institution": "St. Michael's Hospital, University of Ottawa",
+  "headline": "David Moher is known for meta-analysis, systematic reviews, and academic publishing.",
   "known_for": [
-   "Global health and epidemiology research",
-   "Cardiovascular health and risk factors studies",
-   "Nutritional studies and diet systems"
+   "Meta-analysis and systematic reviews",
+   "Academic Publishing and Open Access",
+   "Clinical practice guidelines implementation"
   ],
-  "why_follow": "Follow to understand global disease burdens, health trends, and nutritional impacts across many countries and territories.",
+  "why_follow": "Follow to learn about systematic reviews, meta-analysis, and guidelines for reporting research like the PRISMA statement.",
   "stats": {
-   "works": 151,
-   "citations": 192744,
-   "h_index": 77
+   "works": 1473,
+   "citations": 925213,
+   "h_index": 223
   },
   "read_first": [
    {
-    "title": "Global burden of 369 diseases and injuries in 204 countries and territories, 1990–2019: a systematic…",
-    "year": "2020",
-    "citations": 23687,
-    "url": "https://doi.org/10.1016/s0140-6736(20)30925-9",
-    "why": "It is a systematic analysis of the global burden of 369 diseases and injuries."
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "year": "2021",
+    "citations": 164710,
+    "url": "https://doi.org/10.1136/bmj.n71",
+    "why": "An updated guideline for reporting systematic reviews."
    },
    {
-    "title": "Food in the Anthropocene: the EAT–Lancet Commission on healthy diets from sustainable food systems",
-    "year": "2019",
-    "citations": 13920,
-    "url": "https://doi.org/10.1016/s0140-6736(18)31788-4",
-    "why": "It discusses healthy diets from sustainable food systems in the Anthropocene."
+    "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+    "year": "2018",
+    "citations": 54675,
+    "url": "https://doi.org/10.7326/m18-0850",
+    "why": "A checklist and explanation for scoping reviews."
+   },
+   {
+    "title": "The Cochrane Collaboration's tool for assessing risk of bias in randomised trials",
+    "year": "2011",
+    "citations": 36946,
+    "url": "https://doi.org/10.1136/bmj.d5928",
+    "why": "A tool for assessing risk of bias in randomised trials."
    }
   ],
-  "profile_url": "https://openalex.org/A5028948429",
+  "profile_url": "https://openalex.org/A5068353058",
   "basis": "OpenAlex data"
  },
  "featured": [
@@ -39,6 +46,7 @@
   "A5038584174",
   "A5061188268",
   "A5064887876",
+  "A5068353058",
   "A5102733391"
  ]
 }

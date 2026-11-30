@@ -197,6 +197,140 @@
   }
  },
  {
+  "id": "W4411852743",
+  "title": "Why Ecosystem Services Struggle to Take Root in Planning Practice: Ambiguity, Discretion, and Policy Comprehension",
+  "headline": "Why ecosystem services struggle in planning practice",
+  "bullets": [
+   "Analyzed 36 interviews and documents to see how Swedish officials interpret ecosystem policy.",
+   "Found that conceptual ambiguity causes both coordination hurdles and strategic planning flexibility.",
+   "Highlights how frontline interpretation and municipal discretion shape environmental governance."
+  ],
+  "plain": {
+   "question": "Why is it hard to use nature's benefits in city planning?",
+   "method": "We did 36 interviews and studied official documents across different government levels in Sweden.",
+   "finding": "Vague terms make coordination tough, but they also let local planners adapt ideas to fit their goals.",
+   "why": "Understanding how officials interpret rules helps us bridge the gap between policy and real-world action."
+  },
+  "full": {
+   "explainer": "Even though international and national goals look great on paper, using the ecosystem services approach in everyday spatial planning is still very difficult. This study looks at why this integration is so uneven by studying how public officials at national, regional, and local levels in Sweden understand and act on these policies. By looking at 36 semi-structured interviews and official documents, the research introduces a lens called policy comprehension. This lens shows how workers translate abstract ideas into real practices through three parts: how clearly things are defined, how much operational leeway there is, and how much personal discretion workers have. The findings reveal that conceptual vagueness is a major part of governing ecosystem services. While vague terms and overlapping words make coordination messy, they also give local actors the flexibility to match ecosystem concepts with local priorities and political goals. Furthermore, different agencies frame these ideas differently, which trickles down to municipal levels where administrative cultures vary. High municipal discretion means ecosystem services are often sidelined for traditional concepts.",
+   "caveats": [
+    "The study is based on research conducted in Sweden.",
+    "Findings rely on 36 semi-structured interviews and document analysis."
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem services",
+     "definition": "Benefits that humans freely gain from the natural environment and properly functioning ecosystems."
+    },
+    {
+     "term": "Policy comprehension",
+     "definition": "An analytical lens highlighting how implementers interpret and translate abstract ideas into practice."
+    },
+    {
+     "term": "Discretion",
+     "definition": "The freedom and latitude of municipal actors to decide how to act or interpret policies."
+    }
+   ],
+   "fit": "Shows how abstract environmental policies face interpretive barriers and municipal discretion, a key challenge in urban planning governance."
+  },
+  "thesis": {
+   "why": "It shows how institutional actors interpret and negotiate ecosystem policies, informing how planning frameworks get adopted or sidelined.",
+   "action": "Check how local discretion shapes policy translation in data-scarce settings.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does conceptual ambiguity universally help local actors adapt policies, or does it depend on administrative capacity?",
+   "evidence": "The abstract states that ambiguity generates flexibility to align with local priorities, but also notes it hinders coordination and coherence.",
+   "limit": "The abstract does not establish whether these findings hold outside of Sweden or in resource-constrained settings.",
+   "check": "Verify how different administrative cultures and resource levels moderated the outcomes in the full paper."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1002/eet.70168",
+   "doi": "https://doi.org/10.1002/eet.70168",
+   "venue": "Environmental Policy and Governance",
+   "date": "2026-11-28",
+   "authors": [
+    "Annelie Sjölander‐Lindqvist",
+    "Ingegärd Eliasson",
+    "Petra Adolfsson",
+    "Susanne Fredholm"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7240547147",
+  "title": "Weight sensitivity and class boundaries in a GIS ecological-constraint model: Evidence from Anshun, southwest China",
+  "headline": "Weight changes alter spatial planning maps",
+  "bullets": [
+   "Tested how weight and cutoff changes affect an ecological-constraint map.",
+   "Small weight shifts changed classes for nearly one-fifth of map cells.",
+   "Shows how technical settings alter maps used for environmental planning."
+  ],
+  "plain": {
+   "question": "How do choices in computer planning models change map results?",
+   "method": "The researchers tested changing weights and cutoff rules in a spatial model in China.",
+   "finding": "Changing the weights shifted map classes for nearly half of the cells.",
+   "why": "It proves that small model settings heavily change environmental planning maps."
+  },
+  "full": {
+   "explainer": "When planners make maps to protect the environment, they combine different computer data using weights and cutoff rules. This paper looks at how much those maps change when you tweak the rules or weights. The authors tested a planning model in Anshun, China, by changing criteria weights and cutoffs. They found that even small tweaks caused a large portion of the map to change its classification. Cells sitting right near the borders of different classes were the most unstable and prone to changing. They also compared their model scores with Habitat Quality outputs from the InVEST tool, finding that the agreement between them changed drastically depending on the settings chosen. In short, the choices planners make about weights and cutoffs have a massive impact on the final map, which can alter where protection is placed.",
+   "caveats": [
+    "Tested only in a specific 32.62 square kilometer area in Anshun, China.",
+    "Not stated whether findings apply universally to all global urban planning settings.",
+    "Not stated how stakeholder values influenced the chosen weights."
+   ],
+   "jargon": [
+    {
+     "term": "Spatial multi-criteria models",
+     "definition": "Computer models that combine different geographic data layers to calculate scores for planning."
+    },
+    {
+     "term": "Modal filter",
+     "definition": "A smoothing tool used on maps to clean up scattered pixel classifications."
+    },
+    {
+     "term": "InVEST",
+     "definition": "A software toolkit used to map and value ecosystem services provided by nature."
+    },
+    {
+     "term": "Spearman rho",
+     "definition": "A statistical measure of how well two ranked sets of data correspond to each other."
+    }
+   ],
+   "fit": "Connects directly to spatial modelling, scenario comparison, and uncertainty assessment for environmental planning."
+  },
+  "thesis": {
+   "why": "It provides crucial methodological insights on how weight perturbations and classification rules introduce uncertainty in spatial models and InVEST comparisons.",
+   "action": "Examine how the paper measures sensitivity and apply similar uncertainty tests to your spatial models.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How can planners trust ecological-constraint maps if tiny weight shifts alter nearly half the map?",
+   "evidence": "The abstract notes that 18.85% of cells changed class under small ±20% scenarios, rising to 48.05% under a ±50% test.",
+   "limit": "The abstract does not establish which set of weights or cutoffs produces the most ecologically accurate map on the ground.",
+   "check": "Verify how the authors recommend choosing baseline weights to minimize arbitrary map errors."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.31223/x5qv5f",
+   "doi": "https://doi.org/10.31223/x5qv5f",
+   "venue": "EarthArXiv (California Digital Library)",
+   "date": "2026-11-28",
+   "authors": [
+    "Yihan Gan"
+   ],
+   "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7240220133",
   "title": "Urban Expansion and Peri-urban Farmland and Livelihood Sustainability in Sheger City Ethiopia",
   "headline": "Urban expansion destroys farmland in Sheger City",
@@ -1222,6 +1356,129 @@
    ],
    "n_authors": 6,
    "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7239771653",
+  "title": "Human–nature bonds: relational mobilizations and anticolonial ecologies",
+  "headline": "Relational ties drive environmental action and resistance",
+  "bullets": [
+   "Argued for relational environmental action and anticolonial ecologies.",
+   "Showed human-nature bonds are tied to diverse lived experiences and resistance.",
+   "Links onto-epistemic justice to defending nature on the ground."
+  ],
+  "plain": {
+   "question": "How do human-nature relationships shape environmental action and defence?",
+   "method": "The authors reviewed and argued using a human-nature bonds approach.",
+   "finding": "Defending nature involves relational ties and community resistance.",
+   "why": "It shows that protecting nature requires understanding people's deep bonds with it."
+  },
+  "full": {
+   "explainer": "This paper looks at how people relate to nature, especially when they are defending their land or facing environmental conflicts. It argues that mainstream biodiversity economics needs to embrace 'relational environmental action' and 'anticolonial ecologies.' This means recognizing that human-nature relationships are built on diverse worldviews, knowledges, and lived experiences. When communities protect nature on the ground, their actions are often tied to deep relational bonds that sustain their resistance against contested environmental changes. While biodiversity economics is starting to value these different perspectives for achieving justice, the paper emphasizes that on-the-ground defense of nature is inseparable from these community-based ties and resistances.",
+   "caveats": [
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "relational values",
+     "definition": "Values that come from meaningful relationships between people and nature."
+    },
+    {
+     "term": "ontologies",
+     "definition": "Different ways of understanding what exists in the world."
+    },
+    {
+     "term": "epistemologies",
+     "definition": "Different ways of knowing and acquiring knowledge."
+    },
+    {
+     "term": "anticolonial ecologies",
+     "definition": "Environmental frameworks that challenge colonial power structures and ways of thinking."
+    }
+   ],
+   "fit": "Connects to plural values and governance in the Global South, linking community resistance and diverse worldviews to environmental planning."
+  },
+  "thesis": {
+   "why": "It addresses plural values and environmental justice, expanding the student's learning on social-ecological systems and governance in the Global South.",
+   "action": "Check if the paper discusses practical integration of plural values into spatial planning models.",
+   "relationship": "supports"
+  },
+  "critical": {
+   "question": "How can qualitative relational bonds be integrated into spatial planning tools like InVEST?",
+   "evidence": "The abstract stresses that biophysical transformations are tied to ontological and relational ties, but offers no spatial methods.",
+   "limit": "The abstract does not provide empirical data, case studies, or quantitative methods to measure relational bonds.",
+   "check": "Verify if the full paper offers concrete frameworks for applying these ideas to urban planning."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1016/j.cosust.2026.101742",
+   "doi": "https://doi.org/10.1016/j.cosust.2026.101742",
+   "venue": "Current Opinion in Environmental Sustainability",
+   "date": "2026-11-25",
+   "authors": [
+    "Ksenija Hanaček",
+    "Joan Martínez Alier"
+   ],
+   "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7239873740",
+  "title": "From biodiversity to human well-being: cascade modeling and challenges",
+  "headline": "Cascade modeling links biodiversity to human well-being",
+  "bullets": [
+   "Reviewed how cascade modeling connects biodiversity to human well-being.",
+   "Not stated in the abstract text provided.",
+   "Highlights key challenges in modeling the path from nature to people."
+  ],
+  "plain": {
+   "question": "How do we link nature to human well-being using models?",
+   "method": "Not stated",
+   "finding": "Not stated",
+   "why": "It helps us understand the path from biodiversity to benefits for people."
+  },
+  "full": {
+   "explainer": "This paper looks at how we can model the connection between biodiversity and human well-being. It focuses on cascade modeling, which traces the path from natural features all the way to the benefits people receive. The study highlights the various challenges involved in this process. By examining these connections, researchers can better understand how changes in the natural environment affect human lives. However, the abstract does not provide specific details about the exact methods used or the final results found in the study. Overall, it serves as a conceptual overview of the modeling challenges in moving from ecological data to human benefits.",
+   "caveats": [
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "cascade modeling",
+     "definition": "A method tracking how nature's features turn into benefits for people."
+    }
+   ],
+   "fit": "Connects to tracking ecosystem services and benefits for urban environmental planning."
+  },
+  "thesis": {
+   "why": "It addresses the ecosystem service cascade, a core foundational topic in the student's learning goals regarding nature's contributions to people.",
+   "action": "Check the full paper for specific modeling challenges related to urban ecosystem service flows.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "What specific challenges does the paper identify in cascade modeling?",
+   "evidence": "The abstract mentions cascade modeling and challenges in its title and text, but gives no details.",
+   "limit": "The abstract lacks any specific methods, findings, or challenge details.",
+   "check": "Verify what specific modeling hurdles the authors discuss in the full text."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1016/j.cosust.2026.101746",
+   "doi": "https://doi.org/10.1016/j.cosust.2026.101746",
+   "venue": "Current Opinion in Environmental Sustainability",
+   "date": "2026-11-25",
+   "authors": [
+    "Chenxu Wang",
+    "Chenxu Wang",
+    "Bojie Fu"
+   ],
+   "n_authors": 3,
+   "open_access": false,
    "basis": "abstract"
   }
  },
@@ -3671,269 +3928,6 @@
    ],
    "n_authors": 2,
    "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7167206507",
-  "title": "Evidence of expanding range and environmental suitability for Culex perexiguus in Northern Italy (Emilia-Romagna, 2025)",
-  "headline": "Mosquito species expands into northern Italy",
-  "bullets": [
-   "Collected 84 specimens of Culex perexiguus across 22 sites in northern Italy using surveillance.",
-   "Found the warm-climate mosquito is expanding north alongside a decrease in another species.",
-   "Matters for public health because this species can carry viruses like West Nile virus."
-  ],
-  "plain": {
-   "question": "Are warm-climate mosquitoes moving into cooler areas in Europe?",
-   "method": "Collected mosquitoes in Italy, checked their DNA, and modeled their ideal environment.",
-   "finding": "A mosquito usually found in hot places was discovered in northern Italy.",
-   "why": "Climate changes can move disease-carrying insects into new regions."
-  },
-  "full": {
-   "explainer": "Researchers studied Culex perexiguus, a mosquito typically found in hot and dry places like North Africa and the Middle East, because it can spread viruses like West Nile virus. In 2025, they collected 84 of these mosquitoes at 22 sites in Emilia-Romagna, northern Italy, and used DNA testing to confirm their identity. Comparing this with older data from 2009 showed that another mosquito species decreased at the same time, hinting at a northward shift in where these species can live. Ecological modeling showed that the mosquito's presence is linked to breeding habitats, and unusual weather in 2025 likely helped it survive there. Finding this warm-weather insect in a temperate area highlights how climate change is altering mosquito ranges, which poses new challenges for public health and disease monitoring.",
-   "caveats": [
-    "The study links meteorological anomalies to the expansion, but does not prove direct causation.",
-    "Not stated whether viral infection was detected in the collected mosquito specimens."
-   ],
-   "jargon": [
-    {
-     "term": "vector capacity",
-     "definition": "The ability of a pest or insect to acquire and transmit a pathogen."
-    },
-    {
-     "term": "DNA barcoding",
-     "definition": "A genetic method using a short DNA sequence to identify species."
-    },
-    {
-     "term": "ecological niche modelling",
-     "definition": "A computer method that predicts where a species can live using environmental data."
-    },
-    {
-     "term": "temperate continental climate",
-     "definition": "A climate with warm summers, cold winters, and moderate rainfall."
-    }
-   ],
-   "fit": "Provides a method for mapping species shifts and environmental suitability that can inform spatial modeling and habitat quality research."
-  },
-  "thesis": {
-   "why": "Demonstrates habitat suitability modeling and shifting species ranges under changing climates, relevant to tracking environmental changes.",
-   "action": "Check how the authors handled presence-only records and validation in their spatial model.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does ecological niche modeling prove that climate change caused the northward shift?",
-   "evidence": "The abstract states that meteorological anomalies likely favoured its presence and links the expansion to broader changes potentially tied to climate change.",
-   "limit": "The abstract cannot establish a direct causal link between long-term climate change and the specific 2025 mosquito observations.",
-   "check": "Verify how the ecological niche model was validated and what climate variables were explicitly tested."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1038/s41598-026-76953-4",
-   "doi": "https://doi.org/10.1038/s41598-026-76953-4",
-   "venue": "Scientific Reports",
-   "date": "2026-11-16",
-   "authors": [
-    "Mattia Calzolari",
-    "Annalisa Grisendi",
-    "Mara Scremin",
-    "Gastone Dalmonte",
-    "Emanuele Callegari",
-    "Anna Beatrice Casano"
-   ],
-   "n_authors": 10,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7164347933",
-  "title": "Hidden in the desert: Community structure and temporal variation of scorpions (Arachnida: Scorpiones) in a protected area of Baja California Sur, Mexico",
-  "headline": "Desert scorpion communities show seasonal variation",
-  "bullets": [
-   "Sampled scorpion communities bimonthly for a year in a Mexican protected area",
-   "Found low species richness, with two species making up 79.3 percent of specimens",
-   "Provides baseline data for ecological monitoring in arid environments"
-  ],
-  "plain": {
-   "question": "How do scorpion populations change over time in a desert protected area?",
-   "method": "Collected scorpions every two months for a year in Mexico's desert.",
-   "finding": "Found few species, but many individuals, changing across seasons.",
-   "why": "Helps us understand desert ecology and supports future monitoring."
-  },
-  "full": {
-   "explainer": "Researchers studied scorpion communities and population dynamics over one year in a protected desert area in Mexico. They used six bimonthly sampling events to collect data. They recorded four families, seven genera, and seven species, noting that the family Vaejovidae had the most species. Out of 729 collected scorpions, most were females, followed by males and juveniles. Two specific species dominated the total count, making up nearly 80 percent of all specimens collected. The data showed that species richness changed throughout the year, peaking in certain months, while total abundance reached its highest point in October. Diversity and evenness metrics varied by month, with some months showing an uneven distribution of species abundance. Multivariate analyses showed that the community composition shifted over time, likely due to seasonal weather changes and when different species are active. The authors state that these findings give baseline information for understanding scorpion dynamics in dry environments and help support future ecological monitoring.",
-   "caveats": [
-    "Study is limited to a single protected area in Baja California Sur, Mexico.",
-    "Only covers one year of bimonthly sampling events.",
-    "Not stated how specific microclimate variables directly caused seasonal changes."
-   ],
-   "jargon": [
-    {
-     "term": "Hill numbers",
-     "definition": "A mathematically unified family of diversity indices used to measure ecological diversity."
-    },
-    {
-     "term": "Rarefaction",
-     "definition": "A technique to estimate species richness from samples of different sizes."
-    },
-    {
-     "term": "Multivariate analyses",
-     "definition": "Statistical procedures designed to analyze data involving multiple variables at the same time."
-    }
-   ],
-   "fit": "Provides baseline context for arid environment ecology, species monitoring, and seasonal variations in data-scarce dry settings."
-  },
-  "thesis": {
-   "why": "It examines baseline community structure and temporal variation in a dry environment, offering methodological insights for arid ecosystem monitoring.",
-   "action": "Check how temporal variation and seasonal sampling methods are handled for arid biodiversity assessments.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How can seasonal biodiversity baselines be compared across heavily human-modified or urbanized arid zones?",
-   "evidence": "The abstract measures species abundance and temporal variation in a protected area without urban or human pressures.",
-   "limit": "The abstract does not establish how these desert scorpion patterns apply to urbanized or transformed arid land-covers.",
-   "check": "Verify if the full paper discusses how human disturbance or land-cover change affects these specific scorpion communities."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.jaridenv.2026.105781",
-   "doi": "https://doi.org/10.1016/j.jaridenv.2026.105781",
-   "venue": "Journal of Arid Environments",
-   "date": "2026-11-16",
-   "authors": [
-    "Alejandro Valdez‐Mondragón",
-    "Carlos Palacios-Cardiel"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7234488067",
-  "title": "Composite approach to quantifying regulating soil-based ecosystem services using multiple indicators",
-  "headline": "Poland's soil-based ecosystem services are mostly low",
-  "bullets": [
-   "Combined four regulating soil services and eleven indicators using geometric means.",
-   "Found that 84% of Polish agricultural soils have very low or low regulating status.",
-   "Provides a method to evaluate soil health and guide policy decisions."
-  ],
-  "plain": {
-   "question": "How can we measure the benefits people get from soils across a whole country?",
-   "method": "They used maps, computer models, and math formulas to combine 11 different soil indicators into one score.",
-   "finding": "Most agricultural soils in Poland have very low or low capacity to provide these benefits.",
-   "why": "This helps leaders spot soil health problems and figure out where agriculture needs help."
-  },
-  "full": {
-   "explainer": "Researchers tackled the challenge of mapping soil functions and soil-based ecosystem services, which are the benefits humans and the environment get from soils. Focusing on Poland, they created the first national-scale maps for regulating soil-based ecosystem services, which help with things like carbon storage, nutrient cycling, water regulation, and erosion control. They built a multi-indicator index using four soil services and eleven separate indicators, combining them with geometric means. For nutrients and carbon, they used digital soil mapping with a machine learning algorithm called quantile regression forest. For water regulation and erosion, they used other models. Their results revealed that regulating soil services in Poland's agricultural areas are quite low. Specifically, 84% of agricultural soils fell into very low or low status categories due to natural limits, while only 2% showed high status. The authors suggest this approach can be adapted for other regions and indicators worldwide.",
-   "caveats": [
-    "Study focused nationally on Poland.",
-    "Not stated how non-agricultural soils performed.",
-    "Not stated how future climate changes might alter these soil scores."
-   ],
-   "jargon": [
-    {
-     "term": "Soil-based ecosystem services",
-     "definition": "Benefits that humans and the environment derive from soils and their functions."
-    },
-    {
-     "term": "Digital soil mapping",
-     "definition": "Computer-based technology to create maps of soil types and properties."
-    },
-    {
-     "term": "Quantile regression forest",
-     "definition": "A machine learning algorithm used here to map nutrients and carbon in soil."
-    }
-   ],
-   "fit": "Shows how to combine multiple indicators into an integrated index, relevant for spatial ecosystem service evaluation."
-  },
-  "thesis": {
-   "why": "It demonstrates a multi-indicator index method using various models, which relates to spatial modeling and ecosystem service bundles in urban planning.",
-   "action": "Check how they handled different spatial scales and data scarcity.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How transferable is this multi-indicator index to data-scarce urban or semi-arid settings like Kabul?",
-   "evidence": "The paper builds national maps for Poland using extensive digital soil data, but does not discuss data-scarce or urban environments.",
-   "limit": "The abstract does not establish whether this exact combination of eleven indicators works in urban areas or developing regions.",
-   "check": "Verify what baseline datasets are required to replicate their digital soil mapping approach."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.1038/s41598-026-78227-5",
-   "doi": "https://doi.org/10.1038/s41598-026-78227-5",
-   "venue": "Scientific Reports",
-   "date": "2026-11-16",
-   "authors": [
-    "Sylwia Pindral",
-    "João Augusto Coblinski",
-    "A. Wnuk",
-    "Bożena Smreczak"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7234128863",
-  "title": "Public Perception of Urban Wetland Ecosystem Services in Beijing, China: Evidence from a Multi-Scale Survey",
-  "headline": "Public view of Beijing wetland services via multi-scale survey",
-  "bullets": [
-   "Used a multi-scale survey to study public perception of urban wetland services in Beijing.",
-   "Not stated in the abstract.",
-   "Not stated in the abstract."
-  ],
-  "plain": {
-   "question": "How do people in Beijing view the benefits provided by city wetlands?",
-   "method": "A multi-scale survey asking the public about wetland ecosystem services.",
-   "finding": "Not stated in the abstract.",
-   "why": "It helps planners understand what people want and value from nature."
-  },
-  "full": {
-   "explainer": "Not stated in the abstract. The text only tells us that a study looked at how the public perceives urban wetland ecosystem services in Beijing, China, using a multi-scale survey approach published in the journal Wetlands.",
-   "caveats": [
-    "Not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The benefits that people freely get from the natural environment and healthy ecosystems."
-    },
-    {
-     "term": "Multi-scale survey",
-     "definition": "A questionnaire or interview method carried out across different geographic levels or sizes."
-    }
-   ],
-   "fit": "Connects by studying urban nature and public views, though Beijing is a major Asian city rather than a Global South or Kabul context."
-  },
-  "thesis": {
-   "why": "It touches on public perception of ecosystem services, which relates to plural values and demand, though it lacks details on Kabul, land-cover change, or physical modeling.",
-   "action": "Check if the survey methods can be adapted for measuring demand or access to urban nature.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do survey-based public perceptions align with modeled biophysical supply?",
-   "evidence": "The abstract focuses entirely on public perception from a multi-scale survey in Beijing without mentioning biophysical mapping.",
-   "limit": "The abstract provides no actual findings, numerical results, or methodological details beyond the topic and location.",
-   "check": "Verify whether the full paper links public perceptions to spatial models like InVEST."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1007/s13157-026-02155-3",
-   "doi": "https://doi.org/10.1007/s13157-026-02155-3",
-   "venue": "Wetlands",
-   "date": "2026-11-16",
-   "authors": [
-    "马蕊 莫丽春",
-    "Ram Pandit"
-   ],
-   "n_authors": 2,
-   "open_access": false,
    "basis": "abstract"
   }
  }

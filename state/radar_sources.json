@@ -1,5 +1,30 @@
 {
- "date": "2026-11-29",
- "successful": 15,
- "failed": []
+ "date": "2026-11-30",
+ "successful": 9,
+ "failed": [
+  {
+   "url": "https://news.google.com/rss/search?q=European%20Commission%20nature%20restoration%20cities%20research%20call%20when%3A7d&hl=en&gl=US&ceid=US:en",
+   "error": "RuntimeError"
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=urban%20ecosystem%20services%20Global%20South%20planning%20policy%20when%3A7d&hl=en&gl=US&ceid=US:en",
+   "error": "RuntimeError"
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=urban%20nature%20Asia%20Africa%20Latin%20America%20research%20funding%20when%3A7d&hl=en&gl=US&ceid=US:en",
+   "error": "RuntimeError"
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=urban%20green%20space%20policy%20when%3A7d&hl=en&gl=US&ceid=US:en",
+   "error": "RuntimeError"
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=climate%20adaptation%20funding%20cities%20when%3A7d&hl=en&gl=US&ceid=US:en",
+   "error": "RuntimeError"
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=urban%20environmental%20planning%20regulations%20when%3A7d&hl=en&gl=US&ceid=US:en",
+   "error": "RuntimeError"
+  }
+ ]
 }
