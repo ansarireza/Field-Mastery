@@ -128,6 +128,217 @@
   }
  },
  {
+  "id": "W7241642180",
+  "title": "Linking global biodiversity targets to regional action: synergistic conservation in the semi-arid yellow river basin, China",
+  "headline": "Linking global biodiversity goals to regional action",
+  "bullets": [
+   "Used InVEST, MaxEnt, and Marxan to create a spatial conservation framework.",
+   "Found that priority conservation areas outperformed existing networks for targets.",
+   "Offers a tool to optimize regional conservation networks in semi-arid regions."
+  ],
+  "plain": {
+   "question": "How can global biodiversity goals be applied at a regional level?",
+   "method": "They used computer models to map habitats, ecosystem services, and human pressures.",
+   "finding": "Targeted priority zones protected nature better than existing conservation areas.",
+   "why": "It helps regions plan effective conservation under climate and human pressures."
+  },
+  "full": {
+   "explainer": "Human activities and climate change are causing habitat loss and damaging nature, especially in semi-arid regions. A major challenge in landscape ecology is turning global biodiversity goals into local actions. This study created a spatial framework to combine biodiversity conservation, ecosystem services, and climate resilience in China's Yellow River basin. The researchers used models like InVEST and MaxEnt to measure habitat quality, biodiversity, and ecosystem services. Human pressure was measured using a Human Footprint dataset, and priority conservation areas were identified using Marxan. They also used spatial statistics to study how these factors vary together. The results showed that conservation hotspots were mostly in mountainous areas, while central plains had mismatches between human activities and nature. The newly proposed priority areas performed better than current conservation networks for many targets, especially soil conservation and habitat quality. This gives a useful tool for planning and offers practical guidance for regional conservation.",
+   "caveats": [
+    "Study focuses on the semi-arid Yellow River basin in China.",
+    "Not stated whether findings transfer directly to urban conflict-affected settings."
+   ],
+   "jargon": [
+    {
+     "term": "InVEST",
+     "definition": "Software models used to map and value the goods and services from nature."
+    },
+    {
+     "term": "MaxEnt",
+     "definition": "A software tool for modeling species geographic distributions using presence data."
+    },
+    {
+     "term": "Marxan",
+     "definition": "Software used to select priority sites for conservation to meet specific goals."
+    },
+    {
+     "term": "Human Footprint dataset",
+     "definition": "Data representing the cumulative human pressure on the environment."
+    }
+   ],
+   "fit": "Demonstrates multi-scale spatial prioritization and scenario planning methods relevant to semi-arid environmental planning."
+  },
+  "thesis": {
+   "why": "It showcases advanced spatial modeling and scenario comparison approaches that align with the student's methodological framework using InVEST and spatial tools.",
+   "action": "Check how they integrated Marxan with InVEST outputs for spatial prioritization.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can optimization frameworks designed for regional semi-arid basins be effectively adapted to data-scarce, conflict-affected urban settings like Kabul?",
+   "evidence": "The study develops a framework for the semi-arid Yellow River basin in China, relying on datasets like the Human Footprint and Marxan optimization under area budgets.",
+   "limit": "The abstract does not show how such regional frameworks handle urban informality, severe data scarcity, or municipal governance challenges.",
+   "check": "Examine whether the study discusses the data requirements and transferability of their prioritization framework to urban or data-scarce areas."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1007/s10980-026-02494-w",
+   "doi": "https://doi.org/10.1007/s10980-026-02494-w",
+   "venue": "Landscape Ecology",
+   "date": "2026-11-30",
+   "authors": [
+    "Shurong Wu",
+    "Ruobin Li",
+    "Yuying Yan",
+    "杜自强",
+    "Hong Zhang",
+    "Keming Ma"
+   ],
+   "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7196941308",
+  "title": "Linking groundwater recharge processes and nitrogen dynamics on a small Mediterranean island: a conceptual framework from Kythera Island (Greece)",
+  "headline": "Groundwater and nitrogen dynamics on Kythera Island",
+  "bullets": [
+   "Used water isotopes and chemical data to study recharge and nitrogen cycling.",
+   "Found mountainous areas drive recharge and nitrate comes from soil nitrogen.",
+   "Helps understand groundwater processes in semi-arid island environments."
+  ],
+  "plain": {
+   "question": "How do water and nitrogen move through the underground water systems of a dry Mediterranean island?",
+   "method": "The researchers tested water chemistry, stable isotopes, and water balances on Kythera Island.",
+   "finding": "Mountain areas cause most underground water recharge, and nitrogen mostly comes from soil.",
+   "why": "This helps us understand water supply and pollution sources in dry, water-stressed places."
+  },
+  "full": {
+   "explainer": "Islands in the Mediterranean often face water shortages because of seasonal weather, limited storage, and heavy reliance on underground water. This study looked at Kythera Island in Greece to figure out how groundwater is recharged and how nitrogen moves through the system. The researchers used physical and chemical measurements, stable water isotopes, nitrate isotopes, and water balance analysis. They found that groundwater is recharged mainly by rain in the mountainous central part of the island, which makes up about a quarter of the water budget. Surface water flows only temporarily, showing the island relies heavily on groundwater. Nitrate levels were generally low, coming mostly from soil organic nitrogen, though human sources like septic waste, manure, and fertilizers also played a small role. The results show how landscape, geology, and human pressures control underground water and nitrogen on the island, offering insights for similar dry Mediterranean island settings.",
+   "caveats": [
+    "Denitrification was not a dominant process at the island scale.",
+    "Local contributions from septic wastewater, manure, and synthetic fertilizers were identified but not quantified in detail."
+   ],
+   "jargon": [
+    {
+     "term": "stable water isotopes",
+     "definition": "Different forms of water molecules used to trace where water comes from and how it moves."
+    },
+    {
+     "term": "nitrification",
+     "definition": "The biological process that converts nitrogen compounds into nitrates."
+    },
+    {
+     "term": "denitrification",
+     "definition": "A microbial process that reduces nitrates to nitrogen gas, removing it from water."
+    },
+    {
+     "term": "d-excess",
+     "definition": "An isotopic index reflecting moisture conditions of the source region where precipitation formed."
+    }
+   ],
+   "fit": "Provides a conceptual framework for water balance, recharge zones, and anthropogenic pressures relevant to semi-arid water resource planning."
+  },
+  "thesis": {
+   "why": "It shows how topography and hydrogeology control water resource functioning in semi-arid settings, touching on water yield and environmental pressures.",
+   "action": "Check how the study handles spatial water balance and data-scarce hydrogeology.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How transferable are island-scale groundwater recharge concepts to semi-arid, mountainous urban settings in the Global South?",
+   "evidence": "The abstract applies its conceptual framework to semi-arid Mediterranean island environments.",
+   "limit": "The abstract does not provide methods for urban land-cover change, surface runoff retention, or urban ecosystem services.",
+   "check": "Verify if the water balance methods can be adapted for data-scarce, mountainous inland cities like Kabul."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1007/s12665-026-13215-6",
+   "doi": "https://doi.org/10.1007/s12665-026-13215-6",
+   "venue": "Environmental Earth Sciences",
+   "date": "2026-11-30",
+   "authors": [
+    "Ioannis Matiatos",
+    "Elias Dimitriou",
+    "Αναστάσιος Παπαδόπουλος",
+    "Ιωάννα Ζώτου",
+    "Sergios Lagogiannis",
+    "Vassiliki Markogianni"
+   ],
+   "n_authors": 8,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7240944360",
+  "title": "Framing Nature Through Human Benefits: A Perspective on the Effects of Anthropocentric Framing",
+  "headline": "Effects of human-centered nature framing remain unclear",
+  "bullets": [
+   "Reviewed studies on human-centered framing and basic human values theory.",
+   "Found limited direct evidence on how human-centered framing affects human responses.",
+   "Advocates preserving diverse reasons to care for nature beyond immediate persuasion."
+  ],
+  "plain": {
+   "question": "How does framing nature around human benefits affect people?",
+   "method": "Reviewing past studies and applying human values theory.",
+   "finding": "There is very little direct evidence showing how people respond to this framing.",
+   "why": "We should not just look at quick persuasion when talking about nature."
+  },
+  "full": {
+   "explainer": "This paper looks at how we talk about nature by focusing on the benefits it gives to humans, such as ecosystem services. The author points out that while this human-centered approach is very popular today, there is actually very little direct evidence showing how people respond to it. By using a recognized theory of basic human values, the paper separates this human-centered framing from purely selfish appeals. It outlines key questions for future research to test both the short-term and long-term effects of talking about nature this way. Because the empirical evidence is currently so limited, the author warns people who communicate about the environment—like teachers, policymakers, and conservation workers—not to judge success solely by whether they get an immediate persuasive reaction. Instead, they should protect and preserve a wide variety of reasons for why people might care about nature, rather than relying on just one way of framing it.",
+   "caveats": [
+    "Limited empirical evidence directly examining the effects of anthropocentric framing.",
+    "Not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Anthropocentric framing",
+     "definition": "A way of communicating that places human benefits at the center of how we view and value nature."
+    },
+    {
+     "term": "Ecosystem services",
+     "definition": "The direct and indirect benefits that humans freely receive from a healthy natural environment."
+    },
+    {
+     "term": "Nature's Contributions to People",
+     "definition": "A broad concept emphasizing all the positive and negative ways nature affects human quality of life."
+    },
+    {
+     "term": "Egoistic appeals",
+     "definition": "Arguments or messages that focus purely on individual self-interest rather than broader human benefits."
+    }
+   ],
+   "fit": "Connects by examining how we frame nature's benefits to humans, relevant to urban ecosystem services and environmental communication."
+  },
+  "thesis": {
+   "why": "It cautions against relying solely on human-benefit framings for nature, which relates to how urban ecosystem services are communicated to planners and the public.",
+   "action": "Check if the full paper discusses how human-centered framing applies specifically to urban green spaces.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does focusing purely on human benefits undermine deeper intrinsic values for urban nature?",
+   "evidence": "The abstract argues that communicators should preserve diverse reasons for caring about nature rather than focusing only on immediate persuasiveness.",
+   "limit": "The abstract does not provide empirical data or specific tests on urban populations.",
+   "check": "Verify what specific empirical studies the author reviews in the full paper."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.55845/2w8k8460",
+   "doi": "https://doi.org/10.55845/2w8k8460",
+   "venue": "Journal of Sustainability",
+   "date": "2026-11-29",
+   "authors": [
+    "Akinori Kitsuki"
+   ],
+   "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7115005865",
   "title": "Harvesting effects on forest condition indicators across Iberian forests: Implications for the EU Nature Restoration Regulation",
   "headline": "Harvesting impacts Iberian forest condition indicators",
@@ -1483,6 +1694,74 @@
   }
  },
  {
+  "id": "W7239886755",
+  "title": "Isolation of pathogenic Leptospira in drinking water cisterns in the Caatinga biome",
+  "headline": "Pathogenic bacteria found in drinking water cisterns",
+  "bullets": [
+   "Tested ninety-six cistern water samples in Brazil using culture and PCR methods.",
+   "Detected Leptospira in about twenty percent of samples, including pathogenic strains.",
+   "Highlights the need for monitoring alternative water systems in semi-arid regions."
+  ],
+  "plain": {
+   "question": "Can harmful bacteria that cause disease be found in drinking water storage tanks in a dry region?",
+   "method": "Researchers collected ninety-six water samples from storage cisterns and tested them using laboratory culture and genetic tests.",
+   "finding": "They found disease-causing bacteria in several of the water samples taken from the cisterns.",
+   "why": "This shows that stored drinking water can carry dangerous germs, which matters for public health and safety."
+  },
+  "full": {
+   "explainer": "In a dry region of Brazil known as the Caatinga biome, people rely on supply cisterns to store drinking water. Because humans and animals share these water resources, these tanks can become meeting points for infectious diseases. To find out if dangerous germs are present, researchers collected ninety-six water samples from cisterns used for human consumption. They grew the samples in a special liquid medium and used genetic tests to check for bacteria called Leptospira. The tests showed that Leptospira was present in about twenty percent of the samples. Further testing revealed that several of these samples contained disease-causing strains, including Leptospira interrogans and Leptospira santarosai. The source of the water did not significantly change the chances of finding the bacteria. These results show that water stored in alternative supply systems needs careful microbiological monitoring. They also support environmental surveillance using a combined approach that looks at human, animal, and environmental health together in dry regions.",
+   "caveats": [
+    "The water source was not significantly associated with Leptospira detection.",
+    "Partial sequencing was only successful for four pathogenic isolates."
+   ],
+   "jargon": [
+    {
+     "term": "Caatinga biome",
+     "definition": "An exclusive Brazilian region with a semiarid climate, high biodiversity, and seasonal rainfall."
+    },
+    {
+     "term": "Polymerase chain reaction",
+     "definition": "A laboratory technique used to make copies of a specific DNA segment for testing."
+    },
+    {
+     "term": "Leptospira",
+     "definition": "A type of spiral-shaped bacteria, some species of which can cause disease in humans and animals."
+    }
+   ],
+   "fit": "Connects to environmental planning and water resource management in semi-arid settings, though focused on rural health rather than urban services."
+  },
+  "thesis": {
+   "why": "Water storage in semi-arid settings relates to water resources, but this paper studies rural disease transmission rather than urban ecosystem services.",
+   "action": "Check if the paper discusses broader water provisioning or management frameworks applicable to semi-arid cities.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does the presence of bacteria in rural cisterns have implications for urban water supply planning in semi-arid settings?",
+   "evidence": "The abstract discusses water storage cisterns in a semi-arid region and emphasizes monitoring alternative water systems.",
+   "limit": "The abstract does not provide data on urban areas, municipal water infrastructure, or ecosystem services.",
+   "check": "Verify whether the full text discusses governance or infrastructure lessons that transfer to urban environments."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.21203/rs.3.rs-11716661/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11716661/v1",
+   "venue": "Research Square",
+   "date": "2026-11-25",
+   "authors": [
+    "Carla  Rayanne Andrade Ferreira",
+    "Geraldo Moreira Silva Filho",
+    "Raizza Barros Sousa Silva",
+    "Francisco Roserlandio Botão Nogueira",
+    "Thaís Ferreira Feitosa",
+    "Vinícius Longo Ribeiro Vilela"
+   ],
+   "n_authors": 9,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7239408431",
   "title": "Toward ecosystem service supply–demand coordination: Spatial mismatch diagnosis and driving mechanisms in the Dadu River basin",
   "headline": "Ecosystem supply and demand mismatches in a mountain basin",
@@ -1951,6 +2230,135 @@
     "Hugo Fort"
    ],
    "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7240070584",
+  "title": "Integrating phytosociological structure and traditional knowledge to identify native food plants of conservation relevance in the Brazilian Cerrado",
+  "headline": "Plant structure and local knowledge in the Brazilian Cerrado",
+  "bullets": [
+   "Surveyed woody plants and interviewed 77 residents in 12 communities.",
+   "Found that ecological importance and cultural use do not always match.",
+   "Shows value in combining ecology and local knowledge for conservation."
+  ],
+  "plain": {
+   "question": "How do plant traits match up with local food use in a Brazilian savanna?",
+   "method": "Counted trees in plots and interviewed local people about food plants.",
+   "finding": "Some common trees are used for food, but other food plants are rare.",
+   "why": "Helps protect nature while respecting local people who use plant resources."
+  },
+  "full": {
+   "explainer": "Researchers looked at a biodiversity-rich savanna called the Brazilian Cerrado to see how plant communities relate to local food systems. They surveyed woody plants in 30 plots and interviewed 77 residents from nearby communities to document traditional knowledge about native food plants. They recorded thousands of individuals across many species and families. When they compared the ecological importance of the plants to their cultural importance, they found they did not always line up. Some plants with high structural importance were used for food, while others that were culturally very important had low structural numbers or were not found in the plots at all. These results show that combining ecological surveys with traditional knowledge is very useful for identifying which plant species are most important for conservation and sustainable use in the area.",
+   "caveats": [
+    "Only studied one specific national park area in northeastern Brazil.",
+    "Focused primarily on woody vegetation with a specific stem diameter limit."
+   ],
+   "jargon": [
+    {
+     "term": "phytosociological structure",
+     "definition": "The makeup, organization, and distribution of plant communities."
+    },
+    {
+     "term": "ethnobotanical",
+     "definition": "Relating to the traditional knowledge and customs of a people concerning plants."
+    }
+   ],
+   "fit": "Connects to integrating local knowledge and ecological assessments for environmental planning, though in a rural rather than urban setting."
+  },
+  "thesis": {
+   "why": "It models how to integrate local human knowledge with ecological field data, offering a parallel to merging social values with biophysical mapping.",
+   "action": "Check how they handled the mismatch between high structural importance and high cultural citation counts.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does this rural study help us plan for cities or semi-arid conflict zones like Kabul?",
+   "evidence": "The paper focuses on a rural Brazilian savanna and local food systems rather than urban ecosystem services or built environments.",
+   "limit": "It is not clear how methods mapping food plant knowledge transfer to urban cooling, stormwater, or habitat quality models.",
+   "check": "Verify if the paper discusses scaling these combined methods to landscapes under heavy human development pressure."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.34188/bjaerv9n4-267",
+   "doi": "https://doi.org/10.34188/bjaerv9n4-267",
+   "venue": "Brazilian Journal of Animal and Environmental Research",
+   "date": "2026-11-24",
+   "authors": [
+    "Indira Lopes Emérito",
+    "Leonardo Azevedo Klumb-Oliveira",
+    "E. C. E. Araújo"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7239770346",
+  "title": "Housing Affordability Constraints in Informal Settlements: A Mixed-Methods Case Study",
+  "headline": "Informal housing costs exceed household incomes",
+  "bullets": [
+   "Surveyed 64 households and 12 professionals in eight informal settlements in Sindh.",
+   "Found 90.6% exceed the 30% payment-to-income benchmark under the base case.",
+   "Highlights how land scarcity and weak institutional coordination block housing."
+  ],
+  "plain": {
+   "question": "Can poor households in informal settlements afford monthly plot payments?",
+   "method": "Asked 64 households about income and savings, and interviewed 12 planning professionals.",
+   "finding": "Most households spend far too much of their income on basic housing installments.",
+   "why": "It shows that people in informal areas struggle greatly to afford official housing costs."
+  },
+  "full": {
+   "explainer": "This paper looks at the big problem of housing affordability in informal settlements, focusing on eight areas in Mirpurkhas, Sindh. The researchers used a mix of questionnaires from 64 households and interviews with 12 experts in planning, housing, and revenue. They tested whether households could afford monthly plot payments of 15,000 PKR, with alternative tests at 10,000 and 20,000 PKR. They checked these payments against household incomes and savings. The results show that most households—about 90.6% in the base case—would spend more than 30% of their income on the plot payment. Furthermore, nearly two-thirds of the households reported having zero monthly savings. Interviews with professionals revealed that land scarcity, rising land prices outside cities, a lack of government-owned land, and poor coordination make housing provision even harder. The authors conclude that payment plans must match real household budgets, alongside tackling deeper land and institutional problems.",
+   "caveats": [
+    "Findings depend on the accuracy of the lower four recorded income categories.",
+    "Six highest-category households remain unclassified due to unresolved income recording.",
+    "Full housing costs and actual financing terms require local assessment."
+   ],
+   "jargon": [
+    {
+     "term": "Informal settlements",
+     "definition": "Residential areas where housing is built outside official planning, laws, and land titling systems."
+    },
+    {
+     "term": "Instalment-to-income benchmark",
+     "definition": "A standard measure where housing payments should not exceed 30 percent of a household's income."
+    },
+    {
+     "term": "Price-to-income ratio",
+     "definition": "A financial indicator comparing the total capital cost of a property to the annual income."
+    }
+   ],
+   "fit": "Connects to Global South urban planning by showing how affordability limits housing access in informal, growing areas."
+  },
+  "thesis": {
+   "why": "It connects to settlement morphology, informal planning, and socioeconomic constraints in Global South cities.",
+   "action": "Check how income categories and savings were verified during household surveys.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How reliable are the income data used to calculate affordability percentages?",
+   "evidence": "The text notes that calculations are conditional on the accuracy of lower income categories and that six high-category households were unclassified.",
+   "limit": "The abstract does not establish full housing construction costs or actual formal financing terms beyond plot installments.",
+   "check": "Verify how unclassified high-income households and missing savings data were handled in the final analysis."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
+  "source": {
+   "url": "https://doi.org/10.3390/buildings16234709",
+   "doi": "https://doi.org/10.3390/buildings16234709",
+   "venue": "Buildings",
+   "date": "2026-11-24",
+   "authors": [
+    "Rabia Gill",
+    "Saima Kalwar",
+    "Noman Sahito",
+    "Irfan Ahmed Memon",
+    "Abubakar Kalwar"
+   ],
+   "n_authors": 5,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3534,399 +3942,6 @@
     "Vitalii Strashok"
    ],
    "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7235425829",
-  "title": "Speculative urbanism from below: layering imaginaries of the Black River",
-  "headline": "Visualizing alternative urban futures for Cape Town's river",
-  "bullets": [
-   "Used participatory foresight and speculative visual translations of Cape Town's Black River.",
-   "Found four layered imaginaries that challenge mainstream planning and global policy logic.",
-   "Matters for democratizing planning and imagining just urban futures in the Global South."
-  ],
-  "plain": {
-   "question": "How can we imagine better urban futures for a river instead of using standard official plans?",
-   "method": "A participatory workshop creating speculative drawings and stories about the Black River.",
-   "finding": "Four different visions focused on water life, nature, care, and climate responses.",
-   "why": "To help planners see local lived realities and challenge unfair mainstream planning."
-  },
-  "full": {
-   "explainer": "This paper looks at Cape Town's Black River to imagine different urban futures instead of relying on standard global policy goals like the Sustainable Development Goals. Through a participatory foresight exercise involving creative visual translations, the authors explore how storytelling and embodied futures can help planners include marginalized perspectives in formal urban discussions. Using ideas from speculative urbanism, Southern theory, and relational design, the paper examines four visual worlds that reimagine the river. These include nomadic water-centred life, ecological sentience, informal care systems, and ritualized responses to climate change. The authors emphasize that these translations are not ready-to-use design proposals, but conceptual arguments meant to challenge the extractive and depoliticized habits of normal city planning. Ultimately, the paper argues that these speculative tools help reconnect planning practice with local lived realities, pushing for a diverse approach to creating just urban futures in the Global South.",
-   "caveats": [
-    "The visual translations are not propositional frameworks or ready-to-use design proposals.",
-    "Not stated how participants were selected or how many took part."
-   ],
-   "jargon": [
-    {
-     "term": "Speculative urbanism",
-     "definition": "An approach exploring alternative, imagined urban futures beyond standard planning paradigms."
-    },
-    {
-     "term": "Southern theory",
-     "definition": "Perspectives and frameworks emerging from the Global South to challenge Eurocentric ideas."
-    },
-    {
-     "term": "Pluriversal approach",
-     "definition": "A worldview that acknowledges many different valid ways of knowing and living instead of just one."
-    }
-   ],
-   "fit": "Connects to Global South urban contexts, plural values, environmental justice, and alternative visions for urban planning."
-  },
-  "thesis": {
-   "why": "It connects to plural values and environmental planning in the Global South, offering a participatory method to challenge technocratic planning paradigms.",
-   "action": "Check the full text to see how participatory foresight exercises are documented and analyzed.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do these speculative visual imaginaries translate into actionable environmental planning tools?",
-   "evidence": "The abstract notes that these translations are conceptual arguments rather than propositional frameworks, raising questions about practical application.",
-   "limit": "The abstract does not explain how these alternative imaginaries are integrated into formal municipal decision-making or policy.",
-   "check": "Verify how the paper bridges artistic speculation with concrete urban planning policies."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1080/13563475.2026.2761338",
-   "doi": "https://doi.org/10.1080/13563475.2026.2761338",
-   "venue": "International Planning Studies",
-   "date": "2026-11-17",
-   "authors": [
-    "Geci Karuri‐Sebina",
-    "Thireshen Govender",
-    "Philippa Tumubweinee",
-    "Nobukhosi Ngwenya"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7233810829",
-  "title": "What Does the Rise of Digital Currencies (CBDCS) Mean for Monetary Sovereignty in the Global South?",
-  "headline": "CBDCs and monetary sovereignty in the Global South",
-  "bullets": [
-   "Examined CBDCs and monetary sovereignty using literature review and comparative cases",
-   "Found CBDC impacts vary based on institutional quality and digital infrastructure",
-   "Shows CBDCs are policy instruments requiring legal frameworks and public trust"
-  ],
-  "plain": {
-   "question": "How do digital currencies affect state control over money in emerging countries?",
-   "method": "The authors reviewed existing literature and compared cases like India and Nigeria.",
-   "finding": "Digital currencies can help, but their success depends on good local institutions.",
-   "why": "It shows digital money is a policy tool that needs public trust and strong rules."
-  },
-  "full": {
-   "explainer": "As central bank digital currencies develop quickly, people are discussing how they affect money state sovereignty, especially in emerging countries. This paper uses a qualitative literature review, available data, and comparative case studies to look at digital currencies in the global south. It explains why countries introduce them, such as for financial inclusion, modernizing payments, competing with private digital money, and geopolitical reasons. It also reviews how digital currencies might affect monetary policy, financial stability, fiscal capability, and payments autonomy. By comparing results in countries like India, Nigeria, the Bahamas, and Brazil, the study shows that the effects of digital currencies differ depending on institutional quality, governance, and digital infrastructure. Digital currencies are both technological innovations and policy tools. Ultimately, their ability to strengthen monetary sovereignty relies on proper legal frameworks, efficient institutions, inclusive rollouts, and public trust, rather than technology alone.",
-   "caveats": [
-    "Not stated whether specific primary quantitative models were built.",
-    "Not stated how data from all comparative countries were uniformly gathered."
-   ],
-   "jargon": [
-    {
-     "term": "CBDC",
-     "definition": "Central Bank Digital Currency, a digital form of a country's sovereign currency."
-    },
-    {
-     "term": "Monetary Sovereignty",
-     "definition": "A government's independent control over its own monetary policy and currency."
-    }
-   ],
-   "fit": "Connects via the Global South focus, governance issues, and institutional context, though it studies digital money rather than urban ecology."
-  },
-  "thesis": {
-   "why": "This paper focuses on monetary systems and digital currencies in the Global South rather than urban ecosystems, land-cover change, or environmental planning.",
-   "action": "Check if any broader institutional lessons on governance in the Global South apply to urban planning contexts.",
-   "relationship": "unclear"
-  },
-  "critical": {
-   "question": "How do qualitative case studies robustly measure the complex impact of digital currencies on sovereignty?",
-   "evidence": "The abstract mentions using a qualitative literature review supported by available data and comparative case studies across India, Nigeria, Bahamas, and Brazil.",
-   "limit": "The abstract does not detail the exact analytical criteria or data metrics used to compare institutional success across these countries.",
-   "check": "Verify the exact comparative criteria and data sources used for the multi-country case studies."
-  },
-  "relevance": 1,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.47191/jefms/v9-i11-28",
-   "doi": "https://doi.org/10.47191/jefms/v9-i11-28",
-   "venue": "Journal of Economics Finance and Management Studies",
-   "date": "2026-11-17",
-   "authors": [
-    "Sadhwi Vijayakumar"
-   ],
-   "n_authors": 1,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7234135339",
-  "title": "A spatial ecosystem capacity index integrating ecosystem condition and ecosystem service under the SEEA-EA framework",
-  "headline": "A new spatial ecosystem capacity index is created",
-  "bullets": [
-   "Integrated ecosystem condition and ecosystem service under the SEEA-EA framework.",
-   "Developed a spatial ecosystem capacity index for evaluation.",
-   "Provides a new way to measure and map ecosystem capacity."
-  ],
-  "plain": {
-   "question": "How can we better measure the capacity of ecosystems using condition and services?",
-   "method": "Created a spatial ecosystem capacity index using the SEEA-EA framework.",
-   "finding": "Developed a new index integrating ecosystem condition and ecosystem service.",
-   "why": "It helps improve how we evaluate and plan for nature's benefits."
-  },
-  "full": {
-   "explainer": "This paper presents a way to look at how nature works and helps us by introducing a spatial ecosystem capacity index. The authors build this index under the SEEA-EA framework, which is a standard approach for linking nature and the economy. By combining ecosystem condition with ecosystem services, the index gives a clearer picture of what environments can provide. For a student studying urban ecosystem services, this work offers a fresh methodological perspective on how to spatially map and evaluate ecological functions. Although the abstract is brief and does not mention specific case studies or urban locations, the underlying framework and index creation offer useful ideas for spatial modeling and environmental planning.",
-   "caveats": [
-    "not stated",
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "SEEA-EA framework",
-     "definition": "A system for integrating environmental and economic data to account for ecosystem health and services."
-    },
-    {
-     "term": "ecosystem condition",
-     "definition": "The overall quality and health of an ecosystem's physical, chemical, and biological characteristics."
-    }
-   ],
-   "fit": "Offers a spatial index framework combining condition and services, relevant to spatial modeling and ecosystem service assessment."
-  },
-  "thesis": {
-   "why": "It introduces a spatial index framework that links ecosystem conditions and services, which relates to measuring supply potential and spatial evaluation.",
-   "action": "Check the full paper to see if the index can be applied to urban settings or semi-arid data-scarce regions.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How does this index perform in data-scarce urban environments?",
-   "evidence": "The abstract introduces a spatial ecosystem capacity index under SEEA-EA but gives no details on data requirements.",
-   "limit": "We cannot establish whether this index works in cities, data-scarce zones, or informal settlements from this abstract.",
-   "check": "Verify what input data types and scales are required to compute the proposed capacity index."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.1016/j.ecolind.2026.115863",
-   "doi": "https://doi.org/10.1016/j.ecolind.2026.115863",
-   "venue": "Ecological Indicators",
-   "date": "2026-11-16",
-   "authors": [
-    "Ariadna Álvarez-Ripado",
-    "Adrián G. Bruzón",
-    "Fátima Arrogante‐Funes",
-    "Patricia Arrogante‐Funes"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7233976929",
-  "title": "Quantifying biodiversity and ecosystem service trade-offs to inform forest landscape management under changing conditions",
-  "headline": "Forest legacies drive biodiversity and service trade-offs",
-  "bullets": [
-   "Simulated long-term interactions between biodiversity and ecosystem services over 120 years.",
-   "Found that forest structure and past management heavily outweigh future changes.",
-   "Shows landscape management needs long-term structural strategies over short-term fixes."
-  ],
-  "plain": {
-   "question": "How do forest management and climate change affect biodiversity and nature benefits over time?",
-   "method": "Used long-term computer simulations of forest growth with many different management and climate scenarios.",
-   "finding": "Past forest management and age structure control biodiversity and service outcomes more than future changes.",
-   "why": "To show that improving nature benefits requires long-term structural strategies instead of quick fixes."
-  },
-  "full": {
-   "explainer": "Forests provide many benefits and support biodiversity, but intensive management and climate change threaten them. This study looked at how biodiversity and multiple ecosystem services interact over a long time at the landscape scale. Researchers used a computer simulation model to test how different management choices, ownership types, disturbances, and climate changes affect a large temperate mountain region in Central Europe over a 120-year period. They found that differences in biodiversity and service levels were mainly caused by existing forest structure and past management legacies, such as the age of the trees and past zoning rules. Future shifts in management and climate disturbances had a smaller impact in this timeframe. The study discovered clear trade-offs between biodiversity and wood production, as well as between biodiversity and soil and water regulation or recreation. Opportunities to improve everything at once were rare. The main takeaway is that landscape multifunctionality is limited by long-term structural history, meaning real improvements require long-term structural plans.",
-   "caveats": [
-    "Simulations are based on a specific temperate mountain region in Central Europe.",
-    "Future changes in management and climate only contributed marginally within the analyzed time horizon."
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The many useful benefits that healthy natural environments provide to people."
-    },
-    {
-     "term": "Pareto frontiers",
-     "definition": "A set of choices that helps show the best possible trade-offs between competing goals."
-    },
-    {
-     "term": "Multifunctionality",
-     "definition": "The capacity of a landscape to provide multiple different benefits and services at once."
-    },
-    {
-     "term": "Legacies",
-     "definition": "Long-lasting impacts from past conditions, events, or management choices on current systems."
-    }
-   ],
-   "fit": "Connects via landscape-scale trade-off analysis, long-term planning constraints, and evaluating multiple ecosystem services under scenarios."
-  },
-  "thesis": {
-   "why": "It shows how historical structures constrain future ecosystem service trade-offs, helping evaluate long-term planning scenarios and spatial modeling limitations.",
-   "action": "Check how their multicriteria optimization framework and Pareto frontiers relate to your scenario comparison methods.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Can findings from a temperate European forest region be transferred to semi-arid urbanizing settings like Kabul?",
-   "evidence": "The study evaluates a temperate mountain region in Central Europe using forest growth simulators and ownership structures over 120 years.",
-   "limit": "The abstract does not provide data on urban settings, arid climates, informal settlements, or the Global South.",
-   "check": "Verify if the spatial modeling approaches or trade-off evaluation tools can be adapted for urban green-blue infrastructure."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-  "source": {
-   "url": "https://doi.org/10.1371/journal.pone.0359884",
-   "doi": "https://doi.org/10.1371/journal.pone.0359884",
-   "venue": "PLoS ONE",
-   "date": "2026-11-16",
-   "authors": [
-    "Róbert Sedmák",
-    "Yvonne Brodrechtová",
-    "Ján BahýÍ",
-    "Ján Tuček"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7218938989",
-  "title": "Syntropic infrastructure for regenerative urban metabolic reorganization in an Atlantic island city",
-  "headline": "Syntropic infrastructure cools cities and links nature",
-  "bullets": [
-   "Used GIS to map connectivity, land surface temperature, soil carbon, and runoff in Tenerife.",
-   "Found severe ecological fragmentation, thermal hotspots, and a strong link between soil and heat.",
-   "Shows how integrated planning can improve ecological connectivity and urban resilience."
-  ],
-  "plain": {
-   "question": "How can we fix urban heat, water disruption, and habitat loss in crowded cities?",
-   "method": "The researchers mapped heat, soil carbon, water runoff, and nature links in a coastal city using computer software.",
-   "finding": "Areas with less soil carbon were much hotter, and urban zones showed severe nature fragmentation.",
-   "why": "This helps cities use connected natural systems to stay cool, handle water, and protect life."
-  },
-  "full": {
-   "explainer": "Cities often suffer from heat, poor water handling, and broken natural spaces. This paper suggests a new idea called syntropic infrastructure to fix these problems by reconnecting nature across the city. The researchers studied Santa Cruz de Tenerife to see how different environmental factors interact. They used computer mapping tools to look at nature links, surface temperatures, soil carbon, water runoff, and human access to nature, all set in a uniform grid. Their results showed that built-up areas have severe breaks in nature, and surface temperatures were much higher than in nearby vegetated areas. They found that places with more soil carbon had lower temperatures, while areas covered in hard surfaces were much hotter. The study suggests that planning with connected natural systems can help cool cities, manage water better, and make coastal and island areas more resilient to climate problems.",
-   "caveats": [
-    "The study focuses on a specific coastal and island metropolitan system, Santa Cruz de Tenerife.",
-    "Not stated whether these exact results apply directly to semi-arid or conflict-affected inland cities."
-   ],
-   "jargon": [
-    {
-     "term": "Syntropic infrastructure",
-     "definition": "A regenerative planning framework designed to reorganize ecological and thermal processes."
-    },
-    {
-     "term": "Land Surface Temperature (LST)",
-     "definition": "A measure of how hot the surface of the land is, detected via remote sensing."
-    },
-    {
-     "term": "Soil Organic Carbon (SOC)",
-     "definition": "The carbon component of soil organic matter that helps regulate temperature and ecosystem health."
-    },
-    {
-     "term": "Spatial autocorrelation",
-     "definition": "A statistical measure showing whether similar values cluster together across geographic space."
-    }
-   ],
-   "fit": "Connects spatial assessment, landscape metrics, and thermal analysis to urban planning in a transferable way."
-  },
-  "thesis": {
-   "why": "It demonstrates how to combine spatial metrics, temperature, and soil data to evaluate urban ecosystem vulnerabilities and plan nature-based interventions.",
-   "action": "Check how the authors standardized their spatial datasets into a 250 m grid resolution for multi-indicator assessment.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does higher soil organic carbon directly cause lower surface temperatures, or are both driven by underlying vegetation cover?",
-   "evidence": "The abstract reports a significant inverse correlation between soil organic carbon and land surface temperature (r = -0.64), but correlation is not causation.",
-   "limit": "The abstract cannot establish whether increasing soil organic carbon alone will sufficiently mitigate urban heat without changing impervious surfaces.",
-   "check": "Verify if the full paper controls for vegetation cover when analyzing the relationship between soil organic carbon and land surface temperature."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1038/s42949-026-00425-x",
-   "doi": "https://doi.org/10.1038/s42949-026-00425-x",
-   "venue": "npj Urban Sustainability",
-   "date": "2026-11-16",
-   "authors": [
-    "Fernando Miñarro-Mena",
-    "Juan Manuel Ros García"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7233933446",
-  "title": "Vocabularies on Climate and Housing Justice from a Landfill in Bhalswa, New Delhi, India",
-  "headline": "Climate and housing vulnerability near a Delhi landfill",
-  "bullets": [
-   "Used a year-long ethnographic study of health histories with 15 waste-worker households.",
-   "Found that residents use specific local words to name climate vulnerability instead of science…",
-   "Shows that housing and climate justice must be addressed together in Global South cities."
-  ],
-  "plain": {
-   "question": "How do we talk about and solve the climate crisis where people already face severe housing inequality in the Global South?",
-   "method": "The researchers spent a year doing interviews and studying the health histories of 15 waste-worker households near a landfill.",
-   "finding": "Residents express climate and housing problems using local words like landfill, work, rent, and enduring, rather than science terms.",
-   "why": "It proves that housing and climate justice cannot be separated, and local vocabularies matter for political recognition."
-  },
-  "full": {
-   "explainer": "Cities in the Global South face intense climate and environmental crises that worsen existing social and economic inequalities. This paper explores how to understand the climate crisis where people live with deep housing inequality. It looks at the case of waste workers living right next to the Bhalswa landfill in Delhi, India. These residents face unstable property rights, poor basic services, and constant dangers like landfill fires and polluted water, while their livelihoods depend on the landfill. The authors spent a year doing an ethnographic study, looking at health histories with 15 waste-worker households. They discovered that residents talk about climate and housing vulnerability using their own everyday vocabulary rather than technical climate science terms. By tracing four recurring Hindi words—referring to the landfill, work, rent, and enduring—the study shows how local terms form a unique register for experiencing climate change. The paper concludes that housing and climate justice must be handled together in the Global South, and respecting local vocabularies is a key form of political recognition.",
-   "caveats": [
-    "The study is based on a small sample of 15 waste-worker households.",
-    "Not stated whether these findings apply outside of Delhi or other landfill communities."
-   ],
-   "jargon": [
-    {
-     "term": "Tenure precarity",
-     "definition": "Insecure or unstable rights to the land or housing where people live."
-    },
-    {
-     "term": "Ethnographic study",
-     "definition": "A research method involving long-term immersion and interviews to understand people's lives."
-    },
-    {
-     "term": "Threat multiplier",
-     "definition": "A factor that worsens existing social, economic, political, and spatial problems."
-    },
-    {
-     "term": "Epistemic recognition",
-     "definition": "Acknowledgment and validation of people's own ways of knowing and understanding the world."
-    }
-   ],
-   "fit": "It connects by examining how marginalized urban communities in the Global South experience environmental hazards and housing inequality."
-  },
-  "thesis": {
-   "why": "It highlights how vulnerable urban residents frame environmental hazards differently than technical science models, informing local planning and justice.",
-   "action": "Check the full paper to see if local vocabularies can be integrated into spatial planning tools.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How can qualitative local vocabularies be integrated into quantitative spatial models of ecosystem services?",
-   "evidence": "The abstract argues that residents articulate vulnerability through local words rather than technical science language, contrasting qualitative lived experience with technical metrics.",
-   "limit": "The abstract does not establish how these local words can be translated into actionable spatial planning parameters or ecosystem service bundles.",
-   "check": "Verify if the full paper bridges qualitative ethnographic findings with spatial or environmental planning frameworks."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.54825/kbow5607",
-   "doi": "https://doi.org/10.54825/kbow5607",
-   "venue": "Radical Housing Journal",
-   "date": "2026-11-16",
-   "authors": [
-    "Rashee Mehra",
-    "Ruchika Lall"
-   ],
-   "n_authors": 2,
    "open_access": true,
    "basis": "abstract"
   }

@@ -1,64 +1,64 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "lessons": [
   {
-   "id": "a63885a02d",
-   "date": "2026-11-30",
-   "term": "Panaceas and institutional diversity",
-   "area": "Socioecological systems",
+   "id": "e8e668c3e5",
+   "date": "2026-12-01",
+   "term": "Common pool resource management",
+   "area": "Natural resource management",
    "kind": "classic_idea",
-   "definition": "Panaceas are simple, universal policy fixes that fail because social-ecological systems are complex and diverse.",
-   "plain": "A panacea is a one-size-fits-all rule applied everywhere. Elinor Ostrom warned against this because cities and ecosystems are too diverse. Instead, we need institutional diversity, meaning rules tailored to local social and ecological realities.",
-   "example": "Applying a strict Western park management rule to informal hillside settlements in Kabul fails because local communities rely on communal grazing and water sharing.",
-   "connects": "It connects to governance and managing common resources by showing why rigid environmental plans often fail in diverse cities.",
-   "why_phd": "It stops you from assuming a successful green policy from one city will automatically work in Kabul's unique informal settlements.",
+   "definition": "Common pool resource management is how groups govern shared natural resources to prevent overuse and depletion.",
+   "plain": "Imagine a shared pasture where everyone wants to graze their animals. If no rules exist, people take too much until the pasture dies. Managing these shared resources means creating rules so everyone can benefit sustainably without destroying the environment.",
+   "example": "In a semi-arid city, local communities coordinate to manage shared groundwater wells and nearby grazing lands to avoid dry taps.",
+   "connects": "It connects to social-ecological systems and governance, showing how people organize to protect ecosystem services.",
+   "why_phd": "Vital for studying how informal settlements and urban groups manage shared water, green spaces, and land resources in Kabul.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is a panacea in environmental planning?",
-     "a": "A simple, universal policy fix that is incorrectly assumed to work everywhere."
+     "q": "What is the main risk of a common pool resource without management?",
+     "a": "Overuse and depletion, often called the tragedy of the commons."
     },
     {
-     "q": "Why is institutional diversity important?",
-     "a": "It matches local rules to the actual social and ecological conditions of a place."
+     "q": "Why is this relevant to urban ecosystem services?",
+     "a": "Shared resources like water and green spaces require community or state rules to remain sustainable."
     }
    ],
-   "search": "institutional diversity socioecological systems panaceas"
+   "search": "common pool resource management urban"
   },
   {
-   "id": "8c99a04efa",
-   "date": "2026-11-30",
-   "term": "Spatial mismatch",
+   "id": "1042a31cd1",
+   "date": "2026-12-01",
+   "term": "PRISMA",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Spatial mismatch is the geographical disconnection between where ecosystem services are supplied and where people demand them.",
-   "plain": "Spatial mismatch happens when nature's benefits, like cooling green spaces, are located far away from the communities that actually need them. In many cities, poor or informal areas lack access to these services even if they exist elsewhere.",
-   "example": "In a Global South city, wealthy districts may have parks providing cooling, while crowded informal settlements have no green space and suffer from extreme heat.",
-   "connects": "It links ecosystem service supply, demand, and environmental justice by showing unequal access to nature.",
-   "why_phd": "Vital for Kabul to prove that mapping only nature supply is not enough; you must evaluate actual human access and equity.",
+   "definition": "PRISMA is a structured set of guidelines and a checklist used to conduct and report systematic reviews and meta-analyses transparently.",
+   "plain": "When reviewing many scientific papers for a research project, PRISMA helps you show exactly how you found, checked, and selected your sources. It uses a clear checklist and a flow diagram so other researchers can repeat your search steps.",
+   "example": "A researcher studying urban cooling in Kabul uses PRISMA to document how they searched international databases and filtered down thousands of papers to the final fifty used in their study.",
+   "connects": "It links research design with literature synthesis, helping structure background reviews for studies on urban ecosystem services.",
+   "why_phd": "It provides a rigorous, defensible method for your literature review, making your thesis or defense methodology bulletproof.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is spatial mismatch in urban ecosystem services?",
-     "a": "The geographical gap between where ecosystem services are supplied and where people demand them."
+     "q": "What does a PRISMA flow diagram typically show?",
+     "a": "The number of records identified, screened, assessed for eligibility, and included in the review."
     },
     {
-     "q": "Why does this matter for environmental planning in cities like Kabul?",
-     "a": "It ensures that green-blue infrastructure benefits vulnerable populations rather than just existing on paper."
+     "q": "Why is PRISMA useful for a PhD thesis?",
+     "a": "It ensures a transparent, reproducible, and systematic approach to reviewing existing research."
     }
    ],
-   "search": "spatial mismatch urban ecosystem services"
+   "search": "PRISMA systematic review guidelines"
   }
  ],
- "total_learned": 60,
+ "total_learned": 62,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Common pool resource management",
    "Stated preference valuation techniques",
    "Environmental justice movements",
    "Deforestation trajectory analysis",
-   "Ecosystem services and poverty alleviation"
+   "Ecosystem services and poverty alleviation",
+   "Equitable benefit sharing in PES"
   ],
   "stages": [
    "Foundation: understand concepts",

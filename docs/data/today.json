@@ -1,264 +1,415 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "summary": [
-  "Conceptual ambiguity causes coordination hurdles and strategic planning flexibility.",
-  "Human-nature bonds are tied to diverse lived experiences and resistance.",
-  "Small weight shifts changed map classes for nearly one-fifth of cells."
+  "Plant structure and local knowledge do not always match.",
+  "Informal housing costs exceed household incomes in studies.",
+  "Groundwater and bacteria were analyzed in water systems."
  ],
  "items": [
   {
-   "id": "W4411852743",
-   "title": "Why Ecosystem Services Struggle to Take Root in Planning Practice: Ambiguity, Discretion, and Policy Comprehension",
-   "headline": "Why ecosystem services struggle in planning practice",
+   "id": "W7240070584",
+   "title": "Integrating phytosociological structure and traditional knowledge to identify native food plants of conservation relevance in the Brazilian Cerrado",
+   "headline": "Plant structure and local knowledge in the Brazilian Cerrado",
    "bullets": [
-    "Analyzed 36 interviews and documents to see how Swedish officials interpret ecosystem policy.",
-    "Found that conceptual ambiguity causes both coordination hurdles and strategic planning flexibility.",
-    "Highlights how frontline interpretation and municipal discretion shape environmental governance."
+    "Surveyed woody plants and interviewed 77 residents in 12 communities.",
+    "Found that ecological importance and cultural use do not always match.",
+    "Shows value in combining ecology and local knowledge for conservation."
    ],
    "plain": {
-    "question": "Why is it hard to use nature's benefits in city planning?",
-    "method": "We did 36 interviews and studied official documents across different government levels in Sweden.",
-    "finding": "Vague terms make coordination tough, but they also let local planners adapt ideas to fit their goals.",
-    "why": "Understanding how officials interpret rules helps us bridge the gap between policy and real-world action."
+    "question": "How do plant traits match up with local food use in a Brazilian savanna?",
+    "method": "Counted trees in plots and interviewed local people about food plants.",
+    "finding": "Some common trees are used for food, but other food plants are rare.",
+    "why": "Helps protect nature while respecting local people who use plant resources."
    },
    "full": {
-    "explainer": "Even though international and national goals look great on paper, using the ecosystem services approach in everyday spatial planning is still very difficult. This study looks at why this integration is so uneven by studying how public officials at national, regional, and local levels in Sweden understand and act on these policies. By looking at 36 semi-structured interviews and official documents, the research introduces a lens called policy comprehension. This lens shows how workers translate abstract ideas into real practices through three parts: how clearly things are defined, how much operational leeway there is, and how much personal discretion workers have. The findings reveal that conceptual vagueness is a major part of governing ecosystem services. While vague terms and overlapping words make coordination messy, they also give local actors the flexibility to match ecosystem concepts with local priorities and political goals. Furthermore, different agencies frame these ideas differently, which trickles down to municipal levels where administrative cultures vary. High municipal discretion means ecosystem services are often sidelined for traditional concepts.",
+    "explainer": "Researchers looked at a biodiversity-rich savanna called the Brazilian Cerrado to see how plant communities relate to local food systems. They surveyed woody plants in 30 plots and interviewed 77 residents from nearby communities to document traditional knowledge about native food plants. They recorded thousands of individuals across many species and families. When they compared the ecological importance of the plants to their cultural importance, they found they did not always line up. Some plants with high structural importance were used for food, while others that were culturally very important had low structural numbers or were not found in the plots at all. These results show that combining ecological surveys with traditional knowledge is very useful for identifying which plant species are most important for conservation and sustainable use in the area.",
     "caveats": [
-     "The study is based on research conducted in Sweden.",
-     "Findings rely on 36 semi-structured interviews and document analysis."
+     "Only studied one specific national park area in northeastern Brazil.",
+     "Focused primarily on woody vegetation with a specific stem diameter limit."
     ],
     "jargon": [
      {
-      "term": "Ecosystem services",
-      "definition": "Benefits that humans freely gain from the natural environment and properly functioning ecosystems."
+      "term": "phytosociological structure",
+      "definition": "The makeup, organization, and distribution of plant communities."
      },
      {
-      "term": "Policy comprehension",
-      "definition": "An analytical lens highlighting how implementers interpret and translate abstract ideas into practice."
-     },
-     {
-      "term": "Discretion",
-      "definition": "The freedom and latitude of municipal actors to decide how to act or interpret policies."
+      "term": "ethnobotanical",
+      "definition": "Relating to the traditional knowledge and customs of a people concerning plants."
      }
     ],
-    "fit": "Shows how abstract environmental policies face interpretive barriers and municipal discretion, a key challenge in urban planning governance."
+    "fit": "Connects to integrating local knowledge and ecological assessments for environmental planning, though in a rural rather than urban setting."
    },
    "thesis": {
-    "why": "It shows how institutional actors interpret and negotiate ecosystem policies, informing how planning frameworks get adopted or sidelined.",
-    "action": "Check how local discretion shapes policy translation in data-scarce settings.",
-    "relationship": "context"
+    "why": "It models how to integrate local human knowledge with ecological field data, offering a parallel to merging social values with biophysical mapping.",
+    "action": "Check how they handled the mismatch between high structural importance and high cultural citation counts.",
+    "relationship": "method"
    },
    "critical": {
-    "question": "Does conceptual ambiguity universally help local actors adapt policies, or does it depend on administrative capacity?",
-    "evidence": "The abstract states that ambiguity generates flexibility to align with local priorities, but also notes it hinders coordination and coherence.",
-    "limit": "The abstract does not establish whether these findings hold outside of Sweden or in resource-constrained settings.",
-    "check": "Verify how different administrative cultures and resource levels moderated the outcomes in the full paper."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.1002/eet.70168",
-    "doi": "https://doi.org/10.1002/eet.70168",
-    "venue": "Environmental Policy and Governance",
-    "date": "2026-11-28",
-    "authors": [
-     "Annelie Sjölander‐Lindqvist",
-     "Ingegärd Eliasson",
-     "Petra Adolfsson",
-     "Susanne Fredholm"
-    ],
-    "n_authors": 4,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7239771653",
-   "title": "Human–nature bonds: relational mobilizations and anticolonial ecologies",
-   "headline": "Relational ties drive environmental action and resistance",
-   "bullets": [
-    "Argued for relational environmental action and anticolonial ecologies.",
-    "Showed human-nature bonds are tied to diverse lived experiences and resistance.",
-    "Links onto-epistemic justice to defending nature on the ground."
-   ],
-   "plain": {
-    "question": "How do human-nature relationships shape environmental action and defence?",
-    "method": "The authors reviewed and argued using a human-nature bonds approach.",
-    "finding": "Defending nature involves relational ties and community resistance.",
-    "why": "It shows that protecting nature requires understanding people's deep bonds with it."
-   },
-   "full": {
-    "explainer": "This paper looks at how people relate to nature, especially when they are defending their land or facing environmental conflicts. It argues that mainstream biodiversity economics needs to embrace 'relational environmental action' and 'anticolonial ecologies.' This means recognizing that human-nature relationships are built on diverse worldviews, knowledges, and lived experiences. When communities protect nature on the ground, their actions are often tied to deep relational bonds that sustain their resistance against contested environmental changes. While biodiversity economics is starting to value these different perspectives for achieving justice, the paper emphasizes that on-the-ground defense of nature is inseparable from these community-based ties and resistances.",
-    "caveats": [
-     "not stated"
-    ],
-    "jargon": [
-     {
-      "term": "relational values",
-      "definition": "Values that come from meaningful relationships between people and nature."
-     },
-     {
-      "term": "ontologies",
-      "definition": "Different ways of understanding what exists in the world."
-     },
-     {
-      "term": "epistemologies",
-      "definition": "Different ways of knowing and acquiring knowledge."
-     },
-     {
-      "term": "anticolonial ecologies",
-      "definition": "Environmental frameworks that challenge colonial power structures and ways of thinking."
-     }
-    ],
-    "fit": "Connects to plural values and governance in the Global South, linking community resistance and diverse worldviews to environmental planning."
-   },
-   "thesis": {
-    "why": "It addresses plural values and environmental justice, expanding the student's learning on social-ecological systems and governance in the Global South.",
-    "action": "Check if the paper discusses practical integration of plural values into spatial planning models.",
-    "relationship": "supports"
-   },
-   "critical": {
-    "question": "How can qualitative relational bonds be integrated into spatial planning tools like InVEST?",
-    "evidence": "The abstract stresses that biophysical transformations are tied to ontological and relational ties, but offers no spatial methods.",
-    "limit": "The abstract does not provide empirical data, case studies, or quantitative methods to measure relational bonds.",
-    "check": "Verify if the full paper offers concrete frameworks for applying these ideas to urban planning."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.1016/j.cosust.2026.101742",
-    "doi": "https://doi.org/10.1016/j.cosust.2026.101742",
-    "venue": "Current Opinion in Environmental Sustainability",
-    "date": "2026-11-25",
-    "authors": [
-     "Ksenija Hanaček",
-     "Joan Martínez Alier"
-    ],
-    "n_authors": 2,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7239873740",
-   "title": "From biodiversity to human well-being: cascade modeling and challenges",
-   "headline": "Cascade modeling links biodiversity to human well-being",
-   "bullets": [
-    "Reviewed how cascade modeling connects biodiversity to human well-being.",
-    "Not stated in the abstract text provided.",
-    "Highlights key challenges in modeling the path from nature to people."
-   ],
-   "plain": {
-    "question": "How do we link nature to human well-being using models?",
-    "method": "Not stated",
-    "finding": "Not stated",
-    "why": "It helps us understand the path from biodiversity to benefits for people."
-   },
-   "full": {
-    "explainer": "This paper looks at how we can model the connection between biodiversity and human well-being. It focuses on cascade modeling, which traces the path from natural features all the way to the benefits people receive. The study highlights the various challenges involved in this process. By examining these connections, researchers can better understand how changes in the natural environment affect human lives. However, the abstract does not provide specific details about the exact methods used or the final results found in the study. Overall, it serves as a conceptual overview of the modeling challenges in moving from ecological data to human benefits.",
-    "caveats": [
-     "not stated"
-    ],
-    "jargon": [
-     {
-      "term": "cascade modeling",
-      "definition": "A method tracking how nature's features turn into benefits for people."
-     }
-    ],
-    "fit": "Connects to tracking ecosystem services and benefits for urban environmental planning."
-   },
-   "thesis": {
-    "why": "It addresses the ecosystem service cascade, a core foundational topic in the student's learning goals regarding nature's contributions to people.",
-    "action": "Check the full paper for specific modeling challenges related to urban ecosystem service flows.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "What specific challenges does the paper identify in cascade modeling?",
-    "evidence": "The abstract mentions cascade modeling and challenges in its title and text, but gives no details.",
-    "limit": "The abstract lacks any specific methods, findings, or challenge details.",
-    "check": "Verify what specific modeling hurdles the authors discuss in the full text."
+    "question": "Does this rural study help us plan for cities or semi-arid conflict zones like Kabul?",
+    "evidence": "The paper focuses on a rural Brazilian savanna and local food systems rather than urban ecosystem services or built environments.",
+    "limit": "It is not clear how methods mapping food plant knowledge transfer to urban cooling, stormwater, or habitat quality models.",
+    "check": "Verify if the paper discusses scaling these combined methods to landscapes under heavy human development pressure."
    },
    "relevance": 2,
    "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1016/j.cosust.2026.101746",
-    "doi": "https://doi.org/10.1016/j.cosust.2026.101746",
-    "venue": "Current Opinion in Environmental Sustainability",
-    "date": "2026-11-25",
+    "url": "https://doi.org/10.34188/bjaerv9n4-267",
+    "doi": "https://doi.org/10.34188/bjaerv9n4-267",
+    "venue": "Brazilian Journal of Animal and Environmental Research",
+    "date": "2026-11-24",
     "authors": [
-     "Chenxu Wang",
-     "Chenxu Wang",
-     "Bojie Fu"
+     "Indira Lopes Emérito",
+     "Leonardo Azevedo Klumb-Oliveira",
+     "E. C. E. Araújo"
     ],
     "n_authors": 3,
-    "open_access": false,
+    "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7240547147",
-   "title": "Weight sensitivity and class boundaries in a GIS ecological-constraint model: Evidence from Anshun, southwest China",
-   "headline": "Weight changes alter spatial planning maps",
+   "id": "W7240944360",
+   "title": "Framing Nature Through Human Benefits: A Perspective on the Effects of Anthropocentric Framing",
+   "headline": "Effects of human-centered nature framing remain unclear",
    "bullets": [
-    "Tested how weight and cutoff changes affect an ecological-constraint map.",
-    "Small weight shifts changed classes for nearly one-fifth of map cells.",
-    "Shows how technical settings alter maps used for environmental planning."
+    "Reviewed studies on human-centered framing and basic human values theory.",
+    "Found limited direct evidence on how human-centered framing affects human responses.",
+    "Advocates preserving diverse reasons to care for nature beyond immediate persuasion."
    ],
    "plain": {
-    "question": "How do choices in computer planning models change map results?",
-    "method": "The researchers tested changing weights and cutoff rules in a spatial model in China.",
-    "finding": "Changing the weights shifted map classes for nearly half of the cells.",
-    "why": "It proves that small model settings heavily change environmental planning maps."
+    "question": "How does framing nature around human benefits affect people?",
+    "method": "Reviewing past studies and applying human values theory.",
+    "finding": "There is very little direct evidence showing how people respond to this framing.",
+    "why": "We should not just look at quick persuasion when talking about nature."
    },
    "full": {
-    "explainer": "When planners make maps to protect the environment, they combine different computer data using weights and cutoff rules. This paper looks at how much those maps change when you tweak the rules or weights. The authors tested a planning model in Anshun, China, by changing criteria weights and cutoffs. They found that even small tweaks caused a large portion of the map to change its classification. Cells sitting right near the borders of different classes were the most unstable and prone to changing. They also compared their model scores with Habitat Quality outputs from the InVEST tool, finding that the agreement between them changed drastically depending on the settings chosen. In short, the choices planners make about weights and cutoffs have a massive impact on the final map, which can alter where protection is placed.",
+    "explainer": "This paper looks at how we talk about nature by focusing on the benefits it gives to humans, such as ecosystem services. The author points out that while this human-centered approach is very popular today, there is actually very little direct evidence showing how people respond to it. By using a recognized theory of basic human values, the paper separates this human-centered framing from purely selfish appeals. It outlines key questions for future research to test both the short-term and long-term effects of talking about nature this way. Because the empirical evidence is currently so limited, the author warns people who communicate about the environment—like teachers, policymakers, and conservation workers—not to judge success solely by whether they get an immediate persuasive reaction. Instead, they should protect and preserve a wide variety of reasons for why people might care about nature, rather than relying on just one way of framing it.",
     "caveats": [
-     "Tested only in a specific 32.62 square kilometer area in Anshun, China.",
-     "Not stated whether findings apply universally to all global urban planning settings.",
-     "Not stated how stakeholder values influenced the chosen weights."
+     "Limited empirical evidence directly examining the effects of anthropocentric framing.",
+     "Not stated"
     ],
     "jargon": [
      {
-      "term": "Spatial multi-criteria models",
-      "definition": "Computer models that combine different geographic data layers to calculate scores for planning."
+      "term": "Anthropocentric framing",
+      "definition": "A way of communicating that places human benefits at the center of how we view and value nature."
      },
      {
-      "term": "Modal filter",
-      "definition": "A smoothing tool used on maps to clean up scattered pixel classifications."
+      "term": "Ecosystem services",
+      "definition": "The direct and indirect benefits that humans freely receive from a healthy natural environment."
      },
      {
-      "term": "InVEST",
-      "definition": "A software toolkit used to map and value ecosystem services provided by nature."
+      "term": "Nature's Contributions to People",
+      "definition": "A broad concept emphasizing all the positive and negative ways nature affects human quality of life."
      },
      {
-      "term": "Spearman rho",
-      "definition": "A statistical measure of how well two ranked sets of data correspond to each other."
+      "term": "Egoistic appeals",
+      "definition": "Arguments or messages that focus purely on individual self-interest rather than broader human benefits."
      }
     ],
-    "fit": "Connects directly to spatial modelling, scenario comparison, and uncertainty assessment for environmental planning."
+    "fit": "Connects by examining how we frame nature's benefits to humans, relevant to urban ecosystem services and environmental communication."
    },
    "thesis": {
-    "why": "It provides crucial methodological insights on how weight perturbations and classification rules introduce uncertainty in spatial models and InVEST comparisons.",
-    "action": "Examine how the paper measures sensitivity and apply similar uncertainty tests to your spatial models.",
+    "why": "It cautions against relying solely on human-benefit framings for nature, which relates to how urban ecosystem services are communicated to planners and the public.",
+    "action": "Check if the full paper discusses how human-centered framing applies specifically to urban green spaces.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Does focusing purely on human benefits undermine deeper intrinsic values for urban nature?",
+    "evidence": "The abstract argues that communicators should preserve diverse reasons for caring about nature rather than focusing only on immediate persuasiveness.",
+    "limit": "The abstract does not provide empirical data or specific tests on urban populations.",
+    "check": "Verify what specific empirical studies the author reviews in the full paper."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "source": {
+    "url": "https://doi.org/10.55845/2w8k8460",
+    "doi": "https://doi.org/10.55845/2w8k8460",
+    "venue": "Journal of Sustainability",
+    "date": "2026-11-29",
+    "authors": [
+     "Akinori Kitsuki"
+    ],
+    "n_authors": 1,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7239770346",
+   "title": "Housing Affordability Constraints in Informal Settlements: A Mixed-Methods Case Study",
+   "headline": "Informal housing costs exceed household incomes",
+   "bullets": [
+    "Surveyed 64 households and 12 professionals in eight informal settlements in Sindh.",
+    "Found 90.6% exceed the 30% payment-to-income benchmark under the base case.",
+    "Highlights how land scarcity and weak institutional coordination block housing."
+   ],
+   "plain": {
+    "question": "Can poor households in informal settlements afford monthly plot payments?",
+    "method": "Asked 64 households about income and savings, and interviewed 12 planning professionals.",
+    "finding": "Most households spend far too much of their income on basic housing installments.",
+    "why": "It shows that people in informal areas struggle greatly to afford official housing costs."
+   },
+   "full": {
+    "explainer": "This paper looks at the big problem of housing affordability in informal settlements, focusing on eight areas in Mirpurkhas, Sindh. The researchers used a mix of questionnaires from 64 households and interviews with 12 experts in planning, housing, and revenue. They tested whether households could afford monthly plot payments of 15,000 PKR, with alternative tests at 10,000 and 20,000 PKR. They checked these payments against household incomes and savings. The results show that most households—about 90.6% in the base case—would spend more than 30% of their income on the plot payment. Furthermore, nearly two-thirds of the households reported having zero monthly savings. Interviews with professionals revealed that land scarcity, rising land prices outside cities, a lack of government-owned land, and poor coordination make housing provision even harder. The authors conclude that payment plans must match real household budgets, alongside tackling deeper land and institutional problems.",
+    "caveats": [
+     "Findings depend on the accuracy of the lower four recorded income categories.",
+     "Six highest-category households remain unclassified due to unresolved income recording.",
+     "Full housing costs and actual financing terms require local assessment."
+    ],
+    "jargon": [
+     {
+      "term": "Informal settlements",
+      "definition": "Residential areas where housing is built outside official planning, laws, and land titling systems."
+     },
+     {
+      "term": "Instalment-to-income benchmark",
+      "definition": "A standard measure where housing payments should not exceed 30 percent of a household's income."
+     },
+     {
+      "term": "Price-to-income ratio",
+      "definition": "A financial indicator comparing the total capital cost of a property to the annual income."
+     }
+    ],
+    "fit": "Connects to Global South urban planning by showing how affordability limits housing access in informal, growing areas."
+   },
+   "thesis": {
+    "why": "It connects to settlement morphology, informal planning, and socioeconomic constraints in Global South cities.",
+    "action": "Check how income categories and savings were verified during household surveys.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How reliable are the income data used to calculate affordability percentages?",
+    "evidence": "The text notes that calculations are conditional on the accuracy of lower income categories and that six high-category households were unclassified.",
+    "limit": "The abstract does not establish full housing construction costs or actual formal financing terms beyond plot installments.",
+    "check": "Verify how unclassified high-income households and missing savings data were handled in the final analysis."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
+   "source": {
+    "url": "https://doi.org/10.3390/buildings16234709",
+    "doi": "https://doi.org/10.3390/buildings16234709",
+    "venue": "Buildings",
+    "date": "2026-11-24",
+    "authors": [
+     "Rabia Gill",
+     "Saima Kalwar",
+     "Noman Sahito",
+     "Irfan Ahmed Memon",
+     "Abubakar Kalwar"
+    ],
+    "n_authors": 5,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7241642180",
+   "title": "Linking global biodiversity targets to regional action: synergistic conservation in the semi-arid yellow river basin, China",
+   "headline": "Linking global biodiversity goals to regional action",
+   "bullets": [
+    "Used InVEST, MaxEnt, and Marxan to create a spatial conservation framework.",
+    "Found that priority conservation areas outperformed existing networks for targets.",
+    "Offers a tool to optimize regional conservation networks in semi-arid regions."
+   ],
+   "plain": {
+    "question": "How can global biodiversity goals be applied at a regional level?",
+    "method": "They used computer models to map habitats, ecosystem services, and human pressures.",
+    "finding": "Targeted priority zones protected nature better than existing conservation areas.",
+    "why": "It helps regions plan effective conservation under climate and human pressures."
+   },
+   "full": {
+    "explainer": "Human activities and climate change are causing habitat loss and damaging nature, especially in semi-arid regions. A major challenge in landscape ecology is turning global biodiversity goals into local actions. This study created a spatial framework to combine biodiversity conservation, ecosystem services, and climate resilience in China's Yellow River basin. The researchers used models like InVEST and MaxEnt to measure habitat quality, biodiversity, and ecosystem services. Human pressure was measured using a Human Footprint dataset, and priority conservation areas were identified using Marxan. They also used spatial statistics to study how these factors vary together. The results showed that conservation hotspots were mostly in mountainous areas, while central plains had mismatches between human activities and nature. The newly proposed priority areas performed better than current conservation networks for many targets, especially soil conservation and habitat quality. This gives a useful tool for planning and offers practical guidance for regional conservation.",
+    "caveats": [
+     "Study focuses on the semi-arid Yellow River basin in China.",
+     "Not stated whether findings transfer directly to urban conflict-affected settings."
+    ],
+    "jargon": [
+     {
+      "term": "InVEST",
+      "definition": "Software models used to map and value the goods and services from nature."
+     },
+     {
+      "term": "MaxEnt",
+      "definition": "A software tool for modeling species geographic distributions using presence data."
+     },
+     {
+      "term": "Marxan",
+      "definition": "Software used to select priority sites for conservation to meet specific goals."
+     },
+     {
+      "term": "Human Footprint dataset",
+      "definition": "Data representing the cumulative human pressure on the environment."
+     }
+    ],
+    "fit": "Demonstrates multi-scale spatial prioritization and scenario planning methods relevant to semi-arid environmental planning."
+   },
+   "thesis": {
+    "why": "It showcases advanced spatial modeling and scenario comparison approaches that align with the student's methodological framework using InVEST and spatial tools.",
+    "action": "Check how they integrated Marxan with InVEST outputs for spatial prioritization.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How can planners trust ecological-constraint maps if tiny weight shifts alter nearly half the map?",
-    "evidence": "The abstract notes that 18.85% of cells changed class under small ±20% scenarios, rising to 48.05% under a ±50% test.",
-    "limit": "The abstract does not establish which set of weights or cutoffs produces the most ecologically accurate map on the ground.",
-    "check": "Verify how the authors recommend choosing baseline weights to minimize arbitrary map errors."
+    "question": "Can optimization frameworks designed for regional semi-arid basins be effectively adapted to data-scarce, conflict-affected urban settings like Kabul?",
+    "evidence": "The study develops a framework for the semi-arid Yellow River basin in China, relying on datasets like the Human Footprint and Marxan optimization under area budgets.",
+    "limit": "The abstract does not show how such regional frameworks handle urban informality, severe data scarcity, or municipal governance challenges.",
+    "check": "Examine whether the study discusses the data requirements and transferability of their prioritization framework to urban or data-scarce areas."
    },
    "relevance": 4,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.31223/x5qv5f",
-    "doi": "https://doi.org/10.31223/x5qv5f",
-    "venue": "EarthArXiv (California Digital Library)",
-    "date": "2026-11-28",
+    "url": "https://doi.org/10.1007/s10980-026-02494-w",
+    "doi": "https://doi.org/10.1007/s10980-026-02494-w",
+    "venue": "Landscape Ecology",
+    "date": "2026-11-30",
     "authors": [
-     "Yihan Gan"
+     "Shurong Wu",
+     "Ruobin Li",
+     "Yuying Yan",
+     "杜自强",
+     "Hong Zhang",
+     "Keming Ma"
     ],
-    "n_authors": 1,
+    "n_authors": 6,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7196941308",
+   "title": "Linking groundwater recharge processes and nitrogen dynamics on a small Mediterranean island: a conceptual framework from Kythera Island (Greece)",
+   "headline": "Groundwater and nitrogen dynamics on Kythera Island",
+   "bullets": [
+    "Used water isotopes and chemical data to study recharge and nitrogen cycling.",
+    "Found mountainous areas drive recharge and nitrate comes from soil nitrogen.",
+    "Helps understand groundwater processes in semi-arid island environments."
+   ],
+   "plain": {
+    "question": "How do water and nitrogen move through the underground water systems of a dry Mediterranean island?",
+    "method": "The researchers tested water chemistry, stable isotopes, and water balances on Kythera Island.",
+    "finding": "Mountain areas cause most underground water recharge, and nitrogen mostly comes from soil.",
+    "why": "This helps us understand water supply and pollution sources in dry, water-stressed places."
+   },
+   "full": {
+    "explainer": "Islands in the Mediterranean often face water shortages because of seasonal weather, limited storage, and heavy reliance on underground water. This study looked at Kythera Island in Greece to figure out how groundwater is recharged and how nitrogen moves through the system. The researchers used physical and chemical measurements, stable water isotopes, nitrate isotopes, and water balance analysis. They found that groundwater is recharged mainly by rain in the mountainous central part of the island, which makes up about a quarter of the water budget. Surface water flows only temporarily, showing the island relies heavily on groundwater. Nitrate levels were generally low, coming mostly from soil organic nitrogen, though human sources like septic waste, manure, and fertilizers also played a small role. The results show how landscape, geology, and human pressures control underground water and nitrogen on the island, offering insights for similar dry Mediterranean island settings.",
+    "caveats": [
+     "Denitrification was not a dominant process at the island scale.",
+     "Local contributions from septic wastewater, manure, and synthetic fertilizers were identified but not quantified in detail."
+    ],
+    "jargon": [
+     {
+      "term": "stable water isotopes",
+      "definition": "Different forms of water molecules used to trace where water comes from and how it moves."
+     },
+     {
+      "term": "nitrification",
+      "definition": "The biological process that converts nitrogen compounds into nitrates."
+     },
+     {
+      "term": "denitrification",
+      "definition": "A microbial process that reduces nitrates to nitrogen gas, removing it from water."
+     },
+     {
+      "term": "d-excess",
+      "definition": "An isotopic index reflecting moisture conditions of the source region where precipitation formed."
+     }
+    ],
+    "fit": "Provides a conceptual framework for water balance, recharge zones, and anthropogenic pressures relevant to semi-arid water resource planning."
+   },
+   "thesis": {
+    "why": "It shows how topography and hydrogeology control water resource functioning in semi-arid settings, touching on water yield and environmental pressures.",
+    "action": "Check how the study handles spatial water balance and data-scarce hydrogeology.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How transferable are island-scale groundwater recharge concepts to semi-arid, mountainous urban settings in the Global South?",
+    "evidence": "The abstract applies its conceptual framework to semi-arid Mediterranean island environments.",
+    "limit": "The abstract does not provide methods for urban land-cover change, surface runoff retention, or urban ecosystem services.",
+    "check": "Verify if the water balance methods can be adapted for data-scarce, mountainous inland cities like Kabul."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1007/s12665-026-13215-6",
+    "doi": "https://doi.org/10.1007/s12665-026-13215-6",
+    "venue": "Environmental Earth Sciences",
+    "date": "2026-11-30",
+    "authors": [
+     "Ioannis Matiatos",
+     "Elias Dimitriou",
+     "Αναστάσιος Παπαδόπουλος",
+     "Ιωάννα Ζώτου",
+     "Sergios Lagogiannis",
+     "Vassiliki Markogianni"
+    ],
+    "n_authors": 8,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7239886755",
+   "title": "Isolation of pathogenic Leptospira in drinking water cisterns in the Caatinga biome",
+   "headline": "Pathogenic bacteria found in drinking water cisterns",
+   "bullets": [
+    "Tested ninety-six cistern water samples in Brazil using culture and PCR methods.",
+    "Detected Leptospira in about twenty percent of samples, including pathogenic strains.",
+    "Highlights the need for monitoring alternative water systems in semi-arid regions."
+   ],
+   "plain": {
+    "question": "Can harmful bacteria that cause disease be found in drinking water storage tanks in a dry region?",
+    "method": "Researchers collected ninety-six water samples from storage cisterns and tested them using laboratory culture and genetic tests.",
+    "finding": "They found disease-causing bacteria in several of the water samples taken from the cisterns.",
+    "why": "This shows that stored drinking water can carry dangerous germs, which matters for public health and safety."
+   },
+   "full": {
+    "explainer": "In a dry region of Brazil known as the Caatinga biome, people rely on supply cisterns to store drinking water. Because humans and animals share these water resources, these tanks can become meeting points for infectious diseases. To find out if dangerous germs are present, researchers collected ninety-six water samples from cisterns used for human consumption. They grew the samples in a special liquid medium and used genetic tests to check for bacteria called Leptospira. The tests showed that Leptospira was present in about twenty percent of the samples. Further testing revealed that several of these samples contained disease-causing strains, including Leptospira interrogans and Leptospira santarosai. The source of the water did not significantly change the chances of finding the bacteria. These results show that water stored in alternative supply systems needs careful microbiological monitoring. They also support environmental surveillance using a combined approach that looks at human, animal, and environmental health together in dry regions.",
+    "caveats": [
+     "The water source was not significantly associated with Leptospira detection.",
+     "Partial sequencing was only successful for four pathogenic isolates."
+    ],
+    "jargon": [
+     {
+      "term": "Caatinga biome",
+      "definition": "An exclusive Brazilian region with a semiarid climate, high biodiversity, and seasonal rainfall."
+     },
+     {
+      "term": "Polymerase chain reaction",
+      "definition": "A laboratory technique used to make copies of a specific DNA segment for testing."
+     },
+     {
+      "term": "Leptospira",
+      "definition": "A type of spiral-shaped bacteria, some species of which can cause disease in humans and animals."
+     }
+    ],
+    "fit": "Connects to environmental planning and water resource management in semi-arid settings, though focused on rural health rather than urban services."
+   },
+   "thesis": {
+    "why": "Water storage in semi-arid settings relates to water resources, but this paper studies rural disease transmission rather than urban ecosystem services.",
+    "action": "Check if the paper discusses broader water provisioning or management frameworks applicable to semi-arid cities.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Does the presence of bacteria in rural cisterns have implications for urban water supply planning in semi-arid settings?",
+    "evidence": "The abstract discusses water storage cisterns in a semi-arid region and emphasizes monitoring alternative water systems.",
+    "limit": "The abstract does not provide data on urban areas, municipal water infrastructure, or ecosystem services.",
+    "check": "Verify whether the full text discusses governance or infrastructure lessons that transfer to urban environments."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.21203/rs.3.rs-11716661/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-11716661/v1",
+    "venue": "Research Square",
+    "date": "2026-11-25",
+    "authors": [
+     "Carla  Rayanne Andrade Ferreira",
+     "Geraldo Moreira Silva Filho",
+     "Raizza Barros Sousa Silva",
+     "Francisco Roserlandio Botão Nogueira",
+     "Thaís Ferreira Feitosa",
+     "Vinícius Longo Ribeiro Vilela"
+    ],
+    "n_authors": 9,
     "open_access": true,
     "basis": "abstract"
    }
