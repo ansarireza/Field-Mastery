@@ -1,273 +1,192 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "summary": [
-  "Plant structure and local knowledge do not always match.",
-  "Informal housing costs exceed household incomes in studies.",
-  "Groundwater and bacteria were analyzed in water systems."
+  "Studies cover environmental carrying capacity, ecological restoration, and wetland valuation challenges.",
+  "Research examines historical inequality driving school heat risks and urban forest well-being links.",
+  "Other topics include climate water stress, sustainable lemon farming, and forest map disagreements."
  ],
  "items": [
   {
-   "id": "W7240070584",
-   "title": "Integrating phytosociological structure and traditional knowledge to identify native food plants of conservation relevance in the Brazilian Cerrado",
-   "headline": "Plant structure and local knowledge in the Brazilian Cerrado",
+   "id": "W7241960182",
+   "title": "Quantifying nonlinear drivers and critical thresholds of resources and environmental carrying capacity",
+   "headline": "Nonlinear drivers of environmental carrying capacity",
    "bullets": [
-    "Surveyed woody plants and interviewed 77 residents in 12 communities.",
-    "Found that ecological importance and cultural use do not always match.",
-    "Shows value in combining ecology and local knowledge for conservation."
+    "Quantified nonlinear drivers and critical resource thresholds",
+    "Identified critical thresholds of environmental carrying capacity",
+    "Helps improve resource management and environmental planning"
    ],
    "plain": {
-    "question": "How do plant traits match up with local food use in a Brazilian savanna?",
-    "method": "Counted trees in plots and interviewed local people about food plants.",
-    "finding": "Some common trees are used for food, but other food plants are rare.",
-    "why": "Helps protect nature while respecting local people who use plant resources."
+    "question": "What drives limits on resources and environmental carrying capacity?",
+    "method": "Not stated",
+    "finding": "Identified nonlinear drivers and critical thresholds.",
+    "why": "It helps us understand when resource limits are reached."
    },
    "full": {
-    "explainer": "Researchers looked at a biodiversity-rich savanna called the Brazilian Cerrado to see how plant communities relate to local food systems. They surveyed woody plants in 30 plots and interviewed 77 residents from nearby communities to document traditional knowledge about native food plants. They recorded thousands of individuals across many species and families. When they compared the ecological importance of the plants to their cultural importance, they found they did not always line up. Some plants with high structural importance were used for food, while others that were culturally very important had low structural numbers or were not found in the plots at all. These results show that combining ecological surveys with traditional knowledge is very useful for identifying which plant species are most important for conservation and sustainable use in the area.",
+    "explainer": "This paper looks at how resources and environmental carrying capacity change under different drivers. Specifically, the researchers studied nonlinear drivers, which means changes that do not happen in a simple straight line, and critical thresholds, which are tipping points where systems might shift significantly. Understanding these tipping points is important for managing resources sustainably. However, the abstract provided for this paper is extremely short and does not give details on the exact methods, study locations, or specific numerical findings. Therefore, readers must look at the full text to see how these nonlinear relationships and thresholds were measured, modeled, or tested. Even with limited text, the study points to the broader challenge of identifying when environmental systems approach dangerous limits, which is a key concern for regional and urban planning.",
     "caveats": [
-     "Only studied one specific national park area in northeastern Brazil.",
-     "Focused primarily on woody vegetation with a specific stem diameter limit."
+     "not stated",
+     "not stated",
+     "not stated"
     ],
     "jargon": [
      {
-      "term": "phytosociological structure",
-      "definition": "The makeup, organization, and distribution of plant communities."
+      "term": "carrying capacity",
+      "definition": "The maximum population or activity an environment can support without permanent damage."
      },
      {
-      "term": "ethnobotanical",
-      "definition": "Relating to the traditional knowledge and customs of a people concerning plants."
+      "term": "nonlinear drivers",
+      "definition": "Forces of change where the effect is not directly proportional to the cause."
      }
     ],
-    "fit": "Connects to integrating local knowledge and ecological assessments for environmental planning, though in a rural rather than urban setting."
+    "fit": "Connects to environmental planning and carrying capacity concepts in urban and regional studies."
    },
    "thesis": {
-    "why": "It models how to integrate local human knowledge with ecological field data, offering a parallel to merging social values with biophysical mapping.",
-    "action": "Check how they handled the mismatch between high structural importance and high cultural citation counts.",
-    "relationship": "method"
+    "why": "It addresses environmental carrying capacity and thresholds, which relate to resource limits in urban and regional settings.",
+    "action": "Check the full paper to see if the methods apply to urban ecosystem services or data-scarce regions.",
+    "relationship": "unclear"
    },
    "critical": {
-    "question": "Does this rural study help us plan for cities or semi-arid conflict zones like Kabul?",
-    "evidence": "The paper focuses on a rural Brazilian savanna and local food systems rather than urban ecosystem services or built environments.",
-    "limit": "It is not clear how methods mapping food plant knowledge transfer to urban cooling, stormwater, or habitat quality models.",
-    "check": "Verify if the paper discusses scaling these combined methods to landscapes under heavy human development pressure."
+    "question": "How were the nonlinear drivers and thresholds measured without any methodological details in the abstract?",
+    "evidence": "The abstract mentions quantifying nonlinear drivers and critical thresholds but provides zero details on the data or models used.",
+    "limit": "We cannot establish what specific geographical area, datasets, or mathematical models were used.",
+    "check": "Verify the full text to see if the approach is transferable to urban or semi-arid contexts."
    },
    "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
    "source": {
-    "url": "https://doi.org/10.34188/bjaerv9n4-267",
-    "doi": "https://doi.org/10.34188/bjaerv9n4-267",
-    "venue": "Brazilian Journal of Animal and Environmental Research",
-    "date": "2026-11-24",
+    "url": "https://doi.org/10.1016/j.jenvman.2026.131478",
+    "doi": "https://doi.org/10.1016/j.jenvman.2026.131478",
+    "venue": "Journal of Environmental Management",
+    "date": "2026-12-01",
     "authors": [
-     "Indira Lopes Emérito",
-     "Leonardo Azevedo Klumb-Oliveira",
-     "E. C. E. Araújo"
+     "Shiyi Zeng",
+     "Xiaoyong Bai",
+     "Qiu Tan",
+     "Xiaodong Yuan",
+     "Junhan Li",
+     "Chaochao Du"
     ],
-    "n_authors": 3,
-    "open_access": true,
+    "n_authors": 12,
+    "open_access": false,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7240944360",
-   "title": "Framing Nature Through Human Benefits: A Perspective on the Effects of Anthropocentric Framing",
-   "headline": "Effects of human-centered nature framing remain unclear",
+   "id": "W7241987654",
+   "title": "Using ecosystem service supply–demand ratios to guide ecological restoration zoning in the Jinsha River dry–hot valley of the upper Yangtze River",
+   "headline": "Using supply-demand ratios for ecological restoration zoning",
    "bullets": [
-    "Reviewed studies on human-centered framing and basic human values theory.",
-    "Found limited direct evidence on how human-centered framing affects human responses.",
-    "Advocates preserving diverse reasons to care for nature beyond immediate persuasion."
+    "Used ecosystem service supply-demand ratios to guide zoning",
+    "Guided ecological restoration in a dry-hot valley region",
+    "Helps plan better environmental restoration and management"
    ],
    "plain": {
-    "question": "How does framing nature around human benefits affect people?",
-    "method": "Reviewing past studies and applying human values theory.",
-    "finding": "There is very little direct evidence showing how people respond to this framing.",
-    "why": "We should not just look at quick persuasion when talking about nature."
+    "question": "How can we guide ecological restoration using supply and demand?",
+    "method": "The study used ecosystem service supply-demand ratios for zoning.",
+    "finding": "It successfully guided ecological restoration zoning in a specific valley.",
+    "why": "It helps improve environmental planning and resource management."
    },
    "full": {
-    "explainer": "This paper looks at how we talk about nature by focusing on the benefits it gives to humans, such as ecosystem services. The author points out that while this human-centered approach is very popular today, there is actually very little direct evidence showing how people respond to it. By using a recognized theory of basic human values, the paper separates this human-centered framing from purely selfish appeals. It outlines key questions for future research to test both the short-term and long-term effects of talking about nature this way. Because the empirical evidence is currently so limited, the author warns people who communicate about the environment—like teachers, policymakers, and conservation workers—not to judge success solely by whether they get an immediate persuasive reaction. Instead, they should protect and preserve a wide variety of reasons for why people might care about nature, rather than relying on just one way of framing it.",
+    "explainer": "Not stated",
     "caveats": [
-     "Limited empirical evidence directly examining the effects of anthropocentric framing.",
      "Not stated"
     ],
     "jargon": [
      {
-      "term": "Anthropocentric framing",
-      "definition": "A way of communicating that places human benefits at the center of how we view and value nature."
+      "term": "ecosystem service supply-demand ratios",
+      "definition": "The balance between what nature provides and what people use."
      },
      {
-      "term": "Ecosystem services",
-      "definition": "The direct and indirect benefits that humans freely receive from a healthy natural environment."
-     },
-     {
-      "term": "Nature's Contributions to People",
-      "definition": "A broad concept emphasizing all the positive and negative ways nature affects human quality of life."
-     },
-     {
-      "term": "Egoistic appeals",
-      "definition": "Arguments or messages that focus purely on individual self-interest rather than broader human benefits."
+      "term": "ecological restoration zoning",
+      "definition": "Dividing an area into zones to plan environmental recovery."
      }
     ],
-    "fit": "Connects by examining how we frame nature's benefits to humans, relevant to urban ecosystem services and environmental communication."
+    "fit": "Shows how supply-demand ratios can guide zoning, offering a parallel method for environmental planning."
    },
    "thesis": {
-    "why": "It cautions against relying solely on human-benefit framings for nature, which relates to how urban ecosystem services are communicated to planners and the public.",
-    "action": "Check if the full paper discusses how human-centered framing applies specifically to urban green spaces.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Does focusing purely on human benefits undermine deeper intrinsic values for urban nature?",
-    "evidence": "The abstract argues that communicators should preserve diverse reasons for caring about nature rather than focusing only on immediate persuasiveness.",
-    "limit": "The abstract does not provide empirical data or specific tests on urban populations.",
-    "check": "Verify what specific empirical studies the author reviews in the full paper."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.55845/2w8k8460",
-    "doi": "https://doi.org/10.55845/2w8k8460",
-    "venue": "Journal of Sustainability",
-    "date": "2026-11-29",
-    "authors": [
-     "Akinori Kitsuki"
-    ],
-    "n_authors": 1,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7239770346",
-   "title": "Housing Affordability Constraints in Informal Settlements: A Mixed-Methods Case Study",
-   "headline": "Informal housing costs exceed household incomes",
-   "bullets": [
-    "Surveyed 64 households and 12 professionals in eight informal settlements in Sindh.",
-    "Found 90.6% exceed the 30% payment-to-income benchmark under the base case.",
-    "Highlights how land scarcity and weak institutional coordination block housing."
-   ],
-   "plain": {
-    "question": "Can poor households in informal settlements afford monthly plot payments?",
-    "method": "Asked 64 households about income and savings, and interviewed 12 planning professionals.",
-    "finding": "Most households spend far too much of their income on basic housing installments.",
-    "why": "It shows that people in informal areas struggle greatly to afford official housing costs."
-   },
-   "full": {
-    "explainer": "This paper looks at the big problem of housing affordability in informal settlements, focusing on eight areas in Mirpurkhas, Sindh. The researchers used a mix of questionnaires from 64 households and interviews with 12 experts in planning, housing, and revenue. They tested whether households could afford monthly plot payments of 15,000 PKR, with alternative tests at 10,000 and 20,000 PKR. They checked these payments against household incomes and savings. The results show that most households—about 90.6% in the base case—would spend more than 30% of their income on the plot payment. Furthermore, nearly two-thirds of the households reported having zero monthly savings. Interviews with professionals revealed that land scarcity, rising land prices outside cities, a lack of government-owned land, and poor coordination make housing provision even harder. The authors conclude that payment plans must match real household budgets, alongside tackling deeper land and institutional problems.",
-    "caveats": [
-     "Findings depend on the accuracy of the lower four recorded income categories.",
-     "Six highest-category households remain unclassified due to unresolved income recording.",
-     "Full housing costs and actual financing terms require local assessment."
-    ],
-    "jargon": [
-     {
-      "term": "Informal settlements",
-      "definition": "Residential areas where housing is built outside official planning, laws, and land titling systems."
-     },
-     {
-      "term": "Instalment-to-income benchmark",
-      "definition": "A standard measure where housing payments should not exceed 30 percent of a household's income."
-     },
-     {
-      "term": "Price-to-income ratio",
-      "definition": "A financial indicator comparing the total capital cost of a property to the annual income."
-     }
-    ],
-    "fit": "Connects to Global South urban planning by showing how affordability limits housing access in informal, growing areas."
-   },
-   "thesis": {
-    "why": "It connects to settlement morphology, informal planning, and socioeconomic constraints in Global South cities.",
-    "action": "Check how income categories and savings were verified during household surveys.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How reliable are the income data used to calculate affordability percentages?",
-    "evidence": "The text notes that calculations are conditional on the accuracy of lower income categories and that six high-category households were unclassified.",
-    "limit": "The abstract does not establish full housing construction costs or actual formal financing terms beyond plot installments.",
-    "check": "Verify how unclassified high-income households and missing savings data were handled in the final analysis."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
-   "source": {
-    "url": "https://doi.org/10.3390/buildings16234709",
-    "doi": "https://doi.org/10.3390/buildings16234709",
-    "venue": "Buildings",
-    "date": "2026-11-24",
-    "authors": [
-     "Rabia Gill",
-     "Saima Kalwar",
-     "Noman Sahito",
-     "Irfan Ahmed Memon",
-     "Abubakar Kalwar"
-    ],
-    "n_authors": 5,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7241642180",
-   "title": "Linking global biodiversity targets to regional action: synergistic conservation in the semi-arid yellow river basin, China",
-   "headline": "Linking global biodiversity goals to regional action",
-   "bullets": [
-    "Used InVEST, MaxEnt, and Marxan to create a spatial conservation framework.",
-    "Found that priority conservation areas outperformed existing networks for targets.",
-    "Offers a tool to optimize regional conservation networks in semi-arid regions."
-   ],
-   "plain": {
-    "question": "How can global biodiversity goals be applied at a regional level?",
-    "method": "They used computer models to map habitats, ecosystem services, and human pressures.",
-    "finding": "Targeted priority zones protected nature better than existing conservation areas.",
-    "why": "It helps regions plan effective conservation under climate and human pressures."
-   },
-   "full": {
-    "explainer": "Human activities and climate change are causing habitat loss and damaging nature, especially in semi-arid regions. A major challenge in landscape ecology is turning global biodiversity goals into local actions. This study created a spatial framework to combine biodiversity conservation, ecosystem services, and climate resilience in China's Yellow River basin. The researchers used models like InVEST and MaxEnt to measure habitat quality, biodiversity, and ecosystem services. Human pressure was measured using a Human Footprint dataset, and priority conservation areas were identified using Marxan. They also used spatial statistics to study how these factors vary together. The results showed that conservation hotspots were mostly in mountainous areas, while central plains had mismatches between human activities and nature. The newly proposed priority areas performed better than current conservation networks for many targets, especially soil conservation and habitat quality. This gives a useful tool for planning and offers practical guidance for regional conservation.",
-    "caveats": [
-     "Study focuses on the semi-arid Yellow River basin in China.",
-     "Not stated whether findings transfer directly to urban conflict-affected settings."
-    ],
-    "jargon": [
-     {
-      "term": "InVEST",
-      "definition": "Software models used to map and value the goods and services from nature."
-     },
-     {
-      "term": "MaxEnt",
-      "definition": "A software tool for modeling species geographic distributions using presence data."
-     },
-     {
-      "term": "Marxan",
-      "definition": "Software used to select priority sites for conservation to meet specific goals."
-     },
-     {
-      "term": "Human Footprint dataset",
-      "definition": "Data representing the cumulative human pressure on the environment."
-     }
-    ],
-    "fit": "Demonstrates multi-scale spatial prioritization and scenario planning methods relevant to semi-arid environmental planning."
-   },
-   "thesis": {
-    "why": "It showcases advanced spatial modeling and scenario comparison approaches that align with the student's methodological framework using InVEST and spatial tools.",
-    "action": "Check how they integrated Marxan with InVEST outputs for spatial prioritization.",
+    "why": "It explores ecosystem service supply and demand for zoning, which connects to spatial modeling and environmental planning.",
+    "action": "Check if their spatial zoning methods can apply to urban green-blue infrastructure.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Can optimization frameworks designed for regional semi-arid basins be effectively adapted to data-scarce, conflict-affected urban settings like Kabul?",
-    "evidence": "The study develops a framework for the semi-arid Yellow River basin in China, relying on datasets like the Human Footprint and Marxan optimization under area budgets.",
-    "limit": "The abstract does not show how such regional frameworks handle urban informality, severe data scarcity, or municipal governance challenges.",
-    "check": "Examine whether the study discusses the data requirements and transferability of their prioritization framework to urban or data-scarce areas."
+    "question": "How does this valley study apply to urban settings?",
+    "evidence": "The abstract focuses on the Jinsha River dry-hot valley.",
+    "limit": "The abstract does not provide details on urban areas or specific cities.",
+    "check": "Verify if the supply-demand ratio methods can scale down to cities."
    },
-   "relevance": 4,
-   "watch": null,
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
    "source": {
-    "url": "https://doi.org/10.1007/s10980-026-02494-w",
-    "doi": "https://doi.org/10.1007/s10980-026-02494-w",
-    "venue": "Landscape Ecology",
-    "date": "2026-11-30",
+    "url": "https://doi.org/10.1007/s10668-026-08301-5",
+    "doi": "https://doi.org/10.1007/s10668-026-08301-5",
+    "venue": "Environment Development and Sustainability",
+    "date": "2026-12-01",
     "authors": [
-     "Shurong Wu",
-     "Ruobin Li",
-     "Yuying Yan",
-     "杜自强",
-     "Hong Zhang",
-     "Keming Ma"
+     "Jing Liu",
+     "Yiying Li",
+     "Qianqian Li",
+     "马一奇",
+     "Linhu Yin",
+     "Chao Chen"
+    ],
+    "n_authors": 9,
+    "open_access": false,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W4407068923",
+   "title": "Exploring methodological challenges in wetland valuation: a comprehensive review of global wetland valuation methods and applications",
+   "headline": "Review of wetland valuation methods and challenges",
+   "bullets": [
+    "Reviewed global wetland valuation methods and applications",
+    "Explored various methodological challenges in wetland valuation",
+    "Highlights gaps in valuing wetlands for environmental planning"
+   ],
+   "plain": {
+    "question": "What are the challenges in valuing wetlands globally?",
+    "method": "A comprehensive review of global wetland valuation methods.",
+    "finding": "Identified multiple methodological challenges in the process.",
+    "why": "Better methods help protect and plan natural water spaces."
+   },
+   "full": {
+    "explainer": "This paper looks closely at how people place value on wetlands around the world. Wetlands provide important benefits to nature and humans, but figuring out their exact worth is tricky. The authors carried out a comprehensive review to explore the different ways researchers try to measure wetland value and the methodological challenges they face. By studying these global applications, the review highlights what works, what remains difficult, and why careful valuation matters for managing and protecting these vital natural environments. For anyone studying environmental planning and nature's benefits, understanding how we measure the worth of ecosystems like wetlands is a crucial step.",
+    "caveats": [
+     "not stated"
+    ],
+    "jargon": [
+     {
+      "term": "wetland valuation",
+      "definition": "Estimating the economic or ecological worth of wetland areas."
+     }
+    ],
+    "fit": "Connects to valuing ecosystem services and environmental planning, though it focuses broadly on wetlands rather than urban Kabul."
+   },
+   "thesis": {
+    "why": "It addresses valuation methods, which relates to understanding nature's contributions and ecosystem service benefits.",
+    "action": "Check if the review discusses urban wetlands or valuation tools that fit InVEST models.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do global wetland valuation challenges apply to urban ecosystem services in data-scarce settings?",
+    "evidence": "The abstract mentions a comprehensive review of global wetland valuation methods and applications, but lacks specific local contexts.",
+    "limit": "The abstract does not provide specific data, case studies from Kabul, or urban-specific valuation outcomes.",
+    "check": "Verify if the paper covers valuation methods applicable to semi-arid or data-scarce environments."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+   "source": {
+    "url": "https://doi.org/10.1007/s11273-026-10174-4",
+    "doi": "https://doi.org/10.1007/s11273-026-10174-4",
+    "venue": "Wetlands Ecology and Management",
+    "date": "2026-12-01",
+    "authors": [
+     "Sarvesh J. P. Nambiyar",
+     "Kiruthika Natarajan",
+     "Deepanjana Saha",
+     "Vidyavathi Arumugam",
+     "Mahendran Kandaswamy",
+     "Sivasubramanian Karuppusamy"
     ],
     "n_authors": 6,
     "open_access": true,
@@ -275,145 +194,409 @@
    }
   },
   {
-   "id": "W7196941308",
-   "title": "Linking groundwater recharge processes and nitrogen dynamics on a small Mediterranean island: a conceptual framework from Kythera Island (Greece)",
-   "headline": "Groundwater and nitrogen dynamics on Kythera Island",
+   "id": "W7242000352",
+   "title": "From cooling ecosystem services to cumulative disadvantage: environmental justice and urban heatscapes in South African school environments",
+   "headline": "Historic inequality drives school heat risks in South Africa",
    "bullets": [
-    "Used water isotopes and chemical data to study recharge and nitrogen cycling.",
-    "Found mountainous areas drive recharge and nitrate comes from soil nitrogen.",
-    "Helps understand groundwater processes in semi-arid island environments."
+    "Combined green cover, temperature indices, and demographics across 766 schools in Tshwane",
+    "Found major heat and green gaps linked to historical racial and socioeconomic segregation",
+    "Highlights need for targeted planning to protect vulnerable students from urban heat"
    ],
    "plain": {
-    "question": "How do water and nitrogen move through the underground water systems of a dry Mediterranean island?",
-    "method": "The researchers tested water chemistry, stable isotopes, and water balances on Kythera Island.",
-    "finding": "Mountain areas cause most underground water recharge, and nitrogen mostly comes from soil.",
-    "why": "This helps us understand water supply and pollution sources in dry, water-stressed places."
+    "question": "How do school surroundings differ in green cover and heat across different groups in South Africa?",
+    "method": "The study looked at 766 schools using satellite data for green cover and temperature, alongside social data.",
+    "finding": "Schools in wealthier and mostly White areas had much more shade and cooler temperatures than others.",
+    "why": "Past unequal urban planning still harms vulnerable students facing rising urban heat risks."
    },
    "full": {
-    "explainer": "Islands in the Mediterranean often face water shortages because of seasonal weather, limited storage, and heavy reliance on underground water. This study looked at Kythera Island in Greece to figure out how groundwater is recharged and how nitrogen moves through the system. The researchers used physical and chemical measurements, stable water isotopes, nitrate isotopes, and water balance analysis. They found that groundwater is recharged mainly by rain in the mountainous central part of the island, which makes up about a quarter of the water budget. Surface water flows only temporarily, showing the island relies heavily on groundwater. Nitrate levels were generally low, coming mostly from soil organic nitrogen, though human sources like septic waste, manure, and fertilizers also played a small role. The results show how landscape, geology, and human pressures control underground water and nitrogen on the island, offering insights for similar dry Mediterranean island settings.",
+    "explainer": "This study looks at how urban heat and green spaces affect schools in Tshwane, South Africa. Most research on this topic usually focuses on wealthy countries in the Global North. The researchers examined 766 schools using satellite data to measure tree cover, plant health, a temperature-regulating ecosystem service index, and actual surface temperatures. They combined this with local income and racial data. They found that schools attended by higher-income and predominantly White groups had much better environmental conditions, featuring more shade and lower temperatures. Interestingly, a smaller group of higher-income, predominantly Black African-majority schools still faced worse cooling services and higher temperatures, showing that current income does not erase past inequalities. The paper concludes that historical patterns of spatial segregation still shape modern heat risks. To fix this, cities need careful planning that prioritizes fair access to climate-friendly green spaces for vulnerable student communities.",
     "caveats": [
-     "Denitrification was not a dominant process at the island scale.",
-     "Local contributions from septic wastewater, manure, and synthetic fertilizers were identified but not quantified in detail."
+     "Not stated whether indoor classroom temperatures match outdoor surface temperatures",
+     "Not stated how other localized microclimate factors affect individual schools"
     ],
     "jargon": [
      {
-      "term": "stable water isotopes",
-      "definition": "Different forms of water molecules used to trace where water comes from and how it moves."
+      "term": "NDVI",
+      "definition": "A satellite-based index used to measure green vegetation density on the land surface."
      },
      {
-      "term": "nitrification",
-      "definition": "The biological process that converts nitrogen compounds into nitrates."
+      "term": "Land Surface Temperature",
+      "definition": "The radiative skin temperature of the land surface measured from space."
      },
      {
-      "term": "denitrification",
-      "definition": "A microbial process that reduces nitrates to nitrogen gas, removing it from water."
-     },
-     {
-      "term": "d-excess",
-      "definition": "An isotopic index reflecting moisture conditions of the source region where precipitation formed."
+      "term": "Ecosystem service",
+      "definition": "The direct or indirect benefits that humans freely gain from properly functioning ecosystems."
      }
     ],
-    "fit": "Provides a conceptual framework for water balance, recharge zones, and anthropogenic pressures relevant to semi-arid water resource planning."
+    "fit": "Connects Global South environmental justice, unequal urban development, and cooling services to planning."
    },
    "thesis": {
-    "why": "It shows how topography and hydrogeology control water resource functioning in semi-arid settings, touching on water yield and environmental pressures.",
-    "action": "Check how the study handles spatial water balance and data-scarce hydrogeology.",
+    "why": "It evaluates urban cooling services and environmental justice in the Global South, directly fitting the student's thematic focus on urban ecosystem services and planning.",
+    "action": "Check how they structured multivariate clustering alongside spatial buffers.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How transferable are island-scale groundwater recharge concepts to semi-arid, mountainous urban settings in the Global South?",
-    "evidence": "The abstract applies its conceptual framework to semi-arid Mediterranean island environments.",
-    "limit": "The abstract does not provide methods for urban land-cover change, surface runoff retention, or urban ecosystem services.",
-    "check": "Verify if the water balance methods can be adapted for data-scarce, mountainous inland cities like Kabul."
+    "question": "Does higher tree canopy guarantee that students actually experience cooler microclimates during school hours?",
+    "evidence": "The study relies on land surface temperature and tree canopy cover across 300 m buffers to infer cooling benefits.",
+    "limit": "The abstract does not measure indoor classroom temperatures or confirm the direct physiological impact on students.",
+    "check": "Verify if the full paper links surface temperature estimates to actual on-the-ground human thermal comfort."
    },
-   "relevance": 2,
+   "relevance": 5,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1007/s12665-026-13215-6",
-    "doi": "https://doi.org/10.1007/s12665-026-13215-6",
-    "venue": "Environmental Earth Sciences",
-    "date": "2026-11-30",
+    "url": "https://doi.org/10.1016/j.ufug.2026.129800",
+    "doi": "https://doi.org/10.1016/j.ufug.2026.129800",
+    "venue": "Urban forestry & urban greening",
+    "date": "2026-12-01",
     "authors": [
-     "Ioannis Matiatos",
-     "Elias Dimitriou",
-     "Αναστάσιος Παπαδόπουλος",
-     "Ιωάννα Ζώτου",
-     "Sergios Lagogiannis",
-     "Vassiliki Markogianni"
+     "Celina Aznarez",
+     "Zander Samuel Venter",
+     "Sudeshna Kumar",
+     "Maya Pasgaard"
     ],
-    "n_authors": 8,
+    "n_authors": 4,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7239886755",
-   "title": "Isolation of pathogenic Leptospira in drinking water cisterns in the Caatinga biome",
-   "headline": "Pathogenic bacteria found in drinking water cisterns",
+   "id": "W7242024657",
+   "title": "Forest-Oriented Urban Development and Resident Well-Being: A Systematic Review of Ecosystem Service, Equity, and Social Capital Pathways",
+   "headline": "Forest-oriented urban development boosts well-being",
    "bullets": [
-    "Tested ninety-six cistern water samples in Brazil using culture and PCR methods.",
-    "Detected Leptospira in about twenty percent of samples, including pathogenic strains.",
-    "Highlights the need for monitoring alternative water systems in semi-arid regions."
+    "Synthesized 92 studies on forest-oriented urban development from 413 records.",
+    "Found positive links between forests and psychological, social, and health outcomes.",
+    "Shows well-being depends on governance, equity, and access, not just ecology."
    ],
    "plain": {
-    "question": "Can harmful bacteria that cause disease be found in drinking water storage tanks in a dry region?",
-    "method": "Researchers collected ninety-six water samples from storage cisterns and tested them using laboratory culture and genetic tests.",
-    "finding": "They found disease-causing bacteria in several of the water samples taken from the cisterns.",
-    "why": "This shows that stored drinking water can carry dangerous germs, which matters for public health and safety."
+    "question": "How does building cities around forests affect people's well-being?",
+    "method": "Reviewed 92 past research studies from around the world.",
+    "finding": "It improves mental, social, and environmental health when managed well.",
+    "why": "It helps planners see that trees alone are not enough; good rules and access matter too."
    },
    "full": {
-    "explainer": "In a dry region of Brazil known as the Caatinga biome, people rely on supply cisterns to store drinking water. Because humans and animals share these water resources, these tanks can become meeting points for infectious diseases. To find out if dangerous germs are present, researchers collected ninety-six water samples from cisterns used for human consumption. They grew the samples in a special liquid medium and used genetic tests to check for bacteria called Leptospira. The tests showed that Leptospira was present in about twenty percent of the samples. Further testing revealed that several of these samples contained disease-causing strains, including Leptospira interrogans and Leptospira santarosai. The source of the water did not significantly change the chances of finding the bacteria. These results show that water stored in alternative supply systems needs careful microbiological monitoring. They also support environmental surveillance using a combined approach that looks at human, animal, and environmental health together in dry regions.",
+    "explainer": "Forest-oriented urban development is a way of planning cities that uses nature to improve life quality. However, past research on this topic is scattered across different fields. To fix this, researchers reviewed existing studies using strict rules, looking through hundreds of records and keeping 92 of them. They found that placing forests in cities is generally linked to better health, especially for the mind and social life. But this benefit is not guaranteed just by having trees. The success of these green spaces relies on three main paths: nature's services, fair sharing, and social connections. Furthermore, the review notes that short-term mental relief is proven better than long-term policy success. Most of the studies come from East Asian settings, and the research highlights that forests in cities must be well-maintained, easily reached, and fairly governed to truly help residents thrive.",
     "caveats": [
-     "The water source was not significantly associated with Leptospira detection.",
-     "Partial sequencing was only successful for four pathogenic isolates."
+     "Evidence is concentrated in East Asian contexts.",
+     "Evidence is stronger for short-term restorative responses than long-term governance performance."
     ],
     "jargon": [
      {
-      "term": "Caatinga biome",
-      "definition": "An exclusive Brazilian region with a semiarid climate, high biodiversity, and seasonal rainfall."
+      "term": "Forest-Oriented Urban Development",
+      "definition": "An urban planning approach using forests as nature-based tools to improve environments and lives."
      },
      {
-      "term": "Polymerase chain reaction",
-      "definition": "A laboratory technique used to make copies of a specific DNA segment for testing."
+      "term": "Systematic Review",
+      "definition": "A structured method to find, screen, and synthesize all empirical studies on a specific research question."
      },
      {
-      "term": "Leptospira",
-      "definition": "A type of spiral-shaped bacteria, some species of which can cause disease in humans and animals."
+      "term": "Ecosystem Service",
+      "definition": "The benefits that people freely gain from healthy natural environments and proper ecosystems."
      }
     ],
-    "fit": "Connects to environmental planning and water resource management in semi-arid settings, though focused on rural health rather than urban services."
+    "fit": "Connects nature-based planning, ecosystem services, and equity to urban development contexts, though focused heavily on East Asian settings."
    },
    "thesis": {
-    "why": "Water storage in semi-arid settings relates to water resources, but this paper studies rural disease transmission rather than urban ecosystem services.",
-    "action": "Check if the paper discusses broader water provisioning or management frameworks applicable to semi-arid cities.",
+    "why": "It connects urban ecosystem services and governance frameworks to resident well-being, informing how green infrastructure is evaluated.",
+    "action": "Check how the three-way pathway framework handles data-scarce or conflict settings.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Does the presence of bacteria in rural cisterns have implications for urban water supply planning in semi-arid settings?",
-    "evidence": "The abstract discusses water storage cisterns in a semi-arid region and emphasizes monitoring alternative water systems.",
-    "limit": "The abstract does not provide data on urban areas, municipal water infrastructure, or ecosystem services.",
-    "check": "Verify whether the full text discusses governance or infrastructure lessons that transfer to urban environments."
+    "question": "Does the heavy concentration of East Asian studies limit the transferability of these findings to semi-arid or conflict-affected settings like Kabul?",
+    "evidence": "The abstract explicitly states that the review's coverage is concentrated in East Asian contexts.",
+    "limit": "It cannot be established whether these governance-dependent forest pathways perform similarly in arid, data-scarce, or rapidly informal cities.",
+    "check": "Review the geographic breakdown of the 92 included studies to see if any findings apply to semi-arid or Global South environments."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.wss.2026.100507",
+    "doi": "https://doi.org/10.1016/j.wss.2026.100507",
+    "venue": "Wellbeing Space and Society",
+    "date": "2026-12-01",
+    "authors": [
+     "Yiran Li",
+     "Chee Keong Khoo"
+    ],
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7241996496",
+   "title": "Climate Change Impacts on Water Resources and Ecosystem-Based Adaptation Strategies in Arid Regions",
+   "headline": "Climate change and water stress in Kazakhstan",
+   "bullets": [
+    "Combined weather data, water use data, and 1,200 surveys with correlation and regression.",
+    "Found that rising heat, droughts, and glacier retreat strain water, agriculture, and cities.",
+    "Links climate adaptation and ecosystem restoration to improve regional water security."
+   ],
+   "plain": {
+    "question": "How does climate change affect water resources in dry regions and how can we adapt?",
+    "method": "The study reviewed weather and water data, checked water use, and surveyed 1,200 people.",
+    "finding": "Climate pressures strain water supplies, and water shortages drive people to save water.",
+    "why": "It helps design better water management and policies for dry regions facing water stress."
+   },
+   "full": {
+    "explainer": "This paper looks at how climate change harms water resources and water-dependent ecosystems in Kazakhstan, aiming to create a helpful framework for dry and semi-dry areas. The researchers wanted to find out how climate pressures affect surface water, groundwater, water quality, and human water use to build long-term water security. To do this, they reviewed weather and environmental data, looked at how different sectors use water, and analyzed surveys from 1,200 people. They used correlation and regression to study how perceived water shortages, costs, tariffs, and water quality relate to people's willingness to support conservation. The findings show that higher temperatures, unpredictable rain, droughts, melting glaciers, and poor water quality put heavy pressure on farming, industry, city water systems, and aquatic life. Water scarcity causes higher business costs, while shortages and rising prices make the public more willing to save water. The study connects climate adaptation, restoring nature, and water management together, offering practical ideas like fixing damaged water bodies, saving water, and basin-level planning.",
+    "caveats": [
+     "Findings are based on data and respondents from Kazakhstan specifically.",
+     "Survey results rely on perceived water scarcity and public responses."
+    ],
+    "jargon": [
+     {
+      "term": "Ecosystem-based adaptation",
+      "definition": "Using nature and ecosystems to help people adapt to climate change."
+     },
+     {
+      "term": "Hydrometeorological",
+      "definition": "Relating to the branch of meteorology that deals with water on the earth's surface."
+     },
+     {
+      "term": "Basin-level planning",
+      "definition": "Managing water resources across an entire natural river basin area."
+     }
+    ],
+    "fit": "Connects to semi-arid water security, urban supply systems, and environmental planning in water-stressed settings."
+   },
+   "thesis": {
+    "why": "It connects water resources, urban supply systems, and ecosystem restoration, relating to annual water yield and environmental planning in semi-arid settings.",
+    "action": "Check how the study evaluates basin-level planning and socio-economic water use for methodological insights.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do perceived survey responses directly translate into actual, measurable improvements in regional water security?",
+    "evidence": "The study uses correlation and regression analysis of perceived water scarcity and public willingness to support conservation measures alongside water data.",
+    "limit": "The abstract does not establish direct causal links between public willingness to adopt water-saving practices and actual long-term ecological recovery.",
+    "check": "Verify how the survey metrics were validated against physical hydrometeorological data in the full paper."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.28991/esj-2026-010-06-029",
+    "doi": "https://doi.org/10.28991/esj-2026-010-06-029",
+    "venue": "Emerging Science Journal",
+    "date": "2026-12-01",
+    "authors": [
+     "Gulfariza SYZDYKOVA",
+     "Raushan Dulambayeva",
+     "M.N. Nurgabylov",
+     "С. С. Ыдырыс",
+     "Bayram COŞKUN"
+    ],
+    "n_authors": 5,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7241624193",
+   "title": "Linking farmers’ acceptance of sustainable practices and consumer demand: Implications for climate change mitigation in the lemon sector of Semi-Arid Mediterranean",
+   "headline": "Farmers and consumers support sustainable lemon farming",
+   "bullets": [
+    "Studied lemon farming and consumer demand in Spain.",
+    "Found high consumer willingness to pay more and farmer adoption.",
+    "Informs policies for a sustainable agricultural transition."
+   ],
+   "plain": {
+    "question": "Will farmers adopt green practices and will consumers pay more for sustainable food?",
+    "method": "Used contingent valuation to study lemon farming in Spain.",
+    "finding": "Most farmers will adopt green methods, and consumers will pay much more.",
+    "why": "Helps design policies and incentives for sustainable farming."
+   },
+   "full": {
+    "explainer": "Agriculture helps secure food and support rural communities, but it also causes environmental harm and changes the climate. To protect nature and keep food production going, we need to promote sustainable farming practices. This study looks at what drives both farmers to use sustainable methods and consumers to buy sustainably grown food. Looking at lemon farming in Murcia, Spain, the researchers used a method called contingent valuation. They discovered that consumers are ready to pay a very high price premium, nearly 89 percent more, for sustainable food. At the same time, a large majority of farmers, over 82 percent, are willing to switch to sustainable practices. These results give useful evidence that policy makers can use to create effective incentives and rules, helping to support a successful shift toward sustainable agriculture.",
+    "caveats": [
+     "Study is limited to the lemon sector in the Region of Murcia, SE-Spain.",
+     "Not stated how actual purchasing and farming behaviors align with stated willingness."
+    ],
+    "jargon": [
+     {
+      "term": "Contingent valuation",
+      "definition": "A survey method used to find out how much people are willing to pay for goods or services."
+     },
+     {
+      "term": "Price premium",
+      "definition": "The extra money consumers are willing to pay for a product compared to a standard alternative."
+     }
+    ],
+    "fit": "Connects to agricultural land use, ecosystem services, and behavioural drivers in semi-arid regions, relevant to peri-urban agriculture."
+   },
+   "thesis": {
+    "why": "Provides context on stakeholder acceptance of sustainable practices in semi-arid farming, touching on ecosystem services.",
+    "action": "Check if consumer willingness translates to real market flows and local farming realities.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do stated consumer preferences translate into actual market purchasing behavior in data-scarce settings?",
+    "evidence": "The abstract relies on contingent valuation showing consumers are willing to pay a price premium and farmers are willing to adopt practices.",
+    "limit": "We cannot establish actual behavioral change or long-term environmental outcomes from stated intentions alone.",
+    "check": "Verify how the contingent valuation survey was structured and whether actual sales data match the stated premiums."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.21203/rs.3.rs-11716661/v1",
-    "doi": "https://doi.org/10.21203/rs.3.rs-11716661/v1",
-    "venue": "Research Square",
-    "date": "2026-11-25",
+    "url": "https://doi.org/10.7201/earn.2026.02.01",
+    "doi": "https://doi.org/10.7201/earn.2026.02.01",
+    "venue": "Economía Agraria y Recursos Naturales",
+    "date": "2026-11-30",
     "authors": [
-     "Carla  Rayanne Andrade Ferreira",
-     "Geraldo Moreira Silva Filho",
-     "Raizza Barros Sousa Silva",
-     "Francisco Roserlandio Botão Nogueira",
-     "Thaís Ferreira Feitosa",
-     "Vinícius Longo Ribeiro Vilela"
+     "Gonzalo Martínez-García",
+     "Rafael Olmos‐Ruiz",
+     "José A. Albaladejo‐García"
     ],
-    "n_authors": 9,
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7240935639",
+   "title": "Global 10 m maps of primary and planted forests: Agreement across biomes worldwide and independent validation in South Asia",
+   "headline": "Global forest maps disagree on primary versus planted forest",
+   "bullets": [
+    "Compared six global forest-type maps and validated them using 450 South Asian points.",
+    "Found maps agree on forest extent but disagree widely on primary versus planted types.",
+    "Map differences affect carbon accounting and compliance with the EU Deforestation Regulation."
+   ],
+   "plain": {
+    "question": "Can global maps accurately tell primary forests apart from planted forests?",
+    "method": "We tested six global forest maps against 450 reference points in South Asia.",
+    "finding": "Maps measure overall forest well, but often fail to separate primary from planted forests.",
+    "why": "Different definitions of primary forests cause map disagreements, complicating trade rules."
+   },
+   "full": {
+    "explainer": "Global maps with a 10-meter resolution attempt to separate primary forests from planted ones for carbon accounting and the EU Deforestation Regulation. However, these maps have rarely been compared pixel by pixel or checked by independent researchers. Researchers tested six global products, including ForTy and JRC GFT2020, against 450 reference points in six South Asian countries. They found that while total forest area is mapped accurately, mapping specific forest types is much less reliable. ForTy mapped different amounts of primary forest depending on the reference scale used. Furthermore, maps agreed poorly on primary forests, especially in dry and open biomes. This disagreement happens largely because creators use different definitions: some rely on landscape criteria while others rely on stand appearance. Laser radar data could not resolve the differences because canopy structure does not show human use. When map versions share inputs, they converge, but this does not prove they are accurate.",
+    "caveats": [
+     "Testing was limited to six South Asian countries and 450 reference points.",
+     "Laser radar data could not arbitrate definitions because it fails to reveal human use."
+    ],
+    "jargon": [
+     {
+      "term": "Primary forest",
+      "definition": "Naturally regenerated forest of native tree species with no clearly visible indications of human activity."
+     },
+     {
+      "term": "EU Deforestation Regulation",
+      "definition": "A rule depending on forest type distinctions to govern commodity imports and prevent forest degradation."
+     },
+     {
+      "term": "Jaccard index",
+      "definition": "A statistic used for gauging the similarity and diversity of sample sets."
+     },
+     {
+      "term": "GEDI LiDAR",
+      "definition": "A laser instrument used to measure forest canopy structure from space."
+     }
+    ],
+    "fit": "Shows land-cover mapping limits and how differing definitions affect spatial accuracy in international data."
+   },
+   "thesis": {
+    "why": "It highlights land-cover map uncertainties, validation challenges, and how definitions alter spatial data.",
+    "action": "Check how global land-cover products handle classification errors in your study region.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "How do map-making definition choices skew local land-cover assessments?",
+    "evidence": "The abstract notes ForTy maps less primary forest than stand-level references but more than landscape-level references, driven by definitional differences.",
+    "limit": "The abstract does not provide a universal formula to correct definition-based mapping errors across different global regions.",
+    "check": "Verify how different forest classification definitions impact spatial accuracy in your specific study area."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.31223/x5tn72",
+    "doi": "https://doi.org/10.31223/x5tn72",
+    "venue": "EarthArXiv (California Digital Library)",
+    "date": "2026-11-29",
+    "authors": [
+     "Niti B. Mishra",
+     "Gargi Chaudhuri"
+    ],
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7242028429",
+   "title": "Utilizing seismic noise data for river discharge estimation in Japan’s mountainous river basins",
+   "headline": "Seismic noise estimates river discharge in mountain basins",
+   "bullets": [
+    "Tested using seismic noise during heavy rainfall to estimate river discharge in Japan.",
+    "Found strong correlations at mountain stations, but weak ones in flat or urban areas.",
+    "Shows seismic data can complement hydrological monitoring and aid disaster prep."
+   ],
+   "plain": {
+    "question": "Can we use ground vibrations from earthquakes to measure how much water flows in rivers?",
+    "method": "Compared simulated river water amounts with ground vibration data from heavy rain events in four Japanese river basins.",
+    "finding": "Mountain stations near big rivers showed strong links, but flat or city stations had weak links due to human noise.",
+    "why": "Existing vibration networks can help monitor water flows and improve flood warnings in places with little data."
+   },
+   "full": {
+    "explainer": "Sensors built to track earthquakes also pick up continuous ground vibrations caused by environmental and water processes. This study checked if these background vibrations during heavy rain could help measure river water flow. Researchers looked at four river basins in Japan from 2010 to 2019. They compared computer simulations of river water flow with seismic noise data. The results showed strong connections at stations in mountainous areas near large rivers. However, stations in flat or city areas showed weak or inconsistent links because of human-made noise and weaker river vibrations. They successfully created equations to estimate water flow at most stations in two of the basins, though some stations did not work. They also found a lower limit where river vibrations are too quiet to tell apart from normal background noise. These equations successfully estimated water flow during heavy rain events in 2020 and 2022. Overall, existing vibration networks can act as a useful backup tool for water monitoring in places lacking data and can help improve flood warnings in mountains.",
+    "caveats": [
+     "Stations in flat or urbanized regions exhibited weak or inconsistent relationships.",
+     "Equations failed at many stations in the Abukuma and Naka River basins.",
+     "A detection threshold exists below which river signals are hard to distinguish."
+    ],
+    "jargon": [
+     {
+      "term": "Ambient seismic noise",
+      "definition": "Continuous, low-level ground vibrations recorded by seismographs from natural and human sources."
+     },
+     {
+      "term": "Discharge",
+      "definition": "The volume of water flowing through a river channel per unit of time."
+     },
+     {
+      "term": "Detection threshold",
+      "definition": "The minimum signal level required for a specific phenomenon to be distinguished from background noise."
+     }
+    ],
+    "fit": "Demonstrates alternative proxy data usage in data-scarce and mountainous settings, relevant for hydrological modelling challenges."
+   },
+   "thesis": {
+    "why": "It shows how alternative proxy data can fill monitoring gaps in data-scarce settings, mirroring challenges in complex or mountainous urban environments.",
+    "action": "Check how they handled background noise separation near urban areas.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How reliable is this method in data-scarce or urbanized settings given the failure at flat and urban stations?",
+    "evidence": "The abstract notes that stations in flat or urbanized regions exhibited weak or inconsistent relationships due to anthropogenic noise.",
+    "limit": "The abstract does not establish how well this seismic proxy method performs in heavily urbanized or data-scarce cities in the Global South.",
+    "check": "Verify how the authors suggest filtering out human-made noise in urban or heavily populated areas."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1186/s40645-026-00859-y",
+    "doi": "https://doi.org/10.1186/s40645-026-00859-y",
+    "venue": "Progress in Earth and Planetary Science",
+    "date": "2026-12-01",
+    "authors": [
+     "P. C. Shakti",
+     "Kaoru Sawazaki"
+    ],
+    "n_authors": 2,
     "open_access": true,
     "basis": "abstract"
    }
   }
  ],
- "more": []
+ "more": [
+  {
+   "title": "Drivers of climate-induced female migration: a scoping review of global evidence",
+   "url": "https://doi.org/10.1057/s41599-026-09681-9",
+   "venue": "Humanities and Social Sciences Communications",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Integrating water and vegetation conditions for desertification monitoring and future projections in…",
+   "url": "https://doi.org/10.1080/15481603.2026.2756680",
+   "venue": "GIScience & Remote Sensing",
+   "date": "2026-11-29"
+  }
+ ]
 }
