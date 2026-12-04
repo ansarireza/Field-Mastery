@@ -1,64 +1,64 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "lessons": [
   {
-   "id": "6b71b3bdc6",
-   "date": "2026-12-03",
-   "term": "Stated preference valuation techniques",
-   "area": "Ecosystem services valuation",
-   "kind": "method",
-   "definition": "Stated preference techniques use surveys to ask people how much they value non-market ecosystem services by stating hypothetical choices.",
-   "plain": "Because benefits like urban cooling or clean water do not have a price tag in shops, researchers use surveys. They ask residents in places like Kabul how much they are willing to pay or what trade-offs they accept to protect green spaces.",
-   "example": "A survey in an expanding South Asian city asks residents how much monthly tax they would pay for new parks that reduce summer heat.",
-   "connects": "It measures the demand and human benefits side of the ecosystem service cascade.",
-   "why_phd": "It helps you quantify plural values and human benefits in data-scarce settings where market prices for nature do not exist.",
+   "id": "74e1aac400",
+   "date": "2026-12-04",
+   "term": "Environmental justice movements",
+   "area": "Environmental governance",
+   "kind": "concept",
+   "definition": "Environmental justice movements are organized efforts to ensure fair sharing of environmental benefits and burdens across all communities.",
+   "plain": "These movements look at how green spaces, clean air, and hazards like extreme heat are distributed. In cities, poor or marginalized groups often miss out on nature benefits while facing worse environmental risks.",
+   "example": "In a Global South city, residents protest when wealthy areas get new parks while informal settlements lack green cooling spaces.",
+   "connects": "It links ecosystem service access to social equity and governance in urban planning.",
+   "why_phd": "It helps you see that mapping nature supply is not enough; you must also analyze who actually gets to use and benefit from it.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What do stated preference techniques measure?",
-     "a": "The economic value of non-market goods using surveys."
+     "q": "What is the main focus of environmental justice in cities?",
+     "a": "The fair distribution of environmental benefits, like green space access, and burdens, like heat risks."
     },
     {
-     "q": "Why use this method in data-scarce cities?",
-     "a": "It captures direct human values where market prices are missing."
+     "q": "Why must this be studied alongside ecosystem services?",
+     "a": "Because physical supply does not guarantee equal access or human benefits for marginalized groups."
     }
    ],
-   "search": "stated preference urban ecosystem services"
+   "search": "urban environmental justice Global South"
   },
   {
-   "id": "d6841b99ce",
-   "date": "2026-12-03",
-   "term": "Peri-urban",
+   "id": "67381ba3c5",
+   "date": "2026-12-04",
+   "term": "heterogeneous infrastructure configurations",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Peri-urban areas are transitional zones lying directly between continuous urban regions and rural landscapes.",
-   "plain": "Peri-urban zones sit right on the edge where the city meets the countryside. These areas face rapid changes as farms and natural land turn into housing or businesses. Because they mix urban and rural traits, they are crucial for managing food production, nature, and city growth.",
-   "example": "In Kabul's outer edges, agricultural fields and orchards rapidly transform into informal housing and brick kilns, altering local water flows.",
-   "connects": "It connects land-cover change, ecosystem service flows, and informal settlement expansion.",
-   "why_phd": "Vital for Kabul research because peri-urban changes directly disrupt local water yield, farming, and cooling benefits.",
+   "definition": "Heterogeneous infrastructure configurations are mixed patterns of built and natural elements shaping city environments.",
+   "plain": "Cities are made of many types of human-built structures and natural patches mixed together. In places like Kabul, this includes formal buildings, informal hillside homes, and open green spaces, all interacting to affect nature's benefits.",
+   "example": "In Kabul, mixing formal concrete blocks with informal hillside settlements and small patches of urban gardens creates a varied landscape that alters how rainwater flows and temperatures rise.",
+   "connects": "It links settlement morphology with how ecosystem services are supplied and how people access nature.",
+   "why_phd": "Crucial for understanding how different settlement types in Kabul change environmental benefits like cooling and water retention.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is a peri-urban area?",
-     "a": "The transitional zone located between continuous urban development and rural landscapes."
+     "q": "What do heterogeneous infrastructure configurations combine?",
+     "a": "Mixed patterns of built structures and natural elements in an urban landscape."
     },
     {
-     "q": "Why is this zone important for Kabul?",
-     "a": "It undergoes rapid land-cover shifts that affect agriculture, water resources, and green infrastructure."
+     "q": "Why does this matter for Kabul?",
+     "a": "It helps explain how varied informal and formal settlements impact local environmental benefits."
     }
    ],
-   "search": "peri urban land cover change"
+   "search": "heterogeneous urban infrastructure configurations Kabul"
   }
  ],
- "total_learned": 64,
+ "total_learned": 66,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Environmental justice movements",
    "Deforestation trajectory analysis",
    "Ecosystem services and poverty alleviation",
    "Equitable benefit sharing in PES",
-   "Green grabbing and land dispossession"
+   "Green grabbing and land dispossession",
+   "Plural valuation of ecosystems"
   ],
   "stages": [
    "Foundation: understand concepts",
