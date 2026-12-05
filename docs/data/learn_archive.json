@@ -1578,5 +1578,53 @@
    }
   ],
   "search": "heterogeneous urban infrastructure configurations Kabul"
+ },
+ {
+  "id": "501e070c3f",
+  "date": "2026-12-05",
+  "term": "Deforestation trajectory analysis",
+  "area": "Land use change",
+  "kind": "method",
+  "definition": "Deforestation trajectory analysis tracks how forest cover changes over time to understand drivers of environmental loss.",
+  "plain": "This method looks at satellite images across different years to see how fast trees are disappearing. For Kabul and similar cities, it helps us map where hillsides lose green cover due to urban expansion or firewood gathering, showing trends over time.",
+  "example": "Mapping satellite images of Kabul's surrounding hills over twenty years to measure how fast trees disappear near informal settlements.",
+  "connects": "It links land-cover change with habitat quality loss and reduced stormwater retention in semi-arid cities.",
+  "why_phd": "Vital for defending your land-use change models and proving how urban growth directly harms local ecological functions.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What is the primary data source for deforestation trajectory analysis?",
+    "a": "Multi-temporal remote sensing images or satellite data."
+   },
+   {
+    "q": "Why is this method important for Kabul-focused research?",
+    "a": "It tracks how hillside green cover declines due to urban expansion and fuel needs."
+   }
+  ],
+  "search": "deforestation trajectory analysis urban remote sensing"
+ },
+ {
+  "id": "0202dc1eb0",
+  "date": "2026-12-05",
+  "term": "ontologies",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "Ontologies are structured frameworks that define concepts, categories, and relationships within a specific knowledge domain.",
+  "plain": "An ontology is like a shared dictionary or map for data. It helps different computer programs and researchers agree on what things are called and how they connect, making it easier to share data about nature and cities.",
+  "example": "In a Kabul study, an ontology clearly defines how 'informal settlement', 'green space', and 'water runoff' relate to each other in data systems.",
+  "connects": "It links to spatial modeling and data standardisation, helping combine remote sensing with social data.",
+  "why_phd": "Crucial for harmonising messy data in data-scarce settings like Kabul and ensuring clear terminology in your thesis.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What is an ontology in data terms?",
+    "a": "A structured framework defining concepts and their relationships."
+   },
+   {
+    "q": "Why is it useful for urban research?",
+    "a": "It helps different datasets and systems use consistent terms and definitions."
+   }
+  ],
+  "search": "urban ontology ecosystem services"
  }
 ]
