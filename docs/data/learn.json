@@ -1,64 +1,64 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "lessons": [
   {
-   "id": "501e070c3f",
-   "date": "2026-12-05",
-   "term": "Deforestation trajectory analysis",
-   "area": "Land use change",
-   "kind": "method",
-   "definition": "Deforestation trajectory analysis tracks how forest cover changes over time to understand drivers of environmental loss.",
-   "plain": "This method looks at satellite images across different years to see how fast trees are disappearing. For Kabul and similar cities, it helps us map where hillsides lose green cover due to urban expansion or firewood gathering, showing trends over time.",
-   "example": "Mapping satellite images of Kabul's surrounding hills over twenty years to measure how fast trees disappear near informal settlements.",
-   "connects": "It links land-cover change with habitat quality loss and reduced stormwater retention in semi-arid cities.",
-   "why_phd": "Vital for defending your land-use change models and proving how urban growth directly harms local ecological functions.",
+   "id": "23a2820ffa",
+   "date": "2026-12-06",
+   "term": "Ecosystem services and poverty alleviation",
+   "area": "Human well-being",
+   "kind": "concept",
+   "definition": "Ecosystem services and poverty alleviation explores how nature's benefits help reduce poverty and improve human well-being in cities.",
+   "plain": "Nature in cities provides important benefits, like cooling down hot areas or cleaning water. This concept looks at how these natural gifts can lift poor communities out of hardship, making sure vulnerable people get to share those benefits fairly.",
+   "example": "In a crowded Global South city, planting trees in poor neighborhoods cools down homes during heatwaves, lowering medical costs.",
+   "connects": "It connects environmental justice, human well-being, and how people access green spaces.",
+   "why_phd": "It helps prove if green planning actually helps poor communities, which is crucial for your thesis and defense.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is the primary data source for deforestation trajectory analysis?",
-     "a": "Multi-temporal remote sensing images or satellite data."
+     "q": "What is the main goal of linking ecosystem services to poverty alleviation?",
+     "a": "To see how nature's benefits can improve human well-being and help reduce poverty."
     },
     {
-     "q": "Why is this method important for Kabul-focused research?",
-     "a": "It tracks how hillside green cover declines due to urban expansion and fuel needs."
+     "q": "Why is access to urban nature important in this context?",
+     "a": "Because vulnerable groups need to actually receive the benefits, like cooling, not just have nature nearby."
     }
    ],
-   "search": "deforestation trajectory analysis urban remote sensing"
+   "search": "ecosystem services poverty alleviation urban"
   },
   {
-   "id": "0202dc1eb0",
-   "date": "2026-12-05",
-   "term": "ontologies",
+   "id": "facfff4168",
+   "date": "2026-12-06",
+   "term": "Instalment-to-income benchmark",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Ontologies are structured frameworks that define concepts, categories, and relationships within a specific knowledge domain.",
-   "plain": "An ontology is like a shared dictionary or map for data. It helps different computer programs and researchers agree on what things are called and how they connect, making it easier to share data about nature and cities.",
-   "example": "In a Kabul study, an ontology clearly defines how 'informal settlement', 'green space', and 'water runoff' relate to each other in data systems.",
-   "connects": "It links to spatial modeling and data standardisation, helping combine remote sensing with social data.",
-   "why_phd": "Crucial for harmonising messy data in data-scarce settings like Kabul and ensuring clear terminology in your thesis.",
+   "definition": "The instalment-to-income benchmark measures the share of household earnings required to pay for housing loans.",
+   "plain": "It shows how much of a family's regular income goes toward paying off housing costs. If the benchmark is too high, people cannot afford formal housing, which often pushes them into informal hillside or flatland settlements.",
+   "example": "In a growing Global South city, if monthly mortgage instalments exceed half a family's income, they may choose an informal settlement instead.",
+   "connects": "It links urban economics, housing affordability, and informal settlement expansion.",
+   "why_phd": "It helps explain the economic drivers behind informal settlement growth, land-cover change, and environmental planning pressures.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is an ontology in data terms?",
-     "a": "A structured framework defining concepts and their relationships."
+     "q": "What does the instalment-to-income benchmark measure?",
+     "a": "The share of household earnings needed to pay for housing loans."
     },
     {
-     "q": "Why is it useful for urban research?",
-     "a": "It helps different datasets and systems use consistent terms and definitions."
+     "q": "Why does this benchmark matter for urban planning?",
+     "a": "It helps explain why households move into informal settlements when formal housing is unaffordable."
     }
    ],
-   "search": "urban ontology ecosystem services"
+   "search": "housing affordability instalment to income benchmark"
   }
  ],
- "total_learned": 68,
+ "total_learned": 70,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Ecosystem services and poverty alleviation",
    "Equitable benefit sharing in PES",
    "Green grabbing and land dispossession",
    "Plural valuation of ecosystems",
-   "Policy instrument mix evaluation"
+   "Policy instrument mix evaluation",
+   "Telecoupling across distant systems"
   ],
   "stages": [
    "Foundation: understand concepts",

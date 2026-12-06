@@ -1,260 +1,73 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "summary": [
-  "Sacred sites and community action drive mangrove restoration.",
-  "Park design impacts mental rest and active recreation.",
-  "Green spaces often ignore justice and local needs."
+  "Today's papers explore local climate indicators, models for biological invasions, and ecosystem engineers.",
+  "They also examine global spatial justice research clusters like ecosystem services and climate justice."
  ],
  "items": [
   {
-   "id": "W7242388636",
-   "title": "Sacred coastal landscape and mangrove restoration: the role of cultural ecosystem services in driving collective action (a qualitative case study)",
-   "headline": "Sacred sites drive community mangrove restoration",
+   "id": "W7242621986",
+   "title": "Measuring What Matters: A Structured Approach to Selecting Climate Change Impact Indicators and Metrics for Subnational Climate Assessments",
+   "headline": "A New System to Choose Local Climate Indicators",
    "bullets": [
-    "Used in-depth interviews with local actors in Indonesia to study cultural ecosystem services.",
-    "Found that sacred landscape values provide moral legitimacy and drive collective action.",
-    "Shows how cultural values and informal norms support community-based environmental action."
+    "Created SCIMM to guide local climate assessments.",
+    "Tested SCIMM in Vermont and other regional projects.",
+    "Helps communities select useful, transparent metrics."
    ],
    "plain": {
-    "question": "How do spiritual values affect how local people protect nature from coastal erosion?",
-    "method": "The researchers did in-depth interviews with local groups managing mangroves in Indonesia.",
-    "finding": "Treating a place as sacred gives moral reasons that push people to plant and care for mangroves.",
-    "why": "It shows that cultural values can help communities work together to protect their environment."
+    "question": "How can local areas choose the right measures for climate change?",
+    "method": "We made a flexible system called SCIMM to help pick useful indicators.",
+    "finding": "It helped the Vermont Climate Assessment define scope and find overlaps.",
+    "why": "It gives communities practical guidance for local climate planning."
    },
    "full": {
-    "explainer": "Most coastal adaptation studies treat environmental problems as purely technical issues while ignoring human and cultural relationships with nature. This research looks at how a coastal landscape viewed as sacred shapes how communities respond to environmental pressures at Keramat Crab Beach in West Kalimantan, Indonesia. Using a qualitative approach with in-depth interviews, the study explores how spiritual values, ancestral stories, and informal rules influence people's ties to the mangrove ecosystem during shoreline erosion. The results show that the sacred site acts as a source of moral legitimacy that inspires collective action for mangrove restoration, such as voluntary planting and upkeep, even though it is physically separate from the restoration area. Relational values and a sense of moral duty shape this commitment. The authors note that cultural ecosystem services help build social norms and informal rules for adaptation. However, because this is a single-case qualitative study with few informants, the findings cannot be generalized statistically, but they offer contextually transferable insights for similar areas.",
+    "explainer": "Monitoring climate change impacts is very important, but local and regional assessments are often very different from one another. Subnational climate assessments, which happen at state, municipal, or Tribal levels, provide key information for local adaptation strategies. However, climate impacts are complex, wide-ranging, and hard to measure. To fix this, researchers introduced a structured but flexible tool called the System for Choosing Indicators and Metrics that Matter, or SCIMM. This system helps make sure metrics are clear, tied to real-world issues, and consistent across different sectors like health or agriculture, while also accounting for confounding factors like land-use changes. By starting with locally relevant sectors and articulating specific concerns, users follow a structured process to select the best indicators. Testing in the Vermont Climate Assessment showed that SCIMM helped authors set their scope, spot chapter overlaps, and pick relevant metrics. The authors use other regional examples to show the tool is broad and adaptable, empowering communities to tackle local climate impacts.",
     "caveats": [
-     "The study uses a single-case-study design with a limited number of informants, so findings cannot be statistically generalized.",
-     "Not stated"
+     "Pilot use was specifically demonstrated in the Vermont Climate Assessment.",
+     "Not stated whether SCIMM works universally without adaptation.",
+     "Not stated how computationally expensive the full system is to apply."
     ],
     "jargon": [
      {
-      "term": "Cultural Ecosystem Services",
-      "definition": "Non-material benefits people get from ecosystems, like spiritual enrichment or recreation."
+      "term": "Subnational climate assessments",
+      "definition": "Assessments of climate change impacts done at the state, territory, Tribal, or municipal scale."
      },
      {
-      "term": "Relational Values",
-      "definition": "Preferences, principles, and virtues associated with relationships between people and nature."
+      "term": "Indicators and metrics",
+      "definition": "Specific signs and measurements used to track environmental conditions or changes."
+     },
+     {
+      "term": "Confounding factors",
+      "definition": "Outside influences like demographic or land-use changes that affect the outcome being measured."
      }
     ],
-    "fit": "Connects via cultural ecosystem services, informal norms, and community-based adaptation in the Global South."
+    "fit": "Provides a structured approach to selecting metrics and handling land-use changes, relevant for environmental planning and indicator selection."
    },
    "thesis": {
-    "why": "It illustrates how non-material cultural ecosystem services and informal institutions drive community-based environmental action, a useful perspective for broader social-ecological systems.",
-    "action": "Check how the study defines and maps cultural ecosystem services relative to physical service supply.",
-    "relationship": "context"
+    "why": "It offers a structured method for selecting metrics and handling land-use changes, which helps in designing rigorous environmental assessments and indicators.",
+    "action": "Check the full paper to see the exact steps of the SCIMM process for handling land-use changes.",
+    "relationship": "method"
    },
    "critical": {
-    "question": "How do you link qualitative spiritual values to physical ecosystem service outcomes?",
-    "evidence": "The abstract notes that the sacred site encourages collective action and restoration, but is physically separate from the ecological intervention area.",
-    "limit": "The abstract does not measure the actual ecological success or biophysical impact of the mangrove restoration activities.",
-    "check": "Verify how the full text connects stated community actions to measurable changes in mangrove health."
+    "question": "Can a standardized indicator system truly account for highly data-scarce and conflict-affected settings?",
+    "evidence": "The abstract introduces SCIMM as a flexible system tested in Vermont, but does not discuss its applicability in data-poor or conflict regions.",
+    "limit": "The abstract does not provide evidence of how the method performs in data-scarce or Global South contexts.",
+    "check": "Verify if the paper discusses applying SCIMM outside of well-resourced regional assessments."
    },
    "relevance": 3,
    "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1016/j.tfp.2026.101595",
-    "doi": "https://doi.org/10.1016/j.tfp.2026.101595",
-    "venue": "Trees Forests and People",
-    "date": "2026-12-03",
-    "authors": [
-     "Fathul Bari",
-     "Sumarmi",
-     "Syamsul Bachri"
-    ],
-    "n_authors": 3,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7204650778",
-   "title": "Reproducible cropland-share gradients without identifiable thresholds: a calibrated multiverse analysis of joint agroecosystem function in a dryland agro-pastoral system",
-   "headline": "Cropland gradients are real, but thresholds are not",
-   "bullets": [
-    "Tested many data choices using a multiverse analysis on Inner Mongolia data.",
-    "Found consistent directional gradients, but no reliable tipping points.",
-    "Shows indicator reliability must be tested across processing choices."
-   ],
-   "plain": {
-    "question": "Do trends in farm and grassland areas stay the same when we change how we measure them?",
-    "method": "The authors tested many different combinations of satellite data choices and computer models.",
-    "finding": "General trends were consistent, but strict tipping points or thresholds could not be found.",
-    "why": "It proves that some study results depend too much on small choices in data processing."
-   },
-   "full": {
-    "explainer": "Land use guidance often relies on satellite data to measure how ecosystems function. However, every measurement involves many different choices about land cover, climate data, and timing. Researchers usually pick one path, meaning their reported results might just be a byproduct of that specific choice rather than a true ecological fact. To find out, this study looked at the grassland and cropland mix in eastern Inner Mongolia from 2001 to 2020. The authors tested a huge combination of analytical choices using a multiverse approach to see if findings would survive. They discovered that general directional trends—like how increasing cropland links to lower productivity—were very consistent no matter the choices made. However, specific thresholds or tipping points completely failed to appear reliably. When looking for critical turning points, the models either failed to find a clear location or showed that the trend simply kept changing right up to the data limits. This means general trends are sturdy, but looking for exact tipping points using these indicators is risky.",
-    "caveats": [
-     "Tested only on the grassland-cropland mosaic of eastern Inner Mongolia from 2001 to 2020.",
-     "Not stated whether these results apply to urban ecosystem services or urban land cover."
-    ],
-    "jargon": [
-     {
-      "term": "Multiverse analysis",
-      "definition": "Running many different model variations to see if results change based on data choices."
-     },
-     {
-      "term": "Evapotranspiration (ET)",
-      "definition": "The total movement of water from the land surface and plants into the atmosphere."
-     },
-     {
-      "term": "Threshold",
-      "definition": "A critical point where a system abruptly changes from one state to another."
-     }
-    ],
-    "fit": "Demonstrates how remote sensing choices affect indicators, relevant for land-cover change and model robustness testing."
-   },
-   "thesis": {
-    "why": "The paper tackles land-cover change and indicator robustness using multiple remote-sensing products, which mirrors spatial modeling and uncertainty checks.",
-    "action": "Check their calibration protocol to see how uncertainty is handled across multiple data choices.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "Does testing multiple data choices in dryland agro-pastoral systems apply to urban ecosystem modeling?",
-    "evidence": "The study focuses strictly on a grassland-cropland mosaic in eastern Inner Mongolia without addressing urban settings.",
-    "limit": "The abstract does not show whether these specific multiverse uncertainty tests will alter urban ecosystem service models.",
-    "check": "Verify if the derivation-layer audit can be adapted for urban remote-sensing inputs like cooling or runoff."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-   "source": {
-    "url": "https://doi.org/10.1016/j.ecolind.2026.115925",
-    "doi": "https://doi.org/10.1016/j.ecolind.2026.115925",
-    "venue": "Ecological Indicators",
+    "url": "https://doi.org/10.1029/2026ef008680",
+    "doi": "https://doi.org/10.1029/2026ef008680",
+    "venue": "Earth s Future",
     "date": "2026-12-01",
     "authors": [
-     "Yang Dan",
-     "Wenlong Li",
-     "Shan Wang",
-     "Sihua Huang",
-     "Yalu Zhang",
-     "Gaili He"
-    ],
-    "n_authors": 10,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7242475596",
-   "title": "Well-being and Biological Conservation: Ontological Conflicts in an Indigenous Community in the Peruvian Amazon",
-   "headline": "Ontological conflicts in an Amazonian conservation park",
-   "bullets": [
-    "Used mixed methods to study environmental conflicts in an Indigenous community.",
-    "Found conflicts stem from neglecting different conceptions of reality and well-being.",
-    "Shows a need for more inclusive environmental decision-making policies."
-   ],
-   "plain": {
-    "question": "Why do conflicts happen between indigenous groups and conservation park workers?",
-    "method": "Used both numbers and interviews to study a community in the Peruvian Amazon.",
-    "finding": "Conflicts happen because park workers ignore how indigenous people view nature and life.",
-    "why": "It shows we need better and more inclusive ways to make environmental policies."
-   },
-   "full": {
-    "explainer": "When local indigenous communities take part in conservation projects, conflicts often still happen. This paper uses political ontology—which looks at how different groups understand what is real—to explore conflicts in an indigenous Matsigenka community inside a national park in the Peruvian Amazon. By using mixed qualitative and quantitative methods, the author looks at the relationships and environmental ideas shared by community members and park employees. The study finds that while there are some shared points, most conflicts happen because the park ignores the community's unique views on non-human beings, practical utility, and well-being. Ultimately, the research suggests that conservation policy and decision-making must become much more inclusive of these different realities.",
-    "caveats": [
-     "Specific quantitative metrics used are not stated.",
-     "Details of policy recommendations are not stated."
-    ],
-    "jargon": [
-     {
-      "term": "Political ontology",
-      "definition": "The study of conflicts that arise when different groups have different conceptions of what is real."
-     },
-     {
-      "term": "Asymmetric power relations",
-      "definition": "Imbalances in power between different actors involved in a situation."
-     }
-    ],
-    "fit": "It relates to plural values and governance in environmental planning, though it focuses on an Amazonian indigenous park rather than urban Kabul."
-   },
-   "thesis": {
-    "why": "It addresses plural values and governance in conservation, offering a parallel on how differing views of reality create conflicts in environmental decision-making.",
-    "action": "Check how the study defines and measures mixed qualitative and quantitative methods.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How do differing conceptions of reality practically alter environmental planning outcomes?",
-    "evidence": "The abstract states that conflicts stem from neglecting differing conceptions of non-humans, utilitarianism, and well-being.",
-    "limit": "The abstract does not establish specific planning metrics or how these ontological conflicts affect measurable ecosystem services.",
-    "check": "Verify how qualitative and quantitative methods were integrated to measure these differing environmental notions."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.3167/ares.2026.170106",
-    "doi": "https://doi.org/10.3167/ares.2026.170106",
-    "venue": "Environment and Society",
-    "date": "2026-12-01",
-    "authors": [
-     "Caissa Revilla-Minaya"
-    ],
-    "n_authors": 1,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7164815789",
-   "title": "Integrating perception and landscape analyses to model cultural ecosystem services in urban parks",
-   "headline": "Park design drives mental rest and active recreation in São Paulo",
-   "bullets": [
-    "Modeled mental restoration and active recreation across all 106 parks in São Paulo.",
-    "Found different landscape features drive mental restoration versus active recreation.",
-    "Mapped supply-demand mismatches showing 60% of residents lack adequate services."
-   ],
-   "plain": {
-    "question": "How do park layouts affect mental rest and active sports, and where are park shortages?",
-    "method": "Studied 106 parks in São Paulo using user surveys and landscape data.",
-    "finding": "Different park features drive rest versus play, and 60% of residents face service shortages.",
-    "why": "Helps planners design better parks and fix green space inequalities."
-   },
-   "full": {
-    "explainer": "Urban parks give people important non-material benefits, known as cultural ecosystem services, like places to relax or play sports. However, city planners often lack clear evidence on what park shapes and sizes are needed to provide these benefits, or where people are missing out. To answer this, researchers studied all 106 parks in São Paulo, Brazil. Instead of just guessing based on simple maps, they connected real park user opinions with actual landscape features. They found that mental rest needs long plant patches, varied greenery, and good maintenance. Meanwhile, active sports need large grassy areas and sports fields. Because these needs are different, one park design cannot easily do both well. By looking at supply and demand, they discovered that 60 percent of residents live where at least one service falls short, and 33 percent lack both. The resulting maps help guide better park planning and promote fairness in the city.",
-    "caveats": [
-     "Not stated whether findings apply directly to arid or conflict-affected cities like Kabul."
-    ],
-    "jargon": [
-     {
-      "term": "Cultural ecosystem services",
-      "definition": "Non-material benefits people get from ecosystems, like mental rest and recreation."
-     },
-     {
-      "term": "Landscape composition and configuration",
-      "definition": "What types of land cover are present and how they are arranged spatially."
-     },
-     {
-      "term": "Supply-demand balance",
-      "definition": "Comparing the amount of ecosystem services provided by nature against what people need or use."
-     }
-    ],
-    "fit": "Provides a Global South megacity approach to mapping ecosystem service supply, demand mismatches, and user-calibrated landscape models."
-   },
-   "thesis": {
-    "why": "It shows how to connect landscape attributes to actual human benefits and evaluate supply-demand mismatches across a megacity in the Global South.",
-    "action": "Check how user perception data was calibrated and scaled to unstudied parks.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How reliable is scaling user perceptions from surveyed parks to all 106 parks in the megacity?",
-    "evidence": "The abstract states they calibrated service supply with user perception data and scaled those relationships to the entire park system.",
-    "limit": "The abstract does not explain the statistical transferability or error margins of scaling perception data across diverse neighborhoods.",
-    "check": "Verify the validation methods used to ensure user perception models hold true in parks where surveys were not conducted."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1016/j.ecoser.2026.101945",
-    "doi": "https://doi.org/10.1016/j.ecoser.2026.101945",
-    "venue": "Ecosystem Services",
-    "date": "2026-12-03",
-    "authors": [
-     "Douglas William Cirino",
-     "L. Román Carrasco",
-     "Jéssica Francine Felappi",
-     "Artur Lupinetti-Cunha",
-     "Gabriel Moreno Tarragó",
-     "Jean Paul Metzger"
+     "Kate A. Brauman",
+     "Hannah Peplinski",
+     "Jessica A. Balerna",
+     "Katherine K. Porterfield",
+     "Kristen L. Underwood",
+     "Gillian L. Galford"
     ],
     "n_authors": 6,
     "open_access": true,
@@ -262,336 +75,205 @@
    }
   },
   {
-   "id": "W7242475322",
-   "title": "Nature-based Solutions in African informal settlements: Advancing knowledge for water management",
-   "headline": "Nature-based solutions improve water in informal settlements",
+   "id": "W7242499395",
+   "title": "A review of model-based scenarios on biological invasions",
+   "headline": "Review of models for future biological invasions",
    "bullets": [
-    "Used mixed methods including interviews and spatial analysis in Diepsloot, South Africa.",
-    "Found NBS water management depends on community participation and local governance.",
-    "Extends urban concept transferability by focusing on African informal settlements."
+    "Synthesized 1,268 studies using model-based scenarios for biological invasions.",
+    "Found 81% use correlative models and climate change as the main driver (66%).",
+    "Highlights a need for more regional and local scale research and policy focus."
    ],
    "plain": {
-    "question": "How can nature-based solutions help manage water in informal settlements in Africa?",
-    "method": "Used a mix of data sources like interviews, workshops, spatial analysis, and a walk in a South African settlement.",
-    "finding": "Nature-based solutions can improve water management, but success relies heavily on community involvement.",
-    "why": "It shows that good water solutions need local knowledge and teamwork, not just technical designs."
+    "question": "How do computer models predict future plant and animal invasions?",
+    "method": "The authors reviewed 1,268 scientific papers that use computer models and future scenarios.",
+    "finding": "Most studies use simple matching models focused mostly on climate change rather than local details.",
+    "why": "This helps researchers see what models are missing so they can plan better environmental protections."
    },
    "full": {
-    "explainer": "Nature-based solutions can help make cities fairer and greener. However, most research comes from the Global North, making it hard to apply in informal settlements in the Global South. This paper looks at how nature-based solutions can help manage water in African informal settlements. The researchers used a qualitative mixed-methods approach with three phases and five evidence sources, including a knowledge synthesis, interviews, and grounded research in a settlement in Johannesburg, South Africa. This fieldwork involved spatial analysis, a workshop, and a walk through the area. They analyzed four themes: how these solutions are defined, what types work in informal areas, what issues they can fix, and their water impacts. The results show that nature-based solutions can improve water management and climate resilience. However, success depends on local context, strong community participation, good governance, and long-term commitment. Ultimately, the paper shows that effective projects need governance rooted in community knowledge and local values rather than technical design alone.",
+    "explainer": "Biological invasions harm nature and human well-being. To understand how these invasions might change in the future, researchers use computer models and scenarios. This paper looks at the first comprehensive review of this topic, analyzing 1,268 studies published in English. The authors checked what spatial and time scales were used, which species groups were studied, and what global change drivers were included. They found that most research relies heavily on correlative models—which map where species might live based on current conditions—and looks mostly at climate change as the main driver, covering 66% of studies. Other drivers like land-use change or local policies are studied much less. Through cluster analysis, the review found groups of studies focusing on short-term vertebrate changes, habitat suitability projections, and expert-based policy scenarios. While the field is growing fast, the authors suggest future work should focus more on regional and local scales to better inform environmental planning and management.",
     "caveats": [
-     "The study focuses specifically on African informal settlements, so transferability to other regions is limited.",
-     "Specific quantitative performance metrics for water management are not stated in the abstract."
+     "Only English-literature studies were included.",
+     "Not stated how non-model studies compare.",
+     "Not stated how local stakeholders evaluated the models."
     ],
     "jargon": [
      {
-      "term": "Nature-based solutions",
-      "definition": "Actions that protect, sustainably manage, and restore natural ecosystems to address societal challenges."
+      "term": "Biological invasions",
+      "definition": "The spread of non-native species into new areas, often harming local ecosystems."
      },
      {
-      "term": "Informal settlements",
-      "definition": "Residential areas where housing is built without official land rights, often lacking basic services."
+      "term": "Correlative modelling",
+      "definition": "A method that links species locations to environmental factors to map where they might survive."
      },
      {
-      "term": "Qualitative mixed-methods",
-      "definition": "A research approach combining multiple non-numerical types of data collection and analysis."
+      "term": "Cluster analysis",
+      "definition": "A statistical method used to group similar studies or data points together based on shared traits."
+     },
+     {
+      "term": "Policy-screening",
+      "definition": "Scenario types used to test the potential outcomes of different management decisions or rules."
      }
     ],
-    "fit": "Connects via informal settlement water management, Global South context, and governance approaches relevant to urban environmental planning."
+    "fit": "Shows how scenario modeling and drivers like climate and land-use change are applied broadly, relevant for environmental planning."
    },
    "thesis": {
-    "why": "It connects to informal settlements and the Global South, addressing how local governance and community context shape environmental planning outcomes.",
-    "action": "Check how their qualitative spatial analysis complements quantitative InVEST modeling.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How does the spatial analysis in Diepsloot actually inform the broader claims about water management success?",
-    "evidence": "The abstract mentions spatial analysis as one of five evidence sources alongside interviews and a workshop, but does not detail its specific outputs.",
-    "limit": "The abstract does not establish the exact spatial metrics or quantitative water impact measurements found by the spatial analysis.",
-    "check": "Verify how spatial analysis results were integrated with qualitative findings in the full text."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1038/s42949-026-00493-z",
-    "doi": "https://doi.org/10.1038/s42949-026-00493-z",
-    "venue": "npj Urban Sustainability",
-    "date": "2026-12-03",
-    "authors": [
-     "Christina Culwick Fatti",
-     "Carla-Leanne Washbourne",
-     "Inca Joubert",
-     "Samkelisiwe Khanyile"
-    ],
-    "n_authors": 4,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7242584228",
-   "title": "THE PHILOSOPHY OF SPATIAL EQUITY AND GOVERNANCE OF URBAN GREEN INFRASTRUCTURE: AN INTEGRATIVE CRITICAL REVIEW OF EVIDENCE THROUGH OCTOBER 2026",
-   "headline": "Green spaces often ignore justice and local needs.",
-   "bullets": [
-    "Reviewed 109 studies from 2022 to 2026 on urban green infrastructure and spatial equity.",
-    "Found gaps between ecological goals and equitable distribution of community benefits.",
-    "Proposes a six-stage framework for justice-centered green infrastructure siting."
-   ],
-   "plain": {
-    "question": "How do green space projects affect environmental justice and community benefits?",
-    "method": "A critical review of 109 studies and abstracts published between 2022 and 2026.",
-    "finding": "Projects often optimize ecology while ignoring community needs, rights, and displacement risks.",
-    "why": "Poor planning can cause environmental injustice, so a new six-stage justice framework is needed."
-   },
-   "full": {
-    "explainer": "Urban green infrastructure is often built to help cities adapt to climate change. However, where these parks and green spaces are placed can actually worsen environmental injustice if planners ignore the history, needs, and involvement of local communities. This review looks at 109 studies published between 2022 and 2026 to see how environmental justice connects with spatial priorities, ecosystem service access, governance, and long-term success. The findings show that there is still a big gap between making ecosystems perform well and sharing community benefits fairly. True justice requires more than just sharing benefits; it means involving the community, recognizing their rights, fixing past wrongs, and protecting them from being forced out of their neighborhoods. While geospatial tools and participatory mapping can help, big technical and financial barriers remain. To fix this, the paper suggests a six-stage justice-centered framework that includes looking at history, asking communities what they need, checking technical feasibility, managing trade-offs, adding safeguards, and doing long-term checks.",
-    "caveats": [
-     "The review relies on 109 bibliographic records and their abstracts rather than full text for every record.",
-     "Specific empirical results from the individual reviewed studies are not detailed beyond broad syntheses."
-    ],
-    "jargon": [
-     {
-      "term": "Urban green infrastructure",
-      "definition": "Network of natural and semi-natural areas designed to deliver ecosystem services and climate solutions."
-     },
-     {
-      "term": "Environmental justice",
-      "definition": "Fair treatment and meaningful involvement of all people regarding environmental policies and decisions."
-     },
-     {
-      "term": "Ecosystem service access",
-      "definition": "The ability of people to reach and benefit from services provided by nature in cities."
-     },
-     {
-      "term": "Geospatial modeling",
-      "definition": "Computer-based tools used to analyze geographic data and map spatial relationships."
-     }
-    ],
-    "fit": "Connects governance, spatial equity, and urban green infrastructure planning to challenges relevant in the Global South and Kabul."
-   },
-   "thesis": {
-    "why": "It connects spatial equity and governance with ecosystem service access, addressing the social side of environmental planning in the Global South.",
-    "action": "Check the six-stage justice framework to see how it can guide equitable green infrastructure planning.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How can a six-stage framework be applied in data-scarce and conflict-affected settings like Kabul?",
-    "evidence": "The abstract notes future research should examine how the framework operates across different governance contexts, especially underrepresented Global South cities.",
-    "limit": "The abstract does not provide empirical data on how the proposed six-stage framework performs in real-world case studies.",
-    "check": "Review the full paper to see if specific Global South examples or data-scarce governance challenges are analyzed."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.56670/jsrd.v8i2.1855",
-    "doi": "https://doi.org/10.56670/jsrd.v8i2.1855",
-    "venue": "Journal of Scientech Research and Development",
-    "date": "2026-12-03",
-    "authors": [
-     "Nurhayati Doda",
-     "Hasim Hasim",
-     "Mahludin H. Baruwadi",
-     "Weny J.A. Musa"
-    ],
-    "n_authors": 4,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7242480954",
-   "title": "A parsimonious assessment of carbon stock in an urban food forest in Harare, Zimbabwe",
-   "headline": "Urban food forests help store carbon",
-   "bullets": [
-    "Tested a simple way to measure carbon in a Harare urban food forest using 18 trees.",
-    "Found the urban food forest holds about 15 tons of carbon stock per hectare.",
-    "Shows urban food forests can boost urban food security and help fight climate change."
-   ],
-   "plain": {
-    "question": "How much carbon is stored in an urban food forest in Zimbabwe?",
-    "method": "Measured tree sizes with simple tools and used existing formulas to estimate carbon.",
-    "finding": "The urban food forest holds about 15 tons of carbon per hectare.",
-    "why": "It shows urban gardens can help fight climate change while providing food."
-   },
-   "full": {
-    "explainer": "Urban food forests are areas where people grow food and trees in cities. Until now, scientists did not pay much attention to how well these spaces store carbon. This study looks at an urban food forest in Harare, Zimbabwe, to see how much carbon it holds. The researchers wanted to find out if regular urban farmers could use simple tools to measure carbon without complicated science equipment. They collected height and width measurements from 18 trees across ten fruit tree species and one plant using a measuring stick and tape. They combined these measurements with existing data on wood types to calculate plant weight and carbon storage. The results show that the food forest holds about 15 tons of carbon per hectare. A statistical test showed that trunk thickness is the main factor determining carbon amount. The paper concludes that urban food forests can store carbon at levels similar to or even higher than local natural woodlands. This means urban food forests are useful not just for feeding people, but also for slowing down climate change.",
-    "caveats": [
-     "Based on a single-site case study involving only 18 trees.",
-     "Data on wood density and carbon fractions came from secondary sources."
-    ],
-    "jargon": [
-     {
-      "term": "Urban Food Forests",
-      "definition": "Gardens or orchards in cities where people grow food trees and plants."
-     },
-     {
-      "term": "Carbon Stock",
-      "definition": "The total amount of carbon stored in plants and trees."
-     },
-     {
-      "term": "Allometric Equations",
-      "definition": "Mathematical formulas used to estimate a plant's weight using size measurements."
-     },
-     {
-      "term": "Parsimonious",
-      "definition": "Using simple methods, tools, and data to explain something."
-     }
-    ],
-    "fit": "It explores urban ecosystem services and vegetation carbon storage in the Global South using a participatory approach."
-   },
-   "thesis": {
-    "why": "It links urban vegetation to climate regulation services in the Global South, offering a simple assessment method that connects to urban ecosystem service mapping.",
-    "action": "Check if their simple field formulas can be adapted for data-scarce or informal urban settings.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Can a finding based on just 18 trees reliably represent an entire hectare?",
-    "evidence": "The study calculates 15 tons per hectare based on a single-site case study involving only 18 trees.",
-    "limit": "We cannot establish wider regional accuracy or long-term carbon storage capacity from this snapshot.",
-    "check": "Verify how the per-hectare scaling was calculated from the small sample size."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.3389/fenvs.2026.1967276",
-    "doi": "https://doi.org/10.3389/fenvs.2026.1967276",
-    "venue": "Frontiers in Environmental Science",
-    "date": "2026-12-03",
-    "authors": [
-     "Geoffrey Mukwada"
-    ],
-    "n_authors": 1,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7242401403",
-   "title": "Integrating Urban–Rural Functional Zones into a Multi-Scale Assessment of Ecosystem Service Supply–Demand Mismatches: A Case Study of the Shandong Peninsula Urban Agglomeration",
-   "headline": "Ecosystem service supply and demand in Shandong Peninsula",
-   "bullets": [
-    "Used InVEST and indicators across multiple spatial scales from 2000 to 2020.",
-    "Found an overall surplus that declined over time, varying by functional zones.",
-    "Shows value of adding functional zones to multi-scale ecosystem assessments."
-   ],
-   "plain": {
-    "question": "How do nature's benefits supply and demand mismatch across different urban and rural zones?",
-    "method": "We measured ecosystem benefits using computer models and indicators across different map sizes and zones.",
-    "finding": "The overall surplus of benefits dropped over time, with lower benefits in busy urban areas.",
-    "why": "It helps planners manage nature's benefits better across different areas."
-   },
-   "full": {
-    "explainer": "As cities grow fast, the balance between what nature provides and what people need changes. This paper looks at the Shandong Peninsula Urban Agglomeration to see how ecosystem services supply and demand mismatch. Instead of just using simple grid squares or government boundaries, the researchers added urban-rural functional zones to their study. They looked at three scales: a 1-kilometer grid, functional zones, and counties, comparing the years 2000 and 2020. They used the InVEST model and indicator-based approaches to measure supply and demand. They also used a statistical tool to check which factors influenced these patterns. The results showed that while the area kept an overall surplus of ecosystem services, this surplus got weaker over time. High surplus values were found in mountains, hills, and coasts, while low values sat in urban centers. Different factors drove these patterns at different scales and in different zones, proving that adding functional zones gives better insights for regional planning.",
-    "caveats": [
-     "The study focuses specifically on the Shandong Peninsula Urban Agglomeration.",
-     "It relies on the InVEST model and indicator-based approaches for quantification."
-    ],
-    "jargon": [
-     {
-      "term": "Ecosystem services",
-      "definition": "The benefits that humans freely gain from natural environments and properly functioning ecosystems."
-     },
-     {
-      "term": "InVEST model",
-      "definition": "A computer software tool used to map and value the goods and services from nature."
-     },
-     {
-      "term": "Spatial heterogeneity",
-      "definition": "The complexity and variation of a property across different geographic locations."
-     }
-    ],
-    "fit": "Demonstrates multi-scale assessment and functional zones for ecosystem services, useful for urban planning frameworks."
-   },
-   "thesis": {
-    "why": "It provides a multi-scale spatial assessment method and analyzes supply-demand mismatches, linking directly to spatial modeling goals.",
-    "action": "Check how the study handles the scale-dependent explanatory power of different factors.",
+    "why": "It shows how global change drivers and scenario types are modeled, which parallels land-change and ecosystem service scenario comparisons.",
+    "action": "Check how the review categorizes land-use change drivers versus climate drivers.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Does the choice of functional zones artificially drive the observed differences in explanatory factors?",
-    "evidence": "The abstract notes that different factors showed high explanatory power in old urban, new urban, and rural zones.",
-    "limit": "The abstract does not establish causal links between specific planning policies and the changing surplus.",
-    "check": "Verify how urban-rural functional zones were formally delineated in the study area."
+    "question": "Can global-scale biological invasion models be reliably downscaled for urban and regional environmental planning?",
+    "evidence": "The abstract notes a dominance of large-scale exploratory models and explicitly recommends an increased focus on regional and local scales.",
+    "limit": "The abstract does not provide specific technical methods for downscaling global biological models to local urban areas.",
+    "check": "Verify if the paper discusses transferring global invasion models to data-scarce local environments."
    },
-   "relevance": 3,
-   "watch": null,
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.3390/land15122360",
-    "doi": "https://doi.org/10.3390/land15122360",
-    "venue": "Land",
+    "url": "https://doi.org/10.32942/x2qq58",
+    "doi": "https://doi.org/10.32942/x2qq58",
+    "venue": "EcoEvoRxiv",
     "date": "2026-12-03",
     "authors": [
-     "Xiaoli Tai",
-     "Yuyang Liu",
-     "Wu Xiao"
+     "Bernd Lenzner",
+     "Helen Elizabeth Roy",
+     "Ryan Blanchard",
+     "María Castillo",
+     "Quentin J Groom",
+     "Makihiko Ikegami"
     ],
-    "n_authors": 3,
+    "n_authors": 34,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7242241945",
-   "title": "Top predator contributes synergies of biodiversity and ecosystem service but depends on efficient governance",
-   "headline": "Top predators boost nature benefits via good governance",
+   "id": "W7242612780",
+   "title": "Are large branchiopods ecosystem engineers in temporary ponds?",
+   "headline": "Large branchiopods act as real ecosystem engineers",
    "bullets": [
-    "Mapped carbon, water, and habitat across global tiger ranges using spatial data.",
-    "Found tiger areas have higher ecosystem services and synergy hotspots.",
-    "Shows large animal protection needs strong governance for global sustainability."
+    "Tested branchiopods in outdoor pond tanks in Poland and Spain",
+    "Showed they change water nutrients, turbidity, and animal life",
+    "Conserving these temporary ponds supports water health and people"
    ],
    "plain": {
-    "question": "Does protecting top predators help both wildlife and nature's benefits for people?",
-    "method": "Compared maps of tiger areas with non-tiger forests using matched environmental data.",
-    "finding": "Tiger areas have much higher ecosystem benefits and synergy hotspots than other forests.",
-    "why": "Proves top predator protection helps overall nature, but needs good government rules to work."
+    "question": "Do certain shrimp-like water animals actually change how temporary ponds work?",
+    "method": "They used outdoor water tanks in Poland and Spain to test different groups of these animals together.",
+    "finding": "Yes, they changed nutrient levels, water cloudiness, and reduced mosquito larvae and algae.",
+    "why": "It proves these animals are true ecosystem engineers that help maintain pond health and human well-being."
    },
    "full": {
-    "explainer": "The study looks at whether protecting top predators, specifically tigers, helps both biodiversity and nature's benefits for humans. The researchers combined multiple spatial maps across the global tiger range to measure three key things: carbon storage, habitat quality, and water retention. By using matching techniques to compare areas with and without tigers under similar environmental conditions, they found that tiger ranges consistently support higher levels of these ecosystem services and contain significantly more synergy hotspots—areas where multiple benefits overlap. Furthermore, persistent tiger areas maintain the highest service levels, and newly protected tiger areas show boosts in carbon storage. However, these benefits do not happen in a vacuum. The study shows that different ecological factors drive these benefits, such as vegetation greenness for carbon, low human pressure for habitat quality, and forest vertical structure for water. Crucially, the overall success depends heavily on human systems: countries with better governance show diverse, balanced drivers supporting these ecosystems, while weaker governance relies on oversimplified paths. This means protecting large animals helps nature, but only if governments are strong enough to support it.",
+    "explainer": "The study looks at whether large branchiopod crustaceans—which are special types of shrimp-like animals living in temporary ponds—act as true ecosystem engineers. Often, scientists use this term too loosely without strong proof. To test this, researchers ran experiments using outdoor water tanks in Poland and Spain, looking at three groups of these animals: fairy shrimp, tadpole shrimp, and clam shrimp. They found that different groups had distinct impacts. Predatory tadpole shrimp made the water cloudier, increased nutrients like phosphorus, and lowered nitrogen compounds while reducing mosquito larvae. Clam shrimp also changed nitrogen levels. Fairy shrimp lowered algae amounts. When multiple groups lived together, they interacted to create combined effects that you could not predict by looking at one group alone. This proves these animals genuinely shape their environment, nutrient levels, and community structures. Because temporary ponds are disappearing, losing these animals harms ecosystem functions, while keeping them helps maintain nature and human health by controlling pests.",
     "caveats": [
-     "Not stated whether these findings apply directly to urban ecosystems or Kabul.",
-     "Not stated how local communities or urban residents interact with these protected ranges."
+     "Study was limited to temporary ponds in Poland and Spain",
+     "Not stated how long the mesocosm experiments lasted"
     ],
     "jargon": [
      {
-      "term": "Synergy hotspots",
-      "definition": "Areas where multiple ecosystem services and biodiversity overlap and reinforce each other."
+      "term": "ecosystem engineers",
+      "definition": "Organisms that have a large, disproportionate impact on their community structure and functioning."
      },
      {
-      "term": "Propensity score matching",
-      "definition": "A statistical method used to compare areas with and without tigers that share similar environments."
+      "term": "mesocosms",
+      "definition": "Controlled outdoor experimental setups that mimic natural environmental conditions."
      },
      {
-      "term": "Carbon sequestration",
-      "definition": "The process of capturing and storing carbon dioxide from the atmosphere into vegetation and soil."
+      "term": "phytoplankton",
+      "definition": "Tiny microscopic algae living in water bodies."
      },
      {
-      "term": "Ecosystem services",
-      "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
+      "term": "turbidity",
+      "definition": "The cloudiness or haziness of water caused by suspended particles."
      }
     ],
-    "fit": "Connects to spatial modeling, ecosystem service bundles, habitat quality, and how governance shapes environmental planning outcomes."
+    "fit": "Connects to ecosystem service supply, habitat quality, and how organisms provide natural benefits like water health and pest control."
    },
    "thesis": {
-    "why": "It links habitat quality, water retention, and service synergies with spatial modeling and governance, matching the student's focus on planning and ecosystem services.",
-    "action": "Check how they mapped habitat quality and water retention to see if the methods fit your GIS workflow.",
+    "why": "Provides empirical evidence on how specific organisms drive ecosystem functions and service supply, relevant to evaluating habitat quality and natural benefits.",
+    "action": "Check how organism-driven service supply is modeled or valued in your broader urban ecosystem literature.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How do we know the tiger caused these benefits rather than pre-existing remote conditions?",
-    "evidence": "The study uses propensity score matching on environmentally comparable areas, but governance and human pressure also heavily shape the outcomes.",
-    "limit": "The abstract does not prove direct causation by tigers alone, nor does it test urban or semi-arid contexts like Kabul.",
-    "check": "Examine the full paper to see how they separated tiger presence effects from strict protected area management rules."
+    "question": "Can controlled mesocosm experiments reliably predict organism impacts in complex, human-modified urban wetlands?",
+    "evidence": "The study relies on controlled mesocosm experiments in natural temporary ponds in Poland and Spain.",
+    "limit": "It cannot establish how these interactive organism effects scale up to highly altered or urbanized water bodies.",
+    "check": "Verify if the full paper discusses how these findings apply outside of relatively pristine temporary ponds."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "source": {
+    "url": "https://doi.org/10.22541/authorea.15013309/v1",
+    "doi": "https://doi.org/10.22541/authorea.15013309/v1",
+    "venue": "Authorea",
+    "date": "2026-12-03",
+    "authors": [
+     "Marina Tomás‐Martín",
+     "Daniel Fajfer",
+     "Carmen Díaz‐Paniagua",
+     "Luc Brendonck",
+     "Laïla Rhazi",
+     "Bartłomiej Gołdyn"
+    ],
+    "n_authors": 8,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7242624484",
+   "title": "The evolving face of spatial justice: mapping global research frontiers and intellectual horizons",
+   "headline": "Mapping global spatial justice research from 1989 to 2025",
+   "bullets": [
+    "Analyzed 4,895 documents from 1989 to 2025 using network analysis tools to map themes.",
+    "Revealed eight distinct thematic clusters, including ecosystem services and climate justice.",
+    "Shows a shift from abstract ideas to integrated environmental and health approaches."
+   ],
+   "plain": {
+    "question": "How has global research on spatial justice evolved from 1989 to 2025?",
+    "method": "Examined 4,895 documents using word and network analysis software to find groups of topics.",
+    "finding": "Found eight main groups, showing a move toward environmental, health, and energy topics.",
+    "why": "It helps researchers see how justice studies changed and where urban planning needs to grow."
+   },
+   "full": {
+    "explainer": "This paper looks at how researchers around the world have studied spatial justice—meaning fairness in how space, resources, and urban benefits are shared—over the past several decades. By looking at nearly 5,000 documents published between 1989 and 2025, the study uses computer tools to map out how different topics relate to one another. The analysis uncovers eight distinct themes, ranging from housing and transportation equity to climate change, public health, and green space accessibility. The results show a big change over time: instead of just looking at physical space and abstract theories, researchers now focus much more on environmental issues, health, and energy. The authors suggest that future studies need to bring these specialized topics together into broader urban planning and governance frameworks.",
+    "caveats": [
+     "The study only analyzes documents indexed in the Web of Science database.",
+     "Not stated whether regional differences in the Global South were separately evaluated."
+    ],
+    "jargon": [
+     {
+      "term": "co-word analysis",
+      "definition": "A text-mining method that looks at words appearing together to map research themes."
+     },
+     {
+      "term": "spatial justice",
+      "definition": "Fairness and equitable distribution of resources, services, and opportunities across space."
+     }
+    ],
+    "fit": "Connects to environmental justice, urban green space accessibility, and integrating ecosystem services into urban planning frameworks."
+   },
+   "thesis": {
+    "why": "It connects theoretical dimensions of justice with ecosystem services and urban green spaces, touching upon topics relevant to environmental planning.",
+    "action": "Check cluster six to see how ecosystem services intersect with food and theoretical justice.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How does this global mapping of spatial justice apply to data-scarce or conflict-affected cities in the Global South?",
+    "evidence": "The abstract discusses global research trends from 4,895 documents but does not mention specific local contexts like Kabul or the Global South.",
+    "limit": "The abstract does not establish whether these eight thematic clusters appear equally in developing or conflict-affected urban settings.",
+    "check": "Verify if the full paper discusses regional biases in the Web of Science database regarding the Global South."
    },
    "relevance": 3,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1126/sciadv.aej1024",
-    "doi": "https://doi.org/10.1126/sciadv.aej1024",
-    "venue": "Science Advances",
-    "date": "2026-12-02",
+    "url": "https://doi.org/10.1080/21650020.2026.2772169",
+    "doi": "https://doi.org/10.1080/21650020.2026.2772169",
+    "venue": "Urban Planning and Transport Research",
+    "date": "2026-12-03",
     "authors": [
-     "Yuting Shao",
-     "Jianping Ge",
-     "Tianming Wang"
+     "Saleh Rahimi",
+     "Siavash Gholipoor",
+     "Faramarz Soheili"
     ],
     "n_authors": 3,
     "open_access": true,
@@ -599,30 +281,5 @@
    }
   }
  ],
- "more": [
-  {
-   "title": "Making people ‘platform-ready’ – building e-commerce competence through university collaborations in the…",
-   "url": "https://doi.org/10.1080/23792949.2026.2757227",
-   "venue": "Area Development and Policy",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Topography shapes surface urban heat island controls with implications for green infrastructure cooling…",
-   "url": "https://doi.org/10.1016/j.scs.2026.108185",
-   "venue": "Sustainable Cities and Society",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "TEMPORARY FUNCTIONAL AND ENVIRONMENTAL SELECTION OF ORNAMENTAL PLANTS FOR SUSTAINABLE GARDEN DESIGN IN HOT…",
-   "url": "https://bulletin.ouk.kz/index.php/bulletin/article/view/269",
-   "venue": "Kyzylorda Scholarly Review",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Nitrogen and zinc fertilization effects on nutrient uptake, apparent nutrient-use efficiency, and economics…",
-   "url": "https://doi.org/10.14719/pst.18895",
-   "venue": "Plant Science Today",
-   "date": "2026-12-03"
-  }
- ]
+ "more": []
 }

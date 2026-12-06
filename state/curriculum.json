@@ -1,11 +1,6 @@
 {
  "queue": [
   {
-   "term": "Ecosystem services and poverty alleviation",
-   "area": "Human well-being",
-   "kind": "concept"
-  },
-  {
    "term": "Equitable benefit sharing in PES",
    "area": "Payments for ecosystem services",
    "kind": "policy"
@@ -34,6 +29,206 @@
    "term": "Participatory monitoring of resources",
    "area": "Natural resource management",
    "kind": "method"
+  },
+  {
+   "term": "Ecosystem service supply versus actual delivery",
+   "area": "urban ecosystem service theory",
+   "kind": "concept"
+  },
+  {
+   "term": "Social-ecological systems framework in arid cities",
+   "area": "social-ecological systems framework",
+   "kind": "framework"
+  },
+  {
+   "term": "Semi-arid land-cover classification challenges",
+   "area": "land-cover change modeling",
+   "kind": "method"
+  },
+  {
+   "term": "Urban heat island microclimate mechanisms",
+   "area": "urban cooling and heat mitigation",
+   "kind": "concept"
+  },
+  {
+   "term": "Curve number method in data-scarce regions",
+   "area": "stormwater runoff retention",
+   "kind": "method"
+  },
+  {
+   "term": "InVEST habitat quality model calibration",
+   "area": "habitat quality assessment",
+   "kind": "method"
+  },
+  {
+   "term": "GIS-based accessibility metrics for green space",
+   "area": "urban nature access",
+   "kind": "method"
+  },
+  {
+   "term": "Informal hillside settlement morphology typologies",
+   "area": "informal settlement dynamics",
+   "kind": "classic_idea"
+  },
+  {
+   "term": "Green-blue infrastructure definitions in semi-arid zones",
+   "area": "green-blue infrastructure planning",
+   "kind": "concept"
+  },
+  {
+   "term": "Distributive environmental justice in urban planning",
+   "area": "environmental justice and governance",
+   "kind": "concept"
+  },
+  {
+   "term": "Ecosystem service cascade model applications",
+   "area": "urban ecosystem service theory",
+   "kind": "framework"
+  },
+  {
+   "term": "Vulnerability assessment in social-ecological systems",
+   "area": "social-ecological systems framework",
+   "kind": "method"
+  },
+  {
+   "term": "Cellular automata land change modeling",
+   "area": "land-cover change modeling",
+   "kind": "method"
+  },
+  {
+   "term": "Remote sensing of land surface temperature",
+   "area": "urban cooling and heat mitigation",
+   "kind": "method"
+  },
+  {
+   "term": "InVEST annual water yield model parameters",
+   "area": "stormwater runoff retention",
+   "kind": "method"
+  },
+  {
+   "term": "Landscape fragmentation metrics for biodiversity",
+   "area": "habitat quality assessment",
+   "kind": "concept"
+  },
+  {
+   "term": "Equity in urban nature distribution",
+   "area": "urban nature access",
+   "kind": "concept"
+  },
+  {
+   "term": "Informal flatland settlement expansion patterns",
+   "area": "informal settlement dynamics",
+   "kind": "classic_idea"
+  },
+  {
+   "term": "Peri-urban agriculture multifunctionality",
+   "area": "green-blue infrastructure planning",
+   "kind": "concept"
+  },
+  {
+   "term": "Procedural justice in urban environmental governance",
+   "area": "environmental justice and governance",
+   "kind": "concept"
+  },
+  {
+   "term": "Ecosystem service bundles in urban landscapes",
+   "area": "urban ecosystem service theory",
+   "kind": "concept"
+  },
+  {
+   "term": "Panarchy and cross-scale urban resilience",
+   "area": "social-ecological systems framework",
+   "kind": "classic_idea"
+  },
+  {
+   "term": "Land-change model validation and error matrices",
+   "area": "land-cover change modeling",
+   "kind": "method"
+  },
+  {
+   "term": "Vegetation indices for urban cooling estimation",
+   "area": "urban cooling and heat mitigation",
+   "kind": "method"
+  },
+  {
+   "term": "Sponge city concepts in arid environments",
+   "area": "stormwater runoff retention",
+   "kind": "policy"
+  },
+  {
+   "term": "Species-area relationships in urban matrices",
+   "area": "habitat quality assessment",
+   "kind": "classic_idea"
+  },
+  {
+   "term": "Perceived versus actual urban nature access",
+   "area": "urban nature access",
+   "kind": "concept"
+  },
+  {
+   "term": "In-situ upgrading of informal settlements",
+   "area": "informal settlement dynamics",
+   "kind": "policy"
+  },
+  {
+   "term": "Nature-based solutions for arid climate adaptation",
+   "area": "green-blue infrastructure planning",
+   "kind": "policy"
+  },
+  {
+   "term": "Polycentric governance in fragmented urban contexts",
+   "area": "environmental justice and governance",
+   "kind": "framework"
+  },
+  {
+   "term": "Plural valuation of urban nature",
+   "area": "urban ecosystem service theory",
+   "kind": "concept"
+  },
+  {
+   "term": "Social-ecological traps in developing cities",
+   "area": "social-ecological systems framework",
+   "kind": "concept"
+  },
+  {
+   "term": "Scenario comparison for future urban development",
+   "area": "land-cover change modeling",
+   "kind": "method"
+  },
+  {
+   "term": "Cooling distance decay of green spaces",
+   "area": "urban cooling and heat mitigation",
+   "kind": "concept"
+  },
+  {
+   "term": "Uncertainty assessment in hydrological ecosystem modeling",
+   "area": "stormwater runoff retention",
+   "kind": "method"
+  },
+  {
+   "term": "Spatial mismatch in urban conservation planning",
+   "area": "habitat quality assessment",
+   "kind": "concept"
+  },
+  {
+   "term": "Environmental justice implications of greening",
+   "area": "urban nature access",
+   "kind": "concept"
+  },
+  {
+   "term": "Causal inference in settlement status studies",
+   "area": "informal settlement dynamics",
+   "kind": "method"
+  },
+  {
+   "term": "Transferability of green infrastructure frameworks",
+   "area": "green-blue infrastructure planning",
+   "kind": "concept"
+  },
+  {
+   "term": "Institutional barriers to environmental planning",
+   "area": "environmental justice and governance",
+   "kind": "concept"
   }
  ],
  "done": [
@@ -104,6 +299,8 @@
   "Environmental justice movements",
   "heterogeneous infrastructure configurations",
   "Deforestation trajectory analysis",
-  "ontologies"
+  "ontologies",
+  "Ecosystem services and poverty alleviation",
+  "Instalment-to-income benchmark"
  ]
 }

@@ -524,6 +524,212 @@
   }
  },
  {
+  "id": "W7242499395",
+  "title": "A review of model-based scenarios on biological invasions",
+  "headline": "Review of models for future biological invasions",
+  "bullets": [
+   "Synthesized 1,268 studies using model-based scenarios for biological invasions.",
+   "Found 81% use correlative models and climate change as the main driver (66%).",
+   "Highlights a need for more regional and local scale research and policy focus."
+  ],
+  "plain": {
+   "question": "How do computer models predict future plant and animal invasions?",
+   "method": "The authors reviewed 1,268 scientific papers that use computer models and future scenarios.",
+   "finding": "Most studies use simple matching models focused mostly on climate change rather than local details.",
+   "why": "This helps researchers see what models are missing so they can plan better environmental protections."
+  },
+  "full": {
+   "explainer": "Biological invasions harm nature and human well-being. To understand how these invasions might change in the future, researchers use computer models and scenarios. This paper looks at the first comprehensive review of this topic, analyzing 1,268 studies published in English. The authors checked what spatial and time scales were used, which species groups were studied, and what global change drivers were included. They found that most research relies heavily on correlative models—which map where species might live based on current conditions—and looks mostly at climate change as the main driver, covering 66% of studies. Other drivers like land-use change or local policies are studied much less. Through cluster analysis, the review found groups of studies focusing on short-term vertebrate changes, habitat suitability projections, and expert-based policy scenarios. While the field is growing fast, the authors suggest future work should focus more on regional and local scales to better inform environmental planning and management.",
+   "caveats": [
+    "Only English-literature studies were included.",
+    "Not stated how non-model studies compare.",
+    "Not stated how local stakeholders evaluated the models."
+   ],
+   "jargon": [
+    {
+     "term": "Biological invasions",
+     "definition": "The spread of non-native species into new areas, often harming local ecosystems."
+    },
+    {
+     "term": "Correlative modelling",
+     "definition": "A method that links species locations to environmental factors to map where they might survive."
+    },
+    {
+     "term": "Cluster analysis",
+     "definition": "A statistical method used to group similar studies or data points together based on shared traits."
+    },
+    {
+     "term": "Policy-screening",
+     "definition": "Scenario types used to test the potential outcomes of different management decisions or rules."
+    }
+   ],
+   "fit": "Shows how scenario modeling and drivers like climate and land-use change are applied broadly, relevant for environmental planning."
+  },
+  "thesis": {
+   "why": "It shows how global change drivers and scenario types are modeled, which parallels land-change and ecosystem service scenario comparisons.",
+   "action": "Check how the review categorizes land-use change drivers versus climate drivers.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can global-scale biological invasion models be reliably downscaled for urban and regional environmental planning?",
+   "evidence": "The abstract notes a dominance of large-scale exploratory models and explicitly recommends an increased focus on regional and local scales.",
+   "limit": "The abstract does not provide specific technical methods for downscaling global biological models to local urban areas.",
+   "check": "Verify if the paper discusses transferring global invasion models to data-scarce local environments."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.32942/x2qq58",
+   "doi": "https://doi.org/10.32942/x2qq58",
+   "venue": "EcoEvoRxiv",
+   "date": "2026-12-03",
+   "authors": [
+    "Bernd Lenzner",
+    "Helen Elizabeth Roy",
+    "Ryan Blanchard",
+    "María Castillo",
+    "Quentin J Groom",
+    "Makihiko Ikegami"
+   ],
+   "n_authors": 34,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7242612780",
+  "title": "Are large branchiopods ecosystem engineers in temporary ponds?",
+  "headline": "Large branchiopods act as real ecosystem engineers",
+  "bullets": [
+   "Tested branchiopods in outdoor pond tanks in Poland and Spain",
+   "Showed they change water nutrients, turbidity, and animal life",
+   "Conserving these temporary ponds supports water health and people"
+  ],
+  "plain": {
+   "question": "Do certain shrimp-like water animals actually change how temporary ponds work?",
+   "method": "They used outdoor water tanks in Poland and Spain to test different groups of these animals together.",
+   "finding": "Yes, they changed nutrient levels, water cloudiness, and reduced mosquito larvae and algae.",
+   "why": "It proves these animals are true ecosystem engineers that help maintain pond health and human well-being."
+  },
+  "full": {
+   "explainer": "The study looks at whether large branchiopod crustaceans—which are special types of shrimp-like animals living in temporary ponds—act as true ecosystem engineers. Often, scientists use this term too loosely without strong proof. To test this, researchers ran experiments using outdoor water tanks in Poland and Spain, looking at three groups of these animals: fairy shrimp, tadpole shrimp, and clam shrimp. They found that different groups had distinct impacts. Predatory tadpole shrimp made the water cloudier, increased nutrients like phosphorus, and lowered nitrogen compounds while reducing mosquito larvae. Clam shrimp also changed nitrogen levels. Fairy shrimp lowered algae amounts. When multiple groups lived together, they interacted to create combined effects that you could not predict by looking at one group alone. This proves these animals genuinely shape their environment, nutrient levels, and community structures. Because temporary ponds are disappearing, losing these animals harms ecosystem functions, while keeping them helps maintain nature and human health by controlling pests.",
+   "caveats": [
+    "Study was limited to temporary ponds in Poland and Spain",
+    "Not stated how long the mesocosm experiments lasted"
+   ],
+   "jargon": [
+    {
+     "term": "ecosystem engineers",
+     "definition": "Organisms that have a large, disproportionate impact on their community structure and functioning."
+    },
+    {
+     "term": "mesocosms",
+     "definition": "Controlled outdoor experimental setups that mimic natural environmental conditions."
+    },
+    {
+     "term": "phytoplankton",
+     "definition": "Tiny microscopic algae living in water bodies."
+    },
+    {
+     "term": "turbidity",
+     "definition": "The cloudiness or haziness of water caused by suspended particles."
+    }
+   ],
+   "fit": "Connects to ecosystem service supply, habitat quality, and how organisms provide natural benefits like water health and pest control."
+  },
+  "thesis": {
+   "why": "Provides empirical evidence on how specific organisms drive ecosystem functions and service supply, relevant to evaluating habitat quality and natural benefits.",
+   "action": "Check how organism-driven service supply is modeled or valued in your broader urban ecosystem literature.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can controlled mesocosm experiments reliably predict organism impacts in complex, human-modified urban wetlands?",
+   "evidence": "The study relies on controlled mesocosm experiments in natural temporary ponds in Poland and Spain.",
+   "limit": "It cannot establish how these interactive organism effects scale up to highly altered or urbanized water bodies.",
+   "check": "Verify if the full paper discusses how these findings apply outside of relatively pristine temporary ponds."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.22541/authorea.15013309/v1",
+   "doi": "https://doi.org/10.22541/authorea.15013309/v1",
+   "venue": "Authorea",
+   "date": "2026-12-03",
+   "authors": [
+    "Marina Tomás‐Martín",
+    "Daniel Fajfer",
+    "Carmen Díaz‐Paniagua",
+    "Luc Brendonck",
+    "Laïla Rhazi",
+    "Bartłomiej Gołdyn"
+   ],
+   "n_authors": 8,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7242624484",
+  "title": "The evolving face of spatial justice: mapping global research frontiers and intellectual horizons",
+  "headline": "Mapping global spatial justice research from 1989 to 2025",
+  "bullets": [
+   "Analyzed 4,895 documents from 1989 to 2025 using network analysis tools to map themes.",
+   "Revealed eight distinct thematic clusters, including ecosystem services and climate justice.",
+   "Shows a shift from abstract ideas to integrated environmental and health approaches."
+  ],
+  "plain": {
+   "question": "How has global research on spatial justice evolved from 1989 to 2025?",
+   "method": "Examined 4,895 documents using word and network analysis software to find groups of topics.",
+   "finding": "Found eight main groups, showing a move toward environmental, health, and energy topics.",
+   "why": "It helps researchers see how justice studies changed and where urban planning needs to grow."
+  },
+  "full": {
+   "explainer": "This paper looks at how researchers around the world have studied spatial justice—meaning fairness in how space, resources, and urban benefits are shared—over the past several decades. By looking at nearly 5,000 documents published between 1989 and 2025, the study uses computer tools to map out how different topics relate to one another. The analysis uncovers eight distinct themes, ranging from housing and transportation equity to climate change, public health, and green space accessibility. The results show a big change over time: instead of just looking at physical space and abstract theories, researchers now focus much more on environmental issues, health, and energy. The authors suggest that future studies need to bring these specialized topics together into broader urban planning and governance frameworks.",
+   "caveats": [
+    "The study only analyzes documents indexed in the Web of Science database.",
+    "Not stated whether regional differences in the Global South were separately evaluated."
+   ],
+   "jargon": [
+    {
+     "term": "co-word analysis",
+     "definition": "A text-mining method that looks at words appearing together to map research themes."
+    },
+    {
+     "term": "spatial justice",
+     "definition": "Fairness and equitable distribution of resources, services, and opportunities across space."
+    }
+   ],
+   "fit": "Connects to environmental justice, urban green space accessibility, and integrating ecosystem services into urban planning frameworks."
+  },
+  "thesis": {
+   "why": "It connects theoretical dimensions of justice with ecosystem services and urban green spaces, touching upon topics relevant to environmental planning.",
+   "action": "Check cluster six to see how ecosystem services intersect with food and theoretical justice.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How does this global mapping of spatial justice apply to data-scarce or conflict-affected cities in the Global South?",
+   "evidence": "The abstract discusses global research trends from 4,895 documents but does not mention specific local contexts like Kabul or the Global South.",
+   "limit": "The abstract does not establish whether these eight thematic clusters appear equally in developing or conflict-affected urban settings.",
+   "check": "Verify if the full paper discusses regional biases in the Web of Science database regarding the Global South."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1080/21650020.2026.2772169",
+   "doi": "https://doi.org/10.1080/21650020.2026.2772169",
+   "venue": "Urban Planning and Transport Research",
+   "date": "2026-12-03",
+   "authors": [
+    "Saleh Rahimi",
+    "Siavash Gholipoor",
+    "Faramarz Soheili"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7242331853",
   "title": "Associations between ecosystem services, actual human well-being, and well-being target gaps across scales in China",
   "headline": "Ecosystem services and human well-being gaps linked",
@@ -1678,6 +1884,75 @@
     "Caissa Revilla-Minaya"
    ],
    "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7242621986",
+  "title": "Measuring What Matters: A Structured Approach to Selecting Climate Change Impact Indicators and Metrics for Subnational Climate Assessments",
+  "headline": "A New System to Choose Local Climate Indicators",
+  "bullets": [
+   "Created SCIMM to guide local climate assessments.",
+   "Tested SCIMM in Vermont and other regional projects.",
+   "Helps communities select useful, transparent metrics."
+  ],
+  "plain": {
+   "question": "How can local areas choose the right measures for climate change?",
+   "method": "We made a flexible system called SCIMM to help pick useful indicators.",
+   "finding": "It helped the Vermont Climate Assessment define scope and find overlaps.",
+   "why": "It gives communities practical guidance for local climate planning."
+  },
+  "full": {
+   "explainer": "Monitoring climate change impacts is very important, but local and regional assessments are often very different from one another. Subnational climate assessments, which happen at state, municipal, or Tribal levels, provide key information for local adaptation strategies. However, climate impacts are complex, wide-ranging, and hard to measure. To fix this, researchers introduced a structured but flexible tool called the System for Choosing Indicators and Metrics that Matter, or SCIMM. This system helps make sure metrics are clear, tied to real-world issues, and consistent across different sectors like health or agriculture, while also accounting for confounding factors like land-use changes. By starting with locally relevant sectors and articulating specific concerns, users follow a structured process to select the best indicators. Testing in the Vermont Climate Assessment showed that SCIMM helped authors set their scope, spot chapter overlaps, and pick relevant metrics. The authors use other regional examples to show the tool is broad and adaptable, empowering communities to tackle local climate impacts.",
+   "caveats": [
+    "Pilot use was specifically demonstrated in the Vermont Climate Assessment.",
+    "Not stated whether SCIMM works universally without adaptation.",
+    "Not stated how computationally expensive the full system is to apply."
+   ],
+   "jargon": [
+    {
+     "term": "Subnational climate assessments",
+     "definition": "Assessments of climate change impacts done at the state, territory, Tribal, or municipal scale."
+    },
+    {
+     "term": "Indicators and metrics",
+     "definition": "Specific signs and measurements used to track environmental conditions or changes."
+    },
+    {
+     "term": "Confounding factors",
+     "definition": "Outside influences like demographic or land-use changes that affect the outcome being measured."
+    }
+   ],
+   "fit": "Provides a structured approach to selecting metrics and handling land-use changes, relevant for environmental planning and indicator selection."
+  },
+  "thesis": {
+   "why": "It offers a structured method for selecting metrics and handling land-use changes, which helps in designing rigorous environmental assessments and indicators.",
+   "action": "Check the full paper to see the exact steps of the SCIMM process for handling land-use changes.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can a standardized indicator system truly account for highly data-scarce and conflict-affected settings?",
+   "evidence": "The abstract introduces SCIMM as a flexible system tested in Vermont, but does not discuss its applicability in data-poor or conflict regions.",
+   "limit": "The abstract does not provide evidence of how the method performs in data-scarce or Global South contexts.",
+   "check": "Verify if the paper discusses applying SCIMM outside of well-resourced regional assessments."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1029/2026ef008680",
+   "doi": "https://doi.org/10.1029/2026ef008680",
+   "venue": "Earth s Future",
+   "date": "2026-12-01",
+   "authors": [
+    "Kate A. Brauman",
+    "Hannah Peplinski",
+    "Jessica A. Balerna",
+    "Katherine K. Porterfield",
+    "Kristen L. Underwood",
+    "Gillian L. Galford"
+   ],
+   "n_authors": 6,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3643,282 +3918,6 @@
     "Sami G. Al‐Ghamdi"
    ],
    "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7239388567",
-  "title": "Quantifying the filtration ecosystem services of an invasive bivalve, Arcuatula senhousia, in an anthropogenically modified estuary",
-  "headline": "Invasive mussel filters water less than native species",
-  "bullets": [
-   "Measured feeding behaviours of invasive and native mussels using experiments",
-   "Found the invasive mussel had consistently lower filtration rates",
-   "Shows invasive species may not fully replace lost natural water filtering"
-  ],
-  "plain": {
-   "question": "Can an invasive mussel replace native mussels in cleaning polluted estuarine waters?",
-   "method": "The researchers ran feeding experiments using natural water collected during incoming and outgoing tides.",
-   "finding": "The invasive mussel filtered water at much lower rates than the native mussel species.",
-   "why": "This means invasive species might not fix water pollution problems as well as hoped."
-  },
-  "full": {
-   "explainer": "Estuaries are very rich in life, but human changes and nutrient pollution threaten them. Filter-feeding bivalves, like mussels, help clean the water by removing particles and improving water quality. However, many native mussels are dying off due to human pressures and warming waters. Sometimes, invasive species move in and take their place. Scientists wanted to know if an invasive mussel, Arcuatula senhousia, could provide the same water-filtering services as a native mussel, Mytilus galloprovincialis, living on man-made structures in a modified estuary in Western Australia. The team measured how the mussels feed using water collected during different tides. They found that the invasive mussel had much lower feeding rates across all tests. Tidal phase also changed how they fed. Because the invasive mussel filters less, it cannot control algae or reduce pollution as well as the native species. The authors suggest that management must focus on stopping nutrient pollution at the source rather than relying on invasive mussels to clean the water.",
-   "caveats": [
-    "Study was limited to a specific anthropogenically modified estuary in Western Australia",
-    "Only examined artificial hard structures",
-    "Population-level assessments across the wider estuarine system are not stated as completed"
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The benefits that humans freely gain from a healthy natural environment."
-    },
-    {
-     "term": "Seston",
-     "definition": "Living and non-living particles floating in the water column."
-    },
-    {
-     "term": "Eutrophication",
-     "definition": "Excessive nutrients in water causing dense plant growth and oxygen depletion."
-    },
-    {
-     "term": "Nitrification-denitrification",
-     "definition": "Microbial processes that convert nitrogen compounds in aquatic systems."
-    }
-   ],
-   "fit": "Explores ecosystem service supply by native versus invasive species in modified waters, relevant for urban aquatic ecosystem health."
-  },
-  "thesis": {
-   "why": "It tests how biological service delivery varies between species in modified habitats, which relates to evaluating ecosystem service supply.",
-   "action": "Check how the study measures service delivery versus potential.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does lower physiological feeding rate definitively prove lower ecosystem service delivery at the ecosystem scale?",
-   "evidence": "The abstract concludes that lower rates in experiments mean the species does not provide services to the same extent and limits eutrophication mitigation.",
-   "limit": "We cannot establish broader population-level impacts or whole-system water quality changes from these small-scale feeding experiments alone.",
-   "check": "Verify if the full paper scales up these individual feeding rates to the whole estuarine population."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.32582/aa.67.2.9",
-   "doi": "https://doi.org/10.32582/aa.67.2.9",
-   "venue": "Acta Adriatica",
-   "date": "2026-11-24",
-   "authors": [
-    "Lily Bilson",
-    "Eve Galimany",
-    "Montague Salt-Cowell",
-    "Alan Cottingham"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7240038862",
-  "title": "ECOSYSTEM SERVICES VALUATION AS MOTIVATION IN FAVOR OF CREATING A PROTECTED AREA IN AN ATLANTIC RAINFOREST REMNANT IN BRAZIL",
-  "headline": "Ecosystem valuation supports new protected area in Brazil",
-  "bullets": [
-   "Used surveys and economic methods to value 15 ecosystem services in a Brazilian rainforest.",
-   "Found total economic value exceeded US$ 14 million, with high sociocultural contributions.",
-   "Shows economic valuation can successfully motivate and support the creation of a protected area."
-  ],
-  "plain": {
-   "question": "Can putting a money value on nature help create a new protected wildlife area?",
-   "method": "Surveys and economic pricing methods were used to find the value of nature benefits.",
-   "finding": "The nature benefits were worth over 14 million dollars, especially cultural values.",
-   "why": "It shows that showing nature's money value helps protect natural places."
-  },
-  "full": {
-   "explainer": "This paper looks at how putting a money value on nature can help create a new protected wildlife area. The researchers studied a subtropical rainforest remnant in Brazil called the Saí Springs Wildlife Refuge. Because of pandemic social isolation, they used online surveys to let people participate. They identified 15 different benefits that nature provides to people, and they calculated the economic value for eight of those benefits using two economic methods: market pricing and benefit transfer. The total estimated economic value was over 14 million dollars, with cultural benefits being very important. Through local interviews, they also measured how much importance people gave to these service categories and their money values. They found that the process increased the perceived importance of all categories, especially cultural ones. Ultimately, the results show a link between economic value and how much interested people care, suggesting that valuing nature economically is a useful tool to help establish protected areas.",
-   "caveats": [
-    "The study relies on online surveys and interviews conducted during pandemic social isolation.",
-    "Economic values were estimated for only eight of the 15 identified ecosystem services.",
-    "Not stated whether these economic valuation methods directly transfer to urban environments."
-   ],
-   "jargon": [
-    {
-     "term": "ecosystem services",
-     "definition": "The benefits that human life and activities receive freely from natural ecosystems."
-    },
-    {
-     "term": "benefit transfer",
-     "definition": "An economic valuation method that applies existing values from past studies to a new site."
-    },
-    {
-     "term": "salience indices",
-     "definition": "Measures of how prominent or important a category appears to the surveyed people."
-    }
-   ],
-   "fit": "Demonstrates how valuing ecosystem services and stakeholder surveys can motivate environmental management and protected area creation."
-  },
-  "thesis": {
-   "why": "It connects to your focus on environmental planning and ecosystem service values, showing how non-material and economic values influence conservation decisions.",
-   "action": "Check how they handled benefit transfer and if it can apply to urban or data-scarce settings.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does stated economic value truly drive environmental policy, or is it just a post-hoc justification?",
-   "evidence": "The abstract claims the results point to the useful potential of economic valuation as an instrument to support creating a protected area based on correlation.",
-   "limit": "The abstract does not establish direct policy outcomes or long-term conservation success resulting from the valuation.",
-   "check": "Verify how the online stakeholder surveys were controlled for sample bias during pandemic isolation."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.56238/revgeov17n11-136",
-   "doi": "https://doi.org/10.56238/revgeov17n11-136",
-   "venue": "Revista de Geopolítica",
-   "date": "2026-11-24",
-   "authors": [
-    "Matheus Morganti Baldim",
-    "Luís Carlos Iuñes de Oliveira Filho",
-    "Nelson Libardi Júnior",
-    "Rodrigo de Almeida Mohedano"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7239374419",
-  "title": "Drought sensitivity in rangelands dominated by perennial plants is linked to forage aptitude",
-  "headline": "Drought sensitivity linked to forage aptitude in rangelands",
-  "bullets": [
-   "Studied how droughts affect rangelands dominated by perennial plants.",
-   "Found that vegetation sensitivity to drought increases with aridity.",
-   "Helps understand how water limitation impacts key ecosystem processes."
-  ],
-  "plain": {
-   "question": "How does drought affect rangeland plants in dry areas?",
-   "method": "Controlled experiments and reviewing plant traits.",
-   "finding": "Plants in drier places are actually more sensitive to drought.",
-   "why": "It helps us see how dry places handle water shortages."
-  },
-  "full": {
-   "explainer": "As droughts become more common and severe, scientists want to know how vegetation responds to water shortages. This paper looks at rangelands dominated by perennial plants, which are plants that live for more than one year. Controlled experiments show that plants in very dry places become more sensitive to drought as aridity increases. This might seem surprising because plants in dry regions usually have traits that help them resist dry conditions. However, the study explains that drought simply makes the harsh conditions that already limit plant growth even worse. Additionally, these dry ecosystems feature different types of plants living together that use resources in contrasting ways. Understanding this helps us see how droughts reduce the ability of rangelands to provide forage, keep biodiversity alive, and sustain important ecosystem processes.",
-   "caveats": [
-    "Controlled experiments show patterns, but full geographic scope is not stated.",
-    "Exact plant species are not stated beyond perennial plants."
-   ],
-   "jargon": [
-    {
-     "term": "rangelands",
-     "definition": "Land with native vegetation grazed by domestic animals or wildlife."
-    },
-    {
-     "term": "perennial plants",
-     "definition": "Plants that live for more than two years."
-    },
-    {
-     "term": "aridity",
-     "definition": "A severe lack of available water in a region's climate."
-    },
-    {
-     "term": "ecosystem processes",
-     "definition": "The physical, chemical, and biological actions that happen within an ecosystem."
-    }
-   ],
-   "fit": "Connects to rangeland vegetation, ecosystem processes, and plant resource use, though it focuses on dry rangelands rather than urban Kabul."
-  },
-  "thesis": {
-   "why": "Provides baseline knowledge on vegetation sensitivity to water limitation, which relates broadly to water and plant health in semi-arid environments.",
-   "action": "Check if the controlled experiment methods or plant resource-use ideas apply to urban fringe rangelands.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do controlled experiments on rangeland plants translate to complex urban or semi-arid environments?",
-   "evidence": "The abstract relies on controlled experiments to show that drought sensitivity increases with aridity in perennial rangelands.",
-   "limit": "The abstract does not mention urban areas, human settlements, or specific spatial planning applications.",
-   "check": "Verify if the full paper discusses scaling these plant responses up to broader regional environments."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1017/dry.2026.10063",
-   "doi": "https://doi.org/10.1017/dry.2026.10063",
-   "venue": "Cambridge Prisms Drylands",
-   "date": "2026-11-24",
-   "authors": [
-    "Viviana F. Bondaruk",
-    "Roberto Fernández",
-    "Gastón R. Oñatibia",
-    "Laura Yahdjian"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7239786784",
-  "title": "THE INFLUENCE OF URBAN FORESTS ON URBAN PROPERTY VALUES: A SYSTEMATIC REVIEW",
-  "headline": "Urban forests usually raise property values",
-  "bullets": [
-   "Reviewed research on how urban green spaces affect property sale or rental values.",
-   "Found mostly positive effects, though some effects were negative or mixed.",
-   "Shows green spaces influence real estate based on local conditions and management."
-  ],
-  "plain": {
-   "question": "How do urban trees and green spaces affect the sale and rental prices of city properties?",
-   "method": "A systematic review searching databases like Scopus and Web of Science for studies from 2007 to 2025.",
-   "finding": "Green spaces mostly increase property values, but results can sometimes be negative or mixed.",
-   "why": "It helps planners understand the economic impacts of adding nature into cities."
-  },
-  "full": {
-   "explainer": "This paper looks at how urban forests, trees, and green spaces change the prices of homes and rentals in cities. The authors searched major scientific databases for studies published between 2007 and 2025. They followed a structured review process to analyze past research. Most of the studies they found took place in the United States, China, and Australia, meaning there is less research from the Global South. Researchers in these studies mostly used property valuation models alongside tools like geographic data and satellite images. The overall results show that urban green spaces usually increase property values. However, the effects are not always positive. Sometimes, green spaces can lead to negative or mixed results due to issues like safety, maintenance, pests, and green gentrification, which is when new green areas make housing too expensive for local residents. The paper concludes that nature boosts property prices when people see it as safe, useful, and well-connected to the city, but the exact outcome depends heavily on local context and city planning.",
-   "caveats": [
-    "Most analyzed studies are concentrated in the United States, China, and Australia, with fewer from the Global South.",
-    "Effects on property values can be negative, ambiguous, or context-dependent rather than universally positive."
-   ],
-   "jargon": [
-    {
-     "term": "Hedonic pricing models",
-     "definition": "A statistical method used to estimate the value of specific environmental traits on property prices."
-    },
-    {
-     "term": "Green gentrification",
-     "definition": "When adding green spaces raises living costs and pushes out lower-income residents."
-    },
-    {
-     "term": "NDVI",
-     "definition": "A satellite-based index used to measure the amount of green vegetation in an area."
-    }
-   ],
-   "fit": "Connects economic valuation of urban green spaces to planning, noting a lack of studies in the Global South."
-  },
-  "thesis": {
-   "why": "It connects urban nature to human economic benefits, highlighting socio-spatial inequality and green gentrification in data-scarce settings.",
-   "action": "Check if the review discusses property value impacts in semi-arid or conflict-affected regions.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How can property value findings from wealthy nations apply to data-scarce cities in the Global South?",
-   "evidence": "The abstract notes a geographic concentration of studies in the US, China, and Australia, with a lower presence in the Global South.",
-   "limit": "The abstract does not provide specific data or examples from cities like Kabul or similar contexts.",
-   "check": "Verify whether any studies from the Global South were included in the final review pool."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.54899/dcs.v23i101.124",
-   "doi": "https://doi.org/10.54899/dcs.v23i101.124",
-   "venue": "Derecho y cambio social.",
-   "date": "2026-11-24",
-   "authors": [
-    "Pedro Paulo Novaes de Mendonça",
-    "Álvaro Nogueira de Souza",
-    "Maria de Fátima de Brito Lima",
-    "Maísa Santos Joaquim",
-    "Éder Pereira Miguel",
-    "Ricardo de Oliveira Gaspar"
-   ],
-   "n_authors": 6,
    "open_access": true,
    "basis": "abstract"
   }
