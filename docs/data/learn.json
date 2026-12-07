@@ -1,64 +1,64 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "lessons": [
   {
-   "id": "23a2820ffa",
-   "date": "2026-12-06",
-   "term": "Ecosystem services and poverty alleviation",
-   "area": "Human well-being",
-   "kind": "concept",
-   "definition": "Ecosystem services and poverty alleviation explores how nature's benefits help reduce poverty and improve human well-being in cities.",
-   "plain": "Nature in cities provides important benefits, like cooling down hot areas or cleaning water. This concept looks at how these natural gifts can lift poor communities out of hardship, making sure vulnerable people get to share those benefits fairly.",
-   "example": "In a crowded Global South city, planting trees in poor neighborhoods cools down homes during heatwaves, lowering medical costs.",
-   "connects": "It connects environmental justice, human well-being, and how people access green spaces.",
-   "why_phd": "It helps prove if green planning actually helps poor communities, which is crucial for your thesis and defense.",
+   "id": "dca6392009",
+   "date": "2026-12-07",
+   "term": "Equitable benefit sharing in PES",
+   "area": "Payments for ecosystem services",
+   "kind": "policy",
+   "definition": "Equitable benefit sharing in PES ensures that payments for environmental services fairly reach all affected urban groups.",
+   "plain": "Payments for ecosystem services reward people who protect nature, like trees or clean water. Equitable sharing means these rewards do not just go to wealthy landowners, but also help vulnerable urban residents, like those in informal hillside settlements.",
+   "example": "In a peri-urban watershed project, payments for land conservation should benefit both formal landowners and informal communities sharing the resource.",
+   "connects": "It links environmental justice with nature's contributions to people and local governance.",
+   "why_phd": "Essential for assessing if green planning truly helps vulnerable groups in cities like Kabul.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is the main goal of linking ecosystem services to poverty alleviation?",
-     "a": "To see how nature's benefits can improve human well-being and help reduce poverty."
+     "q": "What does equitable benefit sharing try to prevent?",
+     "a": "It prevents environmental rewards from only benefiting wealthy groups while ignoring vulnerable residents."
     },
     {
-     "q": "Why is access to urban nature important in this context?",
-     "a": "Because vulnerable groups need to actually receive the benefits, like cooling, not just have nature nearby."
+     "q": "Why is this hard in informal settlements?",
+     "a": "Unclear land tenure makes it difficult to legally distribute payments to informal residents."
     }
    ],
-   "search": "ecosystem services poverty alleviation urban"
+   "search": "equitable benefit sharing PES urban"
   },
   {
-   "id": "facfff4168",
-   "date": "2026-12-06",
-   "term": "Instalment-to-income benchmark",
+   "id": "62baa84da2",
+   "date": "2026-12-07",
+   "term": "NDVI",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "The instalment-to-income benchmark measures the share of household earnings required to pay for housing loans.",
-   "plain": "It shows how much of a family's regular income goes toward paying off housing costs. If the benchmark is too high, people cannot afford formal housing, which often pushes them into informal hillside or flatland settlements.",
-   "example": "In a growing Global South city, if monthly mortgage instalments exceed half a family's income, they may choose an informal settlement instead.",
-   "connects": "It links urban economics, housing affordability, and informal settlement expansion.",
-   "why_phd": "It helps explain the economic drivers behind informal settlement growth, land-cover change, and environmental planning pressures.",
+   "definition": "NDVI is a satellite-based index that measures the greenness and health of vegetation in an area.",
+   "plain": "NDVI stands for Normalized Difference Vegetation Index. It looks at how plants reflect light to tell you where living green plants are. Higher numbers mean thick, healthy plants, while lower numbers mean bare soil, water, or concrete.",
+   "example": "In Kabul, NDVI can track how green spaces shrink as informal hillside settlements replace natural vegetation over time.",
+   "connects": "It connects remote sensing data to habitat quality and urban cooling measurements.",
+   "why_phd": "Essential for mapping ecosystem services, tracking land-cover change, and planning green infrastructure.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does the instalment-to-income benchmark measure?",
-     "a": "The share of household earnings needed to pay for housing loans."
+     "q": "What does a high NDVI value typically indicate?",
+     "a": "Dense and healthy green vegetation."
     },
     {
-     "q": "Why does this benchmark matter for urban planning?",
-     "a": "It helps explain why households move into informal settlements when formal housing is unaffordable."
+     "q": "Why is NDVI useful in urban planning?",
+     "a": "It helps track changes in vegetation and green spaces over time."
     }
    ],
-   "search": "housing affordability instalment to income benchmark"
+   "search": "NDVI urban vegetation remote sensing"
   }
  ],
- "total_learned": 70,
+ "total_learned": 72,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Equitable benefit sharing in PES",
    "Green grabbing and land dispossession",
    "Plural valuation of ecosystems",
    "Policy instrument mix evaluation",
-   "Telecoupling across distant systems"
+   "Telecoupling across distant systems",
+   "Participatory monitoring of resources"
   ],
   "stages": [
    "Foundation: understand concepts",

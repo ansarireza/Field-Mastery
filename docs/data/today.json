@@ -1,73 +1,203 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "summary": [
-  "Today's papers explore local climate indicators, models for biological invasions, and ecosystem engineers.",
-  "They also examine global spatial justice research clusters like ecosystem services and climate justice."
+  "Today's papers explore how land changes and city growth alter ecosystem services and green spaces.",
+  "Research also covers pollination drivers, coastal wetland reclamation, and cooling material risks."
  ],
  "items": [
   {
-   "id": "W7242621986",
-   "title": "Measuring What Matters: A Structured Approach to Selecting Climate Change Impact Indicators and Metrics for Subnational Climate Assessments",
-   "headline": "A New System to Choose Local Climate Indicators",
+   "id": "W7243188262",
+   "title": "Land reclamation reshapes ecosystem services of coastal wetlands: Insights from anthropogenic-natural driving trajectories",
+   "headline": "Land reclamation alters coastal wetland ecosystem services",
    "bullets": [
-    "Created SCIMM to guide local climate assessments.",
-    "Tested SCIMM in Vermont and other regional projects.",
-    "Helps communities select useful, transparent metrics."
+    "Investigated how human and natural driving trajectories shape coastal wetland ecosystem services.",
+    "Found that land reclamation significantly reshapes these coastal wetland ecosystem services.",
+    "Helps understand the impacts of human activities on coastal wetland ecological functions."
    ],
    "plain": {
-    "question": "How can local areas choose the right measures for climate change?",
-    "method": "We made a flexible system called SCIMM to help pick useful indicators.",
-    "finding": "It helped the Vermont Climate Assessment define scope and find overlaps.",
-    "why": "It gives communities practical guidance for local climate planning."
+    "question": "How does turning coastal wetlands into land change the benefits they provide?",
+    "method": "Studying how human and natural driving forces change the area over time.",
+    "finding": "Land reclamation reshapes the ecosystem services of coastal wetlands.",
+    "why": "It shows how human changes to land impact nature's benefits."
    },
    "full": {
-    "explainer": "Monitoring climate change impacts is very important, but local and regional assessments are often very different from one another. Subnational climate assessments, which happen at state, municipal, or Tribal levels, provide key information for local adaptation strategies. However, climate impacts are complex, wide-ranging, and hard to measure. To fix this, researchers introduced a structured but flexible tool called the System for Choosing Indicators and Metrics that Matter, or SCIMM. This system helps make sure metrics are clear, tied to real-world issues, and consistent across different sectors like health or agriculture, while also accounting for confounding factors like land-use changes. By starting with locally relevant sectors and articulating specific concerns, users follow a structured process to select the best indicators. Testing in the Vermont Climate Assessment showed that SCIMM helped authors set their scope, spot chapter overlaps, and pick relevant metrics. The authors use other regional examples to show the tool is broad and adaptable, empowering communities to tackle local climate impacts.",
+    "explainer": "This study looks at coastal wetlands, which are important natural areas near the coast. When people reclaim land—meaning they convert these wet areas into dry land for other uses—it changes the environment. The researchers explored how a mix of human actions and natural forces drives changes in these areas over time. By looking at these driving trajectories, they found that land reclamation directly reshapes the ecosystem services, or benefits, that coastal wetlands provide. This means that changing the landscape alters how nature functions and what it can offer. Understanding these patterns is important for seeing the broader impacts of human development on natural ecosystems. The abstract provides a high-level view of this topic without diving into specific software tools or regional case studies.",
     "caveats": [
-     "Pilot use was specifically demonstrated in the Vermont Climate Assessment.",
-     "Not stated whether SCIMM works universally without adaptation.",
-     "Not stated how computationally expensive the full system is to apply."
+     "not stated",
+     "not stated",
+     "not stated"
     ],
     "jargon": [
      {
-      "term": "Subnational climate assessments",
-      "definition": "Assessments of climate change impacts done at the state, territory, Tribal, or municipal scale."
+      "term": "land reclamation",
+      "definition": "The process of creating new dry land from oceans, seas, riverbeds, or lake beds."
      },
      {
-      "term": "Indicators and metrics",
-      "definition": "Specific signs and measurements used to track environmental conditions or changes."
+      "term": "ecosystem services",
+      "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
      },
      {
-      "term": "Confounding factors",
-      "definition": "Outside influences like demographic or land-use changes that affect the outcome being measured."
+      "term": "driving trajectories",
+      "definition": "The paths or trends showing how certain forces cause changes over time."
      }
     ],
-    "fit": "Provides a structured approach to selecting metrics and handling land-use changes, relevant for environmental planning and indicator selection."
+    "fit": "It relates to land-cover change and ecosystem services, though it focuses on coastal wetlands rather than urban Kabul."
    },
    "thesis": {
-    "why": "It offers a structured method for selecting metrics and handling land-use changes, which helps in designing rigorous environmental assessments and indicators.",
-    "action": "Check the full paper to see the exact steps of the SCIMM process for handling land-use changes.",
+    "why": "It deals with land-cover change and how human drivers reshape ecosystem services, offering a parallel to urban land-cover change studies.",
+    "action": "Check if the methods for analyzing driving trajectories can be adapted to urban land-cover change.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Can a standardized indicator system truly account for highly data-scarce and conflict-affected settings?",
-    "evidence": "The abstract introduces SCIMM as a flexible system tested in Vermont, but does not discuss its applicability in data-poor or conflict regions.",
-    "limit": "The abstract does not provide evidence of how the method performs in data-scarce or Global South contexts.",
-    "check": "Verify if the paper discusses applying SCIMM outside of well-resourced regional assessments."
+    "question": "How do wetland land reclamation drivers compare to urban land-cover changes in semi-arid settings like Kabul?",
+    "evidence": "The abstract discusses land reclamation and driving trajectories affecting coastal wetlands, but does not mention urban areas.",
+    "limit": "We cannot establish specific quantitative impacts, geographic contexts, or transferable models from this brief abstract.",
+    "check": "Read the full paper to see if the driving trajectory methods can be applied to inland or urban land-cover changes."
    },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
    "source": {
-    "url": "https://doi.org/10.1029/2026ef008680",
-    "doi": "https://doi.org/10.1029/2026ef008680",
-    "venue": "Earth s Future",
+    "url": "https://doi.org/10.1016/j.jclepro.2026.150144",
+    "doi": "https://doi.org/10.1016/j.jclepro.2026.150144",
+    "venue": "Journal of Cleaner Production",
     "date": "2026-12-01",
     "authors": [
-     "Kate A. Brauman",
-     "Hannah Peplinski",
-     "Jessica A. Balerna",
-     "Katherine K. Porterfield",
-     "Kristen L. Underwood",
-     "Gillian L. Galford"
+     "Xue Li",
+     "Tiantian Ma",
+     "Xiaowen Li",
+     "Mimi Sun",
+     "Liehui Zhi",
+     "Ning Du"
+    ],
+    "n_authors": 7,
+    "open_access": false,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7242471746",
+   "title": "Regionally divergent drivers of pollination potential changes: Framework for regional management strategies in South Korea",
+   "headline": "Drivers of pollination potential vary by region in S. Korea",
+   "bullets": [
+    "Created a framework to manage regional pollination potential strategies",
+    "Found that drivers of changes in pollination potential diverge by region",
+    "Helps design better regional management strategies for ecosystem services"
+   ],
+   "plain": {
+    "question": "What causes regional differences in pollination potential changes?",
+    "method": "Studied regional drivers using a specific analysis framework.",
+    "finding": "Different regions have different drivers changing their pollination potential.",
+    "why": "This helps create targeted management plans for different areas."
+   },
+   "full": {
+    "explainer": "This paper looks at how pollination potential changes across different regions in South Korea. The authors found that the drivers behind these changes are regionally divergent, meaning different areas experience different causes for shifts in pollination potential. To address this, they developed a framework aimed at helping managers create regional management strategies. Understanding how and why pollination potential changes differently from place to place is important for environmental planning and protecting nature's benefits. By identifying these divergent drivers, decision-makers can better tailor their conservation and land management policies to fit the specific needs of each distinct region rather than applying a single uniform approach everywhere.",
+    "caveats": [
+     "not stated"
+    ],
+    "jargon": [
+     {
+      "term": "pollination potential",
+      "definition": "The capacity of an environment to support pollination services."
+     },
+     {
+      "term": "regional drivers",
+      "definition": "Underlying factors causing changes specific to a given area."
+     }
+    ],
+    "fit": "Connects via ecosystem service management and regional strategy frameworks, though focused on South Korea rather than the Global South or Kabul."
+   },
+   "thesis": {
+    "why": "It shows how ecosystem service drivers differ by region, offering a comparative perspective on regional management strategies.",
+    "action": "Check if their regional framework methods can inspire scenario comparisons for Kabul.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do regional driver frameworks translate to data-scarce conflict settings?",
+    "evidence": "The study builds a framework for regional management strategies based on regionally divergent drivers in South Korea.",
+    "limit": "The abstract does not provide specific details on the spatial methods or transferability to urban, arid, or conflict settings.",
+    "check": "Verify if the framework relies on data inputs that are unavailable in Kabul."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1016/j.ecoser.2018.09.001",
+   "source": {
+    "url": "https://doi.org/10.1016/j.eiar.2026.108875",
+    "doi": "https://doi.org/10.1016/j.eiar.2026.108875",
+    "venue": "Environmental Impact Assessment Review",
+    "date": "2026-12-03",
+    "authors": [
+     "Ye Inn Kim",
+     "Dongjun Lee",
+     "Tae Ho Ro",
+     "Bernard Engel",
+     "Won Seok Jang"
+    ],
+    "n_authors": 5,
+    "open_access": false,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7243182256",
+   "title": "Land use/land cover changes and their effects on ecosystem service values in the Pra River Basin, Ghana.",
+   "headline": "Land changes alter ecosystem service values in Ghana",
+   "bullets": [
+    "Mapped land cover and ecosystem values across the Pra River Basin from 2007 to 2023.",
+    "Found vegetation declined while cultivated land, built-up areas, and total value increased.",
+    "Recommends protecting nature and integrating ecosystem accounting into land-use planning."
+   ],
+   "plain": {
+    "question": "How do changes in land use change the money value of nature's benefits in a river basin in Ghana?",
+    "method": "Used satellite pictures from 2007, 2015, and 2023 to map land types and calculate values.",
+    "finding": "Total nature value increased overall from 2007 to 2023 despite some vegetation losses.",
+    "why": "Helps planners protect forests and vegetation using better land management ideas."
+   },
+   "full": {
+    "explainer": "Researchers looked at how changing land use affects the value of nature's benefits in the Pra River Basin in Ghana. They used satellite images from 2007, 2015, and 2023 to track five land types: water, vegetation, forest, cultivated land, and built-up or bare land. To figure out the money value of these natural benefits, they used a benefit transfer method and tested how sensitive the results were to value adjustments. Between 2007 and 2023, vegetation shrank by a lot, while farmland and built-up land grew. Interestingly, forests grew overall despite dropping after 2015, and water increased slightly. The total estimated value of ecosystem services rose from 2007 to 2015, then dropped by 2023, resulting in a net increase overall. Vegetation and forests provided most of the total value. Based on these findings, the authors recommend protecting forests and vegetation, restoring land, and adding ecosystem accounting into land planning.",
+    "caveats": [
+     "Valuation depends on coefficients tested with ±50% adjustments.",
+     "Not stated how local communities value these changes directly."
+    ],
+    "jargon": [
+     {
+      "term": "Ecosystem service values",
+      "definition": "The estimated monetary worth of benefits that natural environments provide to people."
+     },
+     {
+      "term": "Benefit transfer method",
+      "definition": "Using existing economic values from other studies to estimate values for a new study area."
+     },
+     {
+      "term": "Random forest classifier",
+      "definition": "A computer algorithm used to classify satellite images into different land cover types."
+     }
+    ],
+    "fit": "Demonstrates land-cover change analysis and ecosystem service valuation in a Global South river basin."
+   },
+   "thesis": {
+    "why": "Provides a Global South case study on land-cover change and ecosystem service valuation, aligning with methods for assessing environmental planning impacts.",
+    "action": "Check how the study performs sensitivity analysis on valuation coefficients for your own valuation work.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "How reliable are monetary ecosystem service values derived solely through the benefit transfer method?",
+    "evidence": "The study estimates ecosystem service values using the benefit transfer method and tests sensitivity under individual ±50% coefficient adjustments.",
+    "limit": "The abstract does not establish direct local economic surveys or actual market transactions for these ecosystem services.",
+    "check": "Verify which specific baseline value coefficients were chosen for the benefit transfer and how robust the final monetary totals are."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.sciaf.2026.e03817",
+    "doi": "https://doi.org/10.1016/j.sciaf.2026.e03817",
+    "venue": "Scientific African",
+    "date": "2026-12-01",
+    "authors": [
+     "Ernest Biney",
+     "Emmanuel Harris",
+     "Opoku Gyabaah",
+     "Gladys Ama Quartey",
+     "Albert Elikplim Agbenorhevi",
+     "Bright Karim-Abdallah"
     ],
     "n_authors": 6,
     "open_access": true,
@@ -75,207 +205,269 @@
    }
   },
   {
-   "id": "W7242499395",
-   "title": "A review of model-based scenarios on biological invasions",
-   "headline": "Review of models for future biological invasions",
+   "id": "W7244099905",
+   "title": "Spatio-Temporal Analysis of Urban Expansion Using the Normalized Difference Built-Up Index (NDBI): A Case Study of Jodhpur City, Rajasthan, India",
+   "headline": "City growth in arid Jodhpur replaces green with built-up areas",
    "bullets": [
-    "Synthesized 1,268 studies using model-based scenarios for biological invasions.",
-    "Found 81% use correlative models and climate change as the main driver (66%).",
-    "Highlights a need for more regional and local scale research and policy focus."
+    "Used satellite images and NDBI from 2005 to 2024 to map city expansion in Jodhpur.",
+    "Found built-up surfaces spread continuously while green spaces declined and fragmented.",
+    "Shows urgent need for planned growth, green space protection and water-sensitive design."
    ],
    "plain": {
-    "question": "How do computer models predict future plant and animal invasions?",
-    "method": "The authors reviewed 1,268 scientific papers that use computer models and future scenarios.",
-    "finding": "Most studies use simple matching models focused mostly on climate change rather than local details.",
-    "why": "This helps researchers see what models are missing so they can plan better environmental protections."
+    "question": "How did Jodhpur grow and change its land surface from 2005 to 2024?",
+    "method": "Used satellite images and a special index to map buildings and vegetation over time.",
+    "finding": "Built-up areas spread everywhere while green spaces shrank and broke apart.",
+    "why": "It shows cities in dry areas need careful planning to save water and plants."
    },
    "full": {
-    "explainer": "Biological invasions harm nature and human well-being. To understand how these invasions might change in the future, researchers use computer models and scenarios. This paper looks at the first comprehensive review of this topic, analyzing 1,268 studies published in English. The authors checked what spatial and time scales were used, which species groups were studied, and what global change drivers were included. They found that most research relies heavily on correlative models—which map where species might live based on current conditions—and looks mostly at climate change as the main driver, covering 66% of studies. Other drivers like land-use change or local policies are studied much less. Through cluster analysis, the review found groups of studies focusing on short-term vertebrate changes, habitat suitability projections, and expert-based policy scenarios. While the field is growing fast, the authors suggest future work should focus more on regional and local scales to better inform environmental planning and management.",
+    "explainer": "This paper looks at how rapid city growth changes the land in dry places like Jodhpur, India. The researchers used satellite images from 2005, 2015, and 2024 to track changes using a tool called the Normalized Difference Built-Up Index. They sorted the maps into categories like vegetation, mixed surfaces, and built-up land. Over the nineteen years, they found that built-up areas grew rapidly and now form an almost continuous cover, while the maximum index value increased. Meanwhile, green spaces and low-index areas shrank and broke into smaller pieces, mostly remaining only in the east and northeast. The authors link this expansion to population growth, people moving in, new industries, and transport projects. They also warn that bare land can sometimes make this index look higher in dry regions. Ultimately, the study highlights that growing cities in dry places need better planning, protection for green spots, water-smart design, and regular satellite monitoring.",
     "caveats": [
-     "Only English-literature studies were included.",
-     "Not stated how non-model studies compare.",
-     "Not stated how local stakeholders evaluated the models."
+     "Bare and fallow land can inflate NDBI values in arid environments.",
+     "not stated",
+     "not stated"
     ],
     "jargon": [
      {
-      "term": "Biological invasions",
-      "definition": "The spread of non-native species into new areas, often harming local ecosystems."
+      "term": "Normalized Difference Built-Up Index (NDBI)",
+      "definition": "A satellite-based index used to highlight and map built-up or urban areas."
      },
      {
-      "term": "Correlative modelling",
-      "definition": "A method that links species locations to environmental factors to map where they might survive."
-     },
-     {
-      "term": "Cluster analysis",
-      "definition": "A statistical method used to group similar studies or data points together based on shared traits."
-     },
-     {
-      "term": "Policy-screening",
-      "definition": "Scenario types used to test the potential outcomes of different management decisions or rules."
+      "term": "Arid and semi-arid regions",
+      "definition": "Dry geographic areas that receive low amounts of rainfall and face water scarcity."
      }
     ],
-    "fit": "Shows how scenario modeling and drivers like climate and land-use change are applied broadly, relevant for environmental planning."
+    "fit": "It shows urban expansion dynamics and green space loss in an arid Global South city, offering a parallel to Kabul's settlement changes."
    },
    "thesis": {
-    "why": "It shows how global change drivers and scenario types are modeled, which parallels land-change and ecosystem service scenario comparisons.",
-    "action": "Check how the review categorizes land-use change drivers versus climate drivers.",
-    "relationship": "method"
+    "why": "It models urban expansion and vegetation loss in an arid Global South setting, matching the student's study of land-cover change and environmental planning.",
+    "action": "Check how the authors handled bare land inflating NDBI values in arid settings for your own remote sensing.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "Can global-scale biological invasion models be reliably downscaled for urban and regional environmental planning?",
-    "evidence": "The abstract notes a dominance of large-scale exploratory models and explicitly recommends an increased focus on regional and local scales.",
-    "limit": "The abstract does not provide specific technical methods for downscaling global biological models to local urban areas.",
-    "check": "Verify if the paper discusses transferring global invasion models to data-scarce local environments."
+    "question": "How do you separate true built-up surfaces from bare and fallow land in arid environments using only NDBI?",
+    "evidence": "The abstract explicitly notes that bare and fallow land can inflate NDBI values in arid environments.",
+    "limit": "The abstract cannot establish whether other spectral indices were combined with NDBI to reduce misclassification errors.",
+    "check": "Verify if the full paper uses auxiliary data or indices alongside NDBI to confirm actual built-up growth."
    },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "relevance": 4,
+   "watch": null,
    "source": {
-    "url": "https://doi.org/10.32942/x2qq58",
-    "doi": "https://doi.org/10.32942/x2qq58",
-    "venue": "EcoEvoRxiv",
-    "date": "2026-12-03",
+    "url": "https://doi.org/10.55041/ijsrem69893",
+    "doi": "https://doi.org/10.55041/ijsrem69893",
+    "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+    "date": "2026-12-01",
     "authors": [
-     "Bernd Lenzner",
-     "Helen Elizabeth Roy",
-     "Ryan Blanchard",
-     "María Castillo",
-     "Quentin J Groom",
-     "Makihiko Ikegami"
+     "Suman Kumari",
+     "Manjunatha N.K."
     ],
-    "n_authors": 34,
+    "n_authors": 2,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7242612780",
-   "title": "Are large branchiopods ecosystem engineers in temporary ponds?",
-   "headline": "Large branchiopods act as real ecosystem engineers",
+   "id": "W7155057894",
+   "title": "Beyond Urban Cooling: Redesigning High-Reflectance Construction Materials to Minimize UV-Induced Skin Cancer Risk",
+   "headline": "High-reflectance cooling materials can increase UV skin risk",
    "bullets": [
-    "Tested branchiopods in outdoor pond tanks in Poland and Spain",
-    "Showed they change water nutrients, turbidity, and animal life",
-    "Conserving these temporary ponds supports water health and people"
+    "Quantified skin cancer risk from high solar reflectance materials",
+    "Showed high solar reflectance surfaces can raise UV exposure risks",
+    "Identified ways to cool cities while reducing skin cancer risks"
    ],
    "plain": {
-    "question": "Do certain shrimp-like water animals actually change how temporary ponds work?",
-    "method": "They used outdoor water tanks in Poland and Spain to test different groups of these animals together.",
-    "finding": "Yes, they changed nutrient levels, water cloudiness, and reduced mosquito larvae and algae.",
-    "why": "It proves these animals are true ecosystem engineers that help maintain pond health and human well-being."
+    "question": "Do cooling materials that reflect the sun create skin cancer risks?",
+    "method": "We measured how ultraviolet radiation and skin cancer risk change with materials.",
+    "finding": "High reflectance cooling materials can increase ultraviolet radiation and skin risks.",
+    "why": "Cities need cooling, but we must protect people from hidden health dangers."
    },
    "full": {
-    "explainer": "The study looks at whether large branchiopod crustaceans—which are special types of shrimp-like animals living in temporary ponds—act as true ecosystem engineers. Often, scientists use this term too loosely without strong proof. To test this, researchers ran experiments using outdoor water tanks in Poland and Spain, looking at three groups of these animals: fairy shrimp, tadpole shrimp, and clam shrimp. They found that different groups had distinct impacts. Predatory tadpole shrimp made the water cloudier, increased nutrients like phosphorus, and lowered nitrogen compounds while reducing mosquito larvae. Clam shrimp also changed nitrogen levels. Fairy shrimp lowered algae amounts. When multiple groups lived together, they interacted to create combined effects that you could not predict by looking at one group alone. This proves these animals genuinely shape their environment, nutrient levels, and community structures. Because temporary ponds are disappearing, losing these animals harms ecosystem functions, while keeping them helps maintain nature and human health by controlling pests.",
+    "explainer": "To cool down hot cities, urban designers often use materials that reflect the sun's energy away from surfaces. Recently, scientists have made these materials extremely reflective. However, these studies usually look only at total reflection without checking how different parts of the light spectrum are bounced back, especially ultraviolet rays. Because ultraviolet radiation causes skin cancer, reflecting it differently creates a hidden health problem. This study uncovers and measures the increased risk of skin cancer linked to these high-reflection cooling materials. By looking at how ultraviolet radiation changes across different places, the researchers evaluated how various cooling strategies impact skin health. Ultimately, their results point toward new ways to cool cities while simultaneously lowering skin cancer risks.",
     "caveats": [
-     "Study was limited to temporary ponds in Poland and Spain",
-     "Not stated how long the mesocosm experiments lasted"
+     "not stated",
+     "not stated"
     ],
     "jargon": [
      {
-      "term": "ecosystem engineers",
-      "definition": "Organisms that have a large, disproportionate impact on their community structure and functioning."
+      "term": "urban heat island effect",
+      "definition": "When cities are much warmer than nearby rural areas due to human activities and buildings."
      },
      {
-      "term": "mesocosms",
-      "definition": "Controlled outdoor experimental setups that mimic natural environmental conditions."
+      "term": "solar reflectance",
+      "definition": "The fraction of solar energy reflected by a surface back into the atmosphere."
      },
      {
-      "term": "phytoplankton",
-      "definition": "Tiny microscopic algae living in water bodies."
-     },
-     {
-      "term": "turbidity",
-      "definition": "The cloudiness or haziness of water caused by suspended particles."
+      "term": "erythemal weighted irradiance",
+      "definition": "A measure of ultraviolet radiation that causes skin reddening or sunburn."
      }
     ],
-    "fit": "Connects to ecosystem service supply, habitat quality, and how organisms provide natural benefits like water health and pest control."
+    "fit": "Connects to urban cooling, heat mitigation, and human health trade-offs in environmental planning."
    },
    "thesis": {
-    "why": "Provides empirical evidence on how specific organisms drive ecosystem functions and service supply, relevant to evaluating habitat quality and natural benefits.",
-    "action": "Check how organism-driven service supply is modeled or valued in your broader urban ecosystem literature.",
-    "relationship": "context"
+    "why": "It addresses urban cooling and heat mitigation strategies, which are core services in the student's focus on urban ecosystem services.",
+    "action": "Check how the study's methods for assessing material trade-offs relate to spatial environmental planning.",
+    "relationship": "supports"
    },
    "critical": {
-    "question": "Can controlled mesocosm experiments reliably predict organism impacts in complex, human-modified urban wetlands?",
-    "evidence": "The study relies on controlled mesocosm experiments in natural temporary ponds in Poland and Spain.",
-    "limit": "It cannot establish how these interactive organism effects scale up to highly altered or urbanized water bodies.",
-    "check": "Verify if the full paper discusses how these findings apply outside of relatively pristine temporary ponds."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.22541/authorea.15013309/v1",
-    "doi": "https://doi.org/10.22541/authorea.15013309/v1",
-    "venue": "Authorea",
-    "date": "2026-12-03",
-    "authors": [
-     "Marina Tomás‐Martín",
-     "Daniel Fajfer",
-     "Carmen Díaz‐Paniagua",
-     "Luc Brendonck",
-     "Laïla Rhazi",
-     "Bartłomiej Gołdyn"
-    ],
-    "n_authors": 8,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7242624484",
-   "title": "The evolving face of spatial justice: mapping global research frontiers and intellectual horizons",
-   "headline": "Mapping global spatial justice research from 1989 to 2025",
-   "bullets": [
-    "Analyzed 4,895 documents from 1989 to 2025 using network analysis tools to map themes.",
-    "Revealed eight distinct thematic clusters, including ecosystem services and climate justice.",
-    "Shows a shift from abstract ideas to integrated environmental and health approaches."
-   ],
-   "plain": {
-    "question": "How has global research on spatial justice evolved from 1989 to 2025?",
-    "method": "Examined 4,895 documents using word and network analysis software to find groups of topics.",
-    "finding": "Found eight main groups, showing a move toward environmental, health, and energy topics.",
-    "why": "It helps researchers see how justice studies changed and where urban planning needs to grow."
-   },
-   "full": {
-    "explainer": "This paper looks at how researchers around the world have studied spatial justice—meaning fairness in how space, resources, and urban benefits are shared—over the past several decades. By looking at nearly 5,000 documents published between 1989 and 2025, the study uses computer tools to map out how different topics relate to one another. The analysis uncovers eight distinct themes, ranging from housing and transportation equity to climate change, public health, and green space accessibility. The results show a big change over time: instead of just looking at physical space and abstract theories, researchers now focus much more on environmental issues, health, and energy. The authors suggest that future studies need to bring these specialized topics together into broader urban planning and governance frameworks.",
-    "caveats": [
-     "The study only analyzes documents indexed in the Web of Science database.",
-     "Not stated whether regional differences in the Global South were separately evaluated."
-    ],
-    "jargon": [
-     {
-      "term": "co-word analysis",
-      "definition": "A text-mining method that looks at words appearing together to map research themes."
-     },
-     {
-      "term": "spatial justice",
-      "definition": "Fairness and equitable distribution of resources, services, and opportunities across space."
-     }
-    ],
-    "fit": "Connects to environmental justice, urban green space accessibility, and integrating ecosystem services into urban planning frameworks."
-   },
-   "thesis": {
-    "why": "It connects theoretical dimensions of justice with ecosystem services and urban green spaces, touching upon topics relevant to environmental planning.",
-    "action": "Check cluster six to see how ecosystem services intersect with food and theoretical justice.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How does this global mapping of spatial justice apply to data-scarce or conflict-affected cities in the Global South?",
-    "evidence": "The abstract discusses global research trends from 4,895 documents but does not mention specific local contexts like Kabul or the Global South.",
-    "limit": "The abstract does not establish whether these eight thematic clusters appear equally in developing or conflict-affected urban settings.",
-    "check": "Verify if the full paper discusses regional biases in the Web of Science database regarding the Global South."
+    "question": "How do these material-level UV trade-offs apply to city-wide urban cooling services?",
+    "evidence": "The abstract evaluates skin cancer risk across locations using erythemal weighted irradiance from high-reflectance materials.",
+    "limit": "The abstract does not provide spatial data or methods for city-scale planning and ecosystem service bundles.",
+    "check": "Verify if the study includes spatial mapping or modeling that can be transferred to urban planning tools."
    },
    "relevance": 3,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1080/21650020.2026.2772169",
-    "doi": "https://doi.org/10.1080/21650020.2026.2772169",
-    "venue": "Urban Planning and Transport Research",
-    "date": "2026-12-03",
+    "url": "https://doi.org/10.1016/j.clet.2026.101376",
+    "doi": "https://doi.org/10.1016/j.clet.2026.101376",
+    "venue": "Cleaner Engineering and Technology",
+    "date": "2026-12-01",
     "authors": [
-     "Saleh Rahimi",
-     "Siavash Gholipoor",
-     "Faramarz Soheili"
+     "Rui Bai",
+     "Marina Lopez-Arias",
+     "Husam H. Elgaali",
+     "Mirian Velay-Lizancos"
     ],
-    "n_authors": 3,
+    "n_authors": 4,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7243415001",
+   "title": "Perception of avian-mediated ecosystem services across the urban landscape organization gradient",
+   "headline": "Bird benefits depend on green spaces, not city layout",
+   "bullets": [
+    "Conducted 818 surveys across nine European cities using structural equation modelling.",
+    "Found green square features matter for bird benefits, but the broad city layout does not.",
+    "Highlights the need to foster nature connection to improve attitudes toward urban wildlife."
+   ],
+   "plain": {
+    "question": "Do people see different bird benefits depending on how a city is built?",
+    "method": "Asked 818 people face-to-face in nine European cities and tested the data.",
+    "finding": "General city layout did not change views, but greener public squares increased benefits.",
+    "why": "Helps urban planners understand how to build better attitudes toward city nature."
+   },
+   "full": {
+    "explainer": "People experience nature daily in cities, which shapes their views on conservation. Birds provide benefits, called ecosystem services, but can also cause harms, called disservices. How cities are built—ranging from compact forms to sprawled ones—might change these human-nature interactions. Researchers tested whether people's perceptions of bird benefits and harms differ across this urban landscape gradient. They surveyed 818 people face-to-face across nine European cities and used statistical modeling to analyze the results. The study found that the broad city layout did not significantly change people's perceptions. However, specific features like greener public squares did increase perceived benefits. Other personal factors, such as how connected people feel to nature and their knowledge about birds, also played crucial roles. These insights show that fostering a connection with nature is essential for building positive attitudes toward urban wildlife and closing the gap between city dwellers and nature.",
+    "caveats": [
+     "Based only on nine European cities, so findings may not apply everywhere.",
+     "Relies on self-reported face-to-face surveys.",
+     "Not stated whether informal settlements or Global South contexts were tested."
+    ],
+    "jargon": [
+     {
+      "term": "Ecosystem services",
+      "definition": "The positive benefits that wildlife and nature provide to humans."
+     },
+     {
+      "term": "Ecosystem disservices",
+      "definition": "The harms or negative effects caused by wildlife and nature."
+     },
+     {
+      "term": "Urban landscape organization gradient",
+      "definition": "A scale of city forms ranging from compact to sprawled out."
+     },
+     {
+      "term": "Structural equation modelling",
+      "definition": "A statistical method used to test complex relationships between variables."
+     }
+    ],
+    "fit": "Provides European evidence on human perceptions of urban nature, offering comparative insights on landscape features and social factors."
+   },
+   "thesis": {
+    "why": "It examines how urban landscape features relate to human benefits from nature, offering a social-ecological perspective relevant to ecosystem service studies.",
+    "action": "Check how they measured nature connectedness and whether their survey methods can inform human-dimension assessments.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How can subjective survey data about bird benefits be reliably compared across different European cities?",
+    "evidence": "The study relies on 818 face-to-face surveys across nine European cities and tests perceptions using structural equation modelling.",
+    "limit": "The abstract does not detail the exact survey questions, cultural differences between cities, or sampling biases.",
+    "check": "Verify how cultural contexts and local bird species diversity were controlled for across the nine cities."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.ecoser.2026.101943",
+    "doi": "https://doi.org/10.1016/j.ecoser.2026.101943",
+    "venue": "Ecosystem Services",
+    "date": "2026-12-05",
+    "authors": [
+     "Lucía Izquierdo",
+     "Anna Ramos-Chernenko",
+     "Jukka Jokimäki",
+     "Piotr Tryjanowski",
+     "Juan Diego Ibáñez‐Álamo"
+    ],
+    "n_authors": 5,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7242566774",
+   "title": "Complementary field and pollen evidence of dry-season foraging interactions of the stingless bee Tetragonula iridipennis (Smith) in a semi-arid agro-ecosystem of southern India",
+   "headline": "Two methods reveal stingless bee dry-season forage plants",
+   "bullets": [
+    "Combined field observations and pollen analysis to study bee foraging in India.",
+    "Found 108 plant species across 47 families, showing strong method complementarity.",
+    "Shows single-method surveys miss many foraging links, cautioning future studies."
+   ],
+   "plain": {
+    "question": "Which plants do stingless bees visit for food during the dry season?",
+    "method": "We watched bees in the field and checked the pollen they carried over months.",
+    "finding": "We found 108 plant species using two methods that each caught different plants.",
+    "why": "Using only one method misses important food sources, changing how we view bees."
+   },
+   "full": {
+    "explainer": "To understand how stingless bees interact with plants during the dry season, researchers looked at a bee colony in a semi-arid region of southern India from November 2025 to March 2026. They used two different techniques together: twice-weekly field observations of bees foraging within 500 meters of the apiary, and laboratory analysis of pollen collected from the bees. Across both methods, they recorded 108 plant species from 47 families, with the Fabaceae and Asteraceae plant families being the most common. The two methods worked well together because they caught different things: field observations spotted nectar and resin sources that leave no pollen behind, while pollen analysis found species that direct observation missed. Overall, neither method on its own was enough to fully describe what the bees ate, which serves as a strong warning against relying on just one survey method for studying bee foraging.",
+    "caveats": [
+     "The study only looks at the dry season from November 2025 to March 2026.",
+     "Research was conducted in a single specific region, the Northern Dry Zone of Karnataka.",
+     "Not stated whether findings apply to other seasons or different bee species."
+    ],
+    "jargon": [
+     {
+      "term": "Acetolysis",
+      "definition": "A chemical process used to prepare and clean pollen grains for microscopic identification."
+     },
+     {
+      "term": "Corbicular pollen",
+      "definition": "Pollen packed into a specific basket-like structure on a bee's hind legs for transport."
+     },
+     {
+      "term": "Agro-ecosystem",
+      "definition": "An ecosystem managed and used for agricultural production, like farming and beekeeping."
+     }
+    ],
+    "fit": "Demonstrates combined data methods in a semi-arid agro-ecosystem, relevant to habitat quality and food web studies in the Global South."
+   },
+   "thesis": {
+    "why": "This paper demonstrates method combination and complementarity in a semi-arid setting, offering insights into habitat resource use.",
+    "action": "Check how the study handles spatial boundaries and tracking limitations around the apiary.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Does combining methods guarantee a complete picture of resource use?",
+    "evidence": "The abstract notes that field observation caught resin and nectar-only sources, while pollen analysis caught missed species, showing gaps.",
+    "limit": "The abstract does not establish the quantitative nutritional value or relative importance of each plant species.",
+    "check": "Verify if the study mapped the spatial distribution of the plants relative to the apiary."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.26786/1920-7603(2026)1005",
+    "doi": "https://doi.org/10.26786/1920-7603(2026)1005",
+    "venue": "Journal of Pollination Ecology",
+    "date": "2026-12-04",
+    "authors": [
+     "Manjunatha M. J.",
+     "Raghavendra Yaligar",
+     "P. R. Badariprasad",
+     "A.G. Sreenivas",
+     "Srikanth Barkeer",
+     "K T Vijayakumar"
+    ],
+    "n_authors": 7,
     "open_access": true,
     "basis": "abstract"
    }

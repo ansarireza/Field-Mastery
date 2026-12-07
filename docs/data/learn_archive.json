@@ -1674,5 +1674,53 @@
    }
   ],
   "search": "housing affordability instalment to income benchmark"
+ },
+ {
+  "id": "dca6392009",
+  "date": "2026-12-07",
+  "term": "Equitable benefit sharing in PES",
+  "area": "Payments for ecosystem services",
+  "kind": "policy",
+  "definition": "Equitable benefit sharing in PES ensures that payments for environmental services fairly reach all affected urban groups.",
+  "plain": "Payments for ecosystem services reward people who protect nature, like trees or clean water. Equitable sharing means these rewards do not just go to wealthy landowners, but also help vulnerable urban residents, like those in informal hillside settlements.",
+  "example": "In a peri-urban watershed project, payments for land conservation should benefit both formal landowners and informal communities sharing the resource.",
+  "connects": "It links environmental justice with nature's contributions to people and local governance.",
+  "why_phd": "Essential for assessing if green planning truly helps vulnerable groups in cities like Kabul.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What does equitable benefit sharing try to prevent?",
+    "a": "It prevents environmental rewards from only benefiting wealthy groups while ignoring vulnerable residents."
+   },
+   {
+    "q": "Why is this hard in informal settlements?",
+    "a": "Unclear land tenure makes it difficult to legally distribute payments to informal residents."
+   }
+  ],
+  "search": "equitable benefit sharing PES urban"
+ },
+ {
+  "id": "62baa84da2",
+  "date": "2026-12-07",
+  "term": "NDVI",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "NDVI is a satellite-based index that measures the greenness and health of vegetation in an area.",
+  "plain": "NDVI stands for Normalized Difference Vegetation Index. It looks at how plants reflect light to tell you where living green plants are. Higher numbers mean thick, healthy plants, while lower numbers mean bare soil, water, or concrete.",
+  "example": "In Kabul, NDVI can track how green spaces shrink as informal hillside settlements replace natural vegetation over time.",
+  "connects": "It connects remote sensing data to habitat quality and urban cooling measurements.",
+  "why_phd": "Essential for mapping ecosystem services, tracking land-cover change, and planning green infrastructure.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What does a high NDVI value typically indicate?",
+    "a": "Dense and healthy green vegetation."
+   },
+   {
+    "q": "Why is NDVI useful in urban planning?",
+    "a": "It helps track changes in vegetation and green spaces over time."
+   }
+  ],
+  "search": "NDVI urban vegetation remote sensing"
  }
 ]

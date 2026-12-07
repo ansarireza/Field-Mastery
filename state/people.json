@@ -1,44 +1,44 @@
 {
- "week": "2026-W49",
+ "week": "2026-W50",
  "current": {
-  "name": "David Moher",
-  "institution": "St. Michael's Hospital, University of Ottawa",
-  "headline": "David Moher is known for meta-analysis, systematic reviews, and academic publishing.",
+  "name": "Walter Churchill Willett",
+  "institution": "Brigham and Women's Hospital, Harvard University",
+  "headline": "Walter Churchill Willett is known for nutritional studies, diet, and health research.",
   "known_for": [
-   "Meta-analysis and systematic reviews",
-   "Academic Publishing and Open Access",
-   "Clinical practice guidelines implementation"
+   "Nutritional studies and diet",
+   "Cancer risks and factors",
+   "Cardiovascular health and risk factors"
   ],
-  "why_follow": "Follow to learn about systematic reviews, meta-analysis, and guidelines for reporting research like the PRISMA statement.",
+  "why_follow": "Follow to learn about diet, nutrition, and health risks from a researcher with over 500,000 citations.",
   "stats": {
-   "works": 1473,
-   "citations": 925213,
-   "h_index": 223
+   "works": 3105,
+   "citations": 526372,
+   "h_index": 359
   },
   "read_first": [
    {
-    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
-    "year": "2021",
-    "citations": 164710,
-    "url": "https://doi.org/10.1136/bmj.n71",
-    "why": "An updated guideline for reporting systematic reviews."
+    "title": "Food in the Anthropocene: the EAT–Lancet Commission on healthy diets from sustainable food systems",
+    "year": "2019",
+    "citations": 14211,
+    "url": "https://doi.org/10.1016/s0140-6736(18)31788-4",
+    "why": "It discusses healthy diets from sustainable food systems in the Anthropocene."
    },
    {
-    "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+    "title": "Health effects of dietary risks in 195 countries, 1990–2017: a systematic analysis for the Global Burden of…",
+    "year": "2019",
+    "citations": 7439,
+    "url": "https://doi.org/10.1016/s0140-6736(19)30041-8",
+    "why": "It is a systematic analysis of the health effects of dietary risks across 195 countries."
+   },
+   {
+    "title": "Options for keeping the food system within environmental limits",
     "year": "2018",
-    "citations": 54675,
-    "url": "https://doi.org/10.7326/m18-0850",
-    "why": "A checklist and explanation for scoping reviews."
-   },
-   {
-    "title": "The Cochrane Collaboration's tool for assessing risk of bias in randomised trials",
-    "year": "2011",
-    "citations": 36946,
-    "url": "https://doi.org/10.1136/bmj.d5928",
-    "why": "A tool for assessing risk of bias in randomised trials."
+    "citations": 4346,
+    "url": "https://doi.org/10.1038/s41586-018-0594-0",
+    "why": "It explores options for keeping the food system within environmental limits."
    }
   ],
-  "profile_url": "https://openalex.org/A5068353058",
+  "profile_url": "https://openalex.org/A5083991449",
   "basis": "OpenAlex data"
  },
  "featured": [
@@ -47,6 +47,7 @@
   "A5061188268",
   "A5064887876",
   "A5068353058",
+  "A5083991449",
   "A5102733391"
  ]
 }
