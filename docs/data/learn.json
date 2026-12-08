@@ -1,64 +1,64 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "lessons": [
   {
-   "id": "dca6392009",
-   "date": "2026-12-07",
-   "term": "Equitable benefit sharing in PES",
-   "area": "Payments for ecosystem services",
-   "kind": "policy",
-   "definition": "Equitable benefit sharing in PES ensures that payments for environmental services fairly reach all affected urban groups.",
-   "plain": "Payments for ecosystem services reward people who protect nature, like trees or clean water. Equitable sharing means these rewards do not just go to wealthy landowners, but also help vulnerable urban residents, like those in informal hillside settlements.",
-   "example": "In a peri-urban watershed project, payments for land conservation should benefit both formal landowners and informal communities sharing the resource.",
-   "connects": "It links environmental justice with nature's contributions to people and local governance.",
-   "why_phd": "Essential for assessing if green planning truly helps vulnerable groups in cities like Kabul.",
+   "id": "0a5af6fbf8",
+   "date": "2026-12-08",
+   "term": "Green grabbing and land dispossession",
+   "area": "Global South development",
+   "kind": "concept",
+   "definition": "Green grabbing is the appropriation of land and resources for environmental goals, often displacing local populations.",
+   "plain": "Imagine authorities or private actors taking over land to build parks, plant trees, or protect nature. While this sounds good for the environment, it often kicks out poor people or farmers who were already using that land for their livelihoods, creating unfairness.",
+   "example": "In a Global South city, authorities might evict informal settlers from a hillside to create a protected green belt or forest park.",
+   "connects": "It connects to environmental justice, land-cover change, and how ecosystem services are distributed unequally.",
+   "why_phd": "It helps you see that greening cities can cause social harm, ensuring your planning work considers justice, not just ecology.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does equitable benefit sharing try to prevent?",
-     "a": "It prevents environmental rewards from only benefiting wealthy groups while ignoring vulnerable residents."
+     "q": "What is green grabbing?",
+     "a": "The appropriation of land for environmental initiatives that often displaces local people."
     },
     {
-     "q": "Why is this hard in informal settlements?",
-     "a": "Unclear land tenure makes it difficult to legally distribute payments to informal residents."
+     "q": "Why does green grabbing matter for urban planning?",
+     "a": "It shows that creating green spaces can cause social injustice and harm vulnerable communities."
     }
    ],
-   "search": "equitable benefit sharing PES urban"
+   "search": "green grabbing urban land dispossession"
   },
   {
-   "id": "62baa84da2",
-   "date": "2026-12-07",
-   "term": "NDVI",
+   "id": "f0f2c4382d",
+   "date": "2026-12-08",
+   "term": "Discharge",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "NDVI is a satellite-based index that measures the greenness and health of vegetation in an area.",
-   "plain": "NDVI stands for Normalized Difference Vegetation Index. It looks at how plants reflect light to tell you where living green plants are. Higher numbers mean thick, healthy plants, while lower numbers mean bare soil, water, or concrete.",
-   "example": "In Kabul, NDVI can track how green spaces shrink as informal hillside settlements replace natural vegetation over time.",
-   "connects": "It connects remote sensing data to habitat quality and urban cooling measurements.",
-   "why_phd": "Essential for mapping ecosystem services, tracking land-cover change, and planning green infrastructure.",
+   "definition": "Discharge is the volume of water moving through a river channel or drainage network per unit of time.",
+   "plain": "Imagine holding a garden hose: discharge is how much water gushes out every second. In cities, it measures how fast and how much stormwater flows through streams after a heavy rain, which changes when natural land turns into concrete.",
+   "example": "In Kabul, intense rainfall rushing off steep, informal hillside settlements quickly increases river discharge, often causing flash floods.",
+   "connects": "It links stormwater runoff retention and land-cover change to flood risks in urban areas.",
+   "why_phd": "It helps you measure how urban expansion alters water flow, which is vital for designing effective green infrastructure.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does a high NDVI value typically indicate?",
-     "a": "Dense and healthy green vegetation."
+     "q": "What does discharge measure in a watershed?",
+     "a": "The volume of water moving through a channel per unit of time."
     },
     {
-     "q": "Why is NDVI useful in urban planning?",
-     "a": "It helps track changes in vegetation and green spaces over time."
+     "q": "How does urban development generally affect peak discharge?",
+     "a": "It increases peak discharge because concrete and roofs prevent water from soaking into the ground."
     }
    ],
-   "search": "NDVI urban vegetation remote sensing"
+   "search": "urban river discharge stormwater runoff"
   }
  ],
- "total_learned": 72,
+ "total_learned": 74,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Green grabbing and land dispossession",
    "Plural valuation of ecosystems",
    "Policy instrument mix evaluation",
    "Telecoupling across distant systems",
-   "Participatory monitoring of resources"
+   "Participatory monitoring of resources",
+   "Ecosystem service supply versus actual delivery"
   ],
   "stages": [
    "Foundation: understand concepts",

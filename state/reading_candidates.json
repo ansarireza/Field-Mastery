@@ -128,6 +128,76 @@
   }
  },
  {
+  "id": "W7247675309",
+  "title": "Latent green assets in transitional urban land: prioritizing informal green spaces through ecosystem service supply–demand coupling",
+  "headline": "Informal green spaces act as hidden urban assets",
+  "bullets": [
+   "Used a supply-demand coupling framework to analyze informal green spaces in Nanjing.",
+   "Found that overall supply exceeded demand, but varied heavily at the parcel scale.",
+   "Helps prioritize management of overlooked urban green spaces for better planning."
+  ],
+  "plain": {
+   "question": "How do informal green spaces supply benefits compared to what people need?",
+   "method": "Studied parcels of land to map both the potential supply of nature benefits and local human demand.",
+   "finding": "Most areas had a surplus, but results varied greatly depending on parcel size and location.",
+   "why": "This helps cities recognize hidden green assets and plan better land use."
+  },
+  "full": {
+   "explainer": "In growing cities, empty or changing plots often turn into informal green spaces. Formal city planners usually ignore these patches, even though they can provide important nature benefits for people. This study looks at these areas as hidden green assets in Nanjing, China. The researchers created a special framework to match the potential supply of nature benefits with the actual demand from nearby neighborhoods. They looked at habitat, regulating, and cultural benefits across different land parcels. The results showed that while the overall area had more supply than demand, this balance hid big differences at the local parcel level. Habitat and regulating benefits often went together, but cultural benefits depended more on how easy the sites were to reach. By matching supply and demand at the local scale, cities can figure out which parcels need to be protected or managed first, helping them make better use of overlooked urban land.",
+   "caveats": [
+    "The study focuses on a case study in Nanjing Jiangbei New Area, so results may vary elsewhere.",
+    "Cultural service potential was found to be constrained by accessibility and site conditions, not stated for other factors."
+   ],
+   "jargon": [
+    {
+     "term": "Informal green spaces",
+     "definition": "Unplanned patches of vegetation that emerge naturally on transitional or vacant urban land."
+    },
+    {
+     "term": "Ecosystem-service supply-demand coupling",
+     "definition": "A way to analyze how the ecological benefits provided by nature match up with human needs."
+    },
+    {
+     "term": "Latent green assets",
+     "definition": "Hidden or overlooked green spaces that have the potential to provide ecological and social value."
+    },
+    {
+     "term": "Parcel-level heterogeneity",
+     "definition": "Variations or differences found when looking at individual plots of land rather than a whole area."
+    }
+   ],
+   "fit": "Connects by studying urban ecosystem services, land-cover change, and spatial supply-demand matching for environmental planning."
+  },
+  "thesis": {
+   "why": "Connects to your focus on urban ecosystem services and planning by showing how to evaluate overlooked spaces and match ecological supply with human demand at a fine scale.",
+   "action": "Check how they quantified spatial demand and whether their framework applies to informal flatland or hillside settlements.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does high potential supply guarantee that people actually receive the ecosystem services?",
+   "evidence": "The abstract notes that potential supply and surrounding demand were assessed, and cultural service potential was constrained by accessibility.",
+   "limit": "The abstract does not state whether actual human usage or direct causal health benefits were measured.",
+   "check": "Verify how the authors measured human demand and whether they validated potential supply against real-world observations."
+  },
+  "relevance": 4,
+  "watch": "Cites your reference doi:10.1016/j.ecoser.2017.02.021",
+  "source": {
+   "url": "https://doi.org/10.3389/fpubh.2026.2000410",
+   "doi": "https://doi.org/10.3389/fpubh.2026.2000410",
+   "venue": "Frontiers in Public Health",
+   "date": "2026-12-07",
+   "authors": [
+    "Qinghai Zhang",
+    "Yutong Wang",
+    "Shuyang Deng",
+    "Xin Jiang"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7243415001",
   "title": "Perception of avian-mediated ecosystem services across the urban landscape organization gradient",
   "headline": "Bird benefits depend on green spaces, not city layout",
@@ -195,6 +265,78 @@
     "Juan Diego Ibáñez‐Álamo"
    ],
    "n_authors": 5,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7247643709",
+  "title": "Ecosystem Service Supply–Demand Matching and Human Well-Being in Huainan, a Coal Resource-Based City: Coupling Coordination and Sustainability Implications",
+  "headline": "Ecosystem supply and well-being match in Huainan",
+  "bullets": [
+   "Tracked ecosystem supply-demand and human well-being across Huainan from 2005 to 2020.",
+   "Found well-being rose and coordination improved, driven by spatial shape and configuration.",
+   "Shows how data aggregation choices strongly alter sustainability appraisal outcomes."
+  ],
+  "plain": {
+   "question": "How do nature benefits and human well-being match over time in a mining city?",
+   "method": "Studied maps and data from 2005 to 2020 using computer models and spatial formulas.",
+   "finding": "Human well-being scores and overall ecological coordination grew significantly.",
+   "why": "It helps planners see how land changes affect both nature benefits and people."
+  },
+  "full": {
+   "explainer": "This paper looks at how nature's benefits match up with human well-being in Huainan, a Chinese city built around coal mining. The authors studied maps and data from four years: 2005, 2010, 2015, and 2020. They combined six different ecological indices with a human well-being score weighted by population. By looking at these patterns across 67 townships using random forest models, they found that human well-being scores increased substantially over the 15-year period, and overall coordination between nature and humans shifted into higher classes. However, the results depended heavily on how the data was scaled and whether they added up the values or took averages. Specifically, landscape shape features like contiguity and edge contrast were the top predictors of coordination. The study gives a historical view of ecological and social indicators while warning that data aggregation methods can completely change how you interpret local sustainability.",
+   "caveats": [
+    "Small first-interval change depended on the normalization method used.",
+    "Township rankings and predictive performance changed substantially with mean aggregation."
+   ],
+   "jargon": [
+    {
+     "term": "Coupling coordination degree",
+     "definition": "A metric measuring how well two or more systems, like nature and society, work together."
+    },
+    {
+     "term": "Random forest models",
+     "definition": "A computer learning method that builds many decision trees to predict outcomes from data variables."
+    },
+    {
+     "term": "Raster-level",
+     "definition": "Data organized in a grid of pixels, where each pixel holds a specific value or attribute."
+    },
+    {
+     "term": "Normalization",
+     "definition": "Adjusting data values measured on different scales to a common scale for fair comparison."
+    }
+   ],
+   "fit": "Connects via landscape configuration, spatial modeling, and evaluating how land-cover change relates to human benefits."
+  },
+  "thesis": {
+   "why": "It shows how landscape metrics predict the match between nature benefits and human well-being, aiding spatial modeling and scenario work.",
+   "action": "Check how the paper defines the six service-specific indices and human well-being composite.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does the spatial coordination measure prove a causal link between landscape metrics and human well-being?",
+   "evidence": "The abstract notes that random forest models identified landscape variables as leading predictors and that overall coordination shifted upward, but it does not claim causation.",
+   "limit": "Causation between specific landscape changes and human well-being improvements cannot be established from this spatial correlation design.",
+   "check": "Verify whether the authors claim causal effects or strictly limit their conclusions to spatial associations and predictive relationships."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3390/su182312461",
+   "doi": "https://doi.org/10.3390/su182312461",
+   "venue": "Sustainability",
+   "date": "2026-12-05",
+   "authors": [
+    "Li Ming",
+    "Jiang Chang",
+    "Cheng Li",
+    "Hanpeng Wang",
+    "Yedong Chen",
+    "Wenqi Zheng"
+   ],
+   "n_authors": 6,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1193,6 +1335,68 @@
    ],
    "n_authors": 3,
    "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7247787992",
+  "title": "Role of Diatoms in Sustaining Freshwater and Marine Ecosystems and Their Ecological Services",
+  "headline": "Review of diatom ecological services and human well-being",
+  "bullets": [
+   "Reviewed current knowledge on diatom services across aquatic ecosystems for human well-being.",
+   "Found diatoms provide provisional, regulating, and cultural services and some disservices.",
+   "Highlights how microscopic algae support natural systems, climate regulation, and human uses."
+  ],
+  "plain": {
+   "question": "What roles do tiny algae called diatoms play in providing ecological services for people?",
+   "method": "A literature review summarizing current knowledge about diatoms and their ecological services.",
+   "finding": "Diatoms act as primary producers, regulate climate, support food webs, and offer many human uses.",
+   "why": "Understanding these microbes helps show how they support natural systems and human well-being."
+  },
+  "full": {
+   "explainer": "Ecologists have long studied how nature provides services that support human life. While many larger plants and animals have been thoroughly researched, the ecological roles of microscopic organisms like diatoms remain largely unexplored. This paper reviews what is currently known about how diatoms contribute to human well-being across aquatic ecosystems. Diatoms act as primary producers at the base of the food chain, help regulate climate and nutrient cycles, and restore ecological communities. Beyond these natural functions, they can be farmed to create biofuels, medicines, and health products. They also serve as biological monitors to track environmental changes, and their silica cell walls help scientists study past and future water conditions. Additionally, they are used in forensics and archaeology, and inspire artists. Although they provide many benefits, a few species can cause economic harm or act as disservices. Overall, this review details the diverse ways these tiny organisms support human welfare.",
+   "caveats": [
+    "not stated",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "biomonitors",
+     "definition": "Organisms used to measure the health and quality of an environment."
+    },
+    {
+     "term": "nutraceuticals",
+     "definition": "Products derived from food sources that provide extra health benefits."
+    }
+   ],
+   "fit": "Connects to freshwater ecosystem services and environmental planning, though it focuses on microscopic algae rather than urban land cover."
+  },
+  "thesis": {
+   "why": "The paper provides broad context on freshwater ecosystem services and regulating functions, which relates to broader environmental planning and water studies.",
+   "action": "Check if the paper discusses freshwater services relevant to urban watershed or water yield studies.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How does a review on microscopic diatoms inform urban land-cover change and spatial planning in semi-arid cities?",
+   "evidence": "The abstract discusses diatom services across general aquatic ecosystems and human well-being without mentioning urban areas, land cover, or spatial planning.",
+   "limit": "The abstract does not establish direct links between diatom services and urban ecosystem planning or spatial modeling.",
+   "check": "Verify if the full text contains transferable methods or frameworks for freshwater service valuation."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.1002/9781394301683.ch20",
+   "doi": "https://doi.org/10.1002/9781394301683.ch20",
+   "venue": "Wiley eBooks",
+   "date": "2026-12-02",
+   "authors": [
+    "Murugesan Yogeshwaran",
+    "N. A. Aravind",
+    "John Patrick Kociolek",
+    "Balasubramanian Karthick"
+   ],
+   "n_authors": 4,
+   "open_access": false,
    "basis": "abstract"
   }
  },
@@ -2425,6 +2629,136 @@
   }
  },
  {
+  "id": "W7242854862",
+  "title": "Urban Expansion and the Demand-Side Reassessment of Ecosystem Service Priorities in Two Chinese Agglomerations",
+  "headline": "Urban growth changes ecosystem service priorities",
+  "bullets": [
+   "Studied urban expansion and ecosystem service demands in two Chinese agglomerations.",
+   "Found that urban growth shifts the priorities and demand for urban ecosystem services.",
+   "Highlights why demand-side reassessment is vital for modern environmental planning."
+  ],
+  "plain": {
+   "question": "How does city growth change what people need from nature?",
+   "method": "Studied two large city regions in China as they expanded.",
+   "finding": "City growth changes the demand and priorities for natural benefits.",
+   "why": "Helps planners understand changing human needs as cities get bigger."
+  },
+  "full": {
+   "explainer": "This paper looks at how cities grow and how that growth changes what people need from nature, which scientists call ecosystem services. Instead of just looking at what nature supplies, the researchers focused on the demand side—meaning what people actually require as urban areas expand. By studying two large city regions in China, they found that urban expansion changes the priorities for these natural benefits. This is important for urban planning because cities are constantly changing, and planners need to know how human needs shift over time. Understanding these changing demands helps ensure that environmental planning matches what city residents actually need as their surroundings develop and grow. The study gives a fresh look at how to balance city growth with the natural benefits people rely on.",
+   "caveats": [
+    "not stated",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem service",
+     "definition": "The benefits that humans freely gain from a healthy natural environment."
+    },
+    {
+     "term": "Agglomeration",
+     "definition": "An extended city or town area consisting of a built-up area and smaller surrounding towns."
+    }
+   ],
+   "fit": "It shows how urban expansion alters service demand, relevant to planning urban ecosystem services in the Global South."
+  },
+  "thesis": {
+   "why": "It connects to your interest in urban ecosystem services and planning by showing how urban expansion alters what people demand from nature.",
+   "action": "Check how the study measures demand versus supply.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How did the researchers measure the demand-side changes in ecosystem service priorities?",
+   "evidence": "The abstract mentions a demand-side reassessment of ecosystem service priorities during urban expansion in two Chinese agglomerations.",
+   "limit": "The abstract does not state the specific methods or metrics used to assess these service demands.",
+   "check": "Verify the exact indicators and methods used to track changes in ecosystem service demand."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1016/j.ecoser.2017.02.021",
+  "source": {
+   "url": "https://doi.org/10.1016/j.ufug.2026.129801",
+   "doi": "https://doi.org/10.1016/j.ufug.2026.129801",
+   "venue": "Urban forestry & urban greening",
+   "date": "2026-12-01",
+   "authors": [
+    "Ayinuer Yushanjiang",
+    "Jing Wang",
+    "Weiqi Zhou"
+   ],
+   "n_authors": 3,
+   "open_access": false,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7241194621",
+  "title": "Assessing the Impacts of Urbanization on Ecosystem Services in Different Climate Regions Using the 'Tree Canopy' Method",
+  "headline": "Urban growth reduces tree cover and ecosystem benefits",
+  "bullets": [
+   "Analyzed tree canopy and ecosystem services across five cities from 2010 to 2025.",
+   "Found that impervious surfaces grew and tree cover fell in most cities, lowering benefits.",
+   "Shows tree canopy must be a strategic part of climate-sensitive urban planning."
+  ],
+  "plain": {
+   "question": "How does city growth affect trees and nature benefits across different climates?",
+   "method": "Used software and satellite images to check tree cover changes from 2010 to 2025.",
+   "finding": "Buildings grew everywhere while tree cover dropped in most cities, cutting nature benefits.",
+   "why": "Cities must protect green spaces to keep receiving important environmental benefits."
+  },
+  "full": {
+   "explainer": "This paper looks at how urban growth changes tree cover and the benefits trees provide, such as cleaning air and managing water. Researchers studied five cities with very different climates from 2010 to 2025. They used thousands of random points, historical satellite images, and special software to track changes in land cover and tree-related services like carbon storage and air pollution removal. The results show that buildings, roads, and hard surfaces grew in all five cities. Meanwhile, tree cover dropped in nearly every city, with one exception, leading to big losses in natural benefits. Phoenix lost the most trees, while Augusta kept its trees best. Even though Miami gained a small amount of tree cover, hard surfaces also grew, meaning flood risks remain. The authors argue that city planners should treat tree cover as a key part of sustainable green infrastructure rather than just viewing it as decorative green space.",
+   "caveats": [
+    "Study is limited to five specific cities in different Koppen-Geiger climate regions.",
+    "Observed changes span from the 2010 reference period to 2025."
+   ],
+   "jargon": [
+    {
+     "term": "Impervious surfaces",
+     "definition": "Artificial structures like roofs and roads that water cannot soak through."
+    },
+    {
+     "term": "Carbon sequestration",
+     "definition": "The process by which trees capture and store carbon dioxide from the atmosphere."
+    },
+    {
+     "term": "Ecosystem services",
+     "definition": "The direct and indirect benefits that healthy natural environments provide to people."
+    },
+    {
+     "term": "Koppen-Geiger",
+     "definition": "A widely used system for classifying the world's different climate zones."
+    }
+   ],
+   "fit": "It offers transferable methods for tracking land cover and tree-related ecosystem services across diverse cities over a 15-year period."
+  },
+  "thesis": {
+   "why": "It shows how land-cover change alters specific ecosystem services over time, offering a comparative approach that relates to spatial modelling and scenario comparison.",
+   "action": "Check how the authors handled accuracy assessment for the 3,000 sampling points.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can findings from these five diverse climate cities be transferred to semi-arid or conflict-affected settings like Kabul?",
+   "evidence": "The study selects cities in specific climate regions like Atlanta, Augusta, Miami, Phoenix, and Portland, none of which are semi-arid or data-scarce like Kabul.",
+   "limit": "The abstract does not establish how these specific tree-canopy methods perform in data-scarce or conflict-affected environments.",
+   "check": "Verify if the software tools and sampling methods can be adapted for cities with sparse data and different socio-economic contexts."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.5281/zenodo.22792130",
+   "doi": "https://doi.org/10.5281/zenodo.22792130",
+   "venue": "Akdeniz University - AVESIS",
+   "date": "2026-12-01",
+   "authors": [
+    "Gizem Gişi",
+    "Nevriye Bensu Yazaroğlu",
+    "Rıfat Olgun"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7241642180",
   "title": "Linking global biodiversity targets to regional action: synergistic conservation in the semi-arid yellow river basin, China",
   "headline": "Linking global biodiversity goals to regional action",
@@ -3616,314 +3950,6 @@
    ],
    "n_authors": 2,
    "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7240043493",
-  "title": "Keel-flowered legumes as pollinator resources and providers of ecosystem services in agricultural landscapes",
-  "headline": "Legumes support pollinators in farm landscapes",
-  "bullets": [
-   "Synthesized knowledge on legume floral traits and pollinator diversity",
-   "Found specialized keel flowers need specific bees for pollination",
-   "Helps integrate pollinator support with agricultural productivity"
-  ],
-  "plain": {
-   "question": "How do specialized legume flowers affect bees and ecosystem services in farms?",
-   "method": "A literature review synthesizing current knowledge on plant traits and pollinators.",
-   "finding": "Legumes provide vital resources for specific bees, depending on traits and timing.",
-   "why": "It shows how to use legumes in farming systems to support pollinators."
-  },
-  "full": {
-   "explainer": "Intensive farming and habitat loss are causing pollinators to decline around the world. Many important agricultural plants, such as alfalfa and clovers, have specialized flowers called keel flowers. These flowers require mechanical force to open, meaning only medium- to large-bodied bees, like certain wild bees, can access their pollen and nectar. This review paper looks at how these unique flower structures connect to pollinator variety, numbers, and effectiveness. It explores how the value of these plants depends on traits, timing, and resource abundance. The paper also discusses ways to use legumes in farming through pastures, cover crops, and crop rotations to boost pollinator resources and support pollination services. Additionally, it considers natural enemies and pest control within these systems. Finally, the authors point out key knowledge gaps in legume pollination ecology and suggest ways to mix pollinator support with crop production.",
-   "caveats": [
-    "Specific quantitative results are not stated.",
-    "Exact geographical locations of studies are not stated."
-   ],
-   "jargon": [
-    {
-     "term": "keel-flowered legumes",
-     "definition": "Legume plants with specialized flower petals that enclose reproductive parts and require force to open."
-    },
-    {
-     "term": "flowering phenology",
-     "definition": "The timing of biological events in plants, specifically when flowers bloom over time."
-    },
-    {
-     "term": "habitat fragmentation",
-     "definition": "The breaking up of large natural habitats into smaller, isolated patches."
-    }
-   ],
-   "fit": "Provides context on how specific plant traits support beneficial organisms in managed landscapes, relevant to habitat quality."
-  },
-  "thesis": {
-   "why": "It offers broader context on how floral resources and landscape management affect ecosystem services like pollination.",
-   "action": "Check if the review discusses metrics or spatial configurations applicable to urban nature access.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do specific agricultural management practices directly alter pollinator access to floral resources across different spatial scales?",
-   "evidence": "The abstract mentions integrating legumes into agricultural systems via pastures, cover crops, and semi-natural habitats.",
-   "limit": "The abstract does not provide empirical data or measurable effect sizes for these agricultural integration methods.",
-   "check": "Verify if the full paper provides spatial or landscape-level metrics that could inform urban green infrastructure design."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.3389/fevo.2026.1974258",
-   "doi": "https://doi.org/10.3389/fevo.2026.1974258",
-   "venue": "Frontiers in Ecology and Evolution",
-   "date": "2026-11-26",
-   "authors": [
-    "Deniz Aygören Uluer"
-   ],
-   "n_authors": 1,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7240074374",
-  "title": "Building-integrated greenery retrofits: A scoping review of life-cycle coverage, temporal approaches, cross-domain relationships and reported assessment uses",
-  "headline": "Review of building greenery retrofit assessment evidence",
-  "bullets": [
-   "Mapped 313 studies on building greenery retrofits across assessment domains and life-cycle stages.",
-   "Found that environmental studies predominated, while social assessments appeared less often.",
-   "Helps researchers identify evidence gaps to support whole-life retrofit planning decisions."
-  ],
-  "plain": {
-   "question": "How are benefits and burdens of adding plants to existing buildings assessed?",
-   "method": "Searched two databases and reviewed 313 studies on greenery retrofits.",
-   "finding": "Environmental checks were common, but social and long-term maintenance studies were rare.",
-   "why": "This helps researchers see missing evidence for better building decisions."
-  },
-  "full": {
-   "explainer": "Decisions about adding plants to existing buildings depend on how their benefits and burdens are measured, but past reviews rarely connect these assessments from before installation to after use. This paper presents a scoping review that looks at how greenery retrofits have been assessed. The researchers searched databases in three stages and analyzed 313 studies based on their assessment type, research methods, and life cycle coverage. They found that environmental assessments appeared in every period, while economic, technical, and social assessments were less common. Most studies focused on the use stage rather than multi-year calculations covering maintenance and end of life. Also, pre-retrofit appraisals were reported more often than post-installation uses. Simulations were the most common method, while post-installation studies mostly used field observations. Future studies are encouraged to connect predictions with real observations after installation and to study maintenance and replacement stages more closely.",
-   "caveats": [
-    "Future external scenarios were less frequent and none covered maintenance, replacement, or end of life.",
-    "Not stated whether informal settlements or Kabul were specifically examined."
-   ],
-   "jargon": [
-    {
-     "term": "scoping review",
-     "definition": "A broad research method to map existing literature and identify key concepts and gaps in a field."
-    },
-    {
-     "term": "pre-retrofit appraisal",
-     "definition": "An evaluation of a building and its options before making physical changes or additions."
-    }
-   ],
-   "fit": "Connects to environmental planning and urban nature access, though it focuses on buildings rather than broader urban land-cover change."
-  },
-  "thesis": {
-   "why": "Provides methodological context on tracking green interventions across life cycles and temporal approaches.",
-   "action": "Check how life-cycle coverage and pre/post-installation evaluations apply to urban green infrastructure.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How well do building-scale greenery assessment methods transfer to wider urban ecosystem service planning?",
-   "evidence": "The abstract focuses entirely on building-integrated greenery retrofits and building-scale decisions.",
-   "limit": "The abstract does not establish how building retrofit assessments scale up to urban ecosystems or Kabul.",
-   "check": "Verify if the full paper discusses city-scale environmental planning or just building structures."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.1016/j.rineng.2026.114396",
-   "doi": "https://doi.org/10.1016/j.rineng.2026.114396",
-   "venue": "Results in Engineering",
-   "date": "2026-11-26",
-   "authors": [
-    "Hsin-Yi Kung",
-    "Chien-Jou Yang"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7239748249",
-  "title": "Ranging Behavior of Resident Egyptian Vultures (Neophron percnopterus) in Relation to Anthropogenic Waste Disposal Sites and Territoriality",
-  "headline": "GPS tracking shows Egyptian vultures rely on a landfill",
-  "bullets": [
-   "Tracked 16 resident Egyptian vultures with GPS in northern Oman.",
-   "Found that a single landfill serves as the main feeding core for all tracked birds.",
-   "Highlights the need to manage predictable food sources for species conservation."
-  ],
-  "plain": {
-   "question": "How do resident scavenging birds use space in heavily human-altered landscapes?",
-   "method": "We tracked the movement patterns and landfill use of 16 individual vultures using GPS data.",
-   "finding": "Territorial adults had smaller home ranges, and a specific landfill was the main feeding core for all birds.",
-   "why": "It shows that predictable food sources shape bird movements, which helps plan their conservation."
-  },
-  "full": {
-   "explainer": "Understanding how wide-ranging scavengers use space in human-modified landscapes is vital for keeping them safe. While many studies look at migrating populations, detailed information on resident populations is scarce. Researchers used GPS tracking to study the movement patterns and landfill use of 16 Egyptian vultures in northern Oman. The tagged birds traveled widely across the landscape. Territorial adults showed smaller home ranges and more winding movements than non-territorial birds, with clear seasonal changes. For all tracked birds, a specific site called the Al-Multaqa landfill was the main feeding core. Territorial adults visited this landfill on more than half of the days they were tracked. Visits were more frequent and lasted longer during the non-breeding season, and decreased the further the birds were from their breeding territories. Overall, resident Egyptian vultures varied their space use and foraging depending on territoriality, breeding duties, and predictable food sources.",
-   "caveats": [
-    "Study is limited to resident Egyptian vultures in northern Oman.",
-    "Only 16 individuals were tracked using GPS data."
-   ],
-   "jargon": [
-    {
-     "term": "area de campeo",
-     "definition": "Home range; the geographic area an animal uses to find food, mates, and shelter."
-    },
-    {
-     "term": "Neophron percnopterus",
-     "definition": "The scientific name for the Egyptian vulture, a globally threatened scavenging bird."
-    }
-   ],
-   "fit": "Connects to habitat quality and human-altered landscapes, though it focuses on wildlife rather than Kabul's urban ecosystem services."
-  },
-  "thesis": {
-   "why": "It touches on human-altered landscapes and habitat quality, but focuses on animal behavior rather than urban ecosystem services or planning in Kabul.",
-   "action": "Check if the full paper's spatial tracking methods can be adapted for urban habitat quality assessments.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does reliance on a single anthropogenic waste site affect long-term population viability?",
-   "evidence": "The abstract notes that the Al-Multaqa landfill constituted the principal feeding core for all individuals followed and was visited frequently.",
-   "limit": "The abstract does not establish the overall health impacts or population-level survival rates linked to landfill consumption.",
-   "check": "Verify if the full paper discusses health risks or disease transmission from relying on anthropogenic waste sites."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.3356/jrr26035",
-   "doi": "https://doi.org/10.3356/jrr26035",
-   "venue": "Journal of Raptor Research",
-   "date": "2026-11-25",
-   "authors": [
-    "Michael McGrady",
-    "Volen S. Arkumarev",
-    "Zahran Abdulsalaam",
-    "Waheed Abdullah Al-Fazari",
-    "Bernd‐Ulrich Meyburg"
-   ],
-   "n_authors": 5,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7239867691",
-  "title": "Ecosystem Service Trade-Offs, Synergies and Environmental Associations in the Agricultural Landscape of the Sanjiang Plain, China",
-  "headline": "Trade-offs between food production and nature in China",
-  "bullets": [
-   "Assessed food, water, soil, carbon and habitat using remote sensing and stats from 2001 to 2024.",
-   "Food production rose sharply while carbon storage and habitat quality declined over time.",
-   "Informs local landscape management balancing food production and environmental conservation."
-  ],
-  "plain": {
-   "question": "How do food production and nature benefits interact in a major farming region over time?",
-   "method": "Used satellite data, maps, and statistical tools to track five key environmental factors from 2001 to 2024.",
-   "finding": "Farming went up greatly, but carbon storage and habitat quality went down, showing clear trade-offs.",
-   "why": "This helps leaders plan local land use to balance growing food needs with nature protection."
-  },
-  "full": {
-   "explainer": "Researchers looked at an agricultural area in China called the Sanjiang Plain to see how farming affects nature. Between 2001 and 2024, they used satellite and environmental data to track five important factors: food production, water yield, soil conservation, carbon storage, and habitat quality. They found that food production increased by a large amount, while carbon storage and habitat quality both dropped. When they looked at how these factors relate to each other, food production consistently worked against soil conservation, carbon storage, and habitat quality. Meanwhile, those three nature benefits tended to stay positive together. The team also studied which environmental factors drove these patterns, finding that things like elevation, water balance, and baseline irrigation played major roles. Because different areas showed varying results, the authors suggest that land management needs to be tailored to specific counties to successfully balance farming with environmental protection.",
-   "caveats": [
-    "Regional-to-county differences show factor rankings change depending on the scale.",
-    "Correlations involving water yield varied more across years than other metrics."
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem service trade-offs",
-     "definition": "Situations where the increase of one nature benefit causes the reduction or loss of another."
-    },
-    {
-     "term": "Fuzzy geographical detector",
-     "definition": "A statistical method used to find how much certain environmental factors explain spatial patterns."
-    },
-    {
-     "term": "Habitat quality",
-     "definition": "An estimate of an area's ability to provide conditions suitable for species persistence."
-    }
-   ],
-   "fit": "Demonstrates methods for tracking long-term land-cover change and service trade-offs, relevant to broader landscape planning frameworks."
-  },
-  "thesis": {
-   "why": "It shows how remote sensing can track long-term land-cover changes and ecosystem service trade-offs, mirroring methods the student plans to use.",
-   "action": "Check how they handled land-cover classification accuracy and spatial statistical modeling across years.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How do we know if the observed trade-offs are driven by land-cover change rather than climate variations?",
-   "evidence": "The study evaluates trends from 2001 to 2024 using remote sensing, environmental, and statistical data, but does not isolate socio-economic drivers.",
-   "limit": "Causal links between specific human activities and service changes cannot be fully established from spatial correlations alone.",
-   "check": "Verify how the fuzzy geographical detector isolates individual environmental factor weights from overlapping regional drivers."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1016/j.gloenvcha.2017.08.004",
-  "source": {
-   "url": "https://doi.org/10.3390/rs18234046",
-   "doi": "https://doi.org/10.3390/rs18234046",
-   "venue": "Remote Sensing",
-   "date": "2026-11-25",
-   "authors": [
-    "Guanhang Sui",
-    "Geng Niu",
-    "Yaxue Yang",
-    "Yanzi Li",
-    "Siyang Cai",
-    "Pinyi Li"
-   ],
-   "n_authors": 7,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7239792737",
-  "title": "Unveiling spatial patterns and underlying drivers of ecosystem service coordination in coastal blue carbon ecosystems using interpretable machine learning",
-  "headline": "Not stated",
-  "bullets": [
-   "Not stated",
-   "Not stated",
-   "Not stated"
-  ],
-  "plain": {
-   "question": "Not stated",
-   "method": "Not stated",
-   "finding": "Not stated",
-   "why": "Not stated"
-  },
-  "full": {
-   "explainer": "Not stated",
-   "caveats": [
-    "Not stated"
-   ],
-   "jargon": [],
-   "fit": "Not stated"
-  },
-  "thesis": {
-   "why": "Not stated",
-   "action": "Not stated",
-   "relationship": "unclear"
-  },
-  "critical": {
-   "question": "Not stated",
-   "evidence": "Not stated",
-   "limit": "Not stated",
-   "check": "Not stated"
-  },
-  "relevance": 1,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.1016/j.eiar.2026.108851",
-   "doi": "https://doi.org/10.1016/j.eiar.2026.108851",
-   "venue": "Environmental Impact Assessment Review",
-   "date": "2026-11-25",
-   "authors": [
-    "Shuhao Liu",
-    "Shuai He",
-    "Shang Chen",
-    "Christian Lindemann",
-    "Olivia Raquel Rendon",
-    "Kasper Hancke"
-   ],
-   "n_authors": 8,
-   "open_access": false,
    "basis": "abstract"
   }
  }
