@@ -1,75 +1,75 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "summary": [
-  "Studies show urban growth shifts ecosystem services, lowering tree benefits while changing demand and priorities.",
-  "Research highlights how informal green spaces and diatoms provide various ecosystem services and human well-being.",
-  "Huainan analysis links ecosystem supply and well-being coordination to spatial shape and configuration."
+  "Studies explore ecosystem services, trade-offs, and land-use change using tools like InVEST and AI in Asia.",
+  "Research examines agricultural heritage values, green space quality, and the limits of green investment.",
+  "Simulations show climate-friendly design cuts cooling energy, while biodiversity frameworks miss hidden spaces."
  ],
  "items": [
   {
-   "id": "W7247675309",
-   "title": "Latent green assets in transitional urban land: prioritizing informal green spaces through ecosystem service supply–demand coupling",
-   "headline": "Informal green spaces act as hidden urban assets",
+   "id": "W7248778887",
+   "title": "Drivers of ecosystem service trade-offs in Guangdong–Hong Kong–Macao region: an XGBoost-SHAP analysis",
+   "headline": "Ecosystem trade-offs studied in China using AI and InVEST",
    "bullets": [
-    "Used a supply-demand coupling framework to analyze informal green spaces in Nanjing.",
-    "Found that overall supply exceeded demand, but varied heavily at the parcel scale.",
-    "Helps prioritize management of overlooked urban green spaces for better planning."
+    "Used InVEST model and AI tools to study ecosystem services in a Chinese region from 2000 to 2020",
+    "Found that trade-offs between services increased, driven mostly by vegetation, rain, and human…",
+    "Provides a scientific basis for ecosystem management by highlighting key climatic and human factors"
    ],
    "plain": {
-    "question": "How do informal green spaces supply benefits compared to what people need?",
-    "method": "Studied parcels of land to map both the potential supply of nature benefits and local human demand.",
-    "finding": "Most areas had a surplus, but results varied greatly depending on parcel size and location.",
-    "why": "This helps cities recognize hidden green assets and plan better land use."
+    "question": "What drives the trade-offs between different nature benefits in a busy Chinese region?",
+    "method": "Used computer models to estimate nature benefits and an advanced machine learning tool to find causes.",
+    "finding": "Most nature benefits dropped over time while trade-offs worsened, mostly driven by plant cover and rain.",
+    "why": "Helps leaders plan better by showing how human and natural factors affect benefits from nature."
    },
    "full": {
-    "explainer": "In growing cities, empty or changing plots often turn into informal green spaces. Formal city planners usually ignore these patches, even though they can provide important nature benefits for people. This study looks at these areas as hidden green assets in Nanjing, China. The researchers created a special framework to match the potential supply of nature benefits with the actual demand from nearby neighborhoods. They looked at habitat, regulating, and cultural benefits across different land parcels. The results showed that while the overall area had more supply than demand, this balance hid big differences at the local parcel level. Habitat and regulating benefits often went together, but cultural benefits depended more on how easy the sites were to reach. By matching supply and demand at the local scale, cities can figure out which parcels need to be protected or managed first, helping them make better use of overlooked urban land.",
+    "explainer": "This paper looks at how different benefits from nature, called ecosystem services, change over time and compete with each other. The researchers studied the Guangdong-Hong Kong-Macao region for the years 2000, 2010, and 2020. They used a popular software tool called InVEST to estimate four key benefits: soil conservation, water retention, biodiversity conservation, and carbon sequestration. Then, they used an improved comparison method to see how these benefits interact. They found that interactions were mostly trade-offs, meaning one benefit went up while another went down, and these conflicts got worse over time. To figure out why, they used advanced machine learning tools known as XGBoost and SHAP. Their analysis showed that plant cover, measured by a greenness index, was the most important influencing factor, followed by annual rain and the human footprint index. The authors argue these insights help guide better environmental management.",
     "caveats": [
-     "The study focuses on a case study in Nanjing Jiangbei New Area, so results may vary elsewhere.",
-     "Cultural service potential was found to be constrained by accessibility and site conditions, not stated for other factors."
+     "Study is limited to the Guangdong-Hong Kong-Macao region between 2000 and 2020.",
+     "Not stated whether these specific machine learning drivers apply to arid or conflict settings like Kabul."
     ],
     "jargon": [
      {
-      "term": "Informal green spaces",
-      "definition": "Unplanned patches of vegetation that emerge naturally on transitional or vacant urban land."
+      "term": "Ecosystem services",
+      "definition": "The direct and indirect contributions of ecosystems to human well-being."
      },
      {
-      "term": "Ecosystem-service supply-demand coupling",
-      "definition": "A way to analyze how the ecological benefits provided by nature match up with human needs."
+      "term": "InVEST",
+      "definition": "A software model used to map and value the goods and services from nature."
      },
      {
-      "term": "Latent green assets",
-      "definition": "Hidden or overlooked green spaces that have the potential to provide ecological and social value."
+      "term": "Trade-offs",
+      "definition": "Situations where the increase in one ecosystem service causes the decrease of another."
      },
      {
-      "term": "Parcel-level heterogeneity",
-      "definition": "Variations or differences found when looking at individual plots of land rather than a whole area."
+      "term": "XGBoost-SHAP",
+      "definition": "Advanced machine learning and explanation tools used to find the main drivers of data patterns."
      }
     ],
-    "fit": "Connects by studying urban ecosystem services, land-cover change, and spatial supply-demand matching for environmental planning."
+    "fit": "Demonstrates advanced modeling of ecosystem service trade-offs and machine learning drivers, relevant for spatial planning and scenarios."
    },
    "thesis": {
-    "why": "Connects to your focus on urban ecosystem services and planning by showing how to evaluate overlooked spaces and match ecological supply with human demand at a fine scale.",
-    "action": "Check how they quantified spatial demand and whether their framework applies to informal flatland or hillside settlements.",
+    "why": "It shows how to pair InVEST modeling with machine learning to evaluate drivers of ecosystem service trade-offs, which connects to spatial modeling and scenario comparison goals.",
+    "action": "Check how they handled spatial data inputs and model calibration for the InVEST runs.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Does high potential supply guarantee that people actually receive the ecosystem services?",
-    "evidence": "The abstract notes that potential supply and surrounding demand were assessed, and cultural service potential was constrained by accessibility.",
-    "limit": "The abstract does not state whether actual human usage or direct causal health benefits were measured.",
-    "check": "Verify how the authors measured human demand and whether they validated potential supply against real-world observations."
+    "question": "Can machine learning approaches like XGBoost establish true causal effects between human drivers and ecosystem service trade-offs?",
+    "evidence": "The abstract lists percentage contributions of factors like vegetation index and human footprint using XGBoost and SHAP without mentioning causal validation.",
+    "limit": "The abstract does not establish whether the identified drivers caused the changes or merely showed spatial correlation.",
+    "check": "Verify in the full text whether the authors claim correlation or causation when using the machine learning driver analysis."
    },
    "relevance": 4,
-   "watch": "Cites your reference doi:10.1016/j.ecoser.2017.02.021",
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
    "source": {
-    "url": "https://doi.org/10.3389/fpubh.2026.2000410",
-    "doi": "https://doi.org/10.3389/fpubh.2026.2000410",
-    "venue": "Frontiers in Public Health",
-    "date": "2026-12-07",
+    "url": "https://doi.org/10.7717/peerj.21966",
+    "doi": "https://doi.org/10.7717/peerj.21966",
+    "venue": "PeerJ",
+    "date": "2026-12-08",
     "authors": [
-     "Qinghai Zhang",
-     "Yutong Wang",
-     "Shuyang Deng",
-     "Xin Jiang"
+     "Li Wang",
+     "Zhu Zhenxiao",
+     "Ding Wen",
+     "Man Hong"
     ],
     "n_authors": 4,
     "open_access": true,
@@ -77,269 +77,576 @@
    }
   },
   {
-   "id": "W7242854862",
-   "title": "Urban Expansion and the Demand-Side Reassessment of Ecosystem Service Priorities in Two Chinese Agglomerations",
-   "headline": "Urban growth changes ecosystem service priorities",
+   "id": "W7248838533",
+   "title": "Assessing Multiple Values and Spatial Variation Within an Agricultural Heritage System: The Shexian Dryland Stone Terraces, China",
+   "headline": "Evaluating values within an agricultural heritage system",
    "bullets": [
-    "Studied urban expansion and ecosystem service demands in two Chinese agglomerations.",
-    "Found that urban growth shifts the priorities and demand for urban ecosystem services.",
-    "Highlights why demand-side reassessment is vital for modern environmental planning."
+    "Built a value framework with 5 dimensions and 23 indicators using expert input and data.",
+    "Found social and ecological values received the largest combined weights across zones.",
+    "Supports differentiated conservation that sustains local cultivation and institutions."
    ],
    "plain": {
-    "question": "How does city growth change what people need from nature?",
-    "method": "Studied two large city regions in China as they expanded.",
-    "finding": "City growth changes the demand and priorities for natural benefits.",
-    "why": "Helps planners understand changing human needs as cities get bigger."
+    "question": "How do multiple values vary across different parts of an agricultural heritage site?",
+    "method": "Used expert consultation, literature, fieldwork, and weighting methods across six zones.",
+    "finding": "Social and ecological values mattered most overall, but leading values varied by zone.",
+    "why": "Helps design better site-specific conservation plans that respect local differences."
    },
    "full": {
-    "explainer": "This paper looks at how cities grow and how that growth changes what people need from nature, which scientists call ecosystem services. Instead of just looking at what nature supplies, the researchers focused on the demand side—meaning what people actually require as urban areas expand. By studying two large city regions in China, they found that urban expansion changes the priorities for these natural benefits. This is important for urban planning because cities are constantly changing, and planners need to know how human needs shift over time. Understanding these changing demands helps ensure that environmental planning matches what city residents actually need as their surroundings develop and grow. The study gives a fresh look at how to balance city growth with the natural benefits people rely on.",
+    "explainer": "This paper looks at how to assess the diverse values of an agricultural heritage site by studying the Shexian Dryland Stone Terraced System in China from a social-ecological perspective. Often, assessments treat a whole site as if it is uniform. To fix this, the researchers created a detailed framework with five value dimensions, nine subcriteria, and twenty-three indicators. They used expert consultation, fieldwork, and mathematical weighting methods to figure out which values are most important. Their results show that social and ecological values received the highest overall weights, followed by aesthetic, cultural, and economic values. When looking at different zones within the site, the most important value changed depending on the location, showing that different areas have unique strengths. For example, social value led in some zones, while cultural, ecological, or aesthetic values led in others. These findings support targeted conservation approaches that protect local farming, community groups, and cultural traditions while acknowledging the expert-assessed nature of the value profiles.",
     "caveats": [
-     "not stated",
-     "not stated"
+     "Value profiles rely on relative and expert-assessed weights.",
+     "Not stated how physical ecological health was measured directly on the ground."
     ],
     "jargon": [
      {
-      "term": "Ecosystem service",
+      "term": "analytic hierarchy process",
+      "definition": "A structured technique for organizing and analyzing complex decisions using math and preference ratings."
+     },
+     {
+      "term": "social-ecological systems",
+      "definition": "Integrated systems connecting human societies and natural ecological processes."
+     },
+     {
+      "term": "CRITIC weights",
+      "definition": "An objective weighting method based on the contrast and conflict between different data indicators."
+     }
+    ],
+    "fit": "Demonstrates multi-dimensional value assessment and spatial variation mapping, relevant for evaluating complex cultural landscapes."
+   },
+   "thesis": {
+    "why": "Connects to spatial variation, social-ecological systems, and plural values in environmental planning.",
+    "action": "Check how they handled spatial weighting and stakeholder values across different zones.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How were the subjective expert weights validated against actual community or ecological conditions?",
+    "evidence": "Weights from the analytic hierarchy process and Delphi consultation were combined with CRITIC weights derived from six zones.",
+    "limit": "The abstract does not establish direct causal links between the weighting schemes and actual long-term ecological or social outcomes.",
+    "check": "Verify how the six representative zones were selected and if the weighting results changed significantly with different local datasets."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+   "source": {
+    "url": "https://doi.org/10.3390/agriculture16242709",
+    "doi": "https://doi.org/10.3390/agriculture16242709",
+    "venue": "Agriculture",
+    "date": "2026-12-08",
+    "authors": [
+     "依梦 王",
+     "Yuhong Wang",
+     "Ying Wang",
+     "Wenxi Jiang",
+     "Ziyi Niu",
+     "佳琪 高"
+    ],
+    "n_authors": 8,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7248777316",
+   "title": "Missing Pieces of Outdoor Culture and Heritage and their Economic Values in the Postdigital Age",
+   "headline": "Missing outdoor culture and heritage in the postdigital age",
+   "bullets": [
+    "Examined missing pieces of outdoor culture, heritage, and economic values.",
+    "Not stated in the provided abstract text.",
+    "Helps understand outdoor culture and heritage economics in the postdigital age."
+   ],
+   "plain": {
+    "question": "What are the missing pieces of outdoor culture, heritage, and their economic values in the postdigital age?",
+    "method": "Not stated in the provided abstract.",
+    "finding": "Not stated in the provided abstract.",
+    "why": "It shows how outdoor culture and heritage relate to economic values today."
+   },
+   "full": {
+    "explainer": "This paper looks at the missing pieces of outdoor culture and heritage, along with their economic values in the postdigital age. Because the abstract is very short and does not provide detailed information about the exact methods, study locations, or specific results, the core focus remains on exploring outdoor culture and heritage values during this modern postdigital period. For a student studying urban environments and planning, this prompts thinking about how non-material or cultural values fit alongside biophysical ecosystem services. However, since the provided text lacks concrete details on urban planning, land cover, or specific geographical contexts, readers must check the full paper to see if it connects directly to urban ecosystem services or if it focuses purely on cultural and economic theory.",
+    "caveats": [
+     "The abstract does not state the methods used.",
+     "The abstract does not state specific empirical findings.",
+     "The abstract does not mention urban ecosystems, land cover, or Kabul."
+    ],
+    "jargon": [
+     {
+      "term": "Postdigital age",
+      "definition": "A period reflecting a reality where digital technology is thoroughly integrated into daily life."
+     }
+    ],
+    "fit": "Connects weakly since it discusses culture and heritage values, but lacks urban ecosystem or Global South specifics."
+   },
+   "thesis": {
+    "why": "It touches on cultural and heritage values and economic worth, which can relate broadly to cultural ecosystem services, though it lacks urban specifics.",
+    "action": "Check the full text to see if cultural services or valuation methods apply to urban planning.",
+    "relationship": "unclear"
+   },
+   "critical": {
+    "question": "Does this study offer any transferable spatial valuation methods for urban cultural ecosystem services?",
+    "evidence": "The abstract mentions economic values of outdoor culture and heritage in the postdigital age but provides no methodological details.",
+    "limit": "It is impossible to establish if the paper uses spatial modeling, GIS, or any methods relevant to urban environmental planning.",
+    "check": "Verify whether the paper includes quantitative valuation models that can integrate with InVEST or spatial planning."
+   },
+   "relevance": 1,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "source": {
+    "url": "https://doi.org/10.1007/978-3-032-35231-6_12",
+    "doi": "https://doi.org/10.1007/978-3-032-35231-6_12",
+    "venue": "Postdigital science and education",
+    "date": "2027-01-23",
+    "authors": [
+     "Ethan Addicott",
+     "Aditi Samant Singhar",
+     "Callum Reilly",
+     "Hannah Fluck",
+     "Lawrence Shaw",
+     "Tatiana Cantillo Garcia"
+    ],
+    "n_authors": 7,
+    "open_access": false,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7247744767",
+   "title": "Impact analysis of land use change on ecosystem service functions and multiscenario simulation in southern Shaanxi region of China",
+   "headline": "Land-use change boosted carbon and habitats in China",
+   "bullets": [
+    "Combined PLUS and InVEST models with 14 drivers to study land shifts.",
+    "Found forests expanded, increasing carbon storage and habitat quality.",
+    "Shows ecological protection scenarios sustain regional ecosystem services."
+   ],
+   "plain": {
+    "question": "How does land use change affect nature's benefits in southern Shaanxi?",
+    "method": "They used computer models to look at past changes and simulate future ones.",
+    "finding": "Forests grew, and carbon storage and habitat quality went up over time.",
+    "why": "It helps plan better ways to protect nature and manage land use."
+   },
+   "full": {
+    "explainer": "Researchers looked at the southern Shaanxi region in China to see how changing land use affects nature's benefits. This area is important for water and biodiversity, but faces ecological fragility and economic challenges. The study used past land data alongside 14 natural and human factors—like population, GDP, and rain—to understand land shifts between 2000 and 2020. They coupled two tools, the PLUS model and the InVEST model, to track changes and simulate four different futures for the year 2030: natural increase, food security, economic development, and ecological protection. Over the twenty-year study period, cropland and grassland decreased, while forestland grew and built-up land doubled. Because of the forest growth, total carbon storage increased and the average habitat quality score went up. When simulating the 2030 scenarios, the ecological protection option yielded slightly higher carbon and habitat levels, while the economic development option showed lower levels. This work helps show how land changes impact ecosystems and supports better spatial planning.",
+    "caveats": [
+     "Not stated whether these findings apply outside of southern Shaanxi.",
+     "Scenario results rely strictly on the present modeling assumptions."
+    ],
+    "jargon": [
+     {
+      "term": "PLUS model",
+      "definition": "A computer tool used to simulate land-use changes and find the drivers behind them."
+     },
+     {
+      "term": "InVEST models",
+      "definition": "Software models used to map and value the goods and services nature provides to people."
+     },
+     {
+      "term": "Carbon storage",
+      "definition": "The amount of carbon locked in plants and soils, acting as a sink to reduce greenhouse gases."
+     },
+     {
+      "term": "Habitat quality",
+      "definition": "An index estimating how well an area can support native species and biodiversity."
+     }
+    ],
+    "fit": "Demonstrates coupled land-change modeling and scenario simulation to assess ecosystem service responses to human and natural drivers."
+   },
+   "thesis": {
+    "why": "It demonstrates how to couple land-change simulation models with ecosystem service assessments across different future planning scenarios.",
+    "action": "Check how they validated their land-use change model and set up their scenario parameters.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "How do we know the simulated 2030 scenarios reflect real-world causal impacts rather than arbitrary model assumptions?",
+    "evidence": "The abstract states results are based on 'present modelling assumptions for the 2030 scenarios' without detailing empirical validation of future drivers.",
+    "limit": "The abstract cannot establish whether the economic development scenario causes environmental degradation or merely shows lower modeled index values.",
+    "check": "Verify how the study validated land-change accuracy and handled uncertainties in its future scenario drivers."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1007/s44274-026-01241-x",
+    "doi": "https://doi.org/10.1007/s44274-026-01241-x",
+    "venue": "Discover Environment",
+    "date": "2026-12-07",
+    "authors": [
+     "Longtan Qiao",
+     "Qiang Li",
+     "Yinyin Chao"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7160910033",
+   "title": "Challenges and Ways Forward for Implementing Essential Biodiversity and Ecosystem Service Variables in Asia",
+   "headline": "Evaluating Biodiversity Frameworks in Asia",
+   "bullets": [
+    "Identified three key Asian features missed by standard biodiversity frameworks.",
+    "Found current frameworks miss hidden species, cultural landscapes, and sacred green spaces.",
+    "Integrates variables to improve monitoring in Asia's complex urban settings."
+   ],
+   "plain": {
+    "question": "How well do standard environmental tracking tools work in Asia?",
+    "method": "The authors reviewed current frameworks against specific regional features of Asia.",
+    "finding": "Standard tracking tools miss hidden species, human-shaped landscapes, and sacred city parks.",
+    "why": "Fixing these tools helps protect nature and improves urban planning across Asia."
+   },
+   "full": {
+    "explainer": "Standard frameworks known as essential biodiversity and ecosystem service variables were created to link nature observations with policy goals. However, how well they apply across Asia has not been thoroughly studied. Asia features vast biodiversity with major data gaps, diverse cultural landscapes, many megacities, and severe human pressures. This paper identifies three key features of Asian biodiversity that standard frameworks fail to capture properly: undescribed or hidden diversity, socio-ecological production landscapes shaped by long-term human-nature interactions, and urban green spaces connected to sacred sites within megacities. First, standard species-focused tools underestimate biodiversity because they miss unknown species. Second, human-shaped landscapes are often wrongly labeled as degraded by old classification systems. Third, urban green spaces around sacred sites provide key habitats and ecosystem services. Integrating these variables offers a better approach for Asia. To make this work, the region needs stronger partnerships, data networks, and capacity building to advance monitoring.",
+    "caveats": [
+     "Applicability of frameworks in Asia remains insufficiently explored.",
+     "Undescribed diversity can lead species-focused variables to underestimate biodiversity."
+    ],
+    "jargon": [
+     {
+      "term": "Essential biodiversity variables",
+      "definition": "Standardized frameworks to link biodiversity observations and provide policy-relevant indicators."
+     },
+     {
+      "term": "Essential ecosystem service variables",
+      "definition": "Standardized frameworks to link ecosystem service observations and provide policy indicators."
+     },
+     {
+      "term": "Socio-ecological production landscapes",
+      "definition": "Landscapes shaped by long-term interactions between humans and nature that support biodiversity."
+     },
+     {
+      "term": "Cryptic species",
+      "definition": "Species that look alike or are hidden, making them difficult to distinguish and count."
+     }
+    ],
+    "fit": "Connects to urban green spaces and ecosystem service variables in Asian megacities, relevant to Global South planning contexts."
+   },
+   "thesis": {
+    "why": "It highlights urban green spaces in Asian megacities and ecosystem service variables, aligning with the student's focus on urban ecosystem services in the Global South.",
+    "action": "Check how the paper defines urban green space integration to inform your own service mapping.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How can missing species and sacred urban green spaces be practically measured using standard models?",
+    "evidence": "The abstract notes that current frameworks miss undescribed diversity and sacred urban green spaces in megacities, but does not provide a practical measurement method.",
+    "limit": "The abstract does not test a new model or provide empirical data on how to integrate these variables in a specific city.",
+    "check": "Verify what specific data networks or metrics the full paper proposes for tracking sacred urban green spaces."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1111/1440-1703.70163",
+    "doi": "https://doi.org/10.1111/1440-1703.70163",
+    "venue": "Ecological Research",
+    "date": "2026-12-07",
+    "authors": [
+     "Yayoi Takeuchi",
+     "Jamie Kass",
+     "Lea Végh",
+     "Amit Batar",
+     "Nyein Chan",
+     "Alice Hughes"
+    ],
+    "n_authors": 14,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7248810643",
+   "title": "Mitigating Peri-Urban Agricultural Depletion through Climate-Responsive, Walkable Low-Rise Housing: A Research-by-Design Investigation in Multan, Pakistan",
+   "headline": "Climate-friendly low-rise design cuts cooling energy",
+   "bullets": [
+    "Used design software to test climate-responsive, low-rise housing in Multan.",
+    "Simulations showed a 70% reduction in building cooling electricity consumption.",
+    "Helps protect farm land and lower carbon footprints in hot-arid cities."
+   ],
+   "plain": {
+    "question": "How can we stop losing farm land to city growth while fighting heat?",
+    "method": "We tested a new housing design in Multan using a computer tool.",
+    "finding": "The new design cuts cooling energy use by 70% and saves farm land.",
+    "why": "It keeps cities compact and cool, protecting food supplies and nature."
+   },
+   "full": {
+    "explainer": "In many secondary cities in Pakistan, farming land near cities is rapidly disappearing due to urban growth. This loss makes food insecurity worse and increases urban heat island effects. This study investigates a new type of housing neighborhood in Multan, focusing on saving native mango orchards. The researchers used a research-by-design approach inside a specific area, utilizing a computer tool called Autodesk Forma AI to analyze the environment and microclimate in real-time, including sun paths, solar radiation, and wind. The proposed neighborhood removes cars internally, making the public space car-free with many trees and a central water body to lower temperatures. Buildings use low-carbon passive strategies like cool roofs, rammed-earth walls, wall-cooling layers, and traditional wind catchers, alongside solar panels. Simulation results show these measures can reduce building cooling electricity use by about 70 percent and produce clean energy. This provides a compact housing model that reduces agricultural land loss and lowers carbon footprints in hot-arid cities.",
+    "caveats": [
+     "Results are based on computer simulations rather than physical observations.",
+     "Not stated whether the design has been built and tested in real life."
+    ],
+    "jargon": [
+     {
+      "term": "urban heat island",
+      "definition": "An urban area that is significantly warmer than surrounding rural areas due to human activities."
+     },
+     {
+      "term": "passive cooling",
+      "definition": "Techniques to cool buildings naturally without using mechanical energy like air conditioning."
+     },
+     {
+      "term": "malqaf",
+      "definition": "A traditional wind catcher used to direct cool air down into a building."
+     },
+     {
+      "term": "research-by-design",
+      "definition": "An investigative approach where design actions are used as the primary method of research."
+     }
+    ],
+    "fit": "Explores compact housing design to protect peri-urban agriculture and mitigate urban heat in a hot-arid Global South secondary city context."
+   },
+   "thesis": {
+    "why": "Connects to urban land-cover change, peri-urban agriculture loss, and heat mitigation strategies in a hot-arid Global South context.",
+    "action": "Check how the study models microclimatic impacts relative to your own spatial and scenario methods.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Are simulation-based estimates of energy reduction verified by empirical measurements or real-world performance data?",
+    "evidence": "The abstract states that results come from simulation-informed design synthesis, claiming a 70% reduction in cooling energy.",
+    "limit": "The abstract cannot establish whether these simulated energy savings translate to actual post-occupancy performance.",
+    "check": "Verify if the full paper provides validation data or relies solely on AI and simulation tools for its energy claims."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.69671/socialprism.3.10.2026.374",
+    "doi": "https://doi.org/10.69671/socialprism.3.10.2026.374",
+    "venue": "Social Prism",
+    "date": "2026-12-07",
+    "authors": [
+     "Muhammad Uneeb Rana",
+     "Omer Shujat Bhatti"
+    ],
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7247768614",
+   "title": "Spatiotemporal Dynamics and Future Projections of Ecosystem Services in the Yellow River Basin Under Climate Change",
+   "headline": "Ecosystem services shift under climate and land use",
+   "bullets": [
+    "Used InVEST and CMIP6-FLUS to model four ecosystem services from 2010 to 2100.",
+    "Found water yield and soil conservation rose while habitat quality and carbon stayed stable.",
+    "Provides evidence to support tailored ecosystem conservation and adaptive management."
+   ],
+   "plain": {
+    "question": "How do climate change and human activities change nature benefits in the Yellow River Basin over time?",
+    "method": "Computer models used historical data and future climate scenarios to track changes in water, soil, habitat, and carbon.",
+    "finding": "Water and soil benefits went up historically, while future benefits depend heavily on the chosen climate scenario.",
+    "why": "This helps leaders plan better ways to protect nature and manage land as the climate changes."
+   },
+   "full": {
+    "explainer": "This paper looks at how nature's benefits—often called ecosystem services—change over time in the Yellow River Basin. The researchers focused on four specific benefits: water yield, soil conservation, habitat quality, and carbon storage. Using past data from 2010 to 2023, they evaluated how these benefits were shaped by both human actions and climate change. They used a computer tool called the InVEST model alongside a statistical method called Geographical Detector to see which factors mattered most. Historically, they found that water yield and soil conservation increased, while habitat quality and carbon storage stayed mostly stable. Urban areas showed clear signs of localized damage. Looking forward to the year 2100, they tested three different future climate pathways. They found that future results depend greatly on the scenario; for example, habitat quality declines under all scenarios, but the amount of decline changes. These insights help decision-makers figure out how to protect nature and adapt to changing conditions in the region.",
+    "caveats": [
+     "Localized degradation was mainly observed in urbanized areas, particularly downstream.",
+     "Model results are projections based on specific climate and socioeconomic pathways up to 2100."
+    ],
+    "jargon": [
+     {
+      "term": "Ecosystem services",
       "definition": "The benefits that humans freely gain from a healthy natural environment."
      },
      {
-      "term": "Agglomeration",
-      "definition": "An extended city or town area consisting of a built-up area and smaller surrounding towns."
+      "term": "InVEST model",
+      "definition": "A computer software tool used to map and value the goods and services from nature."
+     },
+     {
+      "term": "Geographical Detector",
+      "definition": "A statistical tool used to detect and find the drivers behind spatial variations."
+     },
+     {
+      "term": "CMIP6",
+      "definition": "A framework of global climate model simulations used to project future climate changes."
      }
     ],
-    "fit": "It shows how urban expansion alters service demand, relevant to planning urban ecosystem services in the Global South."
+    "fit": "Demonstrates spatial modeling, scenario comparison, and land-change analysis, which are key methods for urban ecosystem research."
    },
    "thesis": {
-    "why": "It connects to your interest in urban ecosystem services and planning by showing how urban expansion alters what people demand from nature.",
-    "action": "Check how the study measures demand versus supply.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How did the researchers measure the demand-side changes in ecosystem service priorities?",
-    "evidence": "The abstract mentions a demand-side reassessment of ecosystem service priorities during urban expansion in two Chinese agglomerations.",
-    "limit": "The abstract does not state the specific methods or metrics used to assess these service demands.",
-    "check": "Verify the exact indicators and methods used to track changes in ecosystem service demand."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1016/j.ecoser.2017.02.021",
-   "source": {
-    "url": "https://doi.org/10.1016/j.ufug.2026.129801",
-    "doi": "https://doi.org/10.1016/j.ufug.2026.129801",
-    "venue": "Urban forestry & urban greening",
-    "date": "2026-12-01",
-    "authors": [
-     "Ayinuer Yushanjiang",
-     "Jing Wang",
-     "Weiqi Zhou"
-    ],
-    "n_authors": 3,
-    "open_access": false,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7247787992",
-   "title": "Role of Diatoms in Sustaining Freshwater and Marine Ecosystems and Their Ecological Services",
-   "headline": "Review of diatom ecological services and human well-being",
-   "bullets": [
-    "Reviewed current knowledge on diatom services across aquatic ecosystems for human well-being.",
-    "Found diatoms provide provisional, regulating, and cultural services and some disservices.",
-    "Highlights how microscopic algae support natural systems, climate regulation, and human uses."
-   ],
-   "plain": {
-    "question": "What roles do tiny algae called diatoms play in providing ecological services for people?",
-    "method": "A literature review summarizing current knowledge about diatoms and their ecological services.",
-    "finding": "Diatoms act as primary producers, regulate climate, support food webs, and offer many human uses.",
-    "why": "Understanding these microbes helps show how they support natural systems and human well-being."
-   },
-   "full": {
-    "explainer": "Ecologists have long studied how nature provides services that support human life. While many larger plants and animals have been thoroughly researched, the ecological roles of microscopic organisms like diatoms remain largely unexplored. This paper reviews what is currently known about how diatoms contribute to human well-being across aquatic ecosystems. Diatoms act as primary producers at the base of the food chain, help regulate climate and nutrient cycles, and restore ecological communities. Beyond these natural functions, they can be farmed to create biofuels, medicines, and health products. They also serve as biological monitors to track environmental changes, and their silica cell walls help scientists study past and future water conditions. Additionally, they are used in forensics and archaeology, and inspire artists. Although they provide many benefits, a few species can cause economic harm or act as disservices. Overall, this review details the diverse ways these tiny organisms support human welfare.",
-    "caveats": [
-     "not stated",
-     "not stated"
-    ],
-    "jargon": [
-     {
-      "term": "biomonitors",
-      "definition": "Organisms used to measure the health and quality of an environment."
-     },
-     {
-      "term": "nutraceuticals",
-      "definition": "Products derived from food sources that provide extra health benefits."
-     }
-    ],
-    "fit": "Connects to freshwater ecosystem services and environmental planning, though it focuses on microscopic algae rather than urban land cover."
-   },
-   "thesis": {
-    "why": "The paper provides broad context on freshwater ecosystem services and regulating functions, which relates to broader environmental planning and water studies.",
-    "action": "Check if the paper discusses freshwater services relevant to urban watershed or water yield studies.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How does a review on microscopic diatoms inform urban land-cover change and spatial planning in semi-arid cities?",
-    "evidence": "The abstract discusses diatom services across general aquatic ecosystems and human well-being without mentioning urban areas, land cover, or spatial planning.",
-    "limit": "The abstract does not establish direct links between diatom services and urban ecosystem planning or spatial modeling.",
-    "check": "Verify if the full text contains transferable methods or frameworks for freshwater service valuation."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-   "source": {
-    "url": "https://doi.org/10.1002/9781394301683.ch20",
-    "doi": "https://doi.org/10.1002/9781394301683.ch20",
-    "venue": "Wiley eBooks",
-    "date": "2026-12-02",
-    "authors": [
-     "Murugesan Yogeshwaran",
-     "N. A. Aravind",
-     "John Patrick Kociolek",
-     "Balasubramanian Karthick"
-    ],
-    "n_authors": 4,
-    "open_access": false,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7241194621",
-   "title": "Assessing the Impacts of Urbanization on Ecosystem Services in Different Climate Regions Using the 'Tree Canopy' Method",
-   "headline": "Urban growth reduces tree cover and ecosystem benefits",
-   "bullets": [
-    "Analyzed tree canopy and ecosystem services across five cities from 2010 to 2025.",
-    "Found that impervious surfaces grew and tree cover fell in most cities, lowering benefits.",
-    "Shows tree canopy must be a strategic part of climate-sensitive urban planning."
-   ],
-   "plain": {
-    "question": "How does city growth affect trees and nature benefits across different climates?",
-    "method": "Used software and satellite images to check tree cover changes from 2010 to 2025.",
-    "finding": "Buildings grew everywhere while tree cover dropped in most cities, cutting nature benefits.",
-    "why": "Cities must protect green spaces to keep receiving important environmental benefits."
-   },
-   "full": {
-    "explainer": "This paper looks at how urban growth changes tree cover and the benefits trees provide, such as cleaning air and managing water. Researchers studied five cities with very different climates from 2010 to 2025. They used thousands of random points, historical satellite images, and special software to track changes in land cover and tree-related services like carbon storage and air pollution removal. The results show that buildings, roads, and hard surfaces grew in all five cities. Meanwhile, tree cover dropped in nearly every city, with one exception, leading to big losses in natural benefits. Phoenix lost the most trees, while Augusta kept its trees best. Even though Miami gained a small amount of tree cover, hard surfaces also grew, meaning flood risks remain. The authors argue that city planners should treat tree cover as a key part of sustainable green infrastructure rather than just viewing it as decorative green space.",
-    "caveats": [
-     "Study is limited to five specific cities in different Koppen-Geiger climate regions.",
-     "Observed changes span from the 2010 reference period to 2025."
-    ],
-    "jargon": [
-     {
-      "term": "Impervious surfaces",
-      "definition": "Artificial structures like roofs and roads that water cannot soak through."
-     },
-     {
-      "term": "Carbon sequestration",
-      "definition": "The process by which trees capture and store carbon dioxide from the atmosphere."
-     },
-     {
-      "term": "Ecosystem services",
-      "definition": "The direct and indirect benefits that healthy natural environments provide to people."
-     },
-     {
-      "term": "Koppen-Geiger",
-      "definition": "A widely used system for classifying the world's different climate zones."
-     }
-    ],
-    "fit": "It offers transferable methods for tracking land cover and tree-related ecosystem services across diverse cities over a 15-year period."
-   },
-   "thesis": {
-    "why": "It shows how land-cover change alters specific ecosystem services over time, offering a comparative approach that relates to spatial modelling and scenario comparison.",
-    "action": "Check how the authors handled accuracy assessment for the 3,000 sampling points.",
+    "why": "It models multiple ecosystem services and future scenarios using tools like InVEST, aligning with methods for analyzing environmental planning and land change.",
+    "action": "Check how the study handles uncertainty and validate its scenario comparison techniques.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Can findings from these five diverse climate cities be transferred to semi-arid or conflict-affected settings like Kabul?",
-    "evidence": "The study selects cities in specific climate regions like Atlanta, Augusta, Miami, Phoenix, and Portland, none of which are semi-arid or data-scarce like Kabul.",
-    "limit": "The abstract does not establish how these specific tree-canopy methods perform in data-scarce or conflict-affected environments.",
-    "check": "Verify if the software tools and sampling methods can be adapted for cities with sparse data and different socio-economic contexts."
+    "question": "How do combined drivers actually cause localized degradation versus individual factors?",
+    "evidence": "The abstract states that interactions among factors generally had greater explanatory power than individual factors.",
+    "limit": "The abstract does not establish the exact causal mechanisms behind urban localized degradation.",
+    "check": "Verify how the Geographical Detector quantifies interaction effects between land use and climate."
    },
    "relevance": 3,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.5281/zenodo.22792130",
-    "doi": "https://doi.org/10.5281/zenodo.22792130",
-    "venue": "Akdeniz University - AVESIS",
-    "date": "2026-12-01",
+    "url": "https://doi.org/10.3390/land15122378",
+    "doi": "https://doi.org/10.3390/land15122378",
+    "venue": "Land",
+    "date": "2026-12-07",
     "authors": [
-     "Gizem Gişi",
-     "Nevriye Bensu Yazaroğlu",
-     "Rıfat Olgun"
+     "Haoyang Zhou",
+     "Junchen Liu",
+     "Yongcai Lou",
+     "Zhongcheng Wang",
+     "Xiao Lan",
+     "Qin Li"
     ],
-    "n_authors": 3,
+    "n_authors": 8,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7247643709",
-   "title": "Ecosystem Service Supply–Demand Matching and Human Well-Being in Huainan, a Coal Resource-Based City: Coupling Coordination and Sustainability Implications",
-   "headline": "Ecosystem supply and well-being match in Huainan",
+   "id": "W7248757808",
+   "title": "Reframing net-zero transitions in the global south: sustainable consumption and production pathways beyond the green investment paradox",
+   "headline": "Green investment alone fails to fix Global South emissions",
    "bullets": [
-    "Tracked ecosystem supply-demand and human well-being across Huainan from 2005 to 2020.",
-    "Found well-being rose and coordination improved, driven by spatial shape and configuration.",
-    "Shows how data aggregation choices strongly alter sustainability appraisal outcomes."
+    "Synthesized literature on the green investment paradox in the Global South",
+    "Identified four systemic barriers and eight sustainable consumption pathways",
+    "Shifts focus from capital flow increases to governance and system changes"
    ],
    "plain": {
-    "question": "How do nature benefits and human well-being match over time in a mining city?",
-    "method": "Studied maps and data from 2005 to 2020 using computer models and spatial formulas.",
-    "finding": "Human well-being scores and overall ecological coordination grew significantly.",
-    "why": "It helps planners see how land changes affect both nature benefits and people."
+    "question": "Why do green investments fail to stop emissions and inequality in the Global South?",
+    "method": "A structured review and thematic analysis of previous interdisciplinary research literature.",
+    "finding": "Short-term money rules, locked-in fossil fuels, fragmented rules, and unfair global finance block progress.",
+    "why": "We must change production, consumption, and governance systems, not just increase capital flows."
    },
    "full": {
-    "explainer": "This paper looks at how nature's benefits match up with human well-being in Huainan, a Chinese city built around coal mining. The authors studied maps and data from four years: 2005, 2010, 2015, and 2020. They combined six different ecological indices with a human well-being score weighted by population. By looking at these patterns across 67 townships using random forest models, they found that human well-being scores increased substantially over the 15-year period, and overall coordination between nature and humans shifted into higher classes. However, the results depended heavily on how the data was scaled and whether they added up the values or took averages. Specifically, landscape shape features like contiguity and edge contrast were the top predictors of coordination. The study gives a historical view of ecological and social indicators while warning that data aggregation methods can completely change how you interpret local sustainability.",
+    "explainer": "Net-zero climate goals often fail to stop ongoing environmental damage and inequality, especially in countries of the Global South that face tight financial and development limits. This paper looks at why this happens—a problem called the green investment paradox—and builds a sustainable consumption and production framework to help create real change. Using a structured review of different fields of study, the work points out four major barriers: short-term financial thinking, reliance on fossil fuels and old institutions, fragmented governance, and unfair global financial systems. The authors argue that simply spending more money on green investments is not enough because financial choices are tied to larger production and consumption systems. To fix this, they suggest eight interconnected pathways, such as community governance, circular production, agroecology, and just consumption. Together, these pathways try to tackle structural barriers by changing the purpose of investments, improving governance, and supporting fair social outcomes and ecological health across the Global South.",
     "caveats": [
-     "Small first-interval change depended on the normalization method used.",
-     "Township rankings and predictive performance changed substantially with mean aggregation."
+     "Implementation requires contextual adaptation and empirical testing across diverse settings",
+     "not stated"
     ],
     "jargon": [
      {
-      "term": "Coupling coordination degree",
-      "definition": "A metric measuring how well two or more systems, like nature and society, work together."
+      "term": "green investment paradox",
+      "definition": "The situation where green investments fail to resolve emissions and inequality due to systemic barriers."
      },
      {
-      "term": "Random forest models",
-      "definition": "A computer learning method that builds many decision trees to predict outcomes from data variables."
+      "term": "SCP framework",
+      "definition": "Sustainable consumption and production framework connecting finance with systemic societal change."
      },
      {
-      "term": "Raster-level",
-      "definition": "Data organized in a grid of pixels, where each pixel holds a specific value or attribute."
+      "term": "agroecology",
+      "definition": "An approach supporting sustainable agricultural practices within the pathways for systemic transition."
      },
      {
-      "term": "Normalization",
-      "definition": "Adjusting data values measured on different scales to a common scale for fair comparison."
+      "term": "pluriversal learning",
+      "definition": "Learning approach supporting equitable and context-sensitive transitions across diverse settings."
      }
     ],
-    "fit": "Connects via landscape configuration, spatial modeling, and evaluating how land-cover change relates to human benefits."
+    "fit": "Connects to Global South governance, environmental planning, and systemic barriers affecting urban and ecological transitions."
    },
    "thesis": {
-    "why": "It shows how landscape metrics predict the match between nature benefits and human well-being, aiding spatial modeling and scenario work.",
-    "action": "Check how the paper defines the six service-specific indices and human well-being composite.",
-    "relationship": "method"
+    "why": "It addresses governance, inequality, and systemic financial barriers in the Global South, offering broader context for environmental planning challenges.",
+    "action": "Check if the eight sustainable consumption pathways offer useful categories for evaluating urban planning scenarios.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "Does the spatial coordination measure prove a causal link between landscape metrics and human well-being?",
-    "evidence": "The abstract notes that random forest models identified landscape variables as leading predictors and that overall coordination shifted upward, but it does not claim causation.",
-    "limit": "Causation between specific landscape changes and human well-being improvements cannot be established from this spatial correlation design.",
-    "check": "Verify whether the authors claim causal effects or strictly limit their conclusions to spatial associations and predictive relationships."
+    "question": "How do these broad national-level financial pathways translate to specific urban ecosystem service planning?",
+    "evidence": "The abstract discusses macro-level Global South mechanisms like global financial architectures and eight pathways, but does not detail urban applications.",
+    "limit": "The abstract cannot establish how these consumption and production pathways directly alter urban ecosystem services or local resilience.",
+    "check": "Verify whether the full text links the eight SCP pathways directly to urban planning, municipal governance, or land-cover change."
    },
    "relevance": 3,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.3390/su182312461",
-    "doi": "https://doi.org/10.3390/su182312461",
-    "venue": "Sustainability",
-    "date": "2026-12-05",
+    "url": "https://doi.org/10.1177/27538931261514723",
+    "doi": "https://doi.org/10.1177/27538931261514723",
+    "venue": "Journal of Tropical Futures Sustainable Business Governance &amp Development",
+    "date": "2026-12-08",
     "authors": [
-     "Li Ming",
-     "Jiang Chang",
-     "Cheng Li",
-     "Hanpeng Wang",
-     "Yedong Chen",
-     "Wenqi Zheng"
+     "Kritish De",
+     "Arvind Kumar Dwivedi"
     ],
-    "n_authors": 6,
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7242290967",
+   "title": "Development and application of the Campus Outdoor Green Space Audit Tool (COGSAT): A case study of campus green space quality assessment at Qatar University",
+   "headline": "Campus green space tool reveals varied quality",
+   "bullets": [
+    "Created a 22-item audit tool across four quality domains for campus green spaces.",
+    "Found an overall mean score of 82.80 percent, with sites near buildings scoring highest.",
+    "Demonstrates a new multidomain audit tool for systematically assessing green spaces."
+   ],
+   "plain": {
+    "question": "How can we measure the quality of outdoor green spaces on university campuses?",
+    "method": "Researchers used a checklist with 22 items across four areas to check 51 green spaces at Qatar University.",
+    "finding": "Green spaces near buildings scored the highest, while entrance gates scored the lowest.",
+    "why": "This helps show where green spaces work well and where they lack basic features like shade and safety."
+   },
+   "full": {
+    "explainer": "University green spaces can support health and the environment, but checking their quality is often messy and uses broken-up methods. To fix this, researchers created a new tool called the Campus Outdoor Green Space Audit Tool, or COGSAT. They tested it at Qatar University by looking at 51 outdoor green sites, such as areas near buildings, entrance gates, and roads. The tool uses 22 items split into four main areas: how easy they are to access, what functional and aesthetic features they have, their facilities and sustainability, and safety and security. Overall, the green spaces scored pretty high on average. Sites near buildings got the highest scores, followed by road-adjacent sites and entrance gates. When looking at the four areas, accessibility scored the highest, while facilities and sustainability scored the lowest. Even though all sites had lights and watering systems, the study found missing items like shade, seating, ramps, and cameras. This work shows that using a structured checklist is a helpful way to check green space quality in detail.",
+    "caveats": [
+     "The study only looks at campus green spaces at Qatar University.",
+     "Not stated whether findings apply to general urban areas or cities in the Global South."
+    ],
+    "jargon": [
+     {
+      "term": "Environmental audit",
+      "definition": "A structured method to inspect and assess environmental conditions or spaces."
+     },
+     {
+      "term": "Multidomain",
+      "definition": "Covering several different categories or topics at the same time."
+     }
+    ],
+    "fit": "Connects to assessing urban nature access and green infrastructure quality, though focused on a campus setting rather than a city."
+   },
+   "thesis": {
+    "why": "It evaluates urban nature access and green space quality using a structured site-level tool, aiding methods for green-blue infrastructure.",
+    "action": "Check if the tool's indicators can be adapted for broader urban green space access studies.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Does a campus-specific audit tool apply to broader, informal urban settings in the Global South?",
+    "evidence": "The study tests 51 sites at Qatar University using a controlled campus audit tool, but does not address informal settlements or data-scarce cities.",
+    "limit": "The abstract does not establish how campus green space audits translate to city-wide urban ecosystem service delivery.",
+    "check": "Verify if the audit criteria rely on formal infrastructure that is missing in informal urban contexts."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.ufug.2026.129814",
+    "doi": "https://doi.org/10.1016/j.ufug.2026.129814",
+    "venue": "Urban forestry & urban greening",
+    "date": "2026-12-02",
+    "authors": [
+     "Aisha Al-Ahmed",
+     "Ghadir Fakhri Al-Jayyousi",
+     "Fatima AlHabshi",
+     "Lily O'Hara"
+    ],
+    "n_authors": 4,
     "open_access": true,
     "basis": "abstract"
    }
   }
  ],
- "more": []
+ "more": [
+  {
+   "title": "Mapping Decades of Heat: Tracking the Evolution of Urban Heat Island [UHI] through LST Trends in Jodhpur City",
+   "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.93576",
+   "venue": "International Journal For Multidisciplinary Research",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Projected changes in streamflow and blue-green water in the Okavango Basin under NEX-GDDP-CMIP6 scenarios…",
+   "url": "https://doi.org/10.2166/wcc.2026.454",
+   "venue": "Journal of Water and Climate Change",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "A comprehensive review of the insecticidal potential and phytochemistry of Prosopis juliflora (Sw.) DC.",
+   "url": "https://doi.org/10.14719/pst.16444",
+   "venue": "Plant Science Today",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Climate variation and adaptation drive resilience of Aedes aegypti against invasion by Ae. albopictus in…",
+   "url": "https://doi.org/10.64898/2026.11.30.769982",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Mixed inoculation with arbuscular mycorrhizal fungi alleviates drought stress and improves alfalfa forage…",
+   "url": "https://doi.org/10.3389/fpls.2026.1971832",
+   "venue": "Frontiers in Plant Science",
+   "date": "2026-12-02"
+  }
+ ]
 }
