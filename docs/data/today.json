@@ -1,203 +1,70 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "summary": [
-  "Monsoons and humans shape Sri Lanka ecosystem services.",
-  "Urban forests shift from wood production to social resources.",
-  "Farming changes from subsistence to market focus near cities."
+  "Papers cover land-cover change and ecosystem services.",
+  "Studies examine soil health, composting, and forest finance.",
+  "Research highlights urban park access in the Global South."
  ],
  "items": [
   {
-   "id": "W7250014219",
-   "title": "Monsoon climate, mountain–coast topographic gradients and human pressure jointly reshape ecosystem service bundles in Sri Lanka",
-   "headline": "Monsoons, topography and humans shape Sri Lanka services",
+   "id": "W7250406449",
+   "title": "Multiscale coupling, spatial mismatch, and driving mechanisms between land-use spatial conflict and ecosystem services in Jiangxi Province",
+   "headline": "Land conflict and ecosystem services in Jiangxi",
    "bullets": [
-    "Used remote sensing and stats to map four ecosystem services from 2003 to 2023.",
-    "Found carbon dropped slightly while water, soil and food increased nationally.",
-    "Provides a spatial framework for climate-adaptive land use and national planning."
+    "Measured land conflicts and five ecosystem services across two scales from 2000 to 2024.",
+    "Found carbon and habitat declined while food, soil conservation, and water yield increased.",
+    "Shows why fine-scale evidence is needed because conflict and services mismatch across scales."
    ],
    "plain": {
-    "question": "How do climate, land shape and people change nature benefits in Sri Lanka?",
-    "method": "Used satellite images and data from 2003 to 2023 to map four key benefits.",
-    "finding": "Some nature benefits grew while carbon storage dropped; human and natural drivers interact.",
-    "why": "Helps countries plan land use and protect nature under climate change."
+    "question": "How do land conflicts and nature benefits relate over time and space?",
+    "method": "Studied land-use data and five natural benefits across grid and county levels from 2000 to 2024.",
+    "finding": "Some nature benefits grew while others dropped, and conflicts rose after 2010.",
+    "why": "Helps planners see that land fights and nature benefits change depending on the map scale."
    },
    "full": {
-    "explainer": "This paper looks at how nature provides benefits to people in Sri Lanka, a tropical island. The researchers wanted to understand how monsoon rains, changes in elevation from mountains to the coast, and human activities affect these benefits over time. Using data from satellites and statistics, they mapped four important services from 2003 to 2023. They found that while carbon storage decreased a bit in the north and east, water retention, soil retention, and food production generally increased. They also saw that the relationships between these benefits changed over time. By grouping areas into four different zones, they showed that human actions mainly drive changes in food production, while weather and landscape shapes drive the benefits related to climate and regulation. The study's hotspots were found mostly in the central highlands and southwestern coast, giving a clear spatial guide for future environmental planning and sustainable land use.",
+    "explainer": "This paper looks at how land-use conflicts and the benefits we get from nature—like clean water, food production, and wildlife habitats—relate to each other over time. The researchers studied Jiangxi Province in China using data from six points between 2000 and 2024. They checked two different map sizes: small grid cells and larger county units. They found that different nature benefits changed in opposite ways. For example, carbon storage and habitat quality went down, while food production, soil conservation, and water yield went up. Meanwhile, land-use conflicts dropped until 2010 but grew after that. Interestingly, the overall health and coordination of these ecosystem services dipped around 2020 before bouncing back by 2024, even as land conflicts kept rising at the grid level. The authors show that these patterns look very different depending on whether you zoom in on small grid cells or look at whole counties. Therefore, they argue that local planning needs detailed, fine-scale evidence about land interfaces to manage resources properly.",
     "caveats": [
-     "Study is limited to Sri Lanka and national-scale assessment.",
-     "Focuses on four specific ecosystem services between 2003 and 2023.",
-     "Not stated: specific local urban dynamics or Kabul-specific applicability."
+     "Not stated whether findings apply outside Jiangxi Province.",
+     "Not stated how specific local policy drivers caused the observed trends beyond statistical predictors."
     ],
     "jargon": [
      {
-      "term": "Ecosystem service bundles",
-      "definition": "Sets of multiple benefits from nature that repeatedly appear together across space."
+      "term": "Ecosystem services",
+      "definition": "The benefits that humans freely gain from a healthy natural environment, like food and clean water."
      },
      {
-      "term": "Spatial autocorrelation",
-      "definition": "The degree to which things closer together in space are more similar to each other."
+      "term": "Coupling coordination",
+      "definition": "A measure of how well different systems, such as land use and nature benefits, work together harmoniously."
      },
      {
-      "term": "Trade-offs and synergies",
-      "definition": "Situations where one benefit increases while another drops, or where both increase together."
+      "term": "Spatial mismatch",
+      "definition": "A situation where ecological patterns or conflicts change or do not align when viewed at different map scales."
      }
     ],
-    "fit": "Demonstrates national-scale ecosystem service mapping, clustering bundles, and linking human and environmental drivers for spatial planning."
+    "fit": "Connects by testing how land-cover change affects ecosystem service supply and how spatial scale impacts environmental planning."
    },
    "thesis": {
-    "why": "Provides a regional example of bundling ecosystem services and assessing temporal dynamics, which connects to spatial modeling and scenario comparison.",
-    "action": "Check how they clustered ecosystem service bundles and handled multi-source data.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How do you separate human-driven land changes from climate-driven shifts in service bundles?",
-    "evidence": "The abstract states that provisioning transitions were driven by human modification, while regulating transitions were shaped by moisture and topography.",
-    "limit": "The abstract does not give the exact statistical models or coefficients used to prove these specific drivers caused the observed changes.",
-    "check": "Verify the statistical methods used to distinguish human versus natural drivers of service changes."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-   "source": {
-    "url": "https://doi.org/10.1088/2515-7620/aecca3",
-    "doi": "https://doi.org/10.1088/2515-7620/aecca3",
-    "venue": "Environmental Research Communications",
-    "date": "2026-12-09",
-    "authors": [
-     "Hao Song",
-     "Dingyue Yan",
-     "Xin Zhang",
-     "Yanzheng Yang",
-     "Fandi Luo",
-     "Lilong Zhang"
-    ],
-    "n_authors": 7,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7250280686",
-   "title": "Tätortsnära skogar",
-   "headline": "Urban forests shifted to social resources",
-   "bullets": [
-    "Studied municipal strategies for peri-urban forests in five Swedish municipalities.",
-    "Found a shift from wood production to managing forests as essential social resources.",
-    "Highlights a valuation gap where non-market social benefits risk undervaluation."
-   ],
-   "plain": {
-    "question": "How do towns manage forests near cities when people want recreation and nature?",
-    "method": "Studied five Swedish towns using case studies and documents.",
-    "finding": "Towns now view nearby forests as social resources rather than wood for sale.",
-    "why": "It shows how cities try to balance nature, recreation, and money."
-   },
-   "full": {
-    "explainer": "As cities grow rapidly, forests close to urban areas have turned into critical social infrastructure. These forests are often contested spaces where traditional wood production clashes with recreation and ecological needs. This Swedish study highlights a valuation gap: social benefits like mental health and stress reduction lack a direct market price, meaning they risk being undervalued in local decisions. The study investigated municipal strategies in five Swedish municipalities, looking at how managers balance recreation, biodiversity, and budgets. The theoretical framework combined concepts like ecosystem services, the cascade model, New Public Management, institutional theory, and Smart Governance. Results show a shift from wood production toward legitimacy-based management where forests are treated as vital social resources. While larger municipalities prioritize social values and cost control over financial profit, citizen involvement remains mostly limited to lower rungs like information and consultation due to resource limits. Although tools like GIS professionalize planning, there is a lack of systematic evaluation. Legal tools like nature reserves offer stronger long-term protection than detailed plans.",
-    "caveats": [
-     "Citizen involvement is limited to lower rungs of participation frameworks.",
-     "There is a lack of systematic follow-up and evaluation in planning."
-    ],
-    "jargon": [
-     {
-      "term": "Ekosystemtjänster",
-      "definition": "The direct and indirect contributions of ecosystems to human well-being."
-     },
-     {
-      "term": "GIS",
-      "definition": "Geographic Information Systems used for capturing, storing, and analyzing spatial data."
-     },
-     {
-      "term": "New Public Management",
-      "definition": "A management approach bringing private sector practices into public administration."
-     }
-    ],
-    "fit": "Connects via urban ecosystem service valuation, planning strategies, and balancing social benefits with economic constraints."
-   },
-   "thesis": {
-    "why": "It helps examine how cities value non-market social benefits of urban nature, informing how ecosystem services are integrated into local municipal environmental planning frameworks.",
-    "action": "Check how the study defines and measures non-market social benefits like mental health.",
+    "why": "It tests multiscale spatial relationships between land-use changes and multiple ecosystem services, mirroring the student's focus on service supply and landscape configuration.",
+    "action": "Check how the authors modeled water yield and habitat quality to compare with InVEST methods.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How can the study claim profit is excluded in larger municipalities without quantitative financial analysis?",
-    "evidence": "The abstract asserts that in larger municipalities, the profit interest is excluded, while simultaneously noting a focus on cost control.",
-    "limit": "The abstract does not provide financial data or empirical proof demonstrating the complete absence of profit motives.",
-    "check": "Verify how the full paper substantiates the claim that profit interests are entirely excluded in larger municipalities."
+    "question": "Does the observed spatial mismatch mean that county-level planning causes ecological degradation at the grid scale?",
+    "evidence": "The abstract notes that high-low contrasts shrink at the county scale and that grid conflict rose while services rebounded from 2020 to 2024.",
+    "limit": "The abstract shows spatial associations and temporal trends, but it does not establish direct causal effects of land-use conflict on services.",
+    "check": "Verify whether the study proves causation or only describes spatial correlations across the different years."
    },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+   "relevance": 4,
+   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
    "source": {
-    "url": "https://stud.epsilon.slu.se/22917/",
-    "doi": null,
-    "venue": "Epsilon Archive for Student Projects (Swedish University of Agricultural Sciences)",
-    "date": "2026-12-04",
+    "url": "https://doi.org/10.3389/frsen.2026.2009100",
+    "doi": "https://doi.org/10.3389/frsen.2026.2009100",
+    "venue": "Frontiers in Remote Sensing",
+    "date": "2026-12-11",
     "authors": [
-     "Jonatan Gustafsson"
-    ],
-    "n_authors": 1,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7248813841",
-   "title": "Cultural, utilitarian and conservational value of urban vegetation in Spain: Beyond the provision of regulating ecosystem services",
-   "headline": "Plant species values in Spanish urban areas",
-   "bullets": [
-    "Assessed cultural, utilitarian, and conservation values for 594 Spanish urban plant species.",
-    "Found most species are non-native, with cultural and utilitarian values positively linked.",
-    "Shows conservation status alone fails to capture the full societal importance of urban plants."
-   ],
-   "plain": {
-    "question": "How do urban plants provide cultural, practical, and conservation value beyond just regulating nature?",
-    "method": "They checked 594 tree and shrub species in Spanish cities using poetry mentions, known uses, and conservation status lists.",
-    "finding": "Most plants were non-native. Useful plants also had higher cultural value, and invasive plants scored higher than others.",
-    "why": "Looking at cultural and practical uses helps cities manage urban nature better than looking at conservation alone."
-   },
-   "full": {
-    "explainer": "Urban plants give people many benefits that go way beyond basic environmental regulation, yet researchers rarely study multiple species values together. This study looked at three value dimensions for 594 tree and shrub species found in urban green spaces in Spain. Cultural salience was measured by counting how often species appeared in Spanish poetry. Utilitarian value was tracked through documented human uses, while conservation value looked at threatened and invasive status. The results showed that most analyzed species, about 79 percent, were not native to Spain. Cultural importance was found in a small group, with only 23 percent appearing in poetry. Meanwhile, 79 percent had at least one practical use. Cultural and utilitarian values went hand in hand, meaning plants with more uses also had more cultural meaning. Interestingly, invasive species had much higher cultural and utilitarian values than non-invasive ones, while threatened species showed no difference. These findings prove that urban plants contribute unevenly to different value categories, meaning conservation status does not show their full societal importance.",
-    "caveats": [
-     "The study focuses specifically on Spain and may not apply globally.",
-     "Poetry mentions were used to gauge cultural salience, which is a specific and narrow metric.",
-     "Not stated whether findings translate to Global South or data-scarce settings."
-    ],
-    "jargon": [
-     {
-      "term": "Cultural salience",
-      "definition": "How prominent or culturally relevant a plant species is, measured here by mentions in poetry."
-     },
-     {
-      "term": "Utilitarian value",
-      "definition": "The practical usefulness of plant species based on a diversity of documented human uses."
-     },
-     {
-      "term": "Ecosystem services",
-      "definition": "The benefits that humans freely gain from the natural environment and properly functioning ecosystems."
-     }
-    ],
-    "fit": "Connects by evaluating multiple dimensions of urban vegetation value, informing biodiversity management in green infrastructure."
-   },
-   "thesis": {
-    "why": "It broadens the understanding of urban vegetation values beyond regulating services, touching on cultural and utilitarian dimensions relevant to urban nature access.",
-    "action": "Check how the study evaluates non-native versus native species in urban planning.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Does using Spanish poetry as a metric for cultural salience bias results toward historical or regional European plants?",
-    "evidence": "The study quantified cultural salience exclusively through species mentions in Spanish poetry.",
-    "limit": "The abstract does not establish whether poetry mentions reflect actual modern urban resident values or just literary traditions.",
-    "check": "Verify how cultural salience was coded and if alternative cultural metrics were considered."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.1016/j.ufug.2026.129823",
-    "doi": "https://doi.org/10.1016/j.ufug.2026.129823",
-    "venue": "Urban forestry & urban greening",
-    "date": "2026-12-08",
-    "authors": [
-     "Violeta Garrido",
-     "Paloma Cariñanos",
-     "Nuria Pistón"
+     "Xile Wei",
+     "李志萌",
+     "Xianwen Le"
     ],
     "n_authors": 3,
     "open_access": true,
@@ -205,274 +72,272 @@
    }
   },
   {
-   "id": "W7250269940",
-   "title": "Linking human perception, health and well-being with environmental benefits of climate-adaptive urban green infrastructure: A systematic review and integrative framework",
-   "headline": "Review of green infrastructure human and environmental links",
+   "id": "W7250209420",
+   "title": "Payments for Ecosystem Services in the Congo Basin: Economic Valuation Methods, Quantification Tools and Sustainable Financing Mechanisms for Forest Services",
+   "headline": "Financing and Valuing Forest Ecosystem Services",
    "bullets": [
-    "Reviewed 198 studies on green infrastructure human and environmental outcomes using PRISMA.",
-    "Found mixed human perception effects, positive health outcomes, and complex trade-offs.",
-    "Proposed an integrative framework connecting human outcomes, environmental functions, and factors."
+    "Proposed an integrated model (MIVaR-SEF) with six components and eight steps.",
+    "Found payment lags cut present value by 25 to 40 percent in the Congo Basin.",
+    "Links economic valuation and sustainable financing for tropical forest services."
    ],
    "plain": {
-    "question": "How do plants and parks in cities affect people's health and well-being, and how does this relate to environmental benefits?",
-    "method": "The researchers systematically reviewed 198 previous studies using standard database search and quality appraisal tools.",
-    "finding": "Health outcomes were mostly positive, but human and environmental benefits showed complex trade-offs and conflicts.",
-    "why": "This helps planners understand how urban nature impacts people so they can design better green spaces."
+    "question": "How can we better value and pay for forest services in the Congo Basin?",
+    "method": "Used reviews, document analysis, a financial model, and conceptual modeling.",
+    "finding": "Payment lags reduce the present value of forest services by 25 to 40 percent.",
+    "why": "It helps design better payment systems to protect large tropical forests."
    },
    "full": {
-    "explainer": "Urban green infrastructure, such as parks and trees, is widely used to help cities adapt to climate change and improve residents' lives. While scientists know a lot about the environmental functions of these green spaces, how they directly affect human health, well-being, and perception has not been fully put together in one place. To fix this, researchers performed a systematic review of 198 studies using specific guidelines and databases. They looked at how green spaces connect to human perception and health, as well as how human outcomes interact with environmental benefits. Their findings show that human perceptions of green spaces vary, while health outcomes are mostly positive though based on a small and fragmented evidence base. Importantly, the study found complex interrelations with both synergies and trade-offs, meaning that trying to maximize environmental performance can sometimes conflict with human needs. They also found that green space features, local contexts, and individual human factors all shape these outcomes. Finally, they built an integrative framework to connect these factors for future research and practice.",
+    "explainer": "This paper looks at how forest ecosystem services in the Congo Basin can be economically valued, measured, and sustainably financed. The author notes that these vital services are currently poorly rewarded and missing from public accounts. By drawing on previous regional reports and analyses, the study connects service identification with valuation and financing tools. It shows that payments for reducing emissions help deforestation frontiers, while payments for standing forests help countries with high forest cover and low deforestation. However, delays in payments reduce their actual present value by 25 to 40 percent. To fix these issues, the article proposes a new integrated model for valuing and paying for forest ecosystem services, which includes six components, eight steps, clear rules, five research hypotheses, and a validation protocol.",
     "caveats": [
-     "Health outcomes evidence remained indicative and fragmented concerning long-term impacts and emerging green infrastructure types.",
-     "Potential conflicts and trade-offs between environmental performance and human outcomes were reported."
+     "Not stated whether findings apply directly to urban or semi-arid settings.",
+     "Not stated how the illustrative financial model's specific parameters were tested in the field."
     ],
     "jargon": [
      {
-      "term": "urban green infrastructure",
-      "definition": "Network of natural and semi-natural areas in cities designed to deliver ecosystem services."
+      "term": "Payments for Ecosystem Services",
+      "definition": "Voluntary transactions where a beneficiary pays a steward for managing ecosystem services."
      },
      {
-      "term": "systematic review",
-      "definition": "A structured and repeatable method to search, appraise, and synthesize all previous studies on a topic."
+      "term": "Ecosystem services",
+      "definition": "The benefits that humans freely gain from a healthy natural environment."
      },
      {
-      "term": "PRISMA",
-      "definition": "An evidence-based minimum set of items for reporting in systematic reviews and meta-analyses."
+      "term": "Economic valuation",
+      "definition": "The process of assigning monetary values to environmental goods or services."
+     },
+     {
+      "term": "Deforestation frontiers",
+      "definition": "Areas where forest is actively being cleared for other land uses."
      }
     ],
-    "fit": "Connects human benefits with environmental functions of urban nature, relevant for studying ecosystem services and planning."
+    "fit": "Connects to valuing ecosystem services and financing mechanisms, though focused on tropical forests rather than urban Kabul or semi-arid zones."
    },
    "thesis": {
-    "why": "It connects environmental benefits with human health, well-being, and perception, addressing the demand and service flows side of urban ecosystem services.",
-    "action": "Check how the review defines trade-offs between environmental performance and human outcomes.",
-    "relationship": "supports"
-   },
-   "critical": {
-    "question": "Does the review distinguish between actual measured human well-being and modeled environmental supply potential?",
-    "evidence": "The abstract notes that environmental functions are well documented while human outcomes are fragmented, and reports complex interrelations with trade-offs.",
-    "limit": "The abstract does not state the specific geographic distribution of the 198 reviewed studies, such as whether Global South contexts are included.",
-    "check": "Verify if the proposed framework includes variables relevant to data-scarce, mountainous, or informal urban settings."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1016/j.ecolind.2026.115983",
-    "doi": "https://doi.org/10.1016/j.ecolind.2026.115983",
-    "venue": "Ecological Indicators",
-    "date": "2026-12-10",
-    "authors": [
-     "Zian Wang",
-     "Yifan Yang",
-     "Peter van Oosterom",
-     "Steffen Nijhuis",
-     "Stefan van der Spek"
-    ],
-    "n_authors": 5,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7249645845",
-   "title": "Climatic roofs for scalable urban cooling and energy resilience in tropical cities",
-   "headline": "Climatic roofs cool tropical cities",
-   "bullets": [
-    "Evaluated 14 rooftop cooling strategies across multiple tropical cities.",
-    "Hybrid roofs achieved up to 8.4 C lower surface temperatures and lower energy use.",
-    "Provides a scalable framework for urban heat adaptation in warming cities."
-   ],
-   "plain": {
-    "question": "How can tropical city rooftops help reduce urban heat and energy use?",
-    "method": "Evaluated 14 different rooftop cooling strategies in Kolkata and five other cities.",
-    "finding": "Hybrid roofs lower surface and air temperatures while cutting cooling energy demand.",
-    "why": "It shows how rooftops can act as climate infrastructure to protect public health."
-   },
-   "full": {
-    "explainer": "Tropical cities are getting hotter due to climate change and rapid urban growth, which harms public health and strains energy supplies. Because space to build large green areas is limited, rooftops offer a great chance to help cool cities down. This study looks at climatic roofs, which use reflective materials, plants, solar panels, and hybrid designs to turn ordinary buildings into climate-friendly infrastructure. The researchers tested 14 different rooftop cooling strategies in Kolkata, India. They found that hybrid roofs can lower surface temperatures by up to 8.4 degrees Celsius, reduce air temperatures by 4.5 degrees Celsius, and cut cooling energy demand by 74 percent. When they checked other tropical cities like Mombasa, Singapore, Rio de Janeiro, Miami, and Darwin, they saw similar benefits even though those cities have different climates and layouts. These results show that rooftops can be a scalable way to adapt to extreme heat in tropical urban areas.",
-    "caveats": [
-     "Not stated whether these strategies work in semi-arid or conflict-affected cities like Kabul.",
-     "Not stated how long-term maintenance costs affect scalability."
-    ],
-    "jargon": [
-     {
-      "term": "urban cooling",
-      "definition": "Methods or natural processes used to lower high temperatures in built-up city areas."
-     },
-     {
-      "term": "energy resilience",
-      "definition": "The ability of a power or energy system to resist and recover from disruptions like heatwaves."
-     },
-     {
-      "term": "surface warming",
-      "definition": "An increase in the temperature of the ground, buildings, and pavement in a city."
-     },
-     {
-      "term": "hybrid rooftop designs",
-      "definition": "Rooftops that combine multiple technologies, such as plants, solar panels, and reflective materials."
-     }
-    ],
-    "fit": "Connects to urban cooling and heat mitigation strategies, though tropical contexts differ from semi-arid Kabul."
-   },
-   "thesis": {
-    "why": "It addresses urban cooling and heat mitigation, offering transferable mitigation strategies that relate to urban ecosystem services and planning.",
-    "action": "Check how rooftop cooling models compare to InVEST urban cooling model outputs.",
+    "why": "It addresses valuation methods and financing mechanisms for ecosystem services, offering comparative insights on how payment structures affect actual value.",
+    "action": "Check the paper's valuation equations to see if any economic methods transfer to urban contexts.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Can tropical rooftop cooling findings be transferred to semi-arid, high-altitude cities like Kabul?",
-    "evidence": "The abstract highlights results from tropical cities like Kolkata, Singapore, and Miami with distinct climates.",
-    "limit": "The abstract does not provide data on semi-arid, mountainous, or water-scarce environments.",
-    "check": "Verify if the study discusses applicability to drier or water-scarce urban settings."
+    "question": "How do payment timing and valuation mechanisms for large tropical forests translate to data-scarce urban environments?",
+    "evidence": "The abstract focuses entirely on tropical forest stocks and emission reduction payments in the Congo Basin using documentary analysis and financial models.",
+    "limit": "The abstract does not provide empirical data or methods suited for urban land-cover change or municipal ecosystem service planning.",
+    "check": "Verify if the proposed MIVaR-SEF model contains any components that can be adapted for urban green-blue infrastructure financing."
    },
-   "relevance": 3,
-   "watch": null,
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
    "source": {
-    "url": "https://doi.org/10.1038/s43247-026-04112-8",
-    "doi": "https://doi.org/10.1038/s43247-026-04112-8",
-    "venue": "Communications Earth & Environment",
+    "url": "https://doi.org/10.47191/afmj/v11i12.03",
+    "doi": "https://doi.org/10.47191/afmj/v11i12.03",
+    "venue": "Account and Financial Management Journal",
     "date": "2026-12-09",
     "authors": [
-     "Rupali Khatun",
-     "Ansar Khan",
-     "Samiran Khorat",
-     "Debashish Das",
-     "Quang‐Van Doan",
-     "Rafiq Hamdi"
+     "Nour, ABDRASSOUL, PHD"
     ],
-    "n_authors": 9,
+    "n_authors": 1,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7249640873",
-   "title": "Agriculture in household livelihoods and adoption of sustainable agricultural practices across the rural–urban gradient of South-Kivu, Eastern Democratic Republic of Congo",
-   "headline": "Farming shifts from subsistence to markets near cities",
+   "id": "W7250132008",
+   "title": "Effects of Organic Material Maturity and Trichoderma Amendment on Vegetable Yield, Soil Organic Carbon Fractions, and Microbial Communities",
+   "headline": "Composted fertilizers boost vegetable yields and soil health",
    "bullets": [
-    "Surveyed 513 households across rural-urban zones in South Kivu",
-    "Found farming's role changes from food safety net to market focus",
-    "Shows policies must target specific zones to support farmers"
+    "Tested different organic materials and Trichoderma on a cabbage rotation.",
+    "Composted and Trichoderma-amended fertilizers increased yields and soil carbon.",
+    "Organic maturity and microbes improve soil fertility and crop yields."
    ],
    "plain": {
-    "question": "How does farming change as you move from rural areas to the city in eastern Congo?",
-    "method": "Researchers interviewed 513 households across rural, peri-rural, peri-urban, and urban zones.",
-    "finding": "Farming becomes less about basic food and more about selling goods in markets near cities.",
-    "why": "This helps leaders design better farming and land policies for different areas."
+    "question": "How do different organic fertilizers affect vegetable growth and soil?",
+    "method": "Grew cabbages using chemical, raw, organic, and microbe-added fertilizers.",
+    "finding": "Composted and microbe fertilizers raised crop yields and improved soil carbon.",
+    "why": "Helps us see how organic soil management boosts food growth."
    },
    "full": {
-    "explainer": "This study looks at how farming changes as you move from remote rural areas toward cities in South Kivu, eastern Democratic Republic of Congo. The researchers interviewed 513 households across four different zones, ranging from fully rural to urban. They wanted to see how much farming helps families make a living and which sustainable farming methods people use. They found that in rural areas, farming acts mainly as a safety net for basic survival, and people use methods like minimum tillage and mulching. As you get closer to the city, the chance of farming being the main household livelihood drops, but selling crops for money increases. Near the city, practices like crop rotation, intercropping, composting, and irrigation become much more common. Factors like group membership, secure land ownership, and access to information help people adopt these good farming practices, while resource and labor shortages block them. The authors suggest that support programs must be targeted to specific geographic zones, combining soil conservation with secure land access and stronger farmer networks.",
+    "explainer": "Researchers studied how replacing chemical fertilizers with organic materials affects vegetable growth, soil carbon, and soil microbes. They ran a cabbage and Chinese cabbage crop experiment using four treatments: standard chemical fertilizer, uncomposted raw material, standard organic fertilizer, and a special organic fertilizer mixed with a beneficial fungus called Trichoderma. They made sure nutrient amounts were equal across all treatments. They found that uncomposted raw material actually lowered vegetable yields, while standard and microbe-enhanced organic fertilizers increased yields in both seasons. The microbe-enhanced fertilizer gave the highest nutrient availability and the best Chinese cabbage yield. Furthermore, all organic materials increased overall soil organic carbon compared to chemicals, but the type of carbon changed depending on the treatment. Raw materials created more particulate and dissolved carbon, while the composted and microbe fertilizers created more mineral-associated carbon, which linked closely to soil microbe communities. In short, composting organic matter improves vegetable yields, and adding beneficial microbes boosts nutrients and crop growth even further.",
     "caveats": [
-     "Data relies on household interviews across a specific region",
-     "Results focus on sixteen specific agricultural practices"
+     "Study focused on cabbage rotations; results may vary for other crops.",
+     "Specific to soil and nutrient conditions in the described test."
     ],
     "jargon": [
      {
-      "term": "Rural-urban gradient",
-      "definition": "The gradual change in landscape and land use from remote countryside to city centers."
+      "term": "Soil Organic Carbon",
+      "definition": "The carbon component of soil organic matter that helps plant growth and soil health."
      },
      {
-      "term": "Intercropping",
-      "definition": "Growing two or more crops close to each other at the same time."
+      "term": "Trichoderma",
+      "definition": "A type of fungus often used as a beneficial amendment to improve soil and plant health."
      },
      {
-      "term": "Minimum tillage",
-      "definition": "A farming system that minimizes soil disturbance to protect soil health."
+      "term": "Mineral-Associated Organic Carbon",
+      "definition": "Carbon that is chemically bound to soil minerals and stays stored longer."
      }
     ],
-    "fit": "Connects urbanisation impacts, land scarcity, and changing livelihoods along a gradient, relevant to peri-urban agriculture."
+    "fit": "This agricultural soil study connects to peri-urban agriculture, soil organic carbon, and managing soil health in growing urban fringe areas."
    },
    "thesis": {
-    "why": "It shows how urban growth alters land use and livelihoods, informing peri-urban agriculture studies.",
-    "action": "Check how they measured livelihood contributions and sustainable practice adoption.",
+    "why": "It addresses soil organic carbon and nutrient management, which touches on peri-urban agriculture and soil health in growing settlement areas.",
+    "action": "Check if the paper discusses peri-urban agricultural soil management or nutrient cycling applications.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Does the shift toward market orientation near cities directly cause better adoption of specific sustainable practices?",
-    "evidence": "The abstract notes that market orientation increased while certain practices like intercropping and contour farming also increased near urban zones.",
-    "limit": "The abstract does not prove a direct cause-and-effect relationship between market orientation and specific practice adoption.",
-    "check": "Verify if statistical models controlled for confounding socio-economic variables when linking urban proximity to practice adoption."
+    "question": "Can these specific soil carbon fractions be directly linked to broader urban ecosystem services?",
+    "evidence": "The abstract measures soil organic carbon fractions and microbial communities after organic amendments in crop rotations.",
+    "limit": "The abstract does not measure urban ecosystem services, spatial patterns, or urban planning outcomes.",
+    "check": "Verify if the full paper links plot-scale soil treatments to broader landscape or ecosystem service benefits."
    },
-   "relevance": 3,
-   "watch": null,
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1080/23311932.2026.2773795",
-    "doi": "https://doi.org/10.1080/23311932.2026.2773795",
-    "venue": "Cogent Food & Agriculture",
+    "url": "https://doi.org/10.3390/agriculture16242724",
+    "doi": "https://doi.org/10.3390/agriculture16242724",
+    "venue": "Agriculture",
     "date": "2026-12-09",
     "authors": [
-     "Hans Fumba Murangaza",
-     "Daniel Buraye",
-     "Gentil Shabani",
-     "Julien Aganze Bahati",
-     "Jennifer Birali",
-     "Daniel Iragi Muhindo"
+     "Zhen Meng",
+     "Zijian Lv",
+     "Jiesheng Wu",
+     "Ruifeng Gao",
+     "Han Yang",
+     "Jingjing Wang"
     ],
-    "n_authors": 9,
+    "n_authors": 10,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7249499781",
-   "title": "Spatial overlap of climate and ecosystem service pressures in global crop production",
-   "headline": "Climate and ecosystem pressures overlap in crop regions",
+   "id": "W7250376928",
+   "title": "A Systematic Review of Geospatial Data, Operational Scales, and Evaluation Methods in InVEST Urban Cooling Modeling",
+   "headline": "Review of the InVEST Urban Cooling Model",
    "bullets": [
-    "Combined global crop data with climate and ecosystem pressures",
-    "Found rice leads joint climate-ecosystem pressure hotspots",
-    "Improves screening of production risks linked to crop trade"
+    "Reviewed 38 reports using the InVEST Urban Cooling Model between 2020 and 2025.",
+    "Found that varied data, scales, and metrics limit study comparability.",
+    "Urges a coherent framework to improve climate adaptation planning and transferability."
    ],
    "plain": {
-    "question": "Where do climate pressure and ecosystem service pressure overlap in global crop farming?",
-    "method": "They combined global data on four major crops, climate pressures, and ecosystem pressures at a 5 km scale.",
-    "finding": "Wheat had the highest climate exposure in 2020, and rice led in joint climate and ecosystem service pressures.",
-    "why": "It helps identify production risks related to international crop trade and environmental pressures."
+    "question": "How do different studies use the computer model that measures city cooling?",
+    "method": "The researchers reviewed 38 reports published between 2020 and 2025 following a formal review guide.",
+    "finding": "Studies use very different data and scales, making it hard to compare their results.",
+    "why": "We need better, consistent standards so cities can use these models to plan for heat."
    },
    "full": {
-    "explainer": "Assessing risks to global crop production and trade is often difficult because studies rely on national data, hiding where pressures occur in specific producing areas. This paper introduces a new framework to look at these issues by combining data on four major crops, growing-season climate pressure, four ecosystem service pressures, and global trade sources on a 5 km grid. The authors measured how climate exposure and ecosystem service pressures overlap for crop-producing areas in 2010, 2015, and 2020. They found that wheat had the highest climate exposure among the four crops in 2020, while rice showed the highest joint exposure for water yield, food provision, and carbon sequestration. Their results also show that import-related pressures depend on where goods are sourced rather than how much is imported. This framework helps screen vulnerable farming areas and trace production risks linked to trade.",
+    "explainer": "City planners often use a specific computer tool called the InVEST Urban Cooling Model to figure out how parks and water bodies can cool down hot cities. However, because different researchers use different types of data, scales, and ways to check if the model is correct, it is very hard to compare results from one city to another. To understand this issue, a recent systematic review looked at 38 reports from 29 unique studies published between 2020 and 2025. The review found that while these studies have grown to cover many useful topics like planning green spaces and checking fairness in cooling access, they suffer from big inconsistencies. For instance, using different temperature measurements makes statistical error metrics hard to compare. Furthermore, the review noted geographic gaps where high-heat cities are not being studied enough. The authors conclude that future research needs a shared, consistent framework for data, scale, and validation so that city planners can reliably use these cooling models for climate adaptation.",
     "caveats": [
-     "The study focuses globally on major crop production and trade rather than urban settings.",
-     "Not stated whether sub-national informal dynamics or local micro-climates were analyzed."
+     "Differences in reference variables constrain metric comparisons.",
+     "Geographic gaps exist in high-SUHI urban areas.",
+     "Not stated"
     ],
     "jargon": [
      {
-      "term": "Exposure diagnostic framework",
-      "definition": "A tool used to measure and evaluate how much areas are subjected to environmental pressures."
+      "term": "InVEST Urban Cooling Model",
+      "definition": "A computer model used to assess urban cooling capacity and support climate adaptation planning."
      },
      {
-      "term": "Ecosystem service pressure",
-      "definition": "Stresses placed on natural benefits like water yield, food provision, and carbon sequestration."
+      "term": "PRISMA 2020 framework",
+      "definition": "A structured set of guidelines used to conduct systematic reviews and meta-analyses."
      },
      {
-      "term": "Bilateral source structure",
-      "definition": "The specific trading relationships and countries of origin from which a nation imports goods."
+      "term": "Surface urban heat island intensity",
+      "definition": "The degree to which urban areas are significantly warmer than surrounding rural areas."
+     },
+     {
+      "term": "Parameterization",
+      "definition": "The process of setting the specific parameters or variables that a computer model uses to run."
      }
     ],
-    "fit": "Demonstrates spatial scaling and pressure overlap modeling, though focused on global crops rather than urban ecosystem services in Kabul."
+    "fit": "Connects to InVEST methods, spatial modeling, uncertainty, and planning transferability."
    },
    "thesis": {
-    "why": "It demonstrates how to map overlapping spatial pressures and trace supply-side impacts, which relates to spatial modeling and resource flows.",
-    "action": "Check how the study handles multi-pressure spatial overlays and applies weighting to grid cells.",
+    "why": "It evaluates methodological consistency in InVEST urban cooling applications, directly informing spatial modeling and tool transferability.",
+    "action": "Check how the review addresses data gaps and calibration issues for data-scarce regions.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How can global 5 km crop production grids inform localized urban ecosystem service planning?",
-    "evidence": "The abstract outlines a global 5 km pixel framework for crops, climate pressure, and ecosystem pressures.",
-    "limit": "The abstract does not show how global agricultural trade frameworks apply to urban environments or city-level planning.",
-    "check": "Verify if the spatial combination methods can be scaled down or adapted for urban land-cover analysis."
+    "question": "How do inconsistent reference variables undermine the transferability of InVEST cooling models to data-scarce cities like Kabul?",
+    "evidence": "The abstract states that differences in reference variables, such as land surface and air temperature, constrain metric comparisons.",
+    "limit": "The abstract does not provide specific solutions or alternative calibration steps for data-scarce or conflict-affected regions.",
+    "check": "Verify how the reviewed papers handled local calibration when data was missing or sparse."
    },
-   "relevance": 2,
+   "relevance": 5,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1088/1748-9326/aecc5b",
-    "doi": "https://doi.org/10.1088/1748-9326/aecc5b",
-    "venue": "Environmental Research Letters",
-    "date": "2026-12-09",
+    "url": "https://doi.org/10.3390/urbansci10120722",
+    "doi": "https://doi.org/10.3390/urbansci10120722",
+    "venue": "Urban Science",
+    "date": "2026-12-11",
     "authors": [
-     "Yufan Wu",
-     "Wei Wu",
-     "Lei Xu",
-     "Kai Li",
-     "Yanchao Sun",
-     "Yu Xin"
+     "Mahsa Mohammadi",
+     "Qadir Ashournejad",
+     "Fateme Garshasbi"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7250207258",
+   "title": "Global evidence on urban park accessibility inequalities across 1,028 cities",
+   "headline": "Global South cities have much lower park access",
+   "bullets": [
+    "Analyzed park access in 1,028 cities worldwide using supply and demand methods",
+    "Found Global South cities have one-third the park access of Global North cities",
+    "Helps plan equitable cities by optimizing existing parks under resource limits"
+   ],
+   "plain": {
+    "question": "How do park access and inequality differ between cities worldwide, especially in the Global South?",
+    "method": "We checked park access in 1,028 cities across the globe using a supply and demand approach.",
+    "finding": "Global South cities have much lower park access and higher inequality than Global North cities.",
+    "why": "It gives a global guide to help planners make cities more fair and sustainable."
+   },
+   "full": {
+    "explainer": "Parks are vital urban infrastructure, but how easily people can reach them varies greatly around the world. This global study looks at 1,028 cities using a method that considers both the supply of parks and the demand from people living nearby. The researchers discovered major differences between regions. In Global South cities, park accessibility is only about one-third of what it is in the Global North. Specifically, about 59.4 percent of people in the Global South can walk to a park within 15 minutes, compared to 81.0 percent in the Global North. Furthermore, inequality in park access is 1.2 times higher in the Global South at that 15-minute mark. While having more parks generally helps lower inequality, simply building new parks is hard due to resource limits. Instead, the study shows that optimizing how existing parks connect and improving their shape is a much more practical solution. Doing this can lower predicted inequality in over a third of prioritized Global South cities, offering a useful roadmap for sustainable urban planning.",
+    "caveats": [
+     "Not stated whether informal settlements or specific cities like Kabul were separately analyzed.",
+     "Not stated what specific data sources were used for the global city mapping."
+    ],
+    "jargon": [
+     {
+      "term": "supply-and-demand aware method",
+      "definition": "An approach that measures both the availability of parks and the needs of the nearby population."
+     },
+     {
+      "term": "accessibility inequality",
+      "definition": "The unequal distribution of how easily different groups of people can reach urban parks."
+     },
+     {
+      "term": "shape complexity",
+      "definition": "The geometric form or outline of a park that may affect how easily people can enter it."
+     }
+    ],
+    "fit": "Connects directly to assessing access to urban nature and environmental justice in Global South urban planning contexts."
+   },
+   "thesis": {
+    "why": "It supplies international evidence on urban nature access disparities, helping frame equity issues in Global South urban ecosystem service assessments.",
+    "action": "Check how the study defines walking access thresholds and whether it accounts for informal urban forms.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Does the 15-minute walking access metric account for barriers like major roads or security gates common in the Global South?",
+    "evidence": "The abstract measures a 15-minute walking threshold and notes resource constraints in Global South cities, but does not detail local barriers.",
+    "limit": "It cannot establish local micro-scale obstacles to park entry or the true causal effects of different neighborhood types.",
+    "check": "Verify if the global dataset accounts for informal settlements, topographic barriers, or security infrastructure."
+   },
+   "relevance": 5,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1038/s41467-026-80207-2",
+    "doi": "https://doi.org/10.1038/s41467-026-80207-2",
+    "venue": "Nature Communications",
+    "date": "2026-12-10",
+    "authors": [
+     "Haoran Ma",
+     "D. J. Fang",
+     "Qinyu Cui",
+     "K Zhang",
+     "Yan Zhang",
+     "Mei‐Po Kwan"
     ],
     "n_authors": 6,
     "open_access": true,
@@ -480,68 +345,203 @@
    }
   },
   {
-   "id": "W7250236385",
-   "title": "The role of open innovation paradigm in fostering indigenous-led digital solutions for public service delivery",
-   "headline": "Open innovation fosters indigenous-led digital solutions",
+   "id": "W7250396234",
+   "title": "Establishing the ecological security pattern of the Jialing River Basin using ecosystem services and circuit theory",
+   "headline": "Jialing River Basin ecological security pattern mapped",
    "bullets": [
-    "Used document analysis to study open innovation for indigenous-led digital public services.",
-    "Found that co-designed solutions build trust, but bureaucratic silos undermine them.",
-    "Advocates for participatory frameworks that acknowledge indigenous agency in governance."
+    "Used ecosystem services and circuit theory to map the Jialing River Basin security pattern.",
+    "Found that ecological source areas cover 13,100 square kilometers, or 8.09% of the basin.",
+    "Improves ecological planning by upgrading traditional corridor and resistance models."
    ],
    "plain": {
-    "question": "How can open innovation help create indigenous-led digital solutions for public services in South Africa?",
-    "method": "The authors used a qualitative research approach, which included document analysis of public sector data.",
-    "finding": "Co-designing with indigenous groups builds local trust, but rigid rules and bureaucracy block success.",
-    "why": "It shows that public services need inclusive frameworks instead of standard top-down models."
+    "question": "How can we better plan the protection of nature areas and animal movement paths in a river basin?",
+    "method": "Used nature service evaluations and computer modeling to map important natural areas and animal paths.",
+    "finding": "Found that protected natural source areas cover 13,100 square kilometers, making up 8.09% of the basin.",
+    "why": "Helps protect nature and wildlife movement by creating better maps for environmental planning."
    },
    "full": {
-    "explainer": "Public sectors around the world are trying to use open innovation to make public services better and more inclusive. However, standard top-down approaches often fail marginalized communities. This paper looks at how open innovation can support indigenous-led digital solutions for public services in South Africa. The researchers used a qualitative approach, including document analysis, to study this topic. The results show that when open innovation is co-designed with indigenous people, it creates relevant solutions, builds trust, and encourages local ownership. Even so, bureaucratic barriers, a lack of incentives, and the sidelining of indigenous knowledge hurt these efforts. Instead of standard models focused purely on scale, indigenous-led innovation needs adaptive policies and fair participation. Ultimately, the paper argues for a shift toward inclusive frameworks that respect indigenous agency in the Global South.",
+    "explainer": "Researchers studied the Jialing River Basin to create a better ecological security pattern, which means a smart spatial arrangement of natural areas that protect the environment and help animals move safely. Older methods usually just picked big forests as starting points, guessed travel resistance based on land types, and assumed animals always took the absolute best path. To fix these flaws, this study used ecosystem service evaluations alongside a method called morphological spatial pattern analysis to find more accurate source areas. Instead of just looking at forest patches, they included multiple ecosystem functions and used natural, human, and landscape factors to measure ecological resistance. They also used circuit theory—simulating random walk movement like electrical charges—rather than older models to find migration paths and pinch points. The results show that ecological source areas cover 13,100 square kilometers, which is about 8.09 percent of the whole basin. This approach gives planners a stronger network of sources, corridors, and nodes to protect regional ecology.",
     "caveats": [
-     "The study focuses specifically on South Africa.",
-     "It relies on a qualitative approach using document analysis.",
-     "Not stated whether quantitative metrics or surveys were used."
+     "The abstract cuts off and does not list all results beyond the 8.09 percent source area figure.",
+     "Specific details on corridor locations and pinch points are not stated in the abstract text."
     ],
     "jargon": [
      {
-      "term": "Open innovation",
-      "definition": "A paradigm where organizations use external ideas and collaboration to improve public services."
+      "term": "Ecological security pattern",
+      "definition": "The spatial arrangement of landscape elements like sources and corridors to maintain ecological processes."
      },
      {
-      "term": "Indigenous knowledge systems",
-      "definition": "Understandings and skills developed by local, indigenous communities over generations."
+      "term": "Minimum cumulative resistance model",
+      "definition": "A method used to calculate the least costly path for species movement between different habitats."
      },
      {
-      "term": "Epistemic marginalization",
-      "definition": "The act of ignoring or devaluing certain types of knowledge, such as local or indigenous ways."
+      "term": "Morphological spatial pattern analysis",
+      "definition": "A method used to measure and describe the spatial structure of landscape features and habitats."
      },
      {
-      "term": "Extractive innovation models",
-      "definition": "Top-down approaches that take value from communities without giving meaningful benefits back."
+      "term": "Circuit theory",
+      "definition": "Using electrical circuit concepts to model how animals move randomly across a landscape."
      }
     ],
-    "fit": "Connects to Global South governance and participatory frameworks, though it focuses on digital public services rather than ecosystem services."
+    "fit": "Demonstrates advanced spatial modeling, landscape metrics, and resistance surfaces applicable to urban and regional environmental planning."
    },
    "thesis": {
-    "why": "It explores participatory governance in the Global South, offering parallels for community-led environmental planning and institutional barriers.",
-    "action": "Check how the paper defines institutional co-creation and compare it with local stakeholder engagement.",
+    "why": "It shows spatial modeling and resistance surface methods that can inform scenario comparisons, landscape configuration, and planning in complex study areas.",
+    "action": "Check how the authors built their resistance surface and compare it with your own spatial modeling approach.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Does this circuit theory approach provide a causal proof of animal movement compared to simpler least-cost paths?",
+    "evidence": "The abstract states they used random walk characteristics of charge to simulate migration paths and overcome older model limitations.",
+    "limit": "The abstract does not provide empirical animal tracking data to validate if real species actually follow these simulated paths.",
+    "check": "Verify in the full paper whether the modeled corridors were validated with actual ecological field data."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.3389/fenvs.2026.2008054",
+    "doi": "https://doi.org/10.3389/fenvs.2026.2008054",
+    "venue": "Frontiers in Environmental Science",
+    "date": "2026-12-11",
+    "authors": [
+     "Yingwei Wang",
+     "Hao Chen",
+     "Zhongqi Cheng",
+     "Li Ma",
+     "Nan Chen"
+    ],
+    "n_authors": 5,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7250268911",
+   "title": "Healthy soil: definition, functions, indicators, controlling factors, climate and human impacts, vulnerable areas, and principles for sustainable management, with a Nile Delta case study",
+   "headline": "Review on healthy soil, threats, and a Nile Delta case",
+   "bullets": [
+    "Reviewed soil health definitions, six core functions, and integrated evaluation frameworks.",
+    "Examined climate and human impacts, vulnerable areas, and a Nile Delta case study.",
+    "Synthesized nine sustainable management principles and highlighted key research gaps."
+   ],
+   "plain": {
+    "question": "What is healthy soil, what harms it, and how can we protect it?",
+    "method": "A literature review and a case study of the Nile Delta in Egypt.",
+    "finding": "Soil health is threatened by climate change, human activities, and urban growth, and needs careful water and salt control.",
+    "why": "Good soil management is vital for plant growth, water cycles, and food security."
+   },
+   "full": {
+    "explainer": "This paper reviews what healthy soil means, how it works, and why it matters as a living system that supports plants, cleans water, stores carbon, and holds biodiversity. It looks at the difference between soil health, fertility, and quality, and outlines six main soil functions. The review also evaluates various physical, chemical, and biological signs used to measure soil health. It explores how climate change, such as warming, droughts, and heavy rains, along with human actions like urban sealing, farming, and pollution, damage soils. Certain fragile areas are highlighted, including drylands and peri-urban zones. A case study of the Nile Delta in Egypt shows how issues like urban growth, shallow salty water, and irrigation degrade fertile land, and suggests adding specific indicators like salinity to monitoring sets. Finally, the paper offers nine principles for sustainable soil management and points out important research gaps, noting that in dry irrigated regions, controlling water and salt balances must happen before biological fixes can truly work.",
+    "caveats": [
+     "The abstract does not state quantitative results for the Nile Delta case study.",
+     "Specific details on the nine principles for sustainable management are not listed in the abstract."
+    ],
+    "jargon": [
+     {
+      "term": "Urban sealing",
+      "definition": "Covering soil with impermeable materials like concrete and asphalt during urban development."
+     },
+     {
+      "term": "Sodicity",
+      "definition": "The presence of a high proportion of sodium ions relative to other ions in the soil."
+     },
+     {
+      "term": "Salinization",
+      "definition": "The buildup of soluble salts in the soil, which can severely harm plant growth."
+     }
+    ],
+    "fit": "Connects via peri-urban belts, urban encroachment on agricultural land, and soil-water management in dry and developing regions."
+   },
+   "thesis": {
+    "why": "It links urban expansion and peri-urban pressures to soil degradation, touching on land-cover change in vulnerable contexts like deltas and drylands.",
+    "action": "Check how the paper addresses peri-urban agricultural soil health and urban encroachment.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How do document analysis and qualitative review sufficiently prove that open innovation directly builds digital trust?",
-    "evidence": "The abstract states that a qualitative research approach encompassing document analysis was used to examine these solutions and find they build digital trust.",
-    "limit": "The abstract does not state how documents were selected, coded, or evaluated to measure trust or local ownership.",
-    "check": "Verify the specific public sector documents analyzed and how qualitative coding supported the claims about trust."
+    "question": "How does urban encroachment specifically interact with soil health in the Nile Delta case study?",
+    "evidence": "The abstract mentions that urban encroachment degrades fertile soils alongside other factors like perennial irrigation and shallow saline water tables, but lacks specific details.",
+    "limit": "The abstract does not establish direct causal links or data proving the exact extent of urban encroachment versus other degradation factors.",
+    "check": "Verify the empirical data and specific indicators used for the Nile Delta case study in the full paper."
    },
-   "relevance": 2,
+   "relevance": 3,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.38159/ehass.2026711022",
-    "doi": "https://doi.org/10.38159/ehass.2026711022",
-    "venue": "E-Journal of Humanities Arts and Social Sciences",
-    "date": "2026-12-09",
+    "url": "https://doi.org/10.21203/rs.3.rs-11516168/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-11516168/v1",
+    "venue": "Research Square",
+    "date": "2026-12-10",
     "authors": [
-     "Mahlatse Given Sevhake",
-     "Costa Hofisi"
+     "A. A. M. Mohamedin",
+     "Ebtsam M. Morsy",
+     "Ibrahim M.A. Hegazi"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7165010607",
+   "title": "Impact of Municipal Solid Waste Compost on Soil Quality in Peri-Urban Farmlands of Katsina State, Nigeria",
+   "headline": "Compost improves peri-urban soil quality in Nigeria",
+   "bullets": [
+    "Tested 20 soil samples from compost-treated and control farms in Katsina State.",
+    "Compost raised soil pH, bulk density, and soil quality index by about 10.64%.",
+    "Supports sustainable farming and better waste management in peri-urban areas."
+   ],
+   "plain": {
+    "question": "Does city waste compost improve farm soil quality near cities?",
+    "method": "The researchers collected 20 soil samples from farms using compost and control farms, then tested them in a lab.",
+    "finding": "Compost-treated farms had better overall soil quality than the control farms.",
+    "why": "It shows a way to grow more food while safely recycling city waste near cities."
+   },
+   "full": {
+    "explainer": "As populations grow, people need more food, which can drain soil nutrients when farming practices are not sustainable. Because chemical fertilizers became too expensive and city waste compost was easy to get, farmers in the peri-urban farmlands of Katsina State, Nigeria, started using municipal solid waste compost to improve soil fertility. This study aimed to find out how that compost affects soil quality using a special index. The researchers collected twenty soil samples from compost-treated farms and control farms at a shallow depth of zero to fifteen centimeters. They tested these samples in a lab for various soil properties and analyzed the data. The results showed that the farms using compost had higher pH and better overall soil quality index values, improving soil quality by about ten percent compared to the control group. The compost-amended soils reached a high soil quality category. Overall, the study proves that using this city waste compost can greatly boost soil fertility and support sustainable farming in areas outside cities.",
+    "caveats": [
+     "The study is limited to twenty soil samples collected at a zero to fifteen centimeter depth.",
+     "Not stated whether long-term negative effects of waste compost were evaluated."
+    ],
+    "jargon": [
+     {
+      "term": "Municipal solid waste compost",
+      "definition": "Decayed organic waste collected from cities, used to enrich farm soil."
+     },
+     {
+      "term": "Soil quality index",
+      "definition": "A mathematical score used to evaluate how well soil can function and support plant growth."
+     },
+     {
+      "term": "Peri-urban farmlands",
+      "definition": "Agricultural lands located in the transition zone between cities and rural areas."
+     },
+     {
+      "term": "Bulk density",
+      "definition": "A measure of how tightly packed or dense the soil particles are."
+     }
+    ],
+    "fit": "It explores peri-urban agriculture and waste management in a Global South context, relating to land management and ecosystem benefits."
+   },
+   "thesis": {
+    "why": "It relates to peri-urban agriculture and environmental planning in the Global South, offering insights into local land management and soil fertility.",
+    "action": "Check how the soil quality index was calculated and whether it applies to semi-arid settings.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Does a ten percent increase in the soil quality index mean long-term agricultural sustainability in semi-arid zones?",
+    "evidence": "The abstract states that mean SQI values increased by 10.64% and shifted soils to a high category, but it does not detail long-term tracking.",
+    "limit": "We cannot establish whether this compost introduces harmful pollutants or how it performs over multiple growing seasons.",
+    "check": "Verify if heavy metals or other contaminants from municipal waste were tested alongside standard soil parameters."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.56919/usci.2652.024",
+    "doi": "https://doi.org/10.56919/usci.2652.024",
+    "venue": "UMYU Scientifica",
+    "date": "2026-12-17",
+    "authors": [
+     "Aminu Zakariyau",
+     "Abdul Mohammed Mansur"
     ],
     "n_authors": 2,
     "open_access": true,
@@ -549,61 +549,69 @@
    }
   },
   {
-   "id": "W7250228074",
-   "title": "Reported occurrence and habitat associations of three small wild cats in Gujarat based on an online questionnaire survey",
-   "headline": "Wild cat occurrences mapped via online survey in Gujarat",
+   "id": "W7250276450",
+   "title": "Universities as Actors in Climate Services for the Public Good: A Global Systematic Review of Roles, Barriers and Enablers",
+   "headline": "Universities play a hidden role in global climate services",
    "bullets": [
-    "Used an online questionnaire survey to collect wild cat occurrence reports across Gujarat.",
-    "Found links between specific cat species, geographic regions, and habitat types.",
-    "Provides baseline distribution data to guide future field research and conservation."
+    "Reviewed global literature on universities as public-good climate service actors.",
+    "Found universities have an invisible institutional role with distinct barriers and enablers.",
+    "Shows governance silos heavily affect Global South studies, informing regional planning."
    ],
    "plain": {
-    "question": "Where do three small wild cat species live and what habitats do they use in Gujarat?",
-    "method": "The researchers used an online questionnaire to gather sighting reports from people.",
-    "finding": "Cats show different patterns; some live everywhere while others prefer specific places.",
-    "why": "This helps scientists know where to look for these animals and protect them better."
+    "question": "What roles do universities play in producing climate services for the public good?",
+    "method": "A global literature review of 38 studies using database searches and thematic analysis.",
+    "finding": "Universities produce much data and forecasts, but their institutional role is often invisible.",
+    "why": "It highlights regional barriers like governance silos that hinder climate service success."
    },
    "full": {
-    "explainer": "This paper looks at three small wild cat species in Gujarat: the Jungle Cat, the Rusty-spotted Cat, and the Asiatic Wildcat. Because these animals are not well-studied, the researchers used an online questionnaire survey to collect sighting reports from across five regions of Gujarat. Out of 84 total replies, 47 reliable responses were analyzed using statistical tests and mapping software like QGIS. The results show that the Jungle Cat is found in all five regions with broad habitat preferences. In contrast, the Rusty-spotted Cat and the Asiatic Wildcat have more concentrated reports, with the Asiatic Wildcat closely tied to dry and arid areas. The authors note that because they used an online survey rather than random sampling, these results are just baseline information that needs field checking. However, this data can help guide future field studies and conservation plans.",
+    "explainer": "Climate services turn weather and climate knowledge into useful information to help society handle risks. Universities are major producers of this information, but their specific role as public-good actors had not been systematically studied before. To fix this, researchers performed a global review of academic literature using a database search, narrowing down 2,500 records to 38 fully coded studies. The results showed that while universities were tied to most studies, they were rarely named directly as active agents, highlighting an invisible institutional role. Five main roles emerged, led by generating knowledge and forecasts. The study identified fragmented data, funding shortages, and infrastructure deficits as primary barriers. Notably, governance silos were reported exclusively in studies from the Global South. Meanwhile, partnerships and policy integration enabled better outcomes. Ultimately, the paper introduces a new framework connecting these factors to public-good results.",
     "caveats": [
-     "The survey used non-random online sampling.",
-     "Findings are baseline information requiring field verification.",
-     "Data relies on reported occurrences from questionnaire respondents."
+     "Only 7 screened records combined all three core concepts.",
+     "Governance silo differences were based on comparisons between Global South studies and others."
     ],
     "jargon": [
      {
-      "term": "Correspondence Analysis",
-      "definition": "A statistical method used to visualize relationships between categorical variables in a low-dimensional space."
+      "term": "Climate services",
+      "definition": "Translating weather knowledge into information that helps societies manage risk."
      },
      {
-      "term": "Chi-square test of independence",
-      "definition": "A statistical test used to determine if there is a significant association between two categorical variables."
+      "term": "Boundary spanning",
+      "definition": "Bridging the gap between knowledge producers and decision-makers."
+     },
+     {
+      "term": "Governance silos",
+      "definition": "Isolated departments or systems that fail to communicate or work together effectively."
+     },
+     {
+      "term": "Wilson confidence intervals",
+      "definition": "A statistical method used to estimate a range for a proportion."
      }
     ],
-    "fit": "It demonstrates how questionnaire surveys and mapping tools provide baseline species distribution data, though focused on wildlife rather than cities."
+    "fit": "It connects to governance and institutional actors in the Global South, relevant for environmental planning and institutional capacity."
    },
    "thesis": {
-    "why": "This paper uses questionnaire surveys and spatial mapping to study species distribution, offering a methodological parallel for spatial data use.",
-    "action": "Check how the study handles non-random survey biases when evaluating spatial data reliability.",
-    "relationship": "method"
+    "why": "It addresses governance silos and institutional roles in the Global South, offering insights into regional environmental planning constraints.",
+    "action": "Check how institutional barriers and governance silos are defined for Global South contexts.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "How reliable are presence maps derived from non-random online public surveys?",
-    "evidence": "The abstract notes that the survey used non-random online sampling and that only 47 out of 84 responses were considered sufficiently reliable.",
-    "limit": "The abstract does not establish actual population numbers, verified ecological density, or formal field observations.",
-    "check": "Verify how the authors filtered the raw survey responses to determine which 47 were reliable."
+    "question": "How do institutional roles and governance silos specifically affect urban environmental planning outcomes?",
+    "evidence": "The abstract notes that governance silos were reported only in Global South studies (43% vs 0%; p = 0.002).",
+    "limit": "The abstract does not establish direct causal links between these governance silos and specific urban planning or ecosystem service failures.",
+    "check": "Verify how the study defines and measures governance silos across different regional contexts in the full text."
    },
-   "relevance": 1,
+   "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.61577/jec.2026.100009",
-    "doi": "https://doi.org/10.61577/jec.2026.100009",
-    "venue": "Journal of Ecology and Conservation",
-    "date": "2026-12-11",
+    "url": "https://doi.org/10.37284/ajccrs.5.2.6545",
+    "doi": "https://doi.org/10.37284/ajccrs.5.2.6545",
+    "venue": "African Journal of Climate Change and Resource Sustainability",
+    "date": "2026-12-10",
     "authors": [
-     "Sweety Merrin Sam"
+     "Hannington Masereka",
+     "Memory Ayebare"
     ],
-    "n_authors": 1,
+    "n_authors": 2,
     "open_access": true,
     "basis": "abstract"
    }
@@ -611,10 +619,28 @@
  ],
  "more": [
   {
-   "title": "Occurrence, Spatial Distribution, and Water–Sediment Partitioning of Selected Perfluoroalkyl Acids in the…",
-   "url": "https://doi.org/10.3390/w18233051",
+   "title": "Nowhere to Grow: Alternative Strategies to Reduce Potential Species Loss from Global Urban Expansion",
+   "url": "https://doi.org/10.1021/acs.estlett.6c00680",
+   "venue": "Environmental Science & Technology Letters",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Decoupled Accumulation and Potential Mobility of Sedimentary Metal(loid)s in a Semi-Arid Alkaline Lake:…",
+   "url": "https://doi.org/10.3390/w18243106",
    "venue": "Water",
-   "date": "2026-12-04"
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Invisible Expertise, Visible Change: Women’s Local Knowledge in Urban Contexts for Climate Justice",
+   "url": "https://doi.org/10.18357/anthropologica68220262777",
+   "venue": "Anthropologica",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Informal camping reduces biodiversity and restructures composition and dominance patterns in dryland…",
+   "url": "https://doi.org/10.1038/s41598-026-83861-0",
+   "venue": "Scientific Reports",
+   "date": "2026-12-10"
   }
  ]
 }

@@ -1,64 +1,64 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "lessons": [
   {
-   "id": "5020a26434",
-   "date": "2026-12-11",
-   "term": "Telecoupling across distant systems",
-   "area": "Socioecological systems",
-   "kind": "framework",
-   "definition": "Telecoupling refers to socioeconomic and environmental interactions between distant human and natural systems.",
-   "plain": "Telecoupling looks at how local events are connected to distant places. For example, food demand or water needs in one city can drive land changes, resource use, or environmental impacts far away, linking distant regions through trade, migration, and flows.",
-   "example": "Urban expansion in Kabul driving distant land-cover changes, resource extractions, or migration flows connected to regional trade networks.",
-   "connects": "It links urban ecosystem services and land-cover change to broader global networks and distant environmental drivers.",
-   "why_phd": "Essential for understanding how external, distant forces shape local land-cover change and ecosystem services in Kabul.",
+   "id": "569bc65db8",
+   "date": "2026-12-12",
+   "term": "Participatory monitoring of resources",
+   "area": "Natural resource management",
+   "kind": "method",
+   "definition": "Participatory monitoring involves local communities in tracking natural resources to guide planning and management.",
+   "plain": "Instead of scientists doing all the work, local people help watch and measure natural resources. In places like Kabul, this means residents track water or green spaces, combining local knowledge with science to improve planning.",
+   "example": "Local residents in a Kabul neighborhood track neighborhood water levels and green spaces to help plan better community gardens.",
+   "connects": "It connects to governance, social-ecological systems, and ensuring fair access to nature.",
+   "why_phd": "It helps you gather reliable local data in data-scarce, conflict settings and bridges gaps between science and community.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does telecoupling study?",
-     "a": "Socioeconomic and environmental interactions between distant human and natural systems."
+     "q": "What is participatory monitoring?",
+     "a": "Involving local communities in tracking and measuring natural resources."
     },
     {
-     "q": "Why is telecoupling relevant to Kabul?",
-     "a": "It helps explain how distant regional or global drivers influence local urban development and ecosystem services."
+     "q": "Why is it useful in Kabul?",
+     "a": "It helps gather local data in data-scarce and conflict-affected settings."
     }
    ],
-   "search": "telecoupling distant human natural systems"
+   "search": "participatory natural resource monitoring Kabul"
   },
   {
-   "id": "727913c20e",
-   "date": "2026-12-11",
-   "term": "solar reflectance",
+   "id": "fb1ad00877",
+   "date": "2026-12-12",
+   "term": "Postdigital age",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Solar reflectance is the fraction of incoming solar energy reflected by a surface back into the atmosphere.",
-   "plain": "Think of it as how much sunlight a roof, road, or patch of ground bounces away instead of soaking it up. Dark surfaces trap heat, making cities warmer. Lighter materials reflect the sun, helping cool the environment down.",
-   "example": "In a dense Global South city, replacing dark metal roofs with highly reflective white coatings lowers local surface temperatures.",
-   "connects": "It links to urban cooling, heat mitigation, and how different land covers affect local microclimates.",
-   "why_phd": "Vital for assessing how settlement materials and informal housing morphology influence urban heat stress and cooling services.",
+   "definition": "The postdigital age describes an era where digital tech is fully woven into daily life, reshaping urban environments.",
+   "plain": "The postdigital age means digital tools and data are no longer new or separate; they are a normal part of everyday life. In cities, this includes using digital data and tech to study how people interact with nature, manage land, and plan urban spaces.",
+   "example": "Using mobile phone data alongside satellite images to see how residents in a growing city access local parks and green spaces.",
+   "connects": "It connects to remote sensing, spatial modeling, and studying how people use ecosystem services.",
+   "why_phd": "It helps you use modern digital data sources while critically assessing their limits in data-scarce cities like Kabul.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does solar reflectance measure?",
-     "a": "The fraction of incoming solar energy reflected away by a surface."
+     "q": "What does the postdigital age mean for urban studies?",
+     "a": "It means digital tech is fully integrated into daily life and standard research tools."
     },
     {
-     "q": "How does high solar reflectance affect urban heat?",
-     "a": "It helps reduce surface and air temperatures by absorbing less heat."
+     "q": "Why is this relevant for studying cities like Kabul?",
+     "a": "It highlights new ways to gather spatial data and understand human-nature interactions despite data gaps."
     }
    ],
-   "search": "urban solar reflectance heat mitigation"
+   "search": "postdigital urban environment planning data"
   }
  ],
- "total_learned": 80,
+ "total_learned": 82,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Participatory monitoring of resources",
    "Ecosystem service supply versus actual delivery",
    "Social-ecological systems framework in arid cities",
    "Semi-arid land-cover classification challenges",
-   "Urban heat island microclimate mechanisms"
+   "Urban heat island microclimate mechanisms",
+   "Curve number method in data-scarce regions"
   ],
   "stages": [
    "Foundation: understand concepts",
