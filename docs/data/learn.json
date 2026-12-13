@@ -1,64 +1,64 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "lessons": [
   {
-   "id": "569bc65db8",
-   "date": "2026-12-12",
-   "term": "Participatory monitoring of resources",
-   "area": "Natural resource management",
-   "kind": "method",
-   "definition": "Participatory monitoring involves local communities in tracking natural resources to guide planning and management.",
-   "plain": "Instead of scientists doing all the work, local people help watch and measure natural resources. In places like Kabul, this means residents track water or green spaces, combining local knowledge with science to improve planning.",
-   "example": "Local residents in a Kabul neighborhood track neighborhood water levels and green spaces to help plan better community gardens.",
-   "connects": "It connects to governance, social-ecological systems, and ensuring fair access to nature.",
-   "why_phd": "It helps you gather reliable local data in data-scarce, conflict settings and bridges gaps between science and community.",
+   "id": "d3a1f255cb",
+   "date": "2026-12-13",
+   "term": "Ecosystem service supply versus actual delivery",
+   "area": "urban ecosystem service theory",
+   "kind": "concept",
+   "definition": "Supply is the potential ecological capacity of nature, while delivery is the actual benefit received by people.",
+   "plain": "Just because a city has a park or green space (supply) does not mean residents actually use or benefit from it (delivery). Barriers like security, walls, or long travel distances can block people from receiving the benefits.",
+   "example": "In a Global South city, a park may cool the air (supply), but if fences and fees block entry for poor residents, actual cooling benefits are not delivered to them.",
+   "connects": "It links ecosystem service supply with human demand and the ecosystem service cascade model.",
+   "why_phd": "You must avoid assuming that mapping green cover equals human well-being, especially in unequal cities.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is participatory monitoring?",
-     "a": "Involving local communities in tracking and measuring natural resources."
+     "q": "What is the main difference between ecosystem service supply and delivery?",
+     "a": "Supply is the ecological potential, while delivery is the actual benefit realized by people."
     },
     {
-     "q": "Why is it useful in Kabul?",
-     "a": "It helps gather local data in data-scarce and conflict-affected settings."
+     "q": "Why might high green supply result in low delivery in a city?",
+     "a": "Barriers like physical walls, inequality, or lack of access can prevent people from benefiting."
     }
    ],
-   "search": "participatory natural resource monitoring Kabul"
+   "search": "ecosystem service supply versus delivery"
   },
   {
-   "id": "fb1ad00877",
-   "date": "2026-12-12",
-   "term": "Postdigital age",
+   "id": "2dab377928",
+   "date": "2026-12-13",
+   "term": "DBH",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "The postdigital age describes an era where digital tech is fully woven into daily life, reshaping urban environments.",
-   "plain": "The postdigital age means digital tools and data are no longer new or separate; they are a normal part of everyday life. In cities, this includes using digital data and tech to study how people interact with nature, manage land, and plan urban spaces.",
-   "example": "Using mobile phone data alongside satellite images to see how residents in a growing city access local parks and green spaces.",
-   "connects": "It connects to remote sensing, spatial modeling, and studying how people use ecosystem services.",
-   "why_phd": "It helps you use modern digital data sources while critically assessing their limits in data-scarce cities like Kabul.",
+   "definition": "DBH stands for diameter at breast height, which is the standard measurement of a tree's trunk diameter.",
+   "plain": "DBH measures how thick a tree trunk is at standard chest height. In cities, researchers use this number to calculate tree size, how much carbon it stores, and its cooling benefits.",
+   "example": "In an urban park in Kabul, researchers measure the DBH of mature shade trees to estimate their cooling capacity.",
+   "connects": "It links tree inventory data to modeling tools like InVEST to map ecosystem services.",
+   "why_phd": "It provides the baseline field data needed to scale up local tree measurements into city-wide cooling and habitat models.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does the postdigital age mean for urban studies?",
-     "a": "It means digital tech is fully integrated into daily life and standard research tools."
+     "q": "What does DBH stand for in tree measurements?",
+     "a": "Diameter at breast height."
     },
     {
-     "q": "Why is this relevant for studying cities like Kabul?",
-     "a": "It highlights new ways to gather spatial data and understand human-nature interactions despite data gaps."
+     "q": "Why is DBH useful for urban ecosystem studies?",
+     "a": "It helps estimate tree size, carbon storage, and cooling benefits."
     }
    ],
-   "search": "postdigital urban environment planning data"
+   "search": "tree DBH urban ecosystem services"
   }
  ],
- "total_learned": 82,
+ "total_learned": 84,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Ecosystem service supply versus actual delivery",
    "Social-ecological systems framework in arid cities",
    "Semi-arid land-cover classification challenges",
    "Urban heat island microclimate mechanisms",
-   "Curve number method in data-scarce regions"
+   "Curve number method in data-scarce regions",
+   "InVEST habitat quality model calibration"
   ],
   "stages": [
    "Foundation: understand concepts",

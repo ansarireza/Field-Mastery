@@ -257,6 +257,206 @@
   }
  },
  {
+  "id": "W4411387963",
+  "title": "Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people",
+  "headline": "Street beauty comes from varied plants and buildings",
+  "bullets": [
+   "Used deep learning and surveys to map street aesthetic beauty in São Paulo.",
+   "Found beauty links to visual variety and tree 3D structure, not just green amount.",
+   "Revealed supply-demand mismatches and urban inequalities to guide policy."
+  ],
+  "plain": {
+   "question": "What makes city streets look and feel beautiful to people?",
+   "method": "Used online surveys and computer vision to score and map street photos.",
+   "finding": "People like visual variety and 3D trees, and agree across social groups.",
+   "why": "Helps planners find aesthetic inequalities and make better public spaces."
+  },
+  "full": {
+   "explainer": "Urban streetscapes are vital public spaces that shape human well-being and a sense of community. This study looks at environmental scenic beauty, which is a non-material benefit provided by nature. The researchers wanted to understand how green and built areas interact to shape what people find attractive on the streets of São Paulo. They used online surveys to collect aesthetic scores for a set of images. Then, they trained a computer program using deep learning to predict beauty scores for over 350,000 street images across the entire city. The results show that perceived street beauty depends on visual variety, complexity, and the three-dimensional structure of trees, rather than simply having a large amount of greenery. Interestingly, different demographic and socioeconomic groups agreed quite a bit on what looks beautiful. By mapping these scores citywide, the work uncovered major mismatches between where aesthetic services are supplied and where people demand them, highlighting urban inequalities.",
+   "caveats": [
+    "Survey sample demographics are mentioned but full representativeness details are not stated.",
+    "Causal mechanisms behind demographic agreement are not stated beyond the general findings."
+   ],
+   "jargon": [
+    {
+     "term": "Nature's Contributions to People",
+     "definition": "All the contributions, both positive and negative, of living nature to people's quality of life."
+    },
+    {
+     "term": "Ecosystem service",
+     "definition": "The benefits that humans freely gain from a healthy natural environment."
+    },
+    {
+     "term": "Convolutional neural networks",
+     "definition": "A class of deep learning models commonly used to analyze visual imagery."
+    },
+    {
+     "term": "Visual heterogeneity",
+     "definition": "The variation or diversity of visual elements in a given landscape or streetscape."
+    }
+   ],
+   "fit": "Connects to Global South urban ecosystem services and planning by mapping non-material benefits and inequalities in a major megacity."
+  },
+  "thesis": {
+   "why": "It shows how to map non-material ecosystem services and cultural values, which connects to assessing service supply, demand, and environmental justice.",
+   "action": "Check how they handled spatial autocorrelation in the 355,168 predicted street images.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How reliable is a computer vision model trained on only 420 survey images when applied to over 350,000 diverse city streetscapes?",
+   "evidence": "The abstract notes that convolutional neural networks were trained on aesthetic scores derived from 420 survey images to predict scores for 355,168 street images.",
+   "limit": "The abstract does not provide the validation metrics, accuracy rates, or error bounds of the deep learning model across different neighborhoods.",
+   "check": "Review the full paper's section on model validation, out-of-sample testing, and potential geographic bias in the training images."
+  },
+  "relevance": 4,
+  "watch": "Cites your reference doi:10.1016/j.ecoser.2017.02.021",
+  "source": {
+   "url": "https://doi.org/10.1038/s41598-026-83843-2",
+   "doi": "https://doi.org/10.1038/s41598-026-83843-2",
+   "venue": "Scientific Reports",
+   "date": "2026-12-12",
+   "authors": [
+    "Douglas William Cirino",
+    "Nicolas Mouquet",
+    "Jean Paul Metzger"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250728930",
+  "title": "An integrated machine learning and qualitative comparative analysis framework for analyzing multi-scale ecosystem service trade-offs and synergies: Implications for ecosystem management in arid regions",
+  "headline": "New framework analyzes ecosystem service trade-offs",
+  "bullets": [
+   "Combined machine learning and qualitative comparative analysis to study ecosystem services.",
+   "Found multi-scale trade-offs and synergies affecting ecosystem management in arid regions.",
+   "Provides implications for improving ecosystem management in dry environments."
+  ],
+  "plain": {
+   "question": "How can we better understand competing environmental benefits in dry regions?",
+   "method": "Used computer learning and qualitative comparison tools together.",
+   "finding": "Identified patterns of how different environmental benefits interact across scales.",
+   "why": "Helps managers make better choices for protecting nature in dry places."
+  },
+  "full": {
+   "explainer": "Researchers working in dry regions needed a better way to look at how different environmental benefits interact with each other. To solve this, they created a new framework that combines machine learning, which uses computers to find patterns in data, with qualitative comparative analysis, a method for comparing different cases. By applying this combined approach, the study looked at how various ecosystem services—the benefits people get from nature—trade off against each other or work together across multiple scales. The results offer new insights into how these complex relationships operate, which can help decision-makers improve ecosystem management. While the abstract does not mention specific cities or local details, its focus on arid regions and multi-scale trade-offs provides useful methodological ideas for regional environmental planning and understanding how different environmental benefits conflict or align.",
+   "caveats": [
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "machine learning",
+     "definition": "Computer algorithms that automatically learn patterns from data."
+    },
+    {
+     "term": "qualitative comparative analysis",
+     "definition": "A research method that compares cases to find combinations of conditions producing an outcome."
+    },
+    {
+     "term": "ecosystem service trade-offs",
+     "definition": "Situations where improving one benefit from nature causes a decrease in another."
+    }
+   ],
+   "fit": "Connects via multi-scale analysis of ecosystem services and trade-offs, relevant to arid regional planning."
+  },
+  "thesis": {
+   "why": "It introduces a framework combining machine learning and comparative analysis to evaluate ecosystem service trade-offs, which relates to spatial modeling and trade-off analysis.",
+   "action": "Check if the paper's framework can be adapted alongside InVEST modeling.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How transferable is this combined framework to data-scarce urban environments?",
+   "evidence": "The abstract mentions an integrated machine learning and qualitative comparative analysis framework for arid regions.",
+   "limit": "The abstract does not state how the framework performs in urban, data-scarce, or conflict-affected settings.",
+   "check": "Examine the data requirements of the machine learning and comparative analysis methods."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+  "source": {
+   "url": "https://doi.org/10.1016/j.jenvman.2026.131563",
+   "doi": "https://doi.org/10.1016/j.jenvman.2026.131563",
+   "venue": "Journal of Environmental Management",
+   "date": "2026-12-12",
+   "authors": [
+    "Junjie Dong",
+    "Bo Li",
+    "Qi Liu",
+    "Yirong Fan",
+    "Junyu Zhao",
+    "Ke Cheng"
+   ],
+   "n_authors": 7,
+   "open_access": false,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250741426",
+  "title": "Integrating supply, demand, potential flow pathways, and temporal stability for adaptive ecosystem service management in Northern China's economic core area",
+  "headline": "Managing ecosystem services in Northern China",
+  "bullets": [
+   "Integrated supply, demand, potential flow pathways, and temporal stability.",
+   "Examined adaptive ecosystem service management in a specific economic core.",
+   "Helps improve regional environmental planning and resource management."
+  ],
+  "plain": {
+   "question": "How can we better manage nature's benefits over time in a busy region?",
+   "method": "We looked at supply, demand, pathways, and how stable things are over time.",
+   "finding": "We found ways to improve ecosystem service management for the area.",
+   "why": "This helps people plan for a better balance between nature and human needs."
+  },
+  "full": {
+   "explainer": "This paper looks at how we can better manage the benefits we get from nature, often called ecosystem services. Specifically, the researchers studied an important economic core area in Northern China. To do this, they looked at several different pieces of the puzzle: how much nature supplies, how much people demand, the potential pathways through which these benefits flow, and how stable these patterns are over time. By looking at all of these factors together, the study aims to support adaptive management. This means adjusting how we plan and manage our environment as conditions change. While the abstract does not give specific numerical results, the overall focus is on combining supply, demand, pathways, and temporal stability to make better decisions for regional environmental planning and sustainability in a rapidly developing economic zone.",
+   "caveats": [
+    "not stated",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "ecosystem service management",
+     "definition": "The practice of maintaining and protecting the benefits that nature provides to people."
+    },
+    {
+     "term": "temporal stability",
+     "definition": "How consistent or steady something remains over a period of time."
+    }
+   ],
+   "fit": "It connects by exploring ecosystem service supply, demand, and management, offering transferable methods for regional environmental planning."
+  },
+  "thesis": {
+   "why": "It touches on supply, demand, and management frameworks that relate to evaluating urban ecosystem services and planning.",
+   "action": "Check if their methods for flow pathways and stability can be applied to your study area.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How were supply, demand, pathways, and stability actually measured?",
+   "evidence": "The abstract mentions integrating supply, demand, potential flow pathways, and temporal stability, but gives no methodological details.",
+   "limit": "It is impossible to tell which exact models or datasets were used from this brief abstract.",
+   "check": "Review the full text to see if their spatial flow and stability metrics can be used in your own work."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+  "source": {
+   "url": "https://doi.org/10.1016/j.ecolind.2026.115978",
+   "doi": "https://doi.org/10.1016/j.ecolind.2026.115978",
+   "venue": "Ecological Indicators",
+   "date": "2026-12-12",
+   "authors": [
+    "Hao Liu",
+    "Weiyang Zhao",
+    "Chunting Feng",
+    "Yaping Cui",
+    "Sun Xiqing",
+    "Wei Wang"
+   ],
+   "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7250228074",
   "title": "Reported occurrence and habitat associations of three small wild cats in Gujarat based on an online questionnaire survey",
   "headline": "Wild cat occurrences mapped via online survey in Gujarat",
@@ -518,6 +718,402 @@
     "Nan Chen"
    ],
    "n_authors": 5,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250730092",
+  "title": "Global spatiotemporal dynamics of intra-urban heat risk inequality and its associated factors based on multi-source remote sensing data",
+  "headline": "Global heat risk inequality declined from 2000 to 2019",
+  "bullets": [
+   "Assessed heat risk inequality across 1029 global cities from 2000 to 2019 using remote sensing.",
+   "Global inequality declined, but disparities persisted strongly between Global North and South.",
+   "Provides spatial evidence for targeted climate justice and urban resilience planning worldwide."
+  ],
+  "plain": {
+   "question": "How unequal is heat risk within cities around the world, and how has it changed over time?",
+   "method": "Used satellite data and computer tools to study heat hazards, people, and social vulnerability in 1,029 cities.",
+   "finding": "Heat risk inequality dropped globally, but cities in the Global South still show higher inequality than the North.",
+   "why": "Helps cities plan fair ways to protect people from dangerous urban heat."
+  },
+  "full": {
+   "explainer": "As the world warms and cities grow, people within the same city experience heat differently. This paper looks at how heat risk is shared unequally among urban residents across 1,029 global cities between 2000 and 2019. The researchers used satellite data and maps to measure heatwaves, population exposure, and social vulnerability following standard IPCC guidelines. To understand this inequality, they used two main measures: one for overall disparity magnitude and another for how clustered the high-risk areas are. They found that global heat risk inequality generally decreased over these two decades. However, strong differences remain between the Global North and Global South, with Global South cities showing higher average inequality and clustering. In the Global South, the drop in clustering happened because high-risk areas became more broken up, rather than because overall disparity shrank. In contrast, the Global North saw a true drop in overall disparity. Finally, factors like population differences, city size, and heatwave patterns helped explain these changes, offering helpful evidence for climate justice and city planning.",
+   "caveats": [
+    "Global South cities exhibited higher multi-year average Moran's I and Gini index values compared to the Global North.",
+    "Not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Gini index",
+     "definition": "A statistical measure of inequality ranging from zero (total equality) to one (total inequality)."
+    },
+    {
+     "term": "Moran's I",
+     "definition": "A spatial statistic used to measure whether similar values cluster together across a map."
+    },
+    {
+     "term": "GTWR",
+     "definition": "Geographically and Temporally Weighted Regression; a statistical method for analyzing spatial data over time."
+    },
+    {
+     "term": "SHAP-interpreted random forest",
+     "definition": "A machine learning approach used to explain which factors most influence a model's predictions."
+    }
+   ],
+   "fit": "Connects Global South urban inequality, spatial statistical modeling, and environmental planning for heat risk."
+  },
+  "thesis": {
+   "why": "It provides a global baseline on intra-urban heat risk inequality and Global South disparities, connecting directly to urban ecosystem services and planning.",
+   "action": "Check the full paper for how they measured multidimensional social vulnerability and spatial statistics.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does fragmenting high-risk patches actually improve human health outcomes, or just spread the hazard?",
+   "evidence": "The abstract notes that the decline in Moran's I for Global South cities is driven by increasing fragmentation of high-risk patches, not lower disparity.",
+   "limit": "The abstract does not show direct health observations or local ground-level measurements of actual human harm.",
+   "check": "Verify how pixel-level heat risk and social vulnerability indices were validated against local ground data."
+  },
+  "relevance": 5,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1080/15481603.2026.2773169",
+   "doi": "https://doi.org/10.1080/15481603.2026.2773169",
+   "venue": "GIScience & Remote Sensing",
+   "date": "2026-12-11",
+   "authors": [
+    "Xuewen Lei",
+    "Qingyan Meng",
+    "Linlin Zhang",
+    "Mengqi Sun",
+    "Xinran ZHU",
+    "Junhua Yu"
+   ],
+   "n_authors": 10,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250389362",
+  "title": "Balancing Development and Conservation on a Tropical Island: Land-Use Functional Transitions and Ecosystem Service Value in Hainan, China",
+  "headline": "Land use changes in Hainan reduced ecosystem service value",
+  "bullets": [
+   "Analyzed five surveys from 2009 to 2022 to track land function and ecosystem value.",
+   "Found ecosystem service value dropped by CNY 1.583 billion as land functions shifted.",
+   "Provides a basis for spatial planning that balances development and conservation."
+  ],
+  "plain": {
+   "question": "How do changes in land use on a tropical island affect the total value of nature's benefits?",
+   "method": "The authors tracked land functions across five surveys from 2009 to 2022 and calculated ecosystem values.",
+   "finding": "Total ecosystem service value fell by 1.74 percent, while the main drivers of change shifted over time.",
+   "why": "This helps leaders plan land use by balancing urban growth, farming, and nature protection."
+  },
+  "full": {
+   "explainer": "This paper looks at how land-use planning on Hainan Island affects the value of ecosystem services, which are the benefits nature provides to people. The researchers used five surveys from 2009 to 2022 to group land by its main function, such as farming, rural living, urban construction, ecological maintenance, or ecological accommodation. By tracking how land changed from one function to another, they estimated that the total value of these ecosystem services dropped by CNY 1.583 billion, or 1.74 percent. They also calculated a sensitivity index to see which land uses caused the biggest changes in value. Urban construction had the highest sensitivity early on, while ecological accommodation ranked highest later. Using a tool called GeoDetector, they found that population density was the top driver of change from 2009 to 2018, whereas physical factors like slope and elevation became more important from 2019 to 2022. Ultimately, the work aims to help planners balance urban development, agriculture, and conservation.",
+   "caveats": [
+    "The study focuses specifically on Hainan Island, China.",
+    "Not stated whether these findings apply directly to arid or conflict-affected settings."
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem service value",
+     "definition": "An estimated monetary or equivalent measure of the benefits that nature provides to humans."
+    },
+    {
+     "term": "Sensitivity index",
+     "definition": "The ratio of percentage change in ecosystem service value to percentage change in functional space."
+    },
+    {
+     "term": "GeoDetector",
+     "definition": "A statistical tool used to detect and find the drivers of spatial variability in a given factor."
+    }
+   ],
+   "fit": "Shows how tracking land-use functional transitions and ecosystem service values can inform regional spatial planning and conservation."
+  },
+  "thesis": {
+   "why": "It connects land-cover change and ecosystem service valuation to spatial planning, though it focuses on a Chinese tropical island rather than the Global South or Kabul.",
+   "action": "Check how the equivalent factors method for ecosystem service valuation compares to InVEST models.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does tracking equivalent factors reliably capture actual changes in ecological functions?",
+   "evidence": "The study estimates ecosystem service value using equivalent factors rather than direct biophysical modeling.",
+   "limit": "It is not possible to establish whether these monetary estimates reflect real changes in physical ecosystem delivery.",
+   "check": "Verify how the equivalent factors were chosen and whether they suit diverse geographic contexts."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3390/su182412698",
+   "doi": "https://doi.org/10.3390/su182412698",
+   "venue": "Sustainability",
+   "date": "2026-12-11",
+   "authors": [
+    "Qimanguli Aiman",
+    "Qiwei Zeng",
+    "Jincheng Cheng",
+    "Chunlan Zhao",
+    "Wenxing Du"
+   ],
+   "n_authors": 5,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250343925",
+  "title": "Developing a comprehensive valuation framework for ecological cultural products: integrating cultural ecosystem services and regional adaptation",
+  "headline": "Review of ecological cultural products valuation",
+  "bullets": [
+   "Analyzed 209 documents on ecological cultural products using a four-part framework.",
+   "Found unclear boundaries, poor indicators, and limited regional adaptation in models.",
+   "Proposes a new comprehensive framework to turn ecological value into real benefits."
+  ],
+  "plain": {
+   "question": "How can we measure the value of cultural and spiritual nature benefits?",
+   "method": "The authors reviewed 209 past studies using a step-by-step review framework.",
+   "finding": "Current methods have fuzzy definitions, weak indicators, and poor local adaptation.",
+   "why": "Better valuation helps governments turn ecological values into actual economic benefits."
+  },
+  "full": {
+   "explainer": "This paper looks at how to measure the value of ecological cultural products, which carry important cultural and spiritual benefits. Because putting a number on these intangible values is very difficult, the researchers systematically reviewed 209 existing documents. They looked at five different dimensions, including concepts, indicators, models, data sources, and practical uses. Their review uncovered several major problems in current research. Specifically, the objects being measured lack clear boundaries, cultural indicators like heritage transmission are underdeveloped, existing models do not adapt well to different regions, data integration is lacking, and practical applications mostly focus on cities and tourist spots rather than local regions. To fix these gaps, the study suggests a new, comprehensive value accounting framework. This framework uses a full-cycle accounting process, clear definitions, a three-tier indicator system, and region-adaptive models. By combining cultural ecosystem service assessments with regional adaptation and Big Earth Data, the new framework helps solve the problem of valuing intangible benefits and supports policies that turn ecological products into real economic gains.",
+   "caveats": [
+    "Practice tends to focus on urban areas and tourist attractions with limited local regional relevance.",
+    "Multi-source data integration remains insufficient."
+   ],
+   "jargon": [
+    {
+     "term": "Ecological Cultural Products",
+     "definition": "Products that carry significant cultural and spiritual value related to the environment."
+    },
+    {
+     "term": "Cultural Ecosystem Services",
+     "definition": "Non-material benefits people obtain from ecosystems through spiritual enrichment and recreation."
+    },
+    {
+     "term": "Big Earth Data",
+     "definition": "Large-scale spatial and environmental datasets used for analysis."
+    }
+   ],
+   "fit": "Connects by exploring ecosystem service valuation frameworks and regional adaptation challenges relevant to urban and regional planning."
+  },
+  "thesis": {
+   "why": "It highlights valuation limitations and indicator gaps that may affect how ecosystem services and intangible benefits are integrated into urban planning models.",
+   "action": "Check how the proposed three-tier indicator system treats intangible benefits compared to standard spatial models.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do the reviewed studies account for the differences between formal urban areas and data-scarce regional settings?",
+   "evidence": "The abstract notes that current practice tends to focus on urban areas and tourist attractions with limited local regional relevance.",
+   "limit": "The abstract does not state how the proposed framework performs in data-scarce or conflict-affected regional settings.",
+   "check": "Examine the full paper to see if the recommended framework offers transferable methods for data-scarce areas."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3389/fevo.2026.1917902",
+   "doi": "https://doi.org/10.3389/fevo.2026.1917902",
+   "venue": "Frontiers in Ecology and Evolution",
+   "date": "2026-12-11",
+   "authors": [
+    "Jie Fu",
+    "Peihong Jia",
+    "Diangong Gao",
+    "Chuanzhuo Liang"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250268424",
+  "title": "Beyond Moderation: Why regional planning needs more steering capacity to safeguard Alpine Open Spaces?",
+  "headline": "Regional planning needs better tools for open spaces",
+  "bullets": [
+   "Studied regional planning in Germany and Italy using 28 expert interviews.",
+   "Found planning acts as a weak mediator rather than prioritizing ecological functions.",
+   "Shows the need to shift from simple land protection to function-based planning rules."
+  ],
+  "plain": {
+   "question": "How can regional planning better protect important open spaces in mountain regions?",
+   "method": "Compared two mountain regions in Germany and Italy and interviewed 28 experts.",
+   "finding": "Current planning acts more like a talking shop than a strong tool to prioritize nature.",
+   "why": "We must change rules to actively protect nature's functions amid land pressures."
+  },
+  "full": {
+   "explainer": "Open spaces in mountain regions provide vital benefits like water retention, farming, and recreation. However, local planning often lacks the tools to protect these functions under rising land-use pressure. This paper looks at how regional planning can safeguard open spaces in the European Alps. The authors used a comparative case study of two regions in Germany and Italy, talking to 28 experts from public offices, groups, and science. The study found that while people value open spaces, current planning fails to put this into practice. Plans suffer from vague concepts, split responsibilities, missing ecological data, and heavy political or agricultural influence. Instead of truly integrating and prioritizing land functions, planning currently acts mostly as a mediator. The authors suggest using a 'nexus' lens—looking at how water, energy, food, and ecosystems connect—to better understand trade-offs. Ultimately, planning must move away from just protecting leftover spaces toward active, function-based criteria with clear responsibilities to handle land conflicts.",
+   "caveats": [
+    "Limited data on ecological functions was noted as a key challenge in the studied regions.",
+    "The findings are based on a qualitative case study of two specific European Alpine regions.",
+    "Not stated whether these exact planning tools work identically in the Global South or Kabul."
+   ],
+   "jargon": [
+    {
+     "term": "Statutory regional planning",
+     "definition": "Official land-use planning mandated and regulated by government laws for a specific region."
+    },
+    {
+     "term": "WEFE nexus thinking",
+     "definition": "A diagnostic lens analyzing the interconnected systems of water, energy, food, and ecosystems."
+    },
+    {
+     "term": "Multifunctional land-use",
+     "definition": "Land that serves multiple ecological, economic, and social purposes at the same time."
+    }
+   ],
+   "fit": "It highlights the gap between recognizing ecosystem services and operationalizing them in planning, relevant to bridging science and policy."
+  },
+  "thesis": {
+   "why": "It addresses how environmental planning frameworks operationalize ecosystem services, offering insights into governance challenges and the limits of mediation.",
+   "action": "Check how the paper links expert interviews to institutional frameworks for managing multiple ecosystem services.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can qualitative insights from European Alpine regions be applied to data-scarce, conflict-affected settings in the Global South?",
+   "evidence": "The study relies on expert interviews (n=28) in regulated European settings (Germany and Italy) with established statutory regional planning.",
+   "limit": "The abstract does not provide quantitative metrics of ecosystem service supply or test these governance models in the Global South or Kabul.",
+   "check": "Verify if the paper discusses how its governance recommendations change under weak institutional capacity or high informality."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.landurbplan.2026.105854",
+   "doi": "https://doi.org/10.1016/j.landurbplan.2026.105854",
+   "venue": "Landscape and Urban Planning",
+   "date": "2026-12-11",
+   "authors": [
+    "Kerstin Ströbel",
+    "Hubert Job",
+    "Arthur Schindelegger"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250360043",
+  "title": "The Approach to Semi-Automatic Delimitation of Urban and Peri-Urban Zones in Polish Agglomerations",
+  "headline": "Mapping Polish urban zones with a semi-automated method",
+  "bullets": [
+   "Used GIS and k-means clustering to define urban zones in Poland using three metrics.",
+   "Found that Polish urban structures show spatial disorder and frequent urban sprawl.",
+   "Improves spatial analysis consistency and highlights a need for better planning."
+  ],
+  "plain": {
+   "question": "How can we map city and near-city zones more objectively?",
+   "method": "Used computer tools and data like population and land availability to group areas into zones.",
+   "finding": "City layouts are often messy and spread out, showing signs of urban sprawl.",
+   "why": "Helps make spatial analysis more consistent and points out the need for better planning."
+  },
+  "full": {
+   "explainer": "This study looks at how to clearly define city and near-city zones in Poland without relying too much on human guesswork. The researchers used a computer-based method that combines geographic tools with a grouping technique called k-means clustering. They looked at population density, the level of urbanization, and the availability of land for development across four regions. By sorting data into initial groups and combining them, they created five main zones, ranging from inner cities to open areas. The results showed that urban development in Poland is often messy and fragmented, pointing to widespread urban sprawl. The authors conclude that this computer-assisted method makes spatial analysis more consistent, even though some human expert choices are still needed. Ultimately, the work highlights the need for stronger spatial planning policies and better cooperation between neighboring towns and cities to manage how urban areas grow over time.",
+   "caveats": [
+    "Some expert-defined thresholds remain necessary.",
+    "Not stated"
+   ],
+   "jargon": [
+    {
+     "term": "k-means clustering",
+     "definition": "A computer method used to group data points into a specific number of categories based on similarity."
+    },
+    {
+     "term": "urban sprawl",
+     "definition": "The uncontrolled spread of urban development into surrounding open or agricultural land."
+    },
+    {
+     "term": "peri-urban",
+     "definition": "The transition zone where urban and rural areas mix and interact."
+    }
+   ],
+   "fit": "Offers a transferable spatial classification method using GIS and clustering to study urban form, structure, and fragmentation."
+  },
+  "thesis": {
+   "why": "It provides a transferable semi-automated spatial classification method using GIS and clustering, which relates to analyzing urban structure and land-cover change.",
+   "action": "Check how their k-means clustering deals with data scarcity and fragmented settlement patterns.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can this semi-automated clustering approach be applied in data-scarce or conflict-affected regions?",
+   "evidence": "The abstract relies on population density, urbanization levels, and developable land availability across four Polish metropolitan areas.",
+   "limit": "The abstract does not establish whether this method works in data-scarce settings or areas with informal settlements.",
+   "check": "Verify what specific spatial datasets and data-resolution requirements are needed to replicate the clustering method."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3390/land15122434",
+   "doi": "https://doi.org/10.3390/land15122434",
+   "venue": "Land",
+   "date": "2026-12-11",
+   "authors": [
+    "Mariusz Porczek",
+    "Piotr Werner"
+   ],
+   "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250400299",
+  "title": "The Dynamics of Anti-State Violence in Pakistan since the United States Withdrawal from Afghanistan",
+  "headline": "US withdrawal from Afghanistan reshapes Pakistan violence",
+  "bullets": [
+   "Used a qualitative case study design with secondary data and regional security complex theory.",
+   "Found that the security vacuum in Afghanistan enabled militant groups to increase anti-state…",
+   "Matters because it shows how regional security shifts and cross-border vacuums alter internal…"
+  ],
+  "plain": {
+   "question": "How did anti-state violence change in Pakistan after the US left Afghanistan?",
+   "method": "Used a qualitative case study and secondary data based on regional security theory.",
+   "finding": "The security vacuum in Afghanistan helped militant groups grow stronger and launch more attacks in Pakistan.",
+   "why": "It shows how changes in one country can destabilize security and increase violence in a neighboring region."
+  },
+  "full": {
+   "explainer": "This paper investigates how anti-state violent resistance in Pakistan changed after the United States withdrew from Afghanistan in August 2021. The study aims to understand the new dynamics of this resistance using a qualitative case study design and secondary data sources. It applies the theory of the regional security complex to explain how a power vacuum in Afghanistan caused militant organizations to surge in Pakistan. The findings show that this security vacuum gave militant groups strategic advantages, including cross-border safe havens, ideological solidarity, and better operational capabilities through advanced weapons and communication tools. Furthermore, the research identifies new patterns in strategies, such as rising urban terrorism, cross-border raids, and the spread of violence to more locations, which worsens internal instability in Pakistan. The study concludes that environment is critical for militancy, as the success of the Afghan Taliban created a favorable setting that, along with advanced weapons, boosted the morale of groups spreading anti-state violence in Pakistan.",
+   "caveats": [
+    "The study relies entirely on secondary data sources.",
+    "Specific quantitative metrics or measurements of violence are not stated."
+   ],
+   "jargon": [
+    {
+     "term": "regional security complex",
+     "definition": "A set of states whose security processes are closely interlinked and cannot be separated."
+    },
+    {
+     "term": "security vacuum",
+     "definition": "A situation where there is a lack of effective security or governmental control in an area."
+    }
+   ],
+   "fit": "Connects to conflict-affected settings in the Global South, though it focuses on geopolitical violence rather than urban ecosystem services."
+  },
+  "thesis": {
+   "why": "It addresses conflict-affected settings in a regional neighbor, but it does not examine urban ecosystem services, land-cover change, or environmental planning.",
+   "action": "Check if conflict dynamics or security vacuums intersect with urban environmental planning in Kabul.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How does geopolitical conflict data translate into urban environmental planning in conflict-affected settings?",
+   "evidence": "The abstract discusses rising urban terrorism and regional security vacuums in Pakistan following the Afghanistan withdrawal.",
+   "limit": "The abstract does not establish any link between geopolitical security vacuums and urban ecosystem services or environmental planning.",
+   "check": "Verify whether the full text discusses specific urban planning challenges or if it remains purely focused on political security."
+  },
+  "relevance": 1,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.71016/hnjss/znxy0h53",
+   "doi": "https://doi.org/10.71016/hnjss/znxy0h53",
+   "venue": "Human Nature Journal of Social Sciences",
+   "date": "2026-12-11",
+   "authors": [
+    "Khalid Iqbal",
+    "Amanullah Khan",
+    "Hashmat Khan"
+   ],
+   "n_authors": 3,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3424,581 +4020,6 @@
    ],
    "n_authors": 5,
    "open_access": false,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242331853",
-  "title": "Associations between ecosystem services, actual human well-being, and well-being target gaps across scales in China",
-  "headline": "Ecosystem services and human well-being gaps linked",
-  "bullets": [
-   "Analyzed links between ecosystem services, well-being, and gaps across scales",
-   "Found clear associations between nature benefits and human well-being targets",
-   "Helps improve environmental planning by connecting ecology to human needs"
-  ],
-  "plain": {
-   "question": "How do nature benefits relate to human well-being and target gaps across different scales?",
-   "method": "Not stated in the abstract text.",
-   "finding": "The study found associations between ecosystem services, actual human well-being, and target gaps across scales.",
-   "why": "It shows how nature benefits connect to human well-being to guide better planning."
-  },
-  "full": {
-   "explainer": "This paper looks at the connections between ecosystem services—which are the benefits people get from nature—and actual human well-being. Specifically, the study investigates how these nature benefits relate to human well-being target gaps across different spatial scales in China. Because the provided abstract is very short and lacks specific details about methods or results, the core takeaway is that the research links ecological benefits directly to human life outcomes and unmet targets. For a researcher studying urban environments, understanding these multiscale links is useful for bridging the gap between environmental protection and human needs. However, since the abstract does not give details on urban settings or specific metrics used, readers must consult the full paper to see how these associations were measured and whether the findings apply to cities or other geographic scales.",
-   "caveats": [
-    "not stated",
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "ecosystem services",
-     "definition": "The benefits that people freely obtain from natural environments and healthy ecosystems."
-    }
-   ],
-   "fit": "Connects to spatial analysis of ecosystem services and human well-being, though set in China rather than the Global South or Kabul."
-  },
-  "thesis": {
-   "why": "It connects ecosystem services to human well-being targets across scales, offering a parallel to assessing service supply and human benefits.",
-   "action": "Check the full text for the spatial scales and methods used to link services to human well-being.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How were human well-being target gaps measured across different scales?",
-   "evidence": "The abstract mentions associations between ecosystem services, actual human well-being, and well-being target gaps across scales.",
-   "limit": "The abstract omits all methodological details, geographic scales, and specific findings.",
-   "check": "Verify whether the study uses urban-specific data or macro-scale national statistics."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1016/j.apgeog.2026.104272",
-   "doi": "https://doi.org/10.1016/j.apgeog.2026.104272",
-   "venue": "Applied Geography",
-   "date": "2026-12-02",
-   "authors": [
-    "Fengchen Liu",
-    "Deyong Yu"
-   ],
-   "n_authors": 2,
-   "open_access": false,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242115044",
-  "title": "Wetland ecosystem services and potential sustainable development goal pathways: evidence from the post-conflict Batticaloa coastal lagoon, Sri Lanka",
-  "headline": "Wetlands boost SDGs in post-conflict Sri Lanka",
-  "bullets": [
-   "Analyzed Sri Lanka lagoon land-cover changes, fisheries, surveys, and valuation.",
-   "Found wetland loss from 1979 to 2000, partial recovery by 2021, and total value.",
-   "Shows how wetland management can support multiple Sustainable Development Goals."
-  ],
-  "plain": {
-   "question": "How do coastal wetlands help achieve Sustainable Development Goals in a post-conflict area?",
-   "method": "We used old maps from three years, fishing records, household surveys, and expert talks.",
-   "finding": "Wetlands shrank by 2000 but grew back somewhat by 2021, providing clear economic value.",
-   "why": "Protecting wetlands can help solve poverty, hunger, health, water, and climate problems together."
-  },
-  "full": {
-   "explainer": "This paper looks at how nature provides benefits, known as ecosystem services, in fragile post-conflict settings. Specifically, the researchers studied the Batticaloa coastal lagoon watershed in Sri Lanka to see how it links to global Sustainable Development Goals. They used historical maps from 1979, 2000, and 2021 to track changes in wetland and mangrove cover. They also used fisheries records, interviews with 45 experts, and surveys of 405 households to understand people's preferences. The maps showed that wetland and mangrove areas dropped sharply between 1979 and 2000, but partially recovered by 2021. The team calculated the economic value of these wetlands using two different accounting methods, choosing a conservative core value as their main estimate. They connected these wetland benefits to goals like ending poverty, improving health, clean water, and protecting life on land and in water. The results show that managing coastal wetlands can act as a useful tool for multiple development goals at once, rather than just being a separate environmental task.",
-   "caveats": [
-    "Extended illustrative account is only a sensitivity scenario, not a direct measurement.",
-    "Not stated whether findings apply directly to arid or mountainous cities like Kabul."
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect benefits that humans freely gain from a healthy natural environment."
-    },
-    {
-     "term": "Sustainable Development Goals",
-     "definition": "A universal call by the United Nations to end poverty, protect the planet, and ensure peace and prosperity."
-    },
-    {
-     "term": "Stated-preference valuation",
-     "definition": "A survey method asking people how much value they place on environmental goods and services."
-    },
-    {
-     "term": "Compound Annual Growth Rate",
-     "definition": "A measure of the annual growth rate of an investment or land cover over a specified time period."
-    }
-   ],
-   "fit": "Provides a post-conflict context model for linking land-cover change, ecosystem service valuation, and sustainable development planning."
-  },
-  "thesis": {
-   "why": "It shows how land-cover change and ecosystem service values can be linked to broad planning goals in a fragile setting.",
-   "action": "Check how the authors combined household surveys with spatial land-cover epochs.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How robust are the stated-preference valuations in a fragile post-conflict setting?",
-   "evidence": "The study relies on household stated-preference valuation from 405 respondents and key informant engagement in a post-conflict coastal system.",
-   "limit": "The abstract does not detail how potential biases from conflict or shifting populations were controlled in the survey.",
-   "check": "Review the full paper's methodology section on survey design and valuation elicitation techniques."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1007/s11273-026-10205-0",
-   "doi": "https://doi.org/10.1007/s11273-026-10205-0",
-   "venue": "Wetlands Ecology and Management",
-   "date": "2026-12-02",
-   "authors": [
-    "Kulasegaram Partheepan",
-    "Muneeb Muhamed Musthafa",
-    "Thangamani Bhavan",
-    "Beniamino Murgante"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7204456699",
-  "title": "Antimicrobial resistance patterns among Enterobacteriaceae isolated from under-five children with acute diarrhoea in Mukuru informal settlement, Nairobi, Kenya",
-  "headline": "High antibiotic resistance in Nairobi informal settlements",
-  "bullets": [
-   "Tested 190 children under five with acute diarrhoea in Nairobi's Mukuru informal settlement.",
-   "Found widespread resistance to common antibiotics and 38.6 percent multidrug resistance in E. coli.",
-   "Highlights the need for better surveillance and WASH interventions in vulnerable urban communities."
-  ],
-  "plain": {
-   "question": "How common is antibiotic resistance in bacteria causing diarrhoea in children living in a Nairobi informal settlement?",
-   "method": "Tested stool and swab samples from 190 young children with acute diarrhoea to identify bacteria and check their drug resistance.",
-   "finding": "Most samples grew bacteria like E. coli, and many showed high resistance to common first-line antibiotics and multiple drugs.",
-   "why": "It shows that treating childhood diarrhoea is harder due to drug resistance, requiring better health tracking and clean water."
-  },
-  "full": {
-   "explainer": "This study looks at antimicrobial resistance, which is when bacteria stop responding to the drugs meant to kill them. The researchers focused on children under five years old who had acute diarrhoea in the Mukuru informal settlement in Nairobi, Kenya. They collected stool samples and rectal swabs from 190 children between March and August 2024. Using laboratory methods, they identified the bacteria and tested which drugs could kill them. Out of 190 children, 182 had positive cultures yielding 190 bacterial isolates, mostly Escherichia coli, along with some Salmonella and Shigella species. When testing how well antibiotics worked, the researchers found high rates of resistance to common first-line drugs like ampicillin, amoxicillin/clavulanic acid, tetracycline, and sulfamethoxazole/trimethoprim. Furthermore, over a third of the E. coli isolates were resistant to three or more drug categories, which is called multidrug resistance. The findings prove that resistant bacteria are a major concern in vulnerable urban communities. This makes routine medical treatment more complicated, pointing to an urgent need for stronger health tracking, careful drug use, and better water, sanitation, and hygiene programs.",
-   "caveats": [
-    "The study only looks at HIV-negative children aged 0 to 59 months in one specific informal settlement.",
-    "Data collection was limited to a single facility-based cross-sectional window from March to August 2024."
-   ],
-   "jargon": [
-    {
-     "term": "Enterobacteriaceae",
-     "definition": "A large family of bacteria that includes common germs like E. coli, Salmonella, and Shigella."
-    },
-    {
-     "term": "Antimicrobial resistance",
-     "definition": "When germs like bacteria develop the ability to defeat the drugs designed to kill them."
-    },
-    {
-     "term": "Multidrug resistance",
-     "definition": "Resistance to at least one antimicrobial agent in three or more different drug categories."
-    },
-    {
-     "term": "Kirby-Bauer disk diffusion method",
-     "definition": "A laboratory test used to find out how effective various antibiotics are against specific bacteria."
-    }
-   ],
-   "fit": "Provides context on health vulnerabilities, disease burdens, and infrastructure challenges in Global South informal settlements."
-  },
-  "thesis": {
-   "why": "Informal settlement contexts are central to urban planning studies in the Global South, but this paper focuses on clinical infectious disease rather than ecosystem services.",
-   "action": "Check if the paper links disease outcomes to specific environmental or infrastructural deficits like water supply.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does this study establish a direct causal link between informal settlement housing conditions and the observed antibiotic resistance?",
-   "evidence": "The abstract mentions the study took place in Mukuru informal settlement and recommends WASH interventions, but does not measure environmental variables.",
-   "limit": "It cannot establish whether specific environmental exposures or settlement morphologies directly caused the high resistance patterns.",
-   "check": "Verify whether the full text collects household environmental data or relies solely on the location as a demographic descriptor."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1186/s12879-026-14755-9",
-   "doi": "https://doi.org/10.1186/s12879-026-14755-9",
-   "venue": "BMC Infectious Diseases",
-   "date": "2026-12-02",
-   "authors": [
-    "Richard Korir",
-    "Lydia Kiptum",
-    "Jingie Zhang"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242241945",
-  "title": "Top predator contributes synergies of biodiversity and ecosystem service but depends on efficient governance",
-  "headline": "Top predators boost nature benefits via good governance",
-  "bullets": [
-   "Mapped carbon, water, and habitat across global tiger ranges using spatial data.",
-   "Found tiger areas have higher ecosystem services and synergy hotspots.",
-   "Shows large animal protection needs strong governance for global sustainability."
-  ],
-  "plain": {
-   "question": "Does protecting top predators help both wildlife and nature's benefits for people?",
-   "method": "Compared maps of tiger areas with non-tiger forests using matched environmental data.",
-   "finding": "Tiger areas have much higher ecosystem benefits and synergy hotspots than other forests.",
-   "why": "Proves top predator protection helps overall nature, but needs good government rules to work."
-  },
-  "full": {
-   "explainer": "The study looks at whether protecting top predators, specifically tigers, helps both biodiversity and nature's benefits for humans. The researchers combined multiple spatial maps across the global tiger range to measure three key things: carbon storage, habitat quality, and water retention. By using matching techniques to compare areas with and without tigers under similar environmental conditions, they found that tiger ranges consistently support higher levels of these ecosystem services and contain significantly more synergy hotspots—areas where multiple benefits overlap. Furthermore, persistent tiger areas maintain the highest service levels, and newly protected tiger areas show boosts in carbon storage. However, these benefits do not happen in a vacuum. The study shows that different ecological factors drive these benefits, such as vegetation greenness for carbon, low human pressure for habitat quality, and forest vertical structure for water. Crucially, the overall success depends heavily on human systems: countries with better governance show diverse, balanced drivers supporting these ecosystems, while weaker governance relies on oversimplified paths. This means protecting large animals helps nature, but only if governments are strong enough to support it.",
-   "caveats": [
-    "Not stated whether these findings apply directly to urban ecosystems or Kabul.",
-    "Not stated how local communities or urban residents interact with these protected ranges."
-   ],
-   "jargon": [
-    {
-     "term": "Synergy hotspots",
-     "definition": "Areas where multiple ecosystem services and biodiversity overlap and reinforce each other."
-    },
-    {
-     "term": "Propensity score matching",
-     "definition": "A statistical method used to compare areas with and without tigers that share similar environments."
-    },
-    {
-     "term": "Carbon sequestration",
-     "definition": "The process of capturing and storing carbon dioxide from the atmosphere into vegetation and soil."
-    },
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
-    }
-   ],
-   "fit": "Connects to spatial modeling, ecosystem service bundles, habitat quality, and how governance shapes environmental planning outcomes."
-  },
-  "thesis": {
-   "why": "It links habitat quality, water retention, and service synergies with spatial modeling and governance, matching the student's focus on planning and ecosystem services.",
-   "action": "Check how they mapped habitat quality and water retention to see if the methods fit your GIS workflow.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do we know the tiger caused these benefits rather than pre-existing remote conditions?",
-   "evidence": "The study uses propensity score matching on environmentally comparable areas, but governance and human pressure also heavily shape the outcomes.",
-   "limit": "The abstract does not prove direct causation by tigers alone, nor does it test urban or semi-arid contexts like Kabul.",
-   "check": "Examine the full paper to see how they separated tiger presence effects from strict protected area management rules."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1126/sciadv.aej1024",
-   "doi": "https://doi.org/10.1126/sciadv.aej1024",
-   "venue": "Science Advances",
-   "date": "2026-12-02",
-   "authors": [
-    "Yuting Shao",
-    "Jianping Ge",
-    "Tianming Wang"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7247787992",
-  "title": "Role of Diatoms in Sustaining Freshwater and Marine Ecosystems and Their Ecological Services",
-  "headline": "Review of diatom ecological services and human well-being",
-  "bullets": [
-   "Reviewed current knowledge on diatom services across aquatic ecosystems for human well-being.",
-   "Found diatoms provide provisional, regulating, and cultural services and some disservices.",
-   "Highlights how microscopic algae support natural systems, climate regulation, and human uses."
-  ],
-  "plain": {
-   "question": "What roles do tiny algae called diatoms play in providing ecological services for people?",
-   "method": "A literature review summarizing current knowledge about diatoms and their ecological services.",
-   "finding": "Diatoms act as primary producers, regulate climate, support food webs, and offer many human uses.",
-   "why": "Understanding these microbes helps show how they support natural systems and human well-being."
-  },
-  "full": {
-   "explainer": "Ecologists have long studied how nature provides services that support human life. While many larger plants and animals have been thoroughly researched, the ecological roles of microscopic organisms like diatoms remain largely unexplored. This paper reviews what is currently known about how diatoms contribute to human well-being across aquatic ecosystems. Diatoms act as primary producers at the base of the food chain, help regulate climate and nutrient cycles, and restore ecological communities. Beyond these natural functions, they can be farmed to create biofuels, medicines, and health products. They also serve as biological monitors to track environmental changes, and their silica cell walls help scientists study past and future water conditions. Additionally, they are used in forensics and archaeology, and inspire artists. Although they provide many benefits, a few species can cause economic harm or act as disservices. Overall, this review details the diverse ways these tiny organisms support human welfare.",
-   "caveats": [
-    "not stated",
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "biomonitors",
-     "definition": "Organisms used to measure the health and quality of an environment."
-    },
-    {
-     "term": "nutraceuticals",
-     "definition": "Products derived from food sources that provide extra health benefits."
-    }
-   ],
-   "fit": "Connects to freshwater ecosystem services and environmental planning, though it focuses on microscopic algae rather than urban land cover."
-  },
-  "thesis": {
-   "why": "The paper provides broad context on freshwater ecosystem services and regulating functions, which relates to broader environmental planning and water studies.",
-   "action": "Check if the paper discusses freshwater services relevant to urban watershed or water yield studies.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does a review on microscopic diatoms inform urban land-cover change and spatial planning in semi-arid cities?",
-   "evidence": "The abstract discusses diatom services across general aquatic ecosystems and human well-being without mentioning urban areas, land cover, or spatial planning.",
-   "limit": "The abstract does not establish direct links between diatom services and urban ecosystem planning or spatial modeling.",
-   "check": "Verify if the full text contains transferable methods or frameworks for freshwater service valuation."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.1002/9781394301683.ch20",
-   "doi": "https://doi.org/10.1002/9781394301683.ch20",
-   "venue": "Wiley eBooks",
-   "date": "2026-12-02",
-   "authors": [
-    "Murugesan Yogeshwaran",
-    "N. A. Aravind",
-    "John Patrick Kociolek",
-    "Balasubramanian Karthick"
-   ],
-   "n_authors": 4,
-   "open_access": false,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242290967",
-  "title": "Development and application of the Campus Outdoor Green Space Audit Tool (COGSAT): A case study of campus green space quality assessment at Qatar University",
-  "headline": "Campus green space tool reveals varied quality",
-  "bullets": [
-   "Created a 22-item audit tool across four quality domains for campus green spaces.",
-   "Found an overall mean score of 82.80 percent, with sites near buildings scoring highest.",
-   "Demonstrates a new multidomain audit tool for systematically assessing green spaces."
-  ],
-  "plain": {
-   "question": "How can we measure the quality of outdoor green spaces on university campuses?",
-   "method": "Researchers used a checklist with 22 items across four areas to check 51 green spaces at Qatar University.",
-   "finding": "Green spaces near buildings scored the highest, while entrance gates scored the lowest.",
-   "why": "This helps show where green spaces work well and where they lack basic features like shade and safety."
-  },
-  "full": {
-   "explainer": "University green spaces can support health and the environment, but checking their quality is often messy and uses broken-up methods. To fix this, researchers created a new tool called the Campus Outdoor Green Space Audit Tool, or COGSAT. They tested it at Qatar University by looking at 51 outdoor green sites, such as areas near buildings, entrance gates, and roads. The tool uses 22 items split into four main areas: how easy they are to access, what functional and aesthetic features they have, their facilities and sustainability, and safety and security. Overall, the green spaces scored pretty high on average. Sites near buildings got the highest scores, followed by road-adjacent sites and entrance gates. When looking at the four areas, accessibility scored the highest, while facilities and sustainability scored the lowest. Even though all sites had lights and watering systems, the study found missing items like shade, seating, ramps, and cameras. This work shows that using a structured checklist is a helpful way to check green space quality in detail.",
-   "caveats": [
-    "The study only looks at campus green spaces at Qatar University.",
-    "Not stated whether findings apply to general urban areas or cities in the Global South."
-   ],
-   "jargon": [
-    {
-     "term": "Environmental audit",
-     "definition": "A structured method to inspect and assess environmental conditions or spaces."
-    },
-    {
-     "term": "Multidomain",
-     "definition": "Covering several different categories or topics at the same time."
-    }
-   ],
-   "fit": "Connects to assessing urban nature access and green infrastructure quality, though focused on a campus setting rather than a city."
-  },
-  "thesis": {
-   "why": "It evaluates urban nature access and green space quality using a structured site-level tool, aiding methods for green-blue infrastructure.",
-   "action": "Check if the tool's indicators can be adapted for broader urban green space access studies.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does a campus-specific audit tool apply to broader, informal urban settings in the Global South?",
-   "evidence": "The study tests 51 sites at Qatar University using a controlled campus audit tool, but does not address informal settlements or data-scarce cities.",
-   "limit": "The abstract does not establish how campus green space audits translate to city-wide urban ecosystem service delivery.",
-   "check": "Verify if the audit criteria rely on formal infrastructure that is missing in informal urban contexts."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.ufug.2026.129814",
-   "doi": "https://doi.org/10.1016/j.ufug.2026.129814",
-   "venue": "Urban forestry & urban greening",
-   "date": "2026-12-02",
-   "authors": [
-    "Aisha Al-Ahmed",
-    "Ghadir Fakhri Al-Jayyousi",
-    "Fatima AlHabshi",
-    "Lily O'Hara"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7241960182",
-  "title": "Quantifying nonlinear drivers and critical thresholds of resources and environmental carrying capacity",
-  "headline": "Nonlinear drivers of environmental carrying capacity",
-  "bullets": [
-   "Quantified nonlinear drivers and critical resource thresholds",
-   "Identified critical thresholds of environmental carrying capacity",
-   "Helps improve resource management and environmental planning"
-  ],
-  "plain": {
-   "question": "What drives limits on resources and environmental carrying capacity?",
-   "method": "Not stated",
-   "finding": "Identified nonlinear drivers and critical thresholds.",
-   "why": "It helps us understand when resource limits are reached."
-  },
-  "full": {
-   "explainer": "This paper looks at how resources and environmental carrying capacity change under different drivers. Specifically, the researchers studied nonlinear drivers, which means changes that do not happen in a simple straight line, and critical thresholds, which are tipping points where systems might shift significantly. Understanding these tipping points is important for managing resources sustainably. However, the abstract provided for this paper is extremely short and does not give details on the exact methods, study locations, or specific numerical findings. Therefore, readers must look at the full text to see how these nonlinear relationships and thresholds were measured, modeled, or tested. Even with limited text, the study points to the broader challenge of identifying when environmental systems approach dangerous limits, which is a key concern for regional and urban planning.",
-   "caveats": [
-    "not stated",
-    "not stated",
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "carrying capacity",
-     "definition": "The maximum population or activity an environment can support without permanent damage."
-    },
-    {
-     "term": "nonlinear drivers",
-     "definition": "Forces of change where the effect is not directly proportional to the cause."
-    }
-   ],
-   "fit": "Connects to environmental planning and carrying capacity concepts in urban and regional studies."
-  },
-  "thesis": {
-   "why": "It addresses environmental carrying capacity and thresholds, which relate to resource limits in urban and regional settings.",
-   "action": "Check the full paper to see if the methods apply to urban ecosystem services or data-scarce regions.",
-   "relationship": "unclear"
-  },
-  "critical": {
-   "question": "How were the nonlinear drivers and thresholds measured without any methodological details in the abstract?",
-   "evidence": "The abstract mentions quantifying nonlinear drivers and critical thresholds but provides zero details on the data or models used.",
-   "limit": "We cannot establish what specific geographical area, datasets, or mathematical models were used.",
-   "check": "Verify the full text to see if the approach is transferable to urban or semi-arid contexts."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.1016/j.jenvman.2026.131478",
-   "doi": "https://doi.org/10.1016/j.jenvman.2026.131478",
-   "venue": "Journal of Environmental Management",
-   "date": "2026-12-01",
-   "authors": [
-    "Shiyi Zeng",
-    "Xiaoyong Bai",
-    "Qiu Tan",
-    "Xiaodong Yuan",
-    "Junhan Li",
-    "Chaochao Du"
-   ],
-   "n_authors": 12,
-   "open_access": false,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7241987654",
-  "title": "Using ecosystem service supply–demand ratios to guide ecological restoration zoning in the Jinsha River dry–hot valley of the upper Yangtze River",
-  "headline": "Using supply-demand ratios for ecological restoration zoning",
-  "bullets": [
-   "Used ecosystem service supply-demand ratios to guide zoning",
-   "Guided ecological restoration in a dry-hot valley region",
-   "Helps plan better environmental restoration and management"
-  ],
-  "plain": {
-   "question": "How can we guide ecological restoration using supply and demand?",
-   "method": "The study used ecosystem service supply-demand ratios for zoning.",
-   "finding": "It successfully guided ecological restoration zoning in a specific valley.",
-   "why": "It helps improve environmental planning and resource management."
-  },
-  "full": {
-   "explainer": "Not stated",
-   "caveats": [
-    "Not stated"
-   ],
-   "jargon": [
-    {
-     "term": "ecosystem service supply-demand ratios",
-     "definition": "The balance between what nature provides and what people use."
-    },
-    {
-     "term": "ecological restoration zoning",
-     "definition": "Dividing an area into zones to plan environmental recovery."
-    }
-   ],
-   "fit": "Shows how supply-demand ratios can guide zoning, offering a parallel method for environmental planning."
-  },
-  "thesis": {
-   "why": "It explores ecosystem service supply and demand for zoning, which connects to spatial modeling and environmental planning.",
-   "action": "Check if their spatial zoning methods can apply to urban green-blue infrastructure.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How does this valley study apply to urban settings?",
-   "evidence": "The abstract focuses on the Jinsha River dry-hot valley.",
-   "limit": "The abstract does not provide details on urban areas or specific cities.",
-   "check": "Verify if the supply-demand ratio methods can scale down to cities."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-  "source": {
-   "url": "https://doi.org/10.1007/s10668-026-08301-5",
-   "doi": "https://doi.org/10.1007/s10668-026-08301-5",
-   "venue": "Environment Development and Sustainability",
-   "date": "2026-12-01",
-   "authors": [
-    "Jing Liu",
-    "Yiying Li",
-    "Qianqian Li",
-    "马一奇",
-    "Linhu Yin",
-    "Chao Chen"
-   ],
-   "n_authors": 9,
-   "open_access": false,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W4407068923",
-  "title": "Exploring methodological challenges in wetland valuation: a comprehensive review of global wetland valuation methods and applications",
-  "headline": "Review of wetland valuation methods and challenges",
-  "bullets": [
-   "Reviewed global wetland valuation methods and applications",
-   "Explored various methodological challenges in wetland valuation",
-   "Highlights gaps in valuing wetlands for environmental planning"
-  ],
-  "plain": {
-   "question": "What are the challenges in valuing wetlands globally?",
-   "method": "A comprehensive review of global wetland valuation methods.",
-   "finding": "Identified multiple methodological challenges in the process.",
-   "why": "Better methods help protect and plan natural water spaces."
-  },
-  "full": {
-   "explainer": "This paper looks closely at how people place value on wetlands around the world. Wetlands provide important benefits to nature and humans, but figuring out their exact worth is tricky. The authors carried out a comprehensive review to explore the different ways researchers try to measure wetland value and the methodological challenges they face. By studying these global applications, the review highlights what works, what remains difficult, and why careful valuation matters for managing and protecting these vital natural environments. For anyone studying environmental planning and nature's benefits, understanding how we measure the worth of ecosystems like wetlands is a crucial step.",
-   "caveats": [
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "wetland valuation",
-     "definition": "Estimating the economic or ecological worth of wetland areas."
-    }
-   ],
-   "fit": "Connects to valuing ecosystem services and environmental planning, though it focuses broadly on wetlands rather than urban Kabul."
-  },
-  "thesis": {
-   "why": "It addresses valuation methods, which relates to understanding nature's contributions and ecosystem service benefits.",
-   "action": "Check if the review discusses urban wetlands or valuation tools that fit InVEST models.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do global wetland valuation challenges apply to urban ecosystem services in data-scarce settings?",
-   "evidence": "The abstract mentions a comprehensive review of global wetland valuation methods and applications, but lacks specific local contexts.",
-   "limit": "The abstract does not provide specific data, case studies from Kabul, or urban-specific valuation outcomes.",
-   "check": "Verify if the paper covers valuation methods applicable to semi-arid or data-scarce environments."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-  "source": {
-   "url": "https://doi.org/10.1007/s11273-026-10174-4",
-   "doi": "https://doi.org/10.1007/s11273-026-10174-4",
-   "venue": "Wetlands Ecology and Management",
-   "date": "2026-12-01",
-   "authors": [
-    "Sarvesh J. P. Nambiyar",
-    "Kiruthika Natarajan",
-    "Deepanjana Saha",
-    "Vidyavathi Arumugam",
-    "Mahendran Kandaswamy",
-    "Sivasubramanian Karuppusamy"
-   ],
-   "n_authors": 6,
-   "open_access": true,
    "basis": "abstract"
   }
  }
