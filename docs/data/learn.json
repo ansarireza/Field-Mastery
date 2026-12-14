@@ -1,64 +1,64 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "lessons": [
   {
-   "id": "d3a1f255cb",
-   "date": "2026-12-13",
-   "term": "Ecosystem service supply versus actual delivery",
-   "area": "urban ecosystem service theory",
-   "kind": "concept",
-   "definition": "Supply is the potential ecological capacity of nature, while delivery is the actual benefit received by people.",
-   "plain": "Just because a city has a park or green space (supply) does not mean residents actually use or benefit from it (delivery). Barriers like security, walls, or long travel distances can block people from receiving the benefits.",
-   "example": "In a Global South city, a park may cool the air (supply), but if fences and fees block entry for poor residents, actual cooling benefits are not delivered to them.",
-   "connects": "It links ecosystem service supply with human demand and the ecosystem service cascade model.",
-   "why_phd": "You must avoid assuming that mapping green cover equals human well-being, especially in unequal cities.",
+   "id": "60dd1bd34f",
+   "date": "2026-12-14",
+   "term": "Social-ecological systems framework in arid cities",
+   "area": "social-ecological systems framework",
+   "kind": "framework",
+   "definition": "The social-ecological systems framework views human and natural parts of a city as one interconnected, complex system.",
+   "plain": "In an arid city like Kabul, people and nature are closely linked. Nature provides benefits like cooling, but human activities like building informal settlements change the land. This framework helps us study how people and the environment affect each other.",
+   "example": "In an arid city, residents in informal hillside homes rely on nearby urban green spaces for cooling, while their housing growth alters stormwater runoff.",
+   "connects": "It links to the ecosystem service cascade and environmental justice to show how human settlement patterns affect nature benefits.",
+   "why_phd": "It provides the core lens needed to study how urban growth in Kabul alters nature's benefits and impacts human well-being.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is the main difference between ecosystem service supply and delivery?",
-     "a": "Supply is the ecological potential, while delivery is the actual benefit realized by people."
+     "q": "What two main parts does the social-ecological systems framework connect?",
+     "a": "Human societies and natural ecosystems, viewing them as a single, interdependent system."
     },
     {
-     "q": "Why might high green supply result in low delivery in a city?",
-     "a": "Barriers like physical walls, inequality, or lack of access can prevent people from benefiting."
+     "q": "Why is this framework useful for studying cities like Kabul?",
+     "a": "It helps us understand how rapid settlement changes and nature interact in data-scarce settings."
     }
    ],
-   "search": "ecosystem service supply versus delivery"
+   "search": "social-ecological systems framework arid cities"
   },
   {
-   "id": "2dab377928",
-   "date": "2026-12-13",
-   "term": "DBH",
+   "id": "b1d94e2720",
+   "date": "2026-12-14",
+   "term": "Spatial autocorrelation",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "DBH stands for diameter at breast height, which is the standard measurement of a tree's trunk diameter.",
-   "plain": "DBH measures how thick a tree trunk is at standard chest height. In cities, researchers use this number to calculate tree size, how much carbon it stores, and its cooling benefits.",
-   "example": "In an urban park in Kabul, researchers measure the DBH of mature shade trees to estimate their cooling capacity.",
-   "connects": "It links tree inventory data to modeling tools like InVEST to map ecosystem services.",
-   "why_phd": "It provides the baseline field data needed to scale up local tree measurements into city-wide cooling and habitat models.",
+   "definition": "Spatial autocorrelation measures how much nearby locations have similar or dissimilar values for a specific variable.",
+   "plain": "Imagine mapping urban temperatures. Nearby neighborhoods usually have similar temperatures because weather and buildings overlap. Spatial autocorrelation is the statistical tool we use to measure and confirm this clustering pattern across a map.",
+   "example": "In a dense Global South city like Kabul, green spaces cluster in certain zones, meaning high cooling service levels are not randomly spread but geographically grouped together.",
+   "connects": "It links remote sensing data to landscape configuration and helps avoid statistical errors in spatial modelling.",
+   "why_phd": "Essential for your defence because ignoring spatial clustering leads to false statistical conclusions when analyzing ecosystem services.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does DBH stand for in tree measurements?",
-     "a": "Diameter at breast height."
+     "q": "What does positive spatial autocorrelation mean?",
+     "a": "Nearby locations have similar values."
     },
     {
-     "q": "Why is DBH useful for urban ecosystem studies?",
-     "a": "It helps estimate tree size, carbon storage, and cooling benefits."
+     "q": "Why is it important for mapping ecosystem services?",
+     "a": "It helps account for spatial clustering and prevents statistical errors."
     }
    ],
-   "search": "tree DBH urban ecosystem services"
+   "search": "spatial autocorrelation urban ecosystem services"
   }
  ],
- "total_learned": 84,
+ "total_learned": 86,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Social-ecological systems framework in arid cities",
    "Semi-arid land-cover classification challenges",
    "Urban heat island microclimate mechanisms",
    "Curve number method in data-scarce regions",
-   "InVEST habitat quality model calibration"
+   "InVEST habitat quality model calibration",
+   "GIS-based accessibility metrics for green space"
   ],
   "stages": [
    "Foundation: understand concepts",

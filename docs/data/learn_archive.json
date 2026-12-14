@@ -2010,5 +2010,53 @@
    }
   ],
   "search": "tree DBH urban ecosystem services"
+ },
+ {
+  "id": "60dd1bd34f",
+  "date": "2026-12-14",
+  "term": "Social-ecological systems framework in arid cities",
+  "area": "social-ecological systems framework",
+  "kind": "framework",
+  "definition": "The social-ecological systems framework views human and natural parts of a city as one interconnected, complex system.",
+  "plain": "In an arid city like Kabul, people and nature are closely linked. Nature provides benefits like cooling, but human activities like building informal settlements change the land. This framework helps us study how people and the environment affect each other.",
+  "example": "In an arid city, residents in informal hillside homes rely on nearby urban green spaces for cooling, while their housing growth alters stormwater runoff.",
+  "connects": "It links to the ecosystem service cascade and environmental justice to show how human settlement patterns affect nature benefits.",
+  "why_phd": "It provides the core lens needed to study how urban growth in Kabul alters nature's benefits and impacts human well-being.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What two main parts does the social-ecological systems framework connect?",
+    "a": "Human societies and natural ecosystems, viewing them as a single, interdependent system."
+   },
+   {
+    "q": "Why is this framework useful for studying cities like Kabul?",
+    "a": "It helps us understand how rapid settlement changes and nature interact in data-scarce settings."
+   }
+  ],
+  "search": "social-ecological systems framework arid cities"
+ },
+ {
+  "id": "b1d94e2720",
+  "date": "2026-12-14",
+  "term": "Spatial autocorrelation",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "Spatial autocorrelation measures how much nearby locations have similar or dissimilar values for a specific variable.",
+  "plain": "Imagine mapping urban temperatures. Nearby neighborhoods usually have similar temperatures because weather and buildings overlap. Spatial autocorrelation is the statistical tool we use to measure and confirm this clustering pattern across a map.",
+  "example": "In a dense Global South city like Kabul, green spaces cluster in certain zones, meaning high cooling service levels are not randomly spread but geographically grouped together.",
+  "connects": "It links remote sensing data to landscape configuration and helps avoid statistical errors in spatial modelling.",
+  "why_phd": "Essential for your defence because ignoring spatial clustering leads to false statistical conclusions when analyzing ecosystem services.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What does positive spatial autocorrelation mean?",
+    "a": "Nearby locations have similar values."
+   },
+   {
+    "q": "Why is it important for mapping ecosystem services?",
+    "a": "It helps account for spatial clustering and prevents statistical errors."
+   }
+  ],
+  "search": "spatial autocorrelation urban ecosystem services"
  }
 ]

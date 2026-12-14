@@ -1,204 +1,73 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "summary": [
-  "Papers examine urban ecosystem services, trade-offs, and environmental planning.",
-  "Studies explore land-cover changes, ecological value drops, and heat risk."
+  "Today's papers explore urban land-use rules, forestry, and green roofs.",
+  "Other topics include glacier mapping, land fires, and alpine forests.",
+  "A final study reviews population declines of the Asian Houbara Bustard."
  ],
  "items": [
   {
-   "id": "W4411387963",
-   "title": "Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people",
-   "headline": "Street beauty comes from varied plants and buildings",
+   "id": "W7248793055",
+   "title": "Operationalizing Climate City Contracts in urban planning: A social-ecological spatial methodology",
+   "headline": "Linking climate contracts to urban land-use rules",
    "bullets": [
-    "Used deep learning and surveys to map street aesthetic beauty in São Paulo.",
-    "Found beauty links to visual variety and tree 3D structure, not just green amount.",
-    "Revealed supply-demand mismatches and urban inequalities to guide policy."
+    "Built a framework combining ecosystem service mapping, social vulnerability, and land rules.",
+    "Showed feasibility for urban forestry, green roofs, and de-paving in Turin, Italy.",
+    "Bridges high-level climate policies with local municipal regulatory planning systems."
    ],
    "plain": {
-    "question": "What makes city streets look and feel beautiful to people?",
-    "method": "Used online surveys and computer vision to score and map street photos.",
-    "finding": "People like visual variety and 3D trees, and agree across social groups.",
-    "why": "Helps planners find aesthetic inequalities and make better public spaces."
+    "question": "How can city climate goals become binding rules in urban planning?",
+    "method": "Mapped ecosystem services, found vulnerable areas, and tested land actions in Turin.",
+    "finding": "Three land actions are spatially feasible and fit existing municipal plans.",
+    "why": "It helps cities turn broad climate policies into actual binding legal rules."
    },
    "full": {
-    "explainer": "Urban streetscapes are vital public spaces that shape human well-being and a sense of community. This study looks at environmental scenic beauty, which is a non-material benefit provided by nature. The researchers wanted to understand how green and built areas interact to shape what people find attractive on the streets of São Paulo. They used online surveys to collect aesthetic scores for a set of images. Then, they trained a computer program using deep learning to predict beauty scores for over 350,000 street images across the entire city. The results show that perceived street beauty depends on visual variety, complexity, and the three-dimensional structure of trees, rather than simply having a large amount of greenery. Interestingly, different demographic and socioeconomic groups agreed quite a bit on what looks beautiful. By mapping these scores citywide, the work uncovered major mismatches between where aesthetic services are supplied and where people demand them, highlighting urban inequalities.",
+    "explainer": "Cities often struggle to turn big climate goals into real-world rules. This paper looks at how European cities use a tool called a Climate City Contract. To make these contracts useful, the authors created a step-by-step method. First, they map nature's benefits, like cooling, and find hotspots where people are most vulnerable. Second, they combine these findings to find priority areas. Third, they connect these climate actions to local building and land rules using a special matrix. They tested this idea in Turin, Italy, focusing on a neighborhood with high vulnerability and low environmental quality. They checked three specific land actions: planting trees, adding green roofs, and removing pavement. Their tests showed these actions can work within current city rules and could absorb about 190 tons of carbon dioxide per year. However, the study notes that success relies heavily on private owners, and warns that poorly planned greening could cause problems in vulnerable places.",
     "caveats": [
-     "Survey sample demographics are mentioned but full representativeness details are not stated.",
-     "Causal mechanisms behind demographic agreement are not stated beyond the general findings."
+     "Method depends heavily on private actors.",
+     "Risk of maladaptation in vulnerable neighborhoods."
     ],
     "jargon": [
      {
-      "term": "Nature's Contributions to People",
-      "definition": "All the contributions, both positive and negative, of living nature to people's quality of life."
+      "term": "Climate City Contracts",
+      "definition": "Structured frameworks used by local governments for their climate-neutrality commitments."
      },
      {
       "term": "Ecosystem service",
-      "definition": "The benefits that humans freely gain from a healthy natural environment."
+      "definition": "Benefits that humans freely gain from the natural environment and properly functioning ecosystems."
      },
      {
-      "term": "Convolutional neural networks",
-      "definition": "A class of deep learning models commonly used to analyze visual imagery."
-     },
-     {
-      "term": "Visual heterogeneity",
-      "definition": "The variation or diversity of visual elements in a given landscape or streetscape."
+      "term": "Maladaptation",
+      "definition": "Changes that unintentionally increase vulnerability to climate change rather than reducing it."
      }
     ],
-    "fit": "Connects to Global South urban ecosystem services and planning by mapping non-material benefits and inequalities in a major megacity."
+    "fit": "Demonstrates how to link ecosystem service mapping with municipal regulations, useful for turning spatial assessments into planning policy."
    },
    "thesis": {
-    "why": "It shows how to map non-material ecosystem services and cultural values, which connects to assessing service supply, demand, and environmental justice.",
-    "action": "Check how they handled spatial autocorrelation in the 355,168 predicted street images.",
+    "why": "Connects spatial ecosystem service mapping to regulatory planning systems, offering a model for how environmental assessments can actually change binding urban rules.",
+    "action": "Check how their condition-property matrix translates spatial priorities into enforceable legal planning instruments.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How reliable is a computer vision model trained on only 420 survey images when applied to over 350,000 diverse city streetscapes?",
-    "evidence": "The abstract notes that convolutional neural networks were trained on aesthetic scores derived from 420 survey images to predict scores for 355,168 street images.",
-    "limit": "The abstract does not provide the validation metrics, accuracy rates, or error bounds of the deep learning model across different neighborhoods.",
-    "check": "Review the full paper's section on model validation, out-of-sample testing, and potential geographic bias in the training images."
+    "question": "How does a framework tested in a wealthy European city translate to data-scarce, informal Global South settings?",
+    "evidence": "The study applies its framework to Turin, Italy, within the EU Mission for Climate-Neutral and Smart Cities, relying on formal municipal data and regulations.",
+    "limit": "The abstract provides no evidence that this regulatory integration approach works in informal settlements or data-scarce environments.",
+    "check": "Review the full paper to see if the regulatory integration methods require formal land ownership and institutional capacity."
    },
-   "relevance": 4,
+   "relevance": 3,
    "watch": "Cites your reference doi:10.1016/j.ecoser.2017.02.021",
    "source": {
-    "url": "https://doi.org/10.1038/s41598-026-83843-2",
-    "doi": "https://doi.org/10.1038/s41598-026-83843-2",
-    "venue": "Scientific Reports",
-    "date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.landusepol.2026.108450",
+    "doi": "https://doi.org/10.1016/j.landusepol.2026.108450",
+    "venue": "Land Use Policy",
+    "date": "2026-12-08",
     "authors": [
-     "Douglas William Cirino",
-     "Nicolas Mouquet",
-     "Jean Paul Metzger"
-    ],
-    "n_authors": 3,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7250728930",
-   "title": "An integrated machine learning and qualitative comparative analysis framework for analyzing multi-scale ecosystem service trade-offs and synergies: Implications for ecosystem management in arid regions",
-   "headline": "New framework analyzes ecosystem service trade-offs",
-   "bullets": [
-    "Combined machine learning and qualitative comparative analysis to study ecosystem services.",
-    "Found multi-scale trade-offs and synergies affecting ecosystem management in arid regions.",
-    "Provides implications for improving ecosystem management in dry environments."
-   ],
-   "plain": {
-    "question": "How can we better understand competing environmental benefits in dry regions?",
-    "method": "Used computer learning and qualitative comparison tools together.",
-    "finding": "Identified patterns of how different environmental benefits interact across scales.",
-    "why": "Helps managers make better choices for protecting nature in dry places."
-   },
-   "full": {
-    "explainer": "Researchers working in dry regions needed a better way to look at how different environmental benefits interact with each other. To solve this, they created a new framework that combines machine learning, which uses computers to find patterns in data, with qualitative comparative analysis, a method for comparing different cases. By applying this combined approach, the study looked at how various ecosystem services—the benefits people get from nature—trade off against each other or work together across multiple scales. The results offer new insights into how these complex relationships operate, which can help decision-makers improve ecosystem management. While the abstract does not mention specific cities or local details, its focus on arid regions and multi-scale trade-offs provides useful methodological ideas for regional environmental planning and understanding how different environmental benefits conflict or align.",
-    "caveats": [
-     "not stated"
-    ],
-    "jargon": [
-     {
-      "term": "machine learning",
-      "definition": "Computer algorithms that automatically learn patterns from data."
-     },
-     {
-      "term": "qualitative comparative analysis",
-      "definition": "A research method that compares cases to find combinations of conditions producing an outcome."
-     },
-     {
-      "term": "ecosystem service trade-offs",
-      "definition": "Situations where improving one benefit from nature causes a decrease in another."
-     }
-    ],
-    "fit": "Connects via multi-scale analysis of ecosystem services and trade-offs, relevant to arid regional planning."
-   },
-   "thesis": {
-    "why": "It introduces a framework combining machine learning and comparative analysis to evaluate ecosystem service trade-offs, which relates to spatial modeling and trade-off analysis.",
-    "action": "Check if the paper's framework can be adapted alongside InVEST modeling.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How transferable is this combined framework to data-scarce urban environments?",
-    "evidence": "The abstract mentions an integrated machine learning and qualitative comparative analysis framework for arid regions.",
-    "limit": "The abstract does not state how the framework performs in urban, data-scarce, or conflict-affected settings.",
-    "check": "Examine the data requirements of the machine learning and comparative analysis methods."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-   "source": {
-    "url": "https://doi.org/10.1016/j.jenvman.2026.131563",
-    "doi": "https://doi.org/10.1016/j.jenvman.2026.131563",
-    "venue": "Journal of Environmental Management",
-    "date": "2026-12-12",
-    "authors": [
-     "Junjie Dong",
-     "Bo Li",
-     "Qi Liu",
-     "Yirong Fan",
-     "Junyu Zhao",
-     "Ke Cheng"
-    ],
-    "n_authors": 7,
-    "open_access": false,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7250741426",
-   "title": "Integrating supply, demand, potential flow pathways, and temporal stability for adaptive ecosystem service management in Northern China's economic core area",
-   "headline": "Managing ecosystem services in Northern China",
-   "bullets": [
-    "Integrated supply, demand, potential flow pathways, and temporal stability.",
-    "Examined adaptive ecosystem service management in a specific economic core.",
-    "Helps improve regional environmental planning and resource management."
-   ],
-   "plain": {
-    "question": "How can we better manage nature's benefits over time in a busy region?",
-    "method": "We looked at supply, demand, pathways, and how stable things are over time.",
-    "finding": "We found ways to improve ecosystem service management for the area.",
-    "why": "This helps people plan for a better balance between nature and human needs."
-   },
-   "full": {
-    "explainer": "This paper looks at how we can better manage the benefits we get from nature, often called ecosystem services. Specifically, the researchers studied an important economic core area in Northern China. To do this, they looked at several different pieces of the puzzle: how much nature supplies, how much people demand, the potential pathways through which these benefits flow, and how stable these patterns are over time. By looking at all of these factors together, the study aims to support adaptive management. This means adjusting how we plan and manage our environment as conditions change. While the abstract does not give specific numerical results, the overall focus is on combining supply, demand, pathways, and temporal stability to make better decisions for regional environmental planning and sustainability in a rapidly developing economic zone.",
-    "caveats": [
-     "not stated",
-     "not stated"
-    ],
-    "jargon": [
-     {
-      "term": "ecosystem service management",
-      "definition": "The practice of maintaining and protecting the benefits that nature provides to people."
-     },
-     {
-      "term": "temporal stability",
-      "definition": "How consistent or steady something remains over a period of time."
-     }
-    ],
-    "fit": "It connects by exploring ecosystem service supply, demand, and management, offering transferable methods for regional environmental planning."
-   },
-   "thesis": {
-    "why": "It touches on supply, demand, and management frameworks that relate to evaluating urban ecosystem services and planning.",
-    "action": "Check if their methods for flow pathways and stability can be applied to your study area.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How were supply, demand, pathways, and stability actually measured?",
-    "evidence": "The abstract mentions integrating supply, demand, potential flow pathways, and temporal stability, but gives no methodological details.",
-    "limit": "It is impossible to tell which exact models or datasets were used from this brief abstract.",
-    "check": "Review the full text to see if their spatial flow and stability metrics can be used in your own work."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-   "source": {
-    "url": "https://doi.org/10.1016/j.ecolind.2026.115978",
-    "doi": "https://doi.org/10.1016/j.ecolind.2026.115978",
-    "venue": "Ecological Indicators",
-    "date": "2026-12-12",
-    "authors": [
-     "Hao Liu",
-     "Weiyang Zhao",
-     "Chunting Feng",
-     "Yaping Cui",
-     "Sun Xiqing",
-     "Wei Wang"
+     "Matteo Giacomelli",
+     "Beatrice Mosso",
+     "Irene Carrozzo",
+     "Stefano Salata",
+     "Ettore Francesco Bompard",
+     "Andrea Arcidiacono"
     ],
     "n_authors": 6,
     "open_access": true,
@@ -206,270 +75,136 @@
    }
   },
   {
-   "id": "W7250730092",
-   "title": "Global spatiotemporal dynamics of intra-urban heat risk inequality and its associated factors based on multi-source remote sensing data",
-   "headline": "Global heat risk inequality declined from 2000 to 2019",
+   "id": "W7164945534",
+   "title": "A new glacier inventory for the Karakoram (and adjacent high-mountain regions) from ZY-3 and Sentinel-2: mapping challenges and analysis of glacier morphology and debris patterns",
+   "headline": "New Karakoram glacier inventory mapped using ZY-3 & Sentinel-2",
    "bullets": [
-    "Assessed heat risk inequality across 1029 global cities from 2000 to 2019 using remote sensing.",
-    "Global inequality declined, but disparities persisted strongly between Global North and South.",
-    "Provides spatial evidence for targeted climate justice and urban resilience planning worldwide."
+    "Created KAHGI glacier inventory using ZY-3 and Sentinel-2 data with manual refinement.",
+    "Mapped 15,111 glacier units covering 19,612 km2 with 3.7% boundary uncertainty.",
+    "Provides vital regional datasets for assessing glacier change and morphometry."
    ],
    "plain": {
-    "question": "How unequal is heat risk within cities around the world, and how has it changed over time?",
-    "method": "Used satellite data and computer tools to study heat hazards, people, and social vulnerability in 1,029 cities.",
-    "finding": "Heat risk inequality dropped globally, but cities in the Global South still show higher inequality than the North.",
-    "why": "Helps cities plan fair ways to protect people from dangerous urban heat."
+    "question": "How can we map glaciers accurately in tough mountain areas with lots of rock debris and snow?",
+    "method": "Used very clear satellite images, computer predictions, and human checks to map glaciers.",
+    "finding": "Found 15,111 glaciers covering over 19,000 square kilometers, with a small mapping error.",
+    "why": "Helps scientists track melting ice and water resources accurately in mountains."
    },
    "full": {
-    "explainer": "As the world warms and cities grow, people within the same city experience heat differently. This paper looks at how heat risk is shared unequally among urban residents across 1,029 global cities between 2000 and 2019. The researchers used satellite data and maps to measure heatwaves, population exposure, and social vulnerability following standard IPCC guidelines. To understand this inequality, they used two main measures: one for overall disparity magnitude and another for how clustered the high-risk areas are. They found that global heat risk inequality generally decreased over these two decades. However, strong differences remain between the Global North and Global South, with Global South cities showing higher average inequality and clustering. In the Global South, the drop in clustering happened because high-risk areas became more broken up, rather than because overall disparity shrank. In contrast, the Global North saw a true drop in overall disparity. Finally, factors like population differences, city size, and heatwave patterns helped explain these changes, offering helpful evidence for climate justice and city planning.",
+    "explainer": "Accurate maps of glaciers are very important for measuring how ice changes over time, guessing how much water is stored in ice, and checking future meltwater supplies. However, mapping glaciers is tricky in rugged mountain places where rocks cover the ice, seasonal snow hides boundaries, and image quality is limited. To solve this, researchers built a new glacier inventory called KAHGI for the Karakoram and nearby high-mountain regions. They used very sharp satellite images from Ziyuan-3 and Sentinel-2, a detailed elevation map, and computer predictions. Because machines struggle with debris and snow, humans carefully checked and fixed the boundaries. The final inventory includes over 15,000 glaciers. When compared to older inventories, this new map shows smaller glacier areas, which could mean the glaciers shrank or that the mapping methods were simply better. The authors also found that rocky debris sits mostly on lower, flatter parts of the glaciers. This new dataset helps researchers study glacier shape and track changes over time.",
     "caveats": [
-     "Global South cities exhibited higher multi-year average Moran's I and Gini index values compared to the Global North.",
+     "Differences from older inventories might be due to real shrinkage, mapping methods, snow, or debris interpretation.",
      "Not stated"
     ],
     "jargon": [
      {
-      "term": "Gini index",
-      "definition": "A statistical measure of inequality ranging from zero (total equality) to one (total inequality)."
+      "term": "Supraglacial debris",
+      "definition": "Rock and dirt material sitting on top of a glacier."
      },
      {
-      "term": "Moran's I",
-      "definition": "A spatial statistic used to measure whether similar values cluster together across a map."
+      "term": "DEM",
+      "definition": "Digital Elevation Model; a 3D digital map of the earth's terrain surface."
      },
      {
-      "term": "GTWR",
-      "definition": "Geographically and Temporally Weighted Regression; a statistical method for analyzing spatial data over time."
-     },
-     {
-      "term": "SHAP-interpreted random forest",
-      "definition": "A machine learning approach used to explain which factors most influence a model's predictions."
+      "term": "Morphometry",
+      "definition": "The measurement and mathematical analysis of the shape of landforms."
      }
     ],
-    "fit": "Connects Global South urban inequality, spatial statistical modeling, and environmental planning for heat risk."
+    "fit": "Provides high-mountain and semi-arid data, remote sensing methods, and land-cover change validation techniques."
    },
    "thesis": {
-    "why": "It provides a global baseline on intra-urban heat risk inequality and Global South disparities, connecting directly to urban ecosystem services and planning.",
-    "action": "Check the full paper for how they measured multidimensional social vulnerability and spatial statistics.",
-    "relationship": "context"
+    "why": "It shares remote sensing, accuracy assessment, and spatial data handling methods that relate to land-cover change validation.",
+    "action": "Check how they performed the independent boundary uncertainty assessment for land-cover mapping.",
+    "relationship": "method"
    },
    "critical": {
-    "question": "Does fragmenting high-risk patches actually improve human health outcomes, or just spread the hazard?",
-    "evidence": "The abstract notes that the decline in Moran's I for Global South cities is driven by increasing fragmentation of high-risk patches, not lower disparity.",
-    "limit": "The abstract does not show direct health observations or local ground-level measurements of actual human harm.",
-    "check": "Verify how pixel-level heat risk and social vulnerability indices were validated against local ground data."
+    "question": "How do you separate actual physical changes in land cover from differences caused by mapping methods and human corrections?",
+    "evidence": "The abstract notes that differences from older inventories might arise from real shrinkage, identification issues, snow conditions, or debris interpretation.",
+    "limit": "The abstract does not give a definitive causal proof for why their mapped area is smaller than older inventories.",
+    "check": "Read the full paper to see the exact steps used for the independent assessment of boundary uncertainty."
    },
-   "relevance": 5,
-   "watch": null,
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
    "source": {
-    "url": "https://doi.org/10.1080/15481603.2026.2773169",
-    "doi": "https://doi.org/10.1080/15481603.2026.2773169",
-    "venue": "GIScience & Remote Sensing",
-    "date": "2026-12-11",
+    "url": "https://doi.org/10.5194/tc-20-7447-2026",
+    "doi": "https://doi.org/10.5194/tc-20-7447-2026",
+    "venue": "The Cryosphere",
+    "date": "2026-12-10",
     "authors": [
-     "Xuewen Lei",
-     "Qingyan Meng",
-     "Linlin Zhang",
-     "Mengqi Sun",
-     "Xinran ZHU",
-     "Junhua Yu"
+     "Xin Yang",
+     "Shiyin Liu",
+     "Fuming Xie",
+     "Jinyue Wei",
+     "Jun Zhou",
+     "Yunpeng Duan"
     ],
-    "n_authors": 10,
+    "n_authors": 11,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7250389362",
-   "title": "Balancing Development and Conservation on a Tropical Island: Land-Use Functional Transitions and Ecosystem Service Value in Hainan, China",
-   "headline": "Land use changes in Hainan reduced ecosystem service value",
+   "id": "W7225879973",
+   "title": "Rancang Bangun Dan Evaluasi Antarmuka WebGIS Kebakaran Lahan Biak 2026",
+   "headline": "Evaluating WebGIS for Biak Island Land Fires",
    "bullets": [
-    "Analyzed five surveys from 2009 to 2022 to track land function and ecosystem value.",
-    "Found ecosystem service value dropped by CNY 1.583 billion as land functions shifted.",
-    "Provides a basis for spatial planning that balances development and conservation."
+    "Developed and evaluated a bilingual WebGIS for 2026 Biak Island land fire data.",
+    "Found Version A scored 3.86 and Version B scored 3.71 out of 5 from 14 respondents.",
+    "Informs public spatial information dissemination and user-friendly interface design."
    ],
    "plain": {
-    "question": "How do changes in land use on a tropical island affect the total value of nature's benefits?",
-    "method": "The authors tracked land functions across five surveys from 2009 to 2022 and calculated ecosystem values.",
-    "finding": "Total ecosystem service value fell by 1.74 percent, while the main drivers of change shifted over time.",
-    "why": "This helps leaders plan land use by balancing urban growth, farming, and nature protection."
+    "question": "How can we build and test a web map for land fires on Biak Island?",
+    "method": "Built two versions of a web map using various weather and satellite data, then tested them with a survey and speed tests.",
+    "finding": "Both versions performed well in speed tests, and users rated them similarly on a five-point scale.",
+    "why": "It helps share important fire data with the public and improve online map design."
    },
    "full": {
-    "explainer": "This paper looks at how land-use planning on Hainan Island affects the value of ecosystem services, which are the benefits nature provides to people. The researchers used five surveys from 2009 to 2022 to group land by its main function, such as farming, rural living, urban construction, ecological maintenance, or ecological accommodation. By tracking how land changed from one function to another, they estimated that the total value of these ecosystem services dropped by CNY 1.583 billion, or 1.74 percent. They also calculated a sensitivity index to see which land uses caused the biggest changes in value. Urban construction had the highest sensitivity early on, while ecological accommodation ranked highest later. Using a tool called GeoDetector, they found that population density was the top driver of change from 2009 to 2018, whereas physical factors like slope and elevation became more important from 2019 to 2022. Ultimately, the work aims to help planners balance urban development, agriculture, and conservation.",
+    "explainer": "During the 2026 dry season, Biak Island faced land fires made worse by El Niño, but public spatial data was hard to find. This study looks at creating a web-based geographic information system, or WebGIS, to share spatial data about these fires. The researchers processed various datasets—such as rainfall, weather indexes, satellite hotspots, and burned-area indices—using Python and Google Earth Engine. They published two versions of a static site in English and Indonesian. To see how well they worked, they measured page load times and compared them against other dashboards, alongside a 14-person survey. The results showed that both versions made a moderate number of server requests compared to other platforms. Users gave Version A a score of 3.86 and Version B 3.71 out of five. The study recommends avoiding maps that cover phone navigation, matching the initial language to the user's browser, and making explanations simpler for everyday users.",
     "caveats": [
-     "The study focuses specifically on Hainan Island, China.",
-     "Not stated whether these findings apply directly to arid or conflict-affected settings."
+     "Survey sample size was small, involving only 14 respondents.",
+     "Not stated whether the tested interface differences significantly altered user data comprehension beyond general satisfaction scores."
     ],
     "jargon": [
      {
-      "term": "Ecosystem service value",
-      "definition": "An estimated monetary or equivalent measure of the benefits that nature provides to humans."
+      "term": "WebGIS",
+      "definition": "A geographic information system that uses web technologies to share and view maps online."
      },
      {
-      "term": "Sensitivity index",
-      "definition": "The ratio of percentage change in ecosystem service value to percentage change in functional space."
+      "term": "CHIRPS",
+      "definition": "A rainfall dataset combining satellite imagery and ground station data."
      },
      {
-      "term": "GeoDetector",
-      "definition": "A statistical tool used to detect and find the drivers of spatial variability in a given factor."
+      "term": "NDVI",
+      "definition": "An index calculated from satellite imagery to measure green vegetation density."
+     },
+     {
+      "term": "Burned-area indices",
+      "definition": "Mathematical formulas applied to satellite images to detect areas affected by fire."
      }
     ],
-    "fit": "Shows how tracking land-use functional transitions and ecosystem service values can inform regional spatial planning and conservation."
+    "fit": "Demonstrates remote sensing data processing and spatial portal evaluation, relevant to spatial data dissemination."
    },
    "thesis": {
-    "why": "It connects land-cover change and ecosystem service valuation to spatial planning, though it focuses on a Chinese tropical island rather than the Global South or Kabul.",
-    "action": "Check how the equivalent factors method for ecosystem service valuation compares to InVEST models.",
-    "relationship": "context"
+    "why": "The paper uses remote sensing indices and spatial data processing tools, which parallel technical methods for spatial analysis, though it focuses on a fire web portal rather than ecosystem services.",
+    "action": "Check how they processed remote sensing data in Google Earth Engine for potential workflow ideas.",
+    "relationship": "method"
    },
    "critical": {
-    "question": "Does tracking equivalent factors reliably capture actual changes in ecological functions?",
-    "evidence": "The study estimates ecosystem service value using equivalent factors rather than direct biophysical modeling.",
-    "limit": "It is not possible to establish whether these monetary estimates reflect real changes in physical ecosystem delivery.",
-    "check": "Verify how the equivalent factors were chosen and whether they suit diverse geographic contexts."
+    "question": "Does user interface benchmarking for a fire map translate to improving ecological planning or service delivery in urban contexts?",
+    "evidence": "The abstract evaluates WebGIS interface loading times, feature matrices, and user survey scores for land fire data on Biak Island.",
+    "limit": "The abstract does not establish any link between the tested map interfaces and long-term environmental planning or ecosystem services.",
+    "check": "Verify if the full paper offers transferable code or lessons for spatial data portals that could apply to urban environmental planning."
    },
-   "relevance": 3,
-   "watch": null,
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
    "source": {
-    "url": "https://doi.org/10.3390/su182412698",
-    "doi": "https://doi.org/10.3390/su182412698",
-    "venue": "Sustainability",
-    "date": "2026-12-11",
+    "url": "https://doi.org/10.58602/jaiti.v4i4.448",
+    "doi": "https://doi.org/10.58602/jaiti.v4i4.448",
+    "venue": "Journal of Artificial Intelligence and Technology Information (JAITI)",
+    "date": "2026-12-18",
     "authors": [
-     "Qimanguli Aiman",
-     "Qiwei Zeng",
-     "Jincheng Cheng",
-     "Chunlan Zhao",
-     "Wenxing Du"
-    ],
-    "n_authors": 5,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7250343925",
-   "title": "Developing a comprehensive valuation framework for ecological cultural products: integrating cultural ecosystem services and regional adaptation",
-   "headline": "Review of ecological cultural products valuation",
-   "bullets": [
-    "Analyzed 209 documents on ecological cultural products using a four-part framework.",
-    "Found unclear boundaries, poor indicators, and limited regional adaptation in models.",
-    "Proposes a new comprehensive framework to turn ecological value into real benefits."
-   ],
-   "plain": {
-    "question": "How can we measure the value of cultural and spiritual nature benefits?",
-    "method": "The authors reviewed 209 past studies using a step-by-step review framework.",
-    "finding": "Current methods have fuzzy definitions, weak indicators, and poor local adaptation.",
-    "why": "Better valuation helps governments turn ecological values into actual economic benefits."
-   },
-   "full": {
-    "explainer": "This paper looks at how to measure the value of ecological cultural products, which carry important cultural and spiritual benefits. Because putting a number on these intangible values is very difficult, the researchers systematically reviewed 209 existing documents. They looked at five different dimensions, including concepts, indicators, models, data sources, and practical uses. Their review uncovered several major problems in current research. Specifically, the objects being measured lack clear boundaries, cultural indicators like heritage transmission are underdeveloped, existing models do not adapt well to different regions, data integration is lacking, and practical applications mostly focus on cities and tourist spots rather than local regions. To fix these gaps, the study suggests a new, comprehensive value accounting framework. This framework uses a full-cycle accounting process, clear definitions, a three-tier indicator system, and region-adaptive models. By combining cultural ecosystem service assessments with regional adaptation and Big Earth Data, the new framework helps solve the problem of valuing intangible benefits and supports policies that turn ecological products into real economic gains.",
-    "caveats": [
-     "Practice tends to focus on urban areas and tourist attractions with limited local regional relevance.",
-     "Multi-source data integration remains insufficient."
-    ],
-    "jargon": [
-     {
-      "term": "Ecological Cultural Products",
-      "definition": "Products that carry significant cultural and spiritual value related to the environment."
-     },
-     {
-      "term": "Cultural Ecosystem Services",
-      "definition": "Non-material benefits people obtain from ecosystems through spiritual enrichment and recreation."
-     },
-     {
-      "term": "Big Earth Data",
-      "definition": "Large-scale spatial and environmental datasets used for analysis."
-     }
-    ],
-    "fit": "Connects by exploring ecosystem service valuation frameworks and regional adaptation challenges relevant to urban and regional planning."
-   },
-   "thesis": {
-    "why": "It highlights valuation limitations and indicator gaps that may affect how ecosystem services and intangible benefits are integrated into urban planning models.",
-    "action": "Check how the proposed three-tier indicator system treats intangible benefits compared to standard spatial models.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How do the reviewed studies account for the differences between formal urban areas and data-scarce regional settings?",
-    "evidence": "The abstract notes that current practice tends to focus on urban areas and tourist attractions with limited local regional relevance.",
-    "limit": "The abstract does not state how the proposed framework performs in data-scarce or conflict-affected regional settings.",
-    "check": "Examine the full paper to see if the recommended framework offers transferable methods for data-scarce areas."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.3389/fevo.2026.1917902",
-    "doi": "https://doi.org/10.3389/fevo.2026.1917902",
-    "venue": "Frontiers in Ecology and Evolution",
-    "date": "2026-12-11",
-    "authors": [
-     "Jie Fu",
-     "Peihong Jia",
-     "Diangong Gao",
-     "Chuanzhuo Liang"
-    ],
-    "n_authors": 4,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7250268424",
-   "title": "Beyond Moderation: Why regional planning needs more steering capacity to safeguard Alpine Open Spaces?",
-   "headline": "Regional planning needs better tools for open spaces",
-   "bullets": [
-    "Studied regional planning in Germany and Italy using 28 expert interviews.",
-    "Found planning acts as a weak mediator rather than prioritizing ecological functions.",
-    "Shows the need to shift from simple land protection to function-based planning rules."
-   ],
-   "plain": {
-    "question": "How can regional planning better protect important open spaces in mountain regions?",
-    "method": "Compared two mountain regions in Germany and Italy and interviewed 28 experts.",
-    "finding": "Current planning acts more like a talking shop than a strong tool to prioritize nature.",
-    "why": "We must change rules to actively protect nature's functions amid land pressures."
-   },
-   "full": {
-    "explainer": "Open spaces in mountain regions provide vital benefits like water retention, farming, and recreation. However, local planning often lacks the tools to protect these functions under rising land-use pressure. This paper looks at how regional planning can safeguard open spaces in the European Alps. The authors used a comparative case study of two regions in Germany and Italy, talking to 28 experts from public offices, groups, and science. The study found that while people value open spaces, current planning fails to put this into practice. Plans suffer from vague concepts, split responsibilities, missing ecological data, and heavy political or agricultural influence. Instead of truly integrating and prioritizing land functions, planning currently acts mostly as a mediator. The authors suggest using a 'nexus' lens—looking at how water, energy, food, and ecosystems connect—to better understand trade-offs. Ultimately, planning must move away from just protecting leftover spaces toward active, function-based criteria with clear responsibilities to handle land conflicts.",
-    "caveats": [
-     "Limited data on ecological functions was noted as a key challenge in the studied regions.",
-     "The findings are based on a qualitative case study of two specific European Alpine regions.",
-     "Not stated whether these exact planning tools work identically in the Global South or Kabul."
-    ],
-    "jargon": [
-     {
-      "term": "Statutory regional planning",
-      "definition": "Official land-use planning mandated and regulated by government laws for a specific region."
-     },
-     {
-      "term": "WEFE nexus thinking",
-      "definition": "A diagnostic lens analyzing the interconnected systems of water, energy, food, and ecosystems."
-     },
-     {
-      "term": "Multifunctional land-use",
-      "definition": "Land that serves multiple ecological, economic, and social purposes at the same time."
-     }
-    ],
-    "fit": "It highlights the gap between recognizing ecosystem services and operationalizing them in planning, relevant to bridging science and policy."
-   },
-   "thesis": {
-    "why": "It addresses how environmental planning frameworks operationalize ecosystem services, offering insights into governance challenges and the limits of mediation.",
-    "action": "Check how the paper links expert interviews to institutional frameworks for managing multiple ecosystem services.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Can qualitative insights from European Alpine regions be applied to data-scarce, conflict-affected settings in the Global South?",
-    "evidence": "The study relies on expert interviews (n=28) in regulated European settings (Germany and Italy) with established statutory regional planning.",
-    "limit": "The abstract does not provide quantitative metrics of ecosystem service supply or test these governance models in the Global South or Kabul.",
-    "check": "Verify if the paper discusses how its governance recommendations change under weak institutional capacity or high informality."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1016/j.landurbplan.2026.105854",
-    "doi": "https://doi.org/10.1016/j.landurbplan.2026.105854",
-    "venue": "Landscape and Urban Planning",
-    "date": "2026-12-11",
-    "authors": [
-     "Kerstin Ströbel",
-     "Hubert Job",
-     "Arthur Schindelegger"
+     "Daniel Sande Bona",
+     "Tindia Febriyati",
+     "Hence Sahusilawane"
     ],
     "n_authors": 3,
     "open_access": true,
@@ -477,149 +212,132 @@
    }
   },
   {
-   "id": "W7250360043",
-   "title": "The Approach to Semi-Automatic Delimitation of Urban and Peri-Urban Zones in Polish Agglomerations",
-   "headline": "Mapping Polish urban zones with a semi-automated method",
+   "id": "W7250725630",
+   "title": "Ecology of Mountainous Forests in Italy with a Complex Land Use History: Implications for Sustainable Resource Management",
+   "headline": "Alpine forests show reforestation and recovery",
    "bullets": [
-    "Used GIS and k-means clustering to define urban zones in Poland using three metrics.",
-    "Found that Polish urban structures show spatial disorder and frequent urban sprawl.",
-    "Improves spatial analysis consistency and highlights a need for better planning."
+    "Used field data, FAO datasets, and GIS to track land-cover changes in Italy from 2000 to 2020.",
+    "Found a 58.78% drop in grasslands, a 212% rise in sparse vegetation, and slowing reforestation.",
+    "Shows how geospatial intelligence and SDG indicators help create predictive conservation models."
    ],
    "plain": {
-    "question": "How can we map city and near-city zones more objectively?",
-    "method": "Used computer tools and data like population and land availability to group areas into zones.",
-    "finding": "City layouts are often messy and spread out, showing signs of urban sprawl.",
-    "why": "Helps make spatial analysis more consistent and points out the need for better planning."
+    "question": "How did mountain land cover and ecosystem resilience change in Italy from 2000 to 2020?",
+    "method": "Combined fieldwork, historical data, and computer mapping to track landscape shifts over time.",
+    "finding": "Grasslands shrank by nearly 59%, sparse vegetation doubled, and forests showed steady recovery.",
+    "why": "This helps experts build better computer models for protecting nature and managing resources."
    },
    "full": {
-    "explainer": "This study looks at how to clearly define city and near-city zones in Poland without relying too much on human guesswork. The researchers used a computer-based method that combines geographic tools with a grouping technique called k-means clustering. They looked at population density, the level of urbanization, and the availability of land for development across four regions. By sorting data into initial groups and combining them, they created five main zones, ranging from inner cities to open areas. The results showed that urban development in Poland is often messy and fragmented, pointing to widespread urban sprawl. The authors conclude that this computer-assisted method makes spatial analysis more consistent, even though some human expert choices are still needed. Ultimately, the work highlights the need for stronger spatial planning policies and better cooperation between neighboring towns and cities to manage how urban areas grow over time.",
+    "explainer": "This study looks at how mountain landscapes in the Alps changed between 2000 and 2020. The researchers built a special computer pipeline that brings together field observations, historical records from the Food and Agriculture Organization, and geographic mapping tools. By treating landscape changes as a complex data problem, they spotted major shifts in the environment. Most notably, they found that grasslands decreased by nearly 59 percent, while sparse vegetation more than doubled, growing from 673 to over 1,427 square kilometers. They also tracked the annual rate of forest growth, which slowed down slightly, showing a shift toward forest recovery. Other features like snow-covered areas and shrubs stayed relatively stable. Ultimately, this work shows that combining mapping tools with sustainability indicators can turn raw environmental data into reliable models to help plan for conservation and resource management.",
     "caveats": [
-     "Some expert-defined thresholds remain necessary.",
-     "Not stated"
+     "The study focuses specifically on Italian Alpine mountainous domains.",
+     "Not stated how local climate variations directly caused specific land cover shifts."
     ],
     "jargon": [
      {
-      "term": "k-means clustering",
-      "definition": "A computer method used to group data points into a specific number of categories based on similarity."
+      "term": "Multimodal data pipeline",
+      "definition": "A system that combines different types of data sources, like fieldwork and maps, for analysis."
      },
      {
-      "term": "urban sprawl",
-      "definition": "The uncontrolled spread of urban development into surrounding open or agricultural land."
+      "term": "Geospatial intelligence",
+      "definition": "The collection and analysis of data related to geographic locations using mapping tools."
      },
      {
-      "term": "peri-urban",
-      "definition": "The transition zone where urban and rural areas mix and interact."
+      "term": "Regime transition",
+      "definition": "A shift from one stable state or pattern of an ecosystem to another."
      }
     ],
-    "fit": "Offers a transferable spatial classification method using GIS and clustering to study urban form, structure, and fragmentation."
+    "fit": "It provides a GIS and spatial modeling method to track land-cover change and ecosystem recovery, though based in European mountains."
    },
    "thesis": {
-    "why": "It provides a transferable semi-automated spatial classification method using GIS and clustering, which relates to analyzing urban structure and land-cover change.",
-    "action": "Check how their k-means clustering deals with data scarcity and fragmented settlement patterns.",
+    "why": "It demonstrates GIS-based land-cover tracking and time-series modeling, which relates to land-change validation and spatial analysis techniques.",
+    "action": "Check how they handled land-cover classification accuracy in mountainous terrain.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Can this semi-automated clustering approach be applied in data-scarce or conflict-affected regions?",
-    "evidence": "The abstract relies on population density, urbanization levels, and developable land availability across four Polish metropolitan areas.",
-    "limit": "The abstract does not establish whether this method works in data-scarce settings or areas with informal settlements.",
-    "check": "Verify what specific spatial datasets and data-resolution requirements are needed to replicate the clustering method."
+    "question": "Can a spatial data pipeline applied to Italian mountains be reliably transferred to semi-arid, conflict-affected settings like Kabul?",
+    "evidence": "The study relies heavily on longitudinal FAO datasets and long-term Alpine monitoring infrastructure that may not exist in data-scarce regions.",
+    "limit": "The abstract does not provide details on how data scarcity or urban pressures are handled in the model.",
+    "check": "Verify if the data pipeline requires high-resolution inputs unavailable in the Global South."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.3390/land15122434",
-    "doi": "https://doi.org/10.3390/land15122434",
-    "venue": "Land",
-    "date": "2026-12-11",
+    "url": "https://doi.org/10.32569/resilience.1781755",
+    "doi": "https://doi.org/10.32569/resilience.1781755",
+    "venue": "Resilience",
+    "date": "2026-12-12",
     "authors": [
-     "Mariusz Porczek",
-     "Piotr Werner"
+     "Polina Lemenkova"
+    ],
+    "n_authors": 1,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7251109889",
+   "title": "Systematic Review of the Asian Houbara Bustard (Chlamydotis macqueenii) in Pakistan",
+   "headline": "Review on the Asian Houbara Bustard in Pakistan",
+   "bullets": [
+    "Reviewed 39 studies over three decades using PRISMA to assess Houbara Bustard trends.",
+    "Found severe population declines due to hunting and desert habitat fragmentation.",
+    "Highlights the critical need for cross-boundary conservation and urgent protection."
+   ],
+   "plain": {
+    "question": "What are the population trends and conservation needs of the migratory Asian Houbara Bustard in Pakistan?",
+    "method": "A systematic review that collected and summarized 39 past studies following the PRISMA protocol.",
+    "finding": "The bird's population has dropped severely because of hunting and loss of desert habitats.",
+    "why": "It shows that without urgent protection and cross-border cooperation, the bird may disappear from Pakistan."
+   },
+   "full": {
+    "explainer": "This paper provides a systematic review of the Asian Houbara Bustard, a migratory bird that spends its winters in the deserts of Pakistan. By analyzing 39 studies published over the past three decades using the PRISMA protocol, the authors looked at population trends, ecological needs, migration paths, physiology, and conservation efforts. Because the studies varied greatly in their design, the researchers summarized the findings narratively instead of using a statistical meta-analysis. The review reveals that the bird has suffered severe population declines driven by over-hunting, habitat degradation, and increasing desert fragmentation caused by agriculture and infrastructure. Migration studies highlight strong connections to breeding sites in Kazakhstan, Uzbekistan, and western China, pointing to a need for international cooperation. Other research covered seasonal hormone changes and disease in the birds. Conservation measures, such as breeding programs and protected areas, have had mixed results. Ultimately, the paper warns that the species faces possible local extinction in Pakistan unless urgent and decisive conservation actions are taken.",
+    "caveats": [
+     "Included studies were too heterogeneous in design for statistical pooling.",
+     "Lack of recent, standardized nationwide surveys limits current population status assessment."
+    ],
+    "jargon": [
+     {
+      "term": "PRISMA protocol",
+      "definition": "A structured set of rules for reporting systematic reviews and meta-analyses transparently."
+     },
+     {
+      "term": "meta-analysis",
+      "definition": "A statistical method combining results from multiple independent studies to find an overall effect."
+     },
+     {
+      "term": "extirpation",
+      "definition": "The local extinction of a species from a specific geographic area."
+     }
+    ],
+    "fit": "Not directly focused on urban ecosystem services, but touches on habitat loss from development and regional conservation planning frameworks."
+   },
+   "thesis": {
+    "why": "The paper deals with habitat fragmentation from development and conservation planning, which parallels spatial land-cover change and ecosystem protection concerns.",
+    "action": "Check how the review defines habitat degradation and fragmentation from infrastructure development.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How can habitat fragmentation threats be properly evaluated without current, standardized nationwide surveys?",
+    "evidence": "The abstract explicitly states that the lack of recent, standardized nationwide surveys limits assessment of the species' current population status.",
+    "limit": "It is impossible to establish the exact current population numbers or precise local extinction rates from this abstract alone.",
+    "check": "Verify how the paper substantiate habitat threats if comprehensive, recent population surveys are lacking."
+   },
+   "relevance": 1,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.17582/journal.pjf/2026/76.2.67.88",
+    "doi": "https://doi.org/10.17582/journal.pjf/2026/76.2.67.88",
+    "venue": "Pakistan journal of forestry/The Pakistan journal of forestry",
+    "date": "2026-12-12",
+    "authors": [
+     "Ayaz Ahmad",
+     "Barkat Ullah Khan"
     ],
     "n_authors": 2,
     "open_access": true,
     "basis": "abstract"
    }
-  },
-  {
-   "id": "W7250400299",
-   "title": "The Dynamics of Anti-State Violence in Pakistan since the United States Withdrawal from Afghanistan",
-   "headline": "US withdrawal from Afghanistan reshapes Pakistan violence",
-   "bullets": [
-    "Used a qualitative case study design with secondary data and regional security complex theory.",
-    "Found that the security vacuum in Afghanistan enabled militant groups to increase anti-state…",
-    "Matters because it shows how regional security shifts and cross-border vacuums alter internal…"
-   ],
-   "plain": {
-    "question": "How did anti-state violence change in Pakistan after the US left Afghanistan?",
-    "method": "Used a qualitative case study and secondary data based on regional security theory.",
-    "finding": "The security vacuum in Afghanistan helped militant groups grow stronger and launch more attacks in Pakistan.",
-    "why": "It shows how changes in one country can destabilize security and increase violence in a neighboring region."
-   },
-   "full": {
-    "explainer": "This paper investigates how anti-state violent resistance in Pakistan changed after the United States withdrew from Afghanistan in August 2021. The study aims to understand the new dynamics of this resistance using a qualitative case study design and secondary data sources. It applies the theory of the regional security complex to explain how a power vacuum in Afghanistan caused militant organizations to surge in Pakistan. The findings show that this security vacuum gave militant groups strategic advantages, including cross-border safe havens, ideological solidarity, and better operational capabilities through advanced weapons and communication tools. Furthermore, the research identifies new patterns in strategies, such as rising urban terrorism, cross-border raids, and the spread of violence to more locations, which worsens internal instability in Pakistan. The study concludes that environment is critical for militancy, as the success of the Afghan Taliban created a favorable setting that, along with advanced weapons, boosted the morale of groups spreading anti-state violence in Pakistan.",
-    "caveats": [
-     "The study relies entirely on secondary data sources.",
-     "Specific quantitative metrics or measurements of violence are not stated."
-    ],
-    "jargon": [
-     {
-      "term": "regional security complex",
-      "definition": "A set of states whose security processes are closely interlinked and cannot be separated."
-     },
-     {
-      "term": "security vacuum",
-      "definition": "A situation where there is a lack of effective security or governmental control in an area."
-     }
-    ],
-    "fit": "Connects to conflict-affected settings in the Global South, though it focuses on geopolitical violence rather than urban ecosystem services."
-   },
-   "thesis": {
-    "why": "It addresses conflict-affected settings in a regional neighbor, but it does not examine urban ecosystem services, land-cover change, or environmental planning.",
-    "action": "Check if conflict dynamics or security vacuums intersect with urban environmental planning in Kabul.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How does geopolitical conflict data translate into urban environmental planning in conflict-affected settings?",
-    "evidence": "The abstract discusses rising urban terrorism and regional security vacuums in Pakistan following the Afghanistan withdrawal.",
-    "limit": "The abstract does not establish any link between geopolitical security vacuums and urban ecosystem services or environmental planning.",
-    "check": "Verify whether the full text discusses specific urban planning challenges or if it remains purely focused on political security."
-   },
-   "relevance": 1,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.71016/hnjss/znxy0h53",
-    "doi": "https://doi.org/10.71016/hnjss/znxy0h53",
-    "venue": "Human Nature Journal of Social Sciences",
-    "date": "2026-12-11",
-    "authors": [
-     "Khalid Iqbal",
-     "Amanullah Khan",
-     "Hashmat Khan"
-    ],
-    "n_authors": 3,
-    "open_access": true,
-    "basis": "abstract"
-   }
   }
  ],
- "more": [
-  {
-   "title": "Seasonal dynamics of microplastics in sediments of urban micro-watersheds within the Brazilian semi-arid…",
-   "url": "https://doi.org/10.1016/j.hazadv.2026.101851",
-   "venue": "Journal of Hazardous Materials Advances",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Species-Specific Leaf Biomarker Responses along a Rural–Urban–Industrial Gradient in Arid Southern Algeria:…",
-   "url": "https://doi.org/10.14416/j.asep.2026.12.007",
-   "venue": "Applied Science and Engineering Progress",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Integrated Landsat-Based Ecological Monitoring of an Arid Protected Area: Vegetation, Moisture and Thermal…",
-   "url": "https://doi.org/10.30564/re.v8i6.117443",
-   "venue": "Research in Ecology",
-   "date": "2026-12-11"
-  }
- ]
+ "more": []
 }

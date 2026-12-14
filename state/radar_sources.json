@@ -1,5 +1,10 @@
 {
- "date": "2026-12-13",
- "successful": 15,
- "failed": []
+ "date": "2026-12-14",
+ "successful": 14,
+ "failed": [
+  {
+   "url": "https://news.google.com/rss/search?q=European%20Commission%20nature%20restoration%20cities%20research%20call%20when%3A7d&hl=en&gl=US&ceid=US:en",
+   "error": "RuntimeError"
+  }
+ ]
 }

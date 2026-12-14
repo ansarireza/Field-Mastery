@@ -189,6 +189,75 @@
   }
  },
  {
+  "id": "W7225879973",
+  "title": "Rancang Bangun Dan Evaluasi Antarmuka WebGIS Kebakaran Lahan Biak 2026",
+  "headline": "Evaluating WebGIS for Biak Island Land Fires",
+  "bullets": [
+   "Developed and evaluated a bilingual WebGIS for 2026 Biak Island land fire data.",
+   "Found Version A scored 3.86 and Version B scored 3.71 out of 5 from 14 respondents.",
+   "Informs public spatial information dissemination and user-friendly interface design."
+  ],
+  "plain": {
+   "question": "How can we build and test a web map for land fires on Biak Island?",
+   "method": "Built two versions of a web map using various weather and satellite data, then tested them with a survey and speed tests.",
+   "finding": "Both versions performed well in speed tests, and users rated them similarly on a five-point scale.",
+   "why": "It helps share important fire data with the public and improve online map design."
+  },
+  "full": {
+   "explainer": "During the 2026 dry season, Biak Island faced land fires made worse by El Niño, but public spatial data was hard to find. This study looks at creating a web-based geographic information system, or WebGIS, to share spatial data about these fires. The researchers processed various datasets—such as rainfall, weather indexes, satellite hotspots, and burned-area indices—using Python and Google Earth Engine. They published two versions of a static site in English and Indonesian. To see how well they worked, they measured page load times and compared them against other dashboards, alongside a 14-person survey. The results showed that both versions made a moderate number of server requests compared to other platforms. Users gave Version A a score of 3.86 and Version B 3.71 out of five. The study recommends avoiding maps that cover phone navigation, matching the initial language to the user's browser, and making explanations simpler for everyday users.",
+   "caveats": [
+    "Survey sample size was small, involving only 14 respondents.",
+    "Not stated whether the tested interface differences significantly altered user data comprehension beyond general satisfaction scores."
+   ],
+   "jargon": [
+    {
+     "term": "WebGIS",
+     "definition": "A geographic information system that uses web technologies to share and view maps online."
+    },
+    {
+     "term": "CHIRPS",
+     "definition": "A rainfall dataset combining satellite imagery and ground station data."
+    },
+    {
+     "term": "NDVI",
+     "definition": "An index calculated from satellite imagery to measure green vegetation density."
+    },
+    {
+     "term": "Burned-area indices",
+     "definition": "Mathematical formulas applied to satellite images to detect areas affected by fire."
+    }
+   ],
+   "fit": "Demonstrates remote sensing data processing and spatial portal evaluation, relevant to spatial data dissemination."
+  },
+  "thesis": {
+   "why": "The paper uses remote sensing indices and spatial data processing tools, which parallel technical methods for spatial analysis, though it focuses on a fire web portal rather than ecosystem services.",
+   "action": "Check how they processed remote sensing data in Google Earth Engine for potential workflow ideas.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does user interface benchmarking for a fire map translate to improving ecological planning or service delivery in urban contexts?",
+   "evidence": "The abstract evaluates WebGIS interface loading times, feature matrices, and user survey scores for land fire data on Biak Island.",
+   "limit": "The abstract does not establish any link between the tested map interfaces and long-term environmental planning or ecosystem services.",
+   "check": "Verify if the full paper offers transferable code or lessons for spatial data portals that could apply to urban environmental planning."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
+  "source": {
+   "url": "https://doi.org/10.58602/jaiti.v4i4.448",
+   "doi": "https://doi.org/10.58602/jaiti.v4i4.448",
+   "venue": "Journal of Artificial Intelligence and Technology Information (JAITI)",
+   "date": "2026-12-18",
+   "authors": [
+    "Daniel Sande Bona",
+    "Tindia Febriyati",
+    "Hence Sahusilawane"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7165010607",
   "title": "Impact of Municipal Solid Waste Compost on Soil Quality in Peri-Urban Farmlands of Katsina State, Nigeria",
   "headline": "Compost improves peri-urban soil quality in Nigeria",
@@ -452,6 +521,133 @@
     "Wei Wang"
    ],
    "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7250725630",
+  "title": "Ecology of Mountainous Forests in Italy with a Complex Land Use History: Implications for Sustainable Resource Management",
+  "headline": "Alpine forests show reforestation and recovery",
+  "bullets": [
+   "Used field data, FAO datasets, and GIS to track land-cover changes in Italy from 2000 to 2020.",
+   "Found a 58.78% drop in grasslands, a 212% rise in sparse vegetation, and slowing reforestation.",
+   "Shows how geospatial intelligence and SDG indicators help create predictive conservation models."
+  ],
+  "plain": {
+   "question": "How did mountain land cover and ecosystem resilience change in Italy from 2000 to 2020?",
+   "method": "Combined fieldwork, historical data, and computer mapping to track landscape shifts over time.",
+   "finding": "Grasslands shrank by nearly 59%, sparse vegetation doubled, and forests showed steady recovery.",
+   "why": "This helps experts build better computer models for protecting nature and managing resources."
+  },
+  "full": {
+   "explainer": "This study looks at how mountain landscapes in the Alps changed between 2000 and 2020. The researchers built a special computer pipeline that brings together field observations, historical records from the Food and Agriculture Organization, and geographic mapping tools. By treating landscape changes as a complex data problem, they spotted major shifts in the environment. Most notably, they found that grasslands decreased by nearly 59 percent, while sparse vegetation more than doubled, growing from 673 to over 1,427 square kilometers. They also tracked the annual rate of forest growth, which slowed down slightly, showing a shift toward forest recovery. Other features like snow-covered areas and shrubs stayed relatively stable. Ultimately, this work shows that combining mapping tools with sustainability indicators can turn raw environmental data into reliable models to help plan for conservation and resource management.",
+   "caveats": [
+    "The study focuses specifically on Italian Alpine mountainous domains.",
+    "Not stated how local climate variations directly caused specific land cover shifts."
+   ],
+   "jargon": [
+    {
+     "term": "Multimodal data pipeline",
+     "definition": "A system that combines different types of data sources, like fieldwork and maps, for analysis."
+    },
+    {
+     "term": "Geospatial intelligence",
+     "definition": "The collection and analysis of data related to geographic locations using mapping tools."
+    },
+    {
+     "term": "Regime transition",
+     "definition": "A shift from one stable state or pattern of an ecosystem to another."
+    }
+   ],
+   "fit": "It provides a GIS and spatial modeling method to track land-cover change and ecosystem recovery, though based in European mountains."
+  },
+  "thesis": {
+   "why": "It demonstrates GIS-based land-cover tracking and time-series modeling, which relates to land-change validation and spatial analysis techniques.",
+   "action": "Check how they handled land-cover classification accuracy in mountainous terrain.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can a spatial data pipeline applied to Italian mountains be reliably transferred to semi-arid, conflict-affected settings like Kabul?",
+   "evidence": "The study relies heavily on longitudinal FAO datasets and long-term Alpine monitoring infrastructure that may not exist in data-scarce regions.",
+   "limit": "The abstract does not provide details on how data scarcity or urban pressures are handled in the model.",
+   "check": "Verify if the data pipeline requires high-resolution inputs unavailable in the Global South."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.32569/resilience.1781755",
+   "doi": "https://doi.org/10.32569/resilience.1781755",
+   "venue": "Resilience",
+   "date": "2026-12-12",
+   "authors": [
+    "Polina Lemenkova"
+   ],
+   "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7251109889",
+  "title": "Systematic Review of the Asian Houbara Bustard (Chlamydotis macqueenii) in Pakistan",
+  "headline": "Review on the Asian Houbara Bustard in Pakistan",
+  "bullets": [
+   "Reviewed 39 studies over three decades using PRISMA to assess Houbara Bustard trends.",
+   "Found severe population declines due to hunting and desert habitat fragmentation.",
+   "Highlights the critical need for cross-boundary conservation and urgent protection."
+  ],
+  "plain": {
+   "question": "What are the population trends and conservation needs of the migratory Asian Houbara Bustard in Pakistan?",
+   "method": "A systematic review that collected and summarized 39 past studies following the PRISMA protocol.",
+   "finding": "The bird's population has dropped severely because of hunting and loss of desert habitats.",
+   "why": "It shows that without urgent protection and cross-border cooperation, the bird may disappear from Pakistan."
+  },
+  "full": {
+   "explainer": "This paper provides a systematic review of the Asian Houbara Bustard, a migratory bird that spends its winters in the deserts of Pakistan. By analyzing 39 studies published over the past three decades using the PRISMA protocol, the authors looked at population trends, ecological needs, migration paths, physiology, and conservation efforts. Because the studies varied greatly in their design, the researchers summarized the findings narratively instead of using a statistical meta-analysis. The review reveals that the bird has suffered severe population declines driven by over-hunting, habitat degradation, and increasing desert fragmentation caused by agriculture and infrastructure. Migration studies highlight strong connections to breeding sites in Kazakhstan, Uzbekistan, and western China, pointing to a need for international cooperation. Other research covered seasonal hormone changes and disease in the birds. Conservation measures, such as breeding programs and protected areas, have had mixed results. Ultimately, the paper warns that the species faces possible local extinction in Pakistan unless urgent and decisive conservation actions are taken.",
+   "caveats": [
+    "Included studies were too heterogeneous in design for statistical pooling.",
+    "Lack of recent, standardized nationwide surveys limits current population status assessment."
+   ],
+   "jargon": [
+    {
+     "term": "PRISMA protocol",
+     "definition": "A structured set of rules for reporting systematic reviews and meta-analyses transparently."
+    },
+    {
+     "term": "meta-analysis",
+     "definition": "A statistical method combining results from multiple independent studies to find an overall effect."
+    },
+    {
+     "term": "extirpation",
+     "definition": "The local extinction of a species from a specific geographic area."
+    }
+   ],
+   "fit": "Not directly focused on urban ecosystem services, but touches on habitat loss from development and regional conservation planning frameworks."
+  },
+  "thesis": {
+   "why": "The paper deals with habitat fragmentation from development and conservation planning, which parallels spatial land-cover change and ecosystem protection concerns.",
+   "action": "Check how the review defines habitat degradation and fragmentation from infrastructure development.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How can habitat fragmentation threats be properly evaluated without current, standardized nationwide surveys?",
+   "evidence": "The abstract explicitly states that the lack of recent, standardized nationwide surveys limits assessment of the species' current population status.",
+   "limit": "It is impossible to establish the exact current population numbers or precise local extinction rates from this abstract alone.",
+   "check": "Verify how the paper substantiate habitat threats if comprehensive, recent population surveys are lacking."
+  },
+  "relevance": 1,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.17582/journal.pjf/2026/76.2.67.88",
+   "doi": "https://doi.org/10.17582/journal.pjf/2026/76.2.67.88",
+   "venue": "Pakistan journal of forestry/The Pakistan journal of forestry",
+   "date": "2026-12-12",
+   "authors": [
+    "Ayaz Ahmad",
+    "Barkat Ullah Khan"
+   ],
+   "n_authors": 2,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1382,6 +1578,74 @@
     "Memory Ayebare"
    ],
    "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7164945534",
+  "title": "A new glacier inventory for the Karakoram (and adjacent high-mountain regions) from ZY-3 and Sentinel-2: mapping challenges and analysis of glacier morphology and debris patterns",
+  "headline": "New Karakoram glacier inventory mapped using ZY-3 & Sentinel-2",
+  "bullets": [
+   "Created KAHGI glacier inventory using ZY-3 and Sentinel-2 data with manual refinement.",
+   "Mapped 15,111 glacier units covering 19,612 km2 with 3.7% boundary uncertainty.",
+   "Provides vital regional datasets for assessing glacier change and morphometry."
+  ],
+  "plain": {
+   "question": "How can we map glaciers accurately in tough mountain areas with lots of rock debris and snow?",
+   "method": "Used very clear satellite images, computer predictions, and human checks to map glaciers.",
+   "finding": "Found 15,111 glaciers covering over 19,000 square kilometers, with a small mapping error.",
+   "why": "Helps scientists track melting ice and water resources accurately in mountains."
+  },
+  "full": {
+   "explainer": "Accurate maps of glaciers are very important for measuring how ice changes over time, guessing how much water is stored in ice, and checking future meltwater supplies. However, mapping glaciers is tricky in rugged mountain places where rocks cover the ice, seasonal snow hides boundaries, and image quality is limited. To solve this, researchers built a new glacier inventory called KAHGI for the Karakoram and nearby high-mountain regions. They used very sharp satellite images from Ziyuan-3 and Sentinel-2, a detailed elevation map, and computer predictions. Because machines struggle with debris and snow, humans carefully checked and fixed the boundaries. The final inventory includes over 15,000 glaciers. When compared to older inventories, this new map shows smaller glacier areas, which could mean the glaciers shrank or that the mapping methods were simply better. The authors also found that rocky debris sits mostly on lower, flatter parts of the glaciers. This new dataset helps researchers study glacier shape and track changes over time.",
+   "caveats": [
+    "Differences from older inventories might be due to real shrinkage, mapping methods, snow, or debris interpretation.",
+    "Not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Supraglacial debris",
+     "definition": "Rock and dirt material sitting on top of a glacier."
+    },
+    {
+     "term": "DEM",
+     "definition": "Digital Elevation Model; a 3D digital map of the earth's terrain surface."
+    },
+    {
+     "term": "Morphometry",
+     "definition": "The measurement and mathematical analysis of the shape of landforms."
+    }
+   ],
+   "fit": "Provides high-mountain and semi-arid data, remote sensing methods, and land-cover change validation techniques."
+  },
+  "thesis": {
+   "why": "It shares remote sensing, accuracy assessment, and spatial data handling methods that relate to land-cover change validation.",
+   "action": "Check how they performed the independent boundary uncertainty assessment for land-cover mapping.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How do you separate actual physical changes in land cover from differences caused by mapping methods and human corrections?",
+   "evidence": "The abstract notes that differences from older inventories might arise from real shrinkage, identification issues, snow conditions, or debris interpretation.",
+   "limit": "The abstract does not give a definitive causal proof for why their mapped area is smaller than older inventories.",
+   "check": "Read the full paper to see the exact steps used for the independent assessment of boundary uncertainty."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
+  "source": {
+   "url": "https://doi.org/10.5194/tc-20-7447-2026",
+   "doi": "https://doi.org/10.5194/tc-20-7447-2026",
+   "venue": "The Cryosphere",
+   "date": "2026-12-10",
+   "authors": [
+    "Xin Yang",
+    "Shiyin Liu",
+    "Fuming Xie",
+    "Jinyue Wei",
+    "Jun Zhou",
+    "Yunpeng Duan"
+   ],
+   "n_authors": 11,
    "open_access": true,
    "basis": "abstract"
   }
@@ -2602,6 +2866,74 @@
   }
  },
  {
+  "id": "W7248793055",
+  "title": "Operationalizing Climate City Contracts in urban planning: A social-ecological spatial methodology",
+  "headline": "Linking climate contracts to urban land-use rules",
+  "bullets": [
+   "Built a framework combining ecosystem service mapping, social vulnerability, and land rules.",
+   "Showed feasibility for urban forestry, green roofs, and de-paving in Turin, Italy.",
+   "Bridges high-level climate policies with local municipal regulatory planning systems."
+  ],
+  "plain": {
+   "question": "How can city climate goals become binding rules in urban planning?",
+   "method": "Mapped ecosystem services, found vulnerable areas, and tested land actions in Turin.",
+   "finding": "Three land actions are spatially feasible and fit existing municipal plans.",
+   "why": "It helps cities turn broad climate policies into actual binding legal rules."
+  },
+  "full": {
+   "explainer": "Cities often struggle to turn big climate goals into real-world rules. This paper looks at how European cities use a tool called a Climate City Contract. To make these contracts useful, the authors created a step-by-step method. First, they map nature's benefits, like cooling, and find hotspots where people are most vulnerable. Second, they combine these findings to find priority areas. Third, they connect these climate actions to local building and land rules using a special matrix. They tested this idea in Turin, Italy, focusing on a neighborhood with high vulnerability and low environmental quality. They checked three specific land actions: planting trees, adding green roofs, and removing pavement. Their tests showed these actions can work within current city rules and could absorb about 190 tons of carbon dioxide per year. However, the study notes that success relies heavily on private owners, and warns that poorly planned greening could cause problems in vulnerable places.",
+   "caveats": [
+    "Method depends heavily on private actors.",
+    "Risk of maladaptation in vulnerable neighborhoods."
+   ],
+   "jargon": [
+    {
+     "term": "Climate City Contracts",
+     "definition": "Structured frameworks used by local governments for their climate-neutrality commitments."
+    },
+    {
+     "term": "Ecosystem service",
+     "definition": "Benefits that humans freely gain from the natural environment and properly functioning ecosystems."
+    },
+    {
+     "term": "Maladaptation",
+     "definition": "Changes that unintentionally increase vulnerability to climate change rather than reducing it."
+    }
+   ],
+   "fit": "Demonstrates how to link ecosystem service mapping with municipal regulations, useful for turning spatial assessments into planning policy."
+  },
+  "thesis": {
+   "why": "Connects spatial ecosystem service mapping to regulatory planning systems, offering a model for how environmental assessments can actually change binding urban rules.",
+   "action": "Check how their condition-property matrix translates spatial priorities into enforceable legal planning instruments.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How does a framework tested in a wealthy European city translate to data-scarce, informal Global South settings?",
+   "evidence": "The study applies its framework to Turin, Italy, within the EU Mission for Climate-Neutral and Smart Cities, relying on formal municipal data and regulations.",
+   "limit": "The abstract provides no evidence that this regulatory integration approach works in informal settlements or data-scarce environments.",
+   "check": "Review the full paper to see if the regulatory integration methods require formal land ownership and institutional capacity."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1016/j.ecoser.2017.02.021",
+  "source": {
+   "url": "https://doi.org/10.1016/j.landusepol.2026.108450",
+   "doi": "https://doi.org/10.1016/j.landusepol.2026.108450",
+   "venue": "Land Use Policy",
+   "date": "2026-12-08",
+   "authors": [
+    "Matteo Giacomelli",
+    "Beatrice Mosso",
+    "Irene Carrozzo",
+    "Stefano Salata",
+    "Ettore Francesco Bompard",
+    "Andrea Arcidiacono"
+   ],
+   "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7247675309",
   "title": "Latent green assets in transitional urban land: prioritizing informal green spaces through ecosystem service supply–demand coupling",
   "headline": "Informal green spaces act as hidden urban assets",
@@ -3687,339 +4019,6 @@
    ],
    "n_authors": 1,
    "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242401403",
-  "title": "Integrating Urban–Rural Functional Zones into a Multi-Scale Assessment of Ecosystem Service Supply–Demand Mismatches: A Case Study of the Shandong Peninsula Urban Agglomeration",
-  "headline": "Ecosystem service supply and demand in Shandong Peninsula",
-  "bullets": [
-   "Used InVEST and indicators across multiple spatial scales from 2000 to 2020.",
-   "Found an overall surplus that declined over time, varying by functional zones.",
-   "Shows value of adding functional zones to multi-scale ecosystem assessments."
-  ],
-  "plain": {
-   "question": "How do nature's benefits supply and demand mismatch across different urban and rural zones?",
-   "method": "We measured ecosystem benefits using computer models and indicators across different map sizes and zones.",
-   "finding": "The overall surplus of benefits dropped over time, with lower benefits in busy urban areas.",
-   "why": "It helps planners manage nature's benefits better across different areas."
-  },
-  "full": {
-   "explainer": "As cities grow fast, the balance between what nature provides and what people need changes. This paper looks at the Shandong Peninsula Urban Agglomeration to see how ecosystem services supply and demand mismatch. Instead of just using simple grid squares or government boundaries, the researchers added urban-rural functional zones to their study. They looked at three scales: a 1-kilometer grid, functional zones, and counties, comparing the years 2000 and 2020. They used the InVEST model and indicator-based approaches to measure supply and demand. They also used a statistical tool to check which factors influenced these patterns. The results showed that while the area kept an overall surplus of ecosystem services, this surplus got weaker over time. High surplus values were found in mountains, hills, and coasts, while low values sat in urban centers. Different factors drove these patterns at different scales and in different zones, proving that adding functional zones gives better insights for regional planning.",
-   "caveats": [
-    "The study focuses specifically on the Shandong Peninsula Urban Agglomeration.",
-    "It relies on the InVEST model and indicator-based approaches for quantification."
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The benefits that humans freely gain from natural environments and properly functioning ecosystems."
-    },
-    {
-     "term": "InVEST model",
-     "definition": "A computer software tool used to map and value the goods and services from nature."
-    },
-    {
-     "term": "Spatial heterogeneity",
-     "definition": "The complexity and variation of a property across different geographic locations."
-    }
-   ],
-   "fit": "Demonstrates multi-scale assessment and functional zones for ecosystem services, useful for urban planning frameworks."
-  },
-  "thesis": {
-   "why": "It provides a multi-scale spatial assessment method and analyzes supply-demand mismatches, linking directly to spatial modeling goals.",
-   "action": "Check how the study handles the scale-dependent explanatory power of different factors.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does the choice of functional zones artificially drive the observed differences in explanatory factors?",
-   "evidence": "The abstract notes that different factors showed high explanatory power in old urban, new urban, and rural zones.",
-   "limit": "The abstract does not establish causal links between specific planning policies and the changing surplus.",
-   "check": "Verify how urban-rural functional zones were formally delineated in the study area."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.3390/land15122360",
-   "doi": "https://doi.org/10.3390/land15122360",
-   "venue": "Land",
-   "date": "2026-12-03",
-   "authors": [
-    "Xiaoli Tai",
-    "Yuyang Liu",
-    "Wu Xiao"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242499395",
-  "title": "A review of model-based scenarios on biological invasions",
-  "headline": "Review of models for future biological invasions",
-  "bullets": [
-   "Synthesized 1,268 studies using model-based scenarios for biological invasions.",
-   "Found 81% use correlative models and climate change as the main driver (66%).",
-   "Highlights a need for more regional and local scale research and policy focus."
-  ],
-  "plain": {
-   "question": "How do computer models predict future plant and animal invasions?",
-   "method": "The authors reviewed 1,268 scientific papers that use computer models and future scenarios.",
-   "finding": "Most studies use simple matching models focused mostly on climate change rather than local details.",
-   "why": "This helps researchers see what models are missing so they can plan better environmental protections."
-  },
-  "full": {
-   "explainer": "Biological invasions harm nature and human well-being. To understand how these invasions might change in the future, researchers use computer models and scenarios. This paper looks at the first comprehensive review of this topic, analyzing 1,268 studies published in English. The authors checked what spatial and time scales were used, which species groups were studied, and what global change drivers were included. They found that most research relies heavily on correlative models—which map where species might live based on current conditions—and looks mostly at climate change as the main driver, covering 66% of studies. Other drivers like land-use change or local policies are studied much less. Through cluster analysis, the review found groups of studies focusing on short-term vertebrate changes, habitat suitability projections, and expert-based policy scenarios. While the field is growing fast, the authors suggest future work should focus more on regional and local scales to better inform environmental planning and management.",
-   "caveats": [
-    "Only English-literature studies were included.",
-    "Not stated how non-model studies compare.",
-    "Not stated how local stakeholders evaluated the models."
-   ],
-   "jargon": [
-    {
-     "term": "Biological invasions",
-     "definition": "The spread of non-native species into new areas, often harming local ecosystems."
-    },
-    {
-     "term": "Correlative modelling",
-     "definition": "A method that links species locations to environmental factors to map where they might survive."
-    },
-    {
-     "term": "Cluster analysis",
-     "definition": "A statistical method used to group similar studies or data points together based on shared traits."
-    },
-    {
-     "term": "Policy-screening",
-     "definition": "Scenario types used to test the potential outcomes of different management decisions or rules."
-    }
-   ],
-   "fit": "Shows how scenario modeling and drivers like climate and land-use change are applied broadly, relevant for environmental planning."
-  },
-  "thesis": {
-   "why": "It shows how global change drivers and scenario types are modeled, which parallels land-change and ecosystem service scenario comparisons.",
-   "action": "Check how the review categorizes land-use change drivers versus climate drivers.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Can global-scale biological invasion models be reliably downscaled for urban and regional environmental planning?",
-   "evidence": "The abstract notes a dominance of large-scale exploratory models and explicitly recommends an increased focus on regional and local scales.",
-   "limit": "The abstract does not provide specific technical methods for downscaling global biological models to local urban areas.",
-   "check": "Verify if the paper discusses transferring global invasion models to data-scarce local environments."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.32942/x2qq58",
-   "doi": "https://doi.org/10.32942/x2qq58",
-   "venue": "EcoEvoRxiv",
-   "date": "2026-12-03",
-   "authors": [
-    "Bernd Lenzner",
-    "Helen Elizabeth Roy",
-    "Ryan Blanchard",
-    "María Castillo",
-    "Quentin J Groom",
-    "Makihiko Ikegami"
-   ],
-   "n_authors": 34,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242612780",
-  "title": "Are large branchiopods ecosystem engineers in temporary ponds?",
-  "headline": "Large branchiopods act as real ecosystem engineers",
-  "bullets": [
-   "Tested branchiopods in outdoor pond tanks in Poland and Spain",
-   "Showed they change water nutrients, turbidity, and animal life",
-   "Conserving these temporary ponds supports water health and people"
-  ],
-  "plain": {
-   "question": "Do certain shrimp-like water animals actually change how temporary ponds work?",
-   "method": "They used outdoor water tanks in Poland and Spain to test different groups of these animals together.",
-   "finding": "Yes, they changed nutrient levels, water cloudiness, and reduced mosquito larvae and algae.",
-   "why": "It proves these animals are true ecosystem engineers that help maintain pond health and human well-being."
-  },
-  "full": {
-   "explainer": "The study looks at whether large branchiopod crustaceans—which are special types of shrimp-like animals living in temporary ponds—act as true ecosystem engineers. Often, scientists use this term too loosely without strong proof. To test this, researchers ran experiments using outdoor water tanks in Poland and Spain, looking at three groups of these animals: fairy shrimp, tadpole shrimp, and clam shrimp. They found that different groups had distinct impacts. Predatory tadpole shrimp made the water cloudier, increased nutrients like phosphorus, and lowered nitrogen compounds while reducing mosquito larvae. Clam shrimp also changed nitrogen levels. Fairy shrimp lowered algae amounts. When multiple groups lived together, they interacted to create combined effects that you could not predict by looking at one group alone. This proves these animals genuinely shape their environment, nutrient levels, and community structures. Because temporary ponds are disappearing, losing these animals harms ecosystem functions, while keeping them helps maintain nature and human health by controlling pests.",
-   "caveats": [
-    "Study was limited to temporary ponds in Poland and Spain",
-    "Not stated how long the mesocosm experiments lasted"
-   ],
-   "jargon": [
-    {
-     "term": "ecosystem engineers",
-     "definition": "Organisms that have a large, disproportionate impact on their community structure and functioning."
-    },
-    {
-     "term": "mesocosms",
-     "definition": "Controlled outdoor experimental setups that mimic natural environmental conditions."
-    },
-    {
-     "term": "phytoplankton",
-     "definition": "Tiny microscopic algae living in water bodies."
-    },
-    {
-     "term": "turbidity",
-     "definition": "The cloudiness or haziness of water caused by suspended particles."
-    }
-   ],
-   "fit": "Connects to ecosystem service supply, habitat quality, and how organisms provide natural benefits like water health and pest control."
-  },
-  "thesis": {
-   "why": "Provides empirical evidence on how specific organisms drive ecosystem functions and service supply, relevant to evaluating habitat quality and natural benefits.",
-   "action": "Check how organism-driven service supply is modeled or valued in your broader urban ecosystem literature.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Can controlled mesocosm experiments reliably predict organism impacts in complex, human-modified urban wetlands?",
-   "evidence": "The study relies on controlled mesocosm experiments in natural temporary ponds in Poland and Spain.",
-   "limit": "It cannot establish how these interactive organism effects scale up to highly altered or urbanized water bodies.",
-   "check": "Verify if the full paper discusses how these findings apply outside of relatively pristine temporary ponds."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.22541/authorea.15013309/v1",
-   "doi": "https://doi.org/10.22541/authorea.15013309/v1",
-   "venue": "Authorea",
-   "date": "2026-12-03",
-   "authors": [
-    "Marina Tomás‐Martín",
-    "Daniel Fajfer",
-    "Carmen Díaz‐Paniagua",
-    "Luc Brendonck",
-    "Laïla Rhazi",
-    "Bartłomiej Gołdyn"
-   ],
-   "n_authors": 8,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242624484",
-  "title": "The evolving face of spatial justice: mapping global research frontiers and intellectual horizons",
-  "headline": "Mapping global spatial justice research from 1989 to 2025",
-  "bullets": [
-   "Analyzed 4,895 documents from 1989 to 2025 using network analysis tools to map themes.",
-   "Revealed eight distinct thematic clusters, including ecosystem services and climate justice.",
-   "Shows a shift from abstract ideas to integrated environmental and health approaches."
-  ],
-  "plain": {
-   "question": "How has global research on spatial justice evolved from 1989 to 2025?",
-   "method": "Examined 4,895 documents using word and network analysis software to find groups of topics.",
-   "finding": "Found eight main groups, showing a move toward environmental, health, and energy topics.",
-   "why": "It helps researchers see how justice studies changed and where urban planning needs to grow."
-  },
-  "full": {
-   "explainer": "This paper looks at how researchers around the world have studied spatial justice—meaning fairness in how space, resources, and urban benefits are shared—over the past several decades. By looking at nearly 5,000 documents published between 1989 and 2025, the study uses computer tools to map out how different topics relate to one another. The analysis uncovers eight distinct themes, ranging from housing and transportation equity to climate change, public health, and green space accessibility. The results show a big change over time: instead of just looking at physical space and abstract theories, researchers now focus much more on environmental issues, health, and energy. The authors suggest that future studies need to bring these specialized topics together into broader urban planning and governance frameworks.",
-   "caveats": [
-    "The study only analyzes documents indexed in the Web of Science database.",
-    "Not stated whether regional differences in the Global South were separately evaluated."
-   ],
-   "jargon": [
-    {
-     "term": "co-word analysis",
-     "definition": "A text-mining method that looks at words appearing together to map research themes."
-    },
-    {
-     "term": "spatial justice",
-     "definition": "Fairness and equitable distribution of resources, services, and opportunities across space."
-    }
-   ],
-   "fit": "Connects to environmental justice, urban green space accessibility, and integrating ecosystem services into urban planning frameworks."
-  },
-  "thesis": {
-   "why": "It connects theoretical dimensions of justice with ecosystem services and urban green spaces, touching upon topics relevant to environmental planning.",
-   "action": "Check cluster six to see how ecosystem services intersect with food and theoretical justice.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does this global mapping of spatial justice apply to data-scarce or conflict-affected cities in the Global South?",
-   "evidence": "The abstract discusses global research trends from 4,895 documents but does not mention specific local contexts like Kabul or the Global South.",
-   "limit": "The abstract does not establish whether these eight thematic clusters appear equally in developing or conflict-affected urban settings.",
-   "check": "Verify if the full paper discusses regional biases in the Web of Science database regarding the Global South."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1080/21650020.2026.2772169",
-   "doi": "https://doi.org/10.1080/21650020.2026.2772169",
-   "venue": "Urban Planning and Transport Research",
-   "date": "2026-12-03",
-   "authors": [
-    "Saleh Rahimi",
-    "Siavash Gholipoor",
-    "Faramarz Soheili"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7242471746",
-  "title": "Regionally divergent drivers of pollination potential changes: Framework for regional management strategies in South Korea",
-  "headline": "Drivers of pollination potential vary by region in S. Korea",
-  "bullets": [
-   "Created a framework to manage regional pollination potential strategies",
-   "Found that drivers of changes in pollination potential diverge by region",
-   "Helps design better regional management strategies for ecosystem services"
-  ],
-  "plain": {
-   "question": "What causes regional differences in pollination potential changes?",
-   "method": "Studied regional drivers using a specific analysis framework.",
-   "finding": "Different regions have different drivers changing their pollination potential.",
-   "why": "This helps create targeted management plans for different areas."
-  },
-  "full": {
-   "explainer": "This paper looks at how pollination potential changes across different regions in South Korea. The authors found that the drivers behind these changes are regionally divergent, meaning different areas experience different causes for shifts in pollination potential. To address this, they developed a framework aimed at helping managers create regional management strategies. Understanding how and why pollination potential changes differently from place to place is important for environmental planning and protecting nature's benefits. By identifying these divergent drivers, decision-makers can better tailor their conservation and land management policies to fit the specific needs of each distinct region rather than applying a single uniform approach everywhere.",
-   "caveats": [
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "pollination potential",
-     "definition": "The capacity of an environment to support pollination services."
-    },
-    {
-     "term": "regional drivers",
-     "definition": "Underlying factors causing changes specific to a given area."
-    }
-   ],
-   "fit": "Connects via ecosystem service management and regional strategy frameworks, though focused on South Korea rather than the Global South or Kabul."
-  },
-  "thesis": {
-   "why": "It shows how ecosystem service drivers differ by region, offering a comparative perspective on regional management strategies.",
-   "action": "Check if their regional framework methods can inspire scenario comparisons for Kabul.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do regional driver frameworks translate to data-scarce conflict settings?",
-   "evidence": "The study builds a framework for regional management strategies based on regionally divergent drivers in South Korea.",
-   "limit": "The abstract does not provide specific details on the spatial methods or transferability to urban, arid, or conflict settings.",
-   "check": "Verify if the framework relies on data inputs that are unavailable in Kabul."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1016/j.ecoser.2018.09.001",
-  "source": {
-   "url": "https://doi.org/10.1016/j.eiar.2026.108875",
-   "doi": "https://doi.org/10.1016/j.eiar.2026.108875",
-   "venue": "Environmental Impact Assessment Review",
-   "date": "2026-12-03",
-   "authors": [
-    "Ye Inn Kim",
-    "Dongjun Lee",
-    "Tae Ho Ro",
-    "Bernard Engel",
-    "Won Seok Jang"
-   ],
-   "n_authors": 5,
-   "open_access": false,
    "basis": "abstract"
   }
  }
