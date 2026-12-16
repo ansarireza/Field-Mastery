@@ -2058,5 +2058,53 @@
    }
   ],
   "search": "spatial autocorrelation urban ecosystem services"
+ },
+ {
+  "id": "9fbafeda5c",
+  "date": "2026-12-16",
+  "term": "Semi-arid land-cover classification challenges",
+  "area": "land-cover change modeling",
+  "kind": "method",
+  "definition": "Semi-arid land-cover classification groups satellite image pixels into categories despite sparse vegetation and bare soil similarity.",
+  "plain": "In dry places like Kabul, it is hard for satellites to tell the difference between dry soil, sparse grass, and built-up mud bricks because they all look very similar from above. This makes mapping land changes tricky.",
+  "example": "Mapping how informal hillside settlements expand over bare, dry earth in Kabul using satellite data.",
+  "connects": "It connects remote sensing with land-change modeling and urban planning in data-scarce regions.",
+  "why_phd": "Accurate maps are needed to measure ecosystem services like cooling, but classification errors can ruin your models.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "Why is classifying land cover hard in semi-arid areas?",
+    "a": "Bare soil and sparse vegetation look very similar in satellite images."
+   },
+   {
+    "q": "What data source is typically used for this classification?",
+    "a": "Satellite imagery and remote sensing data."
+   }
+  ],
+  "search": "semi arid land cover classification"
+ },
+ {
+  "id": "21dfd557b5",
+  "date": "2026-12-16",
+  "term": "Chi-square test of independence",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "A statistical test used to determine if there is a significant association between two categorical variables.",
+  "plain": "It helps you see if two categories are linked or independent. For instance, in an urban study, you might test if the type of settlement (formal versus informal) is related to the presence of green space access.",
+  "example": "Testing whether neighborhood type (hillside informal versus formal flatland) is related to whether households report having access to urban nature.",
+  "connects": "It connects spatial statistics and categorical data analysis in environmental planning.",
+  "why_phd": "Vital for testing relationships between categorical settlement types and environmental variables in data-scarce cities.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What type of variables does a chi-square test analyze?",
+    "a": "Categorical variables."
+   },
+   {
+    "q": "What does the test evaluate?",
+    "a": "Whether two categorical variables are associated or independent."
+   }
+  ],
+  "search": "chi square test urban planning"
  }
 ]

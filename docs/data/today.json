@@ -1,210 +1,268 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "summary": [
-  "Today's papers explore urban land-use rules, forestry, and green roofs.",
-  "Other topics include glacier mapping, land fires, and alpine forests.",
-  "A final study reviews population declines of the Asian Houbara Bustard."
+  "Studies examine urban growth patterns, land-cover changes, and ecosystem services across various regions.",
+  "Research highlights environmental planning challenges like cooling supply mismatches and habitat loss.",
+  "Other topics include urban thermal comfort mapping uncertainties and nature-based solutions review."
  ],
  "items": [
   {
-   "id": "W7248793055",
-   "title": "Operationalizing Climate City Contracts in urban planning: A social-ecological spatial methodology",
-   "headline": "Linking climate contracts to urban land-use rules",
+   "id": "W7223569370",
+   "title": "Spatiotemporal LULC Changes and Future Predictions in the Qassim Region, Saudi Arabia, Using Remote Sensing, GIS, and CA-Markov Modelling",
+   "headline": "Urban growth in arid Saudi Arabia tracks roads, not wadis",
    "bullets": [
-    "Built a framework combining ecosystem service mapping, social vulnerability, and land rules.",
-    "Showed feasibility for urban forestry, green roofs, and de-paving in Turin, Italy.",
-    "Bridges high-level climate policies with local municipal regulatory planning systems."
+    "Mapped land use changes from 2017 to 2025 using Sentinel-2 and modeled 2030-2035 growth.",
+    "Found built-up land grew while bare ground shrank; growth clustered heavily near roads.",
+    "Provides data to help manage urban growth and protect agricultural land sustainably."
    ],
    "plain": {
-    "question": "How can city climate goals become binding rules in urban planning?",
-    "method": "Mapped ecosystem services, found vulnerable areas, and tested land actions in Turin.",
-    "finding": "Three land actions are spatially feasible and fit existing municipal plans.",
-    "why": "It helps cities turn broad climate policies into actual binding legal rules."
+    "question": "How do cities and nature change over time in dry regions, and what will they look like next?",
+    "method": "Used satellite pictures from different years and computer models to track and predict land changes.",
+    "finding": "Cities grew larger and closer to roads, while bare land and some farm fields shrank.",
+    "why": "This helps local leaders plan where cities should grow without ruining natural resources."
    },
    "full": {
-    "explainer": "Cities often struggle to turn big climate goals into real-world rules. This paper looks at how European cities use a tool called a Climate City Contract. To make these contracts useful, the authors created a step-by-step method. First, they map nature's benefits, like cooling, and find hotspots where people are most vulnerable. Second, they combine these findings to find priority areas. Third, they connect these climate actions to local building and land rules using a special matrix. They tested this idea in Turin, Italy, focusing on a neighborhood with high vulnerability and low environmental quality. They checked three specific land actions: planting trees, adding green roofs, and removing pavement. Their tests showed these actions can work within current city rules and could absorb about 190 tons of carbon dioxide per year. However, the study notes that success relies heavily on private owners, and warns that poorly planned greening could cause problems in vulnerable places.",
+    "explainer": "This paper looks at how land use has changed in a dry region of Saudi Arabia and predicts what it will look like in the future. The researchers used high-resolution satellite images from 2017, 2021, and 2025 to study seven different types of land cover. They checked how land types changed and how these shifts related to roads and natural water channels, known as wadis. Between 2017 and 2025, city areas and rangelands grew larger, while bare ground and farmlands shrank. Urban growth happened mostly near existing cities and roads rather than wadis. Using these past trends, the researchers built a computer model to simulate future growth. When they tested the model against the real 2025 map, it matched overall city growth well, though it had some trouble predicting the exact spots of new buildings. Their future projections show cities continuing to expand by 2030 and 2035. This work gives useful information for managing urban sprawl and protecting farmland.",
     "caveats": [
-     "Method depends heavily on private actors.",
-     "Risk of maladaptation in vulnerable neighborhoods."
+     "The validation model showed uncertainty in predicting the exact locations of new urban development.",
+     "Cropland declined by approximately 70 km2, but local drivers of this specific loss are not detailed."
     ],
     "jargon": [
      {
-      "term": "Climate City Contracts",
-      "definition": "Structured frameworks used by local governments for their climate-neutrality commitments."
+      "term": "LULC",
+      "definition": "Land use and land cover, describing what is physically on the Earth's surface and how humans use it."
      },
      {
-      "term": "Ecosystem service",
-      "definition": "Benefits that humans freely gain from the natural environment and properly functioning ecosystems."
+      "term": "CA-Markov modelling",
+      "definition": "A computer method that combines spatial rules and historical transition rates to predict future land changes."
      },
      {
-      "term": "Maladaptation",
-      "definition": "Changes that unintentionally increase vulnerability to climate change rather than reducing it."
+      "term": "Wadis",
+      "definition": "Dry riverbeds or valleys that can temporarily hold water after rare rainfalls in arid regions."
+     },
+     {
+      "term": "Figure of Merit",
+      "definition": "A statistical measure used to evaluate the accuracy and agreement of a land-change prediction model."
      }
     ],
-    "fit": "Demonstrates how to link ecosystem service mapping with municipal regulations, useful for turning spatial assessments into planning policy."
+    "fit": "Demonstrates methods for tracking land-cover change and modeling future urban expansion in arid, data-scarce settings."
    },
    "thesis": {
-    "why": "Connects spatial ecosystem service mapping to regulatory planning systems, offering a model for how environmental assessments can actually change binding urban rules.",
-    "action": "Check how their condition-property matrix translates spatial priorities into enforceable legal planning instruments.",
+    "why": "It applies remote sensing and spatial modeling in an arid setting, mirroring tools needed for analyzing rapid urban changes in data-scarce contexts.",
+    "action": "Check how they handled spatial validation metrics and transition probabilities in the full text.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How does a framework tested in a wealthy European city translate to data-scarce, informal Global South settings?",
-    "evidence": "The study applies its framework to Turin, Italy, within the EU Mission for Climate-Neutral and Smart Cities, relying on formal municipal data and regulations.",
-    "limit": "The abstract provides no evidence that this regulatory integration approach works in informal settlements or data-scarce environments.",
-    "check": "Review the full paper to see if the regulatory integration methods require formal land ownership and institutional capacity."
+    "question": "How reliable are spatial predictions when the model's location accuracy metric is low?",
+    "evidence": "The abstract notes an overall built-up agreement of 96.02%, but a Figure of Merit of only 31.1%, indicating uncertainty in exact locations.",
+    "limit": "The abstract does not explain how this location uncertainty affects future urban policy recommendations.",
+    "check": "Verify how the authors interpret the low Figure of Merit when discussing future spatial projections."
    },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1016/j.ecoser.2017.02.021",
+   "relevance": 4,
+   "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
    "source": {
-    "url": "https://doi.org/10.1016/j.landusepol.2026.108450",
-    "doi": "https://doi.org/10.1016/j.landusepol.2026.108450",
-    "venue": "Land Use Policy",
-    "date": "2026-12-08",
+    "url": "https://doi.org/10.3390/geographies6040136",
+    "doi": "https://doi.org/10.3390/geographies6040136",
+    "venue": "Geographies",
+    "date": "2026-12-14",
     "authors": [
-     "Matteo Giacomelli",
-     "Beatrice Mosso",
-     "Irene Carrozzo",
-     "Stefano Salata",
-     "Ettore Francesco Bompard",
-     "Andrea Arcidiacono"
+     "Ragab Rabeiy",
+     "Abdullah S. Alnasser"
     ],
-    "n_authors": 6,
+    "n_authors": 2,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7164945534",
-   "title": "A new glacier inventory for the Karakoram (and adjacent high-mountain regions) from ZY-3 and Sentinel-2: mapping challenges and analysis of glacier morphology and debris patterns",
-   "headline": "New Karakoram glacier inventory mapped using ZY-3 & Sentinel-2",
+   "id": "W7252289963",
+   "title": "Ecosystem services provided by crop-pasture rotation in integrated crop-livestock systems",
+   "headline": "Crop-pasture rotation benefits ecosystem services",
    "bullets": [
-    "Created KAHGI glacier inventory using ZY-3 and Sentinel-2 data with manual refinement.",
-    "Mapped 15,111 glacier units covering 19,612 km2 with 3.7% boundary uncertainty.",
-    "Provides vital regional datasets for assessing glacier change and morphometry."
+    "Systematically reviewed integrated crop-livestock systems using multiple databases.",
+    "Found benefits like better soil, reduced erosion, and enhanced nutrient cycling.",
+    "Reintegrating fallow land boosts food production and ecosystem services."
    ],
    "plain": {
-    "question": "How can we map glaciers accurately in tough mountain areas with lots of rock debris and snow?",
-    "method": "Used very clear satellite images, computer predictions, and human checks to map glaciers.",
-    "finding": "Found 15,111 glaciers covering over 19,000 square kilometers, with a small mapping error.",
-    "why": "Helps scientists track melting ice and water resources accurately in mountains."
+    "question": "What are the benefits and challenges of reconnecting livestock and crops on the same land?",
+    "method": "A systematic review of existing research literature from major databases.",
+    "finding": "Rotating crops and pastures improves soil, reduces erosion, and increases food production.",
+    "why": "It helps make farming more productive and sustainable without using new land."
    },
    "full": {
-    "explainer": "Accurate maps of glaciers are very important for measuring how ice changes over time, guessing how much water is stored in ice, and checking future meltwater supplies. However, mapping glaciers is tricky in rugged mountain places where rocks cover the ice, seasonal snow hides boundaries, and image quality is limited. To solve this, researchers built a new glacier inventory called KAHGI for the Karakoram and nearby high-mountain regions. They used very sharp satellite images from Ziyuan-3 and Sentinel-2, a detailed elevation map, and computer predictions. Because machines struggle with debris and snow, humans carefully checked and fixed the boundaries. The final inventory includes over 15,000 glaciers. When compared to older inventories, this new map shows smaller glacier areas, which could mean the glaciers shrank or that the mapping methods were simply better. The authors also found that rocky debris sits mostly on lower, flatter parts of the glaciers. This new dataset helps researchers study glacier shape and track changes over time.",
+    "explainer": "In many developed farming regions, growing crops and raising livestock have become completely separated. This leaves large areas of farmland sitting empty and unused for parts of the year. This paper reviews the practice of combining crops and pastures together again in what are called integrated crop-livestock systems. The authors looked at previous studies from various research databases to understand how this reconnection affects the environment and food production. They found that rotating crops with pastures brings many positive results. These include better soil health, improved nutrient cycling, less soil erosion, protection for pollinators, and higher overall crop and livestock yields. However, the study also notes that a lack of proper infrastructure, education, and market access can make it hard for farmers to adopt this practice on a large scale. Ultimately, putting unused fallow land back to work can increase food supply and improve environmental benefits without needing to clear any new land.",
     "caveats": [
-     "Differences from older inventories might be due to real shrinkage, mapping methods, snow, or debris interpretation.",
+     "Lack of infrastructure and skills hinders adoption.",
      "Not stated"
     ],
     "jargon": [
      {
-      "term": "Supraglacial debris",
-      "definition": "Rock and dirt material sitting on top of a glacier."
+      "term": "Agroecosystems",
+      "definition": "Managed ecosystems used primarily for producing food, fiber, and other agricultural products."
      },
      {
-      "term": "DEM",
-      "definition": "Digital Elevation Model; a 3D digital map of the earth's terrain surface."
+      "term": "Biogeochemistry",
+      "definition": "The study of how chemical elements move through biotic and abiotic parts of Earth."
      },
      {
-      "term": "Morphometry",
-      "definition": "The measurement and mathematical analysis of the shape of landforms."
+      "term": "Ecosystem services",
+      "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
+     },
+     {
+      "term": "Nitrate leaching",
+      "definition": "The loss of water-soluble plant nutrients from the soil into deeper groundwater."
      }
     ],
-    "fit": "Provides high-mountain and semi-arid data, remote sensing methods, and land-cover change validation techniques."
+    "fit": "Connects to peri-urban agriculture, land-cover change, and ecosystem service delivery, though focused on rural agriculture."
    },
    "thesis": {
-    "why": "It shares remote sensing, accuracy assessment, and spatial data handling methods that relate to land-cover change validation.",
-    "action": "Check how they performed the independent boundary uncertainty assessment for land-cover mapping.",
-    "relationship": "method"
+    "why": "Provides a reference for how agricultural land-cover management influences ecosystem service delivery, though the focus is on rural agriculture rather than urban Kabul.",
+    "action": "Check if agricultural management parallels peri-urban farming practices in the student's study area.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "How do you separate actual physical changes in land cover from differences caused by mapping methods and human corrections?",
-    "evidence": "The abstract notes that differences from older inventories might arise from real shrinkage, identification issues, snow conditions, or debris interpretation.",
-    "limit": "The abstract does not give a definitive causal proof for why their mapped area is smaller than older inventories.",
-    "check": "Read the full paper to see the exact steps used for the independent assessment of boundary uncertainty."
+    "question": "How does a review on rural agricultural rotations inform urban environmental planning in semi-arid cities?",
+    "evidence": "The abstract focuses entirely on rural crop-pasture integration and agricultural agroecosystems.",
+    "limit": "The abstract does not provide spatial modelling data, urban contexts, or transferability methods for cities like Kabul.",
+    "check": "Verify if the full text offers landscape management frameworks applicable to peri-urban zones."
    },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
+   "relevance": 1,
+   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
    "source": {
-    "url": "https://doi.org/10.5194/tc-20-7447-2026",
-    "doi": "https://doi.org/10.5194/tc-20-7447-2026",
-    "venue": "The Cryosphere",
-    "date": "2026-12-10",
+    "url": "https://doi.org/10.1016/j.agsy.2026.105121",
+    "doi": "https://doi.org/10.1016/j.agsy.2026.105121",
+    "venue": "Agricultural Systems",
+    "date": "2026-12-14",
     "authors": [
-     "Xin Yang",
-     "Shiyin Liu",
-     "Fuming Xie",
-     "Jinyue Wei",
-     "Jun Zhou",
-     "Yunpeng Duan"
+     "José Carlos Batista Dubeux",
+     "M. A. Lira",
+     "Igor L. Bretas",
+     "Ana Cláudia Ruggieri",
+     "Márcio Vieira da Cunha",
+     "Liza Garcia"
     ],
-    "n_authors": 11,
+    "n_authors": 13,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7225879973",
-   "title": "Rancang Bangun Dan Evaluasi Antarmuka WebGIS Kebakaran Lahan Biak 2026",
-   "headline": "Evaluating WebGIS for Biak Island Land Fires",
+   "id": "W7248766825",
+   "title": "From coral to sand: Multi-decadal degradation of a fringing reef system in Yoron Island, Central Ryukyus, Japan",
+   "headline": "Multi-decadal reef degradation on Yoron Island",
    "bullets": [
-    "Developed and evaluated a bilingual WebGIS for 2026 Biak Island land fire data.",
-    "Found Version A scored 3.86 and Version B scored 3.71 out of 5 from 14 respondents.",
-    "Informs public spatial information dissemination and user-friendly interface design."
+    "Tracked multi-decadal changes in a fringing reef system in Yoron Island, Japan.",
+    "Found multi-decadal degradation of the reef system from coral to sand.",
+    "Highlights long-term ecological decline in a specific island reef environment."
    ],
    "plain": {
-    "question": "How can we build and test a web map for land fires on Biak Island?",
-    "method": "Built two versions of a web map using various weather and satellite data, then tested them with a survey and speed tests.",
-    "finding": "Both versions performed well in speed tests, and users rated them similarly on a five-point scale.",
-    "why": "It helps share important fire data with the public and improve online map design."
+    "question": "How did the fringing reef system in Yoron Island change over many decades?",
+    "method": "Not stated in the abstract.",
+    "finding": "The reef system degraded from coral to sand over multiple decades.",
+    "why": "It shows long-term environmental decline in a specific marine area."
    },
    "full": {
-    "explainer": "During the 2026 dry season, Biak Island faced land fires made worse by El Niño, but public spatial data was hard to find. This study looks at creating a web-based geographic information system, or WebGIS, to share spatial data about these fires. The researchers processed various datasets—such as rainfall, weather indexes, satellite hotspots, and burned-area indices—using Python and Google Earth Engine. They published two versions of a static site in English and Indonesian. To see how well they worked, they measured page load times and compared them against other dashboards, alongside a 14-person survey. The results showed that both versions made a moderate number of server requests compared to other platforms. Users gave Version A a score of 3.86 and Version B 3.71 out of five. The study recommends avoiding maps that cover phone navigation, matching the initial language to the user's browser, and making explanations simpler for everyday users.",
+    "explainer": "This study looks at a fringing reef system on Yoron Island in the Central Ryukyus of Japan. The researchers investigated how this marine environment changed over many decades. According to the abstract, the main finding is a severe, multi-decadal degradation of the reef system. Specifically, the area shifted from being dominated by coral to being dominated by sand. This highlights a significant long-term decline in the local ecosystem. The abstract is very brief and does not mention the specific methods used to track these changes, the exact drivers behind the degradation, or any broader policy implications. However, it clearly documents the physical transformation of the seafloor habitat over time in this specific part of Japan.",
     "caveats": [
-     "Survey sample size was small, involving only 14 respondents.",
-     "Not stated whether the tested interface differences significantly altered user data comprehension beyond general satisfaction scores."
+     "Methods and specific drivers of degradation are not stated.",
+     "Exact timeframes and data sources are not stated."
     ],
     "jargon": [
      {
-      "term": "WebGIS",
-      "definition": "A geographic information system that uses web technologies to share and view maps online."
-     },
-     {
-      "term": "CHIRPS",
-      "definition": "A rainfall dataset combining satellite imagery and ground station data."
-     },
-     {
-      "term": "NDVI",
-      "definition": "An index calculated from satellite imagery to measure green vegetation density."
-     },
-     {
-      "term": "Burned-area indices",
-      "definition": "Mathematical formulas applied to satellite images to detect areas affected by fire."
+      "term": "fringing reef",
+      "definition": "A coral reef that lies close to or directly borders the shoreline."
      }
     ],
-    "fit": "Demonstrates remote sensing data processing and spatial portal evaluation, relevant to spatial data dissemination."
+    "fit": "Not directly relevant to urban ecosystem services in the Global South or Kabul, as it focuses on marine coral reef degradation in Japan."
    },
    "thesis": {
-    "why": "The paper uses remote sensing indices and spatial data processing tools, which parallel technical methods for spatial analysis, though it focuses on a fire web portal rather than ecosystem services.",
-    "action": "Check how they processed remote sensing data in Google Earth Engine for potential workflow ideas.",
+    "why": "This paper studies long-term environmental degradation, but it focuses on marine coral reefs rather than urban terrestrial ecosystem services or the Global South.",
+    "action": "Check if any land-cover change or coastal urban pressures are discussed in the full text.",
+    "relationship": "unclear"
+   },
+   "critical": {
+    "question": "How does a purely marine study on coral degradation relate to terrestrial urban planning in semi-arid settings?",
+    "evidence": "The abstract focuses exclusively on the multi-decadal degradation of a fringing reef system from coral to sand on Yoron Island, Japan.",
+    "limit": "The abstract does not mention urban development, land-cover change frameworks, or ecosystem services relevant to land-based planning.",
+    "check": "Verify whether the full paper discusses land-based drivers or runoff that connect coastal marine changes to terrestrial human activities."
+   },
+   "relevance": 1,
+   "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
+   "source": {
+    "url": "https://doi.org/10.1016/j.rsma.2026.105775",
+    "doi": "https://doi.org/10.1016/j.rsma.2026.105775",
+    "venue": "Regional Studies in Marine Science",
+    "date": "2026-12-09",
+    "authors": [
+     "Pingkan Mayestika Afgatiani",
+     "Ryuichi Shinjo",
+     "タツオ ナカイ"
+    ],
+    "n_authors": 3,
+    "open_access": false,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7251918014",
+   "title": "Supply–Demand Mismatches in Urban Cooling Services and Identification of Priority Urban Blocks for Intervention: A Case Study of Urban Lanzhou",
+   "headline": "Cooling supply and demand mismatch in Lanzhou",
+   "bullets": [
+    "Combined remote sensing and spatial data to assess urban cooling supply and demand.",
+    "Found that 63.8% of high-heat-demand blocks suffered from low cooling supply.",
+    "Helps target green-blue infrastructure investments to protect vulnerable residents."
+   ],
+   "plain": {
+    "question": "Where do city areas need cooling the most and where is it actually cool?",
+    "method": "Used maps, satellite data, and population numbers to measure heat and cooling needs.",
+    "finding": "Many areas with high heat needs had very little natural cooling supply.",
+    "why": "This helps cities place trees and water features where people need them most."
+   },
+   "full": {
+    "explainer": "This paper looks at how cities can deal with urban heat by studying the mismatch between where cooling is supplied by nature and where people need it. Focusing on Lanzhou, a river-valley city in China, the researchers combined satellite data, land-use maps, population stats, and point-of-interest data. They used buffers around water and greenery, called blue-green spaces, to see how well they cool the area. They also built a demand index using hazard, exposure, and vulnerability. By looking at blocks and grids, they sorted areas into categories of supply and demand. They found that natural cooling was mainly found near rivers and edges, while high demand was clustered in the center. A large share of high-demand areas lacked enough cooling. High-priority areas held many residents and heat-sensitive people. The study used daytime summer temperatures to help planners choose where to put green-blue infrastructure.",
+    "caveats": [
+     "The study uses daytime land surface temperatures from three summer days.",
+     "It does not directly quantify reductions in air temperature.",
+     "It does not directly quantify reductions in residents' heat exposure."
+    ],
+    "jargon": [
+     {
+      "term": "Blue-green spaces",
+      "definition": "Natural water areas, woodland, grassland, and farmland that help cool urban environments."
+     },
+     {
+      "term": "Multiring buffer analysis",
+      "definition": "A method to measure cooling intensity and distance radiating outward from natural spaces."
+     },
+     {
+      "term": "Land surface temperature",
+      "definition": "How hot the ground or surface of the earth feels when measured by satellite remote sensing."
+     }
+    ],
+    "fit": "It matches methods for urban cooling services, heat mitigation, and spatial targeting of green-blue infrastructure."
+   },
+   "thesis": {
+    "why": "It shows how to map supply-demand mismatches for urban cooling services, helping prioritize interventions for vulnerable populations.",
+    "action": "Check how they scaled their demand index across different urban blocks.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Does user interface benchmarking for a fire map translate to improving ecological planning or service delivery in urban contexts?",
-    "evidence": "The abstract evaluates WebGIS interface loading times, feature matrices, and user survey scores for land fire data on Biak Island.",
-    "limit": "The abstract does not establish any link between the tested map interfaces and long-term environmental planning or ecosystem services.",
-    "check": "Verify if the full paper offers transferable code or lessons for spatial data portals that could apply to urban environmental planning."
+    "question": "Does daytime surface temperature accurately reflect the actual heat exposure experienced by vulnerable residents?",
+    "evidence": "The study explicitly notes it uses daytime land surface temperatures from three summer days and does not directly quantify air temperature reductions or actual heat exposure.",
+    "limit": "It cannot establish true human heat exposure or actual air temperature changes from surface temperature metrics alone.",
+    "check": "Verify how the demand index weights hazard, exposure, and vulnerability components."
    },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
+   "relevance": 4,
+   "watch": null,
    "source": {
-    "url": "https://doi.org/10.58602/jaiti.v4i4.448",
-    "doi": "https://doi.org/10.58602/jaiti.v4i4.448",
-    "venue": "Journal of Artificial Intelligence and Technology Information (JAITI)",
-    "date": "2026-12-18",
+    "url": "https://doi.org/10.3390/su182412724",
+    "doi": "https://doi.org/10.3390/su182412724",
+    "venue": "Sustainability",
+    "date": "2026-12-12",
     "authors": [
-     "Daniel Sande Bona",
-     "Tindia Febriyati",
-     "Hence Sahusilawane"
+     "Jian Jun Cheng",
+     "Ding Li",
+     "Jinglei E"
     ],
     "n_authors": 3,
     "open_access": true,
@@ -212,132 +270,379 @@
    }
   },
   {
-   "id": "W7250725630",
-   "title": "Ecology of Mountainous Forests in Italy with a Complex Land Use History: Implications for Sustainable Resource Management",
-   "headline": "Alpine forests show reforestation and recovery",
+   "id": "W7250386667",
+   "title": "Rethinking urban land dynamics: integrative pathways for climate resilience and socio-environmental justice",
+   "headline": "Urban land research is split into two disconnected groups",
    "bullets": [
-    "Used field data, FAO datasets, and GIS to track land-cover changes in Italy from 2000 to 2020.",
-    "Found a 58.78% drop in grasslands, a 212% rise in sparse vegetation, and slowing reforestation.",
-    "Shows how geospatial intelligence and SDG indicators help create predictive conservation models."
+    "Mapped 6796 records on urban land dynamics to study research trends.",
+    "Found a field split into separate measurement and social science groups.",
+    "Shows that social justice and tenure are missing from core vocabularies."
    ],
    "plain": {
-    "question": "How did mountain land cover and ecosystem resilience change in Italy from 2000 to 2020?",
-    "method": "Combined fieldwork, historical data, and computer mapping to track landscape shifts over time.",
-    "finding": "Grasslands shrank by nearly 59%, sparse vegetation doubled, and forests showed steady recovery.",
-    "why": "This helps experts build better computer models for protecting nature and managing resources."
+    "question": "How is urban land research structured and what topics are studied?",
+    "method": "The authors mapped and analyzed nearly 6800 scientific records.",
+    "finding": "The field is split into two groups: one measures land, one studies social processes.",
+    "why": "Crucial topics like social justice and informal housing are missing from core discussions."
    },
    "full": {
-    "explainer": "This study looks at how mountain landscapes in the Alps changed between 2000 and 2020. The researchers built a special computer pipeline that brings together field observations, historical records from the Food and Agriculture Organization, and geographic mapping tools. By treating landscape changes as a complex data problem, they spotted major shifts in the environment. Most notably, they found that grasslands decreased by nearly 59 percent, while sparse vegetation more than doubled, growing from 673 to over 1,427 square kilometers. They also tracked the annual rate of forest growth, which slowed down slightly, showing a shift toward forest recovery. Other features like snow-covered areas and shrubs stayed relatively stable. Ultimately, this work shows that combining mapping tools with sustainability indicators can turn raw environmental data into reliable models to help plan for conservation and resource management.",
+    "explainer": "To understand how the field of urban land dynamics is evolving, researchers mapped and analyzed 6,796 published records. The study discovered that the field is split into two weakly connected communities: one group focuses on measuring physical land, while the other interprets social processes. Furthermore, crucial concepts like land tenure, informal settlements, and environmental justice are missing from the core vocabulary of these studies. When looking at timeline trends, the framing around climate change grew significantly from 41.5 percent to 64.7 percent of publications since 2006, whereas demographic framing dropped by half. In terms of methods, measurement-based approaches appear in the vast majority of the corpus at 69.5 percent, while interpretive methods make up only 8.4 percent. This highlights a heavy reliance on physical measurement over social interpretation in current urban research.",
     "caveats": [
-     "The study focuses specifically on Italian Alpine mountainous domains.",
-     "Not stated how local climate variations directly caused specific land cover shifts."
+     "Tenure, informality and environmental justice are absent from the core vocabulary.",
+     "Not stated how records were filtered or which databases were searched beyond the total count."
     ],
     "jargon": [
      {
-      "term": "Multimodal data pipeline",
-      "definition": "A system that combines different types of data sources, like fieldwork and maps, for analysis."
+      "term": "Epistemic communities",
+      "definition": "Groups of researchers or experts who share common ways of understanding and studying topics."
      },
      {
-      "term": "Geospatial intelligence",
-      "definition": "The collection and analysis of data related to geographic locations using mapping tools."
-     },
-     {
-      "term": "Regime transition",
-      "definition": "A shift from one stable state or pattern of an ecosystem to another."
+      "term": "Corpus",
+      "definition": "A large collection of written texts or scientific documents used for analysis."
      }
     ],
-    "fit": "It provides a GIS and spatial modeling method to track land-cover change and ecosystem recovery, though based in European mountains."
+    "fit": "Highlights the gap between physical measurement and social processes, directly relevant to combining ecosystem services with social justice."
    },
    "thesis": {
-    "why": "It demonstrates GIS-based land-cover tracking and time-series modeling, which relates to land-change validation and spatial analysis techniques.",
-    "action": "Check how they handled land-cover classification accuracy in mountainous terrain.",
-    "relationship": "method"
+    "why": "It shows whether your focus on informality and social-ecological systems bridges a known gap between physical land measurement and social science.",
+    "action": "Check if your literature review bridges the split between physical land measurement and social interpretation.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "Can a spatial data pipeline applied to Italian mountains be reliably transferred to semi-arid, conflict-affected settings like Kabul?",
-    "evidence": "The study relies heavily on longitudinal FAO datasets and long-term Alpine monitoring infrastructure that may not exist in data-scarce regions.",
-    "limit": "The abstract does not provide details on how data scarcity or urban pressures are handled in the model.",
-    "check": "Verify if the data pipeline requires high-resolution inputs unavailable in the Global South."
+    "question": "Does the split between physical measurement and social science apply specifically to the Global South?",
+    "evidence": "The abstract notes that tenure, informality, and environmental justice are missing from the core vocabulary across 6796 records.",
+    "limit": "The abstract does not specify how this epistemic split manifests in the Global South or in conflict-affected cities like Kabul.",
+    "check": "Verify whether the 6796 mapped records include regional breakdowns for the Global South or data-scarce settings."
    },
-   "relevance": 2,
+   "relevance": 4,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.32569/resilience.1781755",
-    "doi": "https://doi.org/10.32569/resilience.1781755",
-    "venue": "Resilience",
-    "date": "2026-12-12",
+    "url": "https://doi.org/10.1038/s42949-026-00497-9",
+    "doi": "https://doi.org/10.1038/s42949-026-00497-9",
+    "venue": "npj Urban Sustainability",
+    "date": "2026-12-11",
     "authors": [
-     "Polina Lemenkova"
+     "Sorin Avram",
+     "Luminița Chivu",
+     "Irina Onţel",
+     "Sanda Roșca"
     ],
-    "n_authors": 1,
+    "n_authors": 4,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7251109889",
-   "title": "Systematic Review of the Asian Houbara Bustard (Chlamydotis macqueenii) in Pakistan",
-   "headline": "Review on the Asian Houbara Bustard in Pakistan",
+   "id": "W7251318319",
+   "title": "Geospatial Assessment of Urban Sprawl in Ibadan, Oyo State, Nigeria",
+   "headline": "Ibadan built-up areas doubled from 2010 to 2025",
    "bullets": [
-    "Reviewed 39 studies over three decades using PRISMA to assess Houbara Bustard trends.",
-    "Found severe population declines due to hunting and desert habitat fragmentation.",
-    "Highlights the critical need for cross-boundary conservation and urgent protection."
+    "Mapped land cover change in Ibadan using GEE and Random Forest.",
+    "Found built-up areas doubled, with edge expansion dominating at 60%.",
+    "Informs urban planning and highlights risks to ecosystem services."
    ],
    "plain": {
-    "question": "What are the population trends and conservation needs of the migratory Asian Houbara Bustard in Pakistan?",
-    "method": "A systematic review that collected and summarized 39 past studies following the PRISMA protocol.",
-    "finding": "The bird's population has dropped severely because of hunting and loss of desert habitats.",
-    "why": "It shows that without urgent protection and cross-border cooperation, the bird may disappear from Pakistan."
+    "question": "How did urban sprawl spread in Ibadan and what will it look like in 2035?",
+    "method": "Used satellite images and computer models to track and forecast city growth.",
+    "finding": "City buildings more than doubled, destroying plants and farm land.",
+    "why": "It helps city planners see how rapid growth harms nature and infrastructure."
    },
    "full": {
-    "explainer": "This paper provides a systematic review of the Asian Houbara Bustard, a migratory bird that spends its winters in the deserts of Pakistan. By analyzing 39 studies published over the past three decades using the PRISMA protocol, the authors looked at population trends, ecological needs, migration paths, physiology, and conservation efforts. Because the studies varied greatly in their design, the researchers summarized the findings narratively instead of using a statistical meta-analysis. The review reveals that the bird has suffered severe population declines driven by over-hunting, habitat degradation, and increasing desert fragmentation caused by agriculture and infrastructure. Migration studies highlight strong connections to breeding sites in Kazakhstan, Uzbekistan, and western China, pointing to a need for international cooperation. Other research covered seasonal hormone changes and disease in the birds. Conservation measures, such as breeding programs and protected areas, have had mixed results. Ultimately, the paper warns that the species faces possible local extinction in Pakistan unless urgent and decisive conservation actions are taken.",
+    "explainer": "This paper looks at how the city of Ibadan in Nigeria grew rapidly between 2010 and 2025, and predicts where it will expand by 2035. The researchers used cloud computing to analyze satellite images. They combined vegetation and built-up indexes with a machine learning classification tool to map how land use changed over time. They also used a specific typology to figure out if new growth filled in empty spaces inside the city, expanded outward from the edges, or leaped far out into the countryside. A predictive computer model was then used to forecast future risks. The results show that built-up areas more than doubled, mostly through edge expansion where the city pushes outward into peri-urban zones. This rapid growth caused a heavy loss of vegetation and farm land, which makes the area more vulnerable to flooding and urban heat islands. If current trends continue, outward sprawl will keep threatening local ecosystem services and critical infrastructure. The study gives planners a useful digital framework for tracking urban growth.",
     "caveats": [
-     "Included studies were too heterogeneous in design for statistical pooling.",
-     "Lack of recent, standardized nationwide surveys limits current population status assessment."
+     "Vegetation health dynamics and flood or heat vulnerabilities are indicated by NDVI drops, not direct measurements of flood depth or temperature.",
+     "Projections rely on a business-as-usual scenario."
     ],
     "jargon": [
      {
-      "term": "PRISMA protocol",
-      "definition": "A structured set of rules for reporting systematic reviews and meta-analyses transparently."
+      "term": "Google Earth Engine",
+      "definition": "A cloud-based platform for analyzing petabytes of satellite imagery and geospatial datasets."
      },
      {
-      "term": "meta-analysis",
-      "definition": "A statistical method combining results from multiple independent studies to find an overall effect."
+      "term": "NDVI",
+      "definition": "Normalized Difference Vegetation Index; a satellite measure used to assess plant health and greenness."
      },
      {
-      "term": "extirpation",
-      "definition": "The local extinction of a species from a specific geographic area."
+      "term": "Cellular Automata-Markov",
+      "definition": "A hybrid computer model used to simulate and predict future land-cover changes over time."
+     },
+     {
+      "term": "Leapfrog development",
+      "definition": "A pattern of urban sprawl where new development jumps far past existing built-up areas into open land."
      }
     ],
-    "fit": "Not directly focused on urban ecosystem services, but touches on habitat loss from development and regional conservation planning frameworks."
+    "fit": "Connects Global South urban sprawl, land-cover change, and peri-urban agricultural loss relevant to environmental planning."
    },
    "thesis": {
-    "why": "The paper deals with habitat fragmentation from development and conservation planning, which parallels spatial land-cover change and ecosystem protection concerns.",
-    "action": "Check how the review defines habitat degradation and fragmentation from infrastructure development.",
+    "why": "It shows how rapid Global South urban expansion consumes peri-urban agriculture and alters vegetation health, mirroring pressures seen in rapidly developing cities.",
+    "action": "Check how they validated the future land-cover change projections.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How can habitat fragmentation threats be properly evaluated without current, standardized nationwide surveys?",
-    "evidence": "The abstract explicitly states that the lack of recent, standardized nationwide surveys limits assessment of the species' current population status.",
-    "limit": "It is impossible to establish the exact current population numbers or precise local extinction rates from this abstract alone.",
-    "check": "Verify how the paper substantiate habitat threats if comprehensive, recent population surveys are lacking."
+    "question": "Does a drop in mean NDVI directly prove increased vulnerability to urban flooding and heat islands?",
+    "evidence": "The abstract claims that a decline in mean NDVI in peri-urban zones indicates increased vulnerability to urban flooding and heat islands.",
+    "limit": "The abstract does not provide direct hydrological or thermal measurements to prove actual flood events or temperature increases.",
+    "check": "Verify if the paper includes direct validation data for flood and heat risks alongside the vegetation index drops."
    },
-   "relevance": 1,
+   "relevance": 4,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.17582/journal.pjf/2026/76.2.67.88",
-    "doi": "https://doi.org/10.17582/journal.pjf/2026/76.2.67.88",
-    "venue": "Pakistan journal of forestry/The Pakistan journal of forestry",
-    "date": "2026-12-12",
+    "url": "https://doi.org/10.64388/ire1726765",
+    "doi": "https://doi.org/10.64388/ire1726765",
+    "venue": "Iconic Research and Engineering Journals",
+    "date": "2026-12-14",
     "authors": [
-     "Ayaz Ahmad",
-     "Barkat Ullah Khan"
+     "Oyewole Citrat Abisoye",
+     "Aderemi Ojo"
     ],
     "n_authors": 2,
     "open_access": true,
     "basis": "abstract"
    }
+  },
+  {
+   "id": "W7250370688",
+   "title": "Impact of Urbanization on Local Biodiversity: A Comparative Study of Ecosystem Health in Delta State",
+   "headline": "Urbanization harms biodiversity and ecosystem health",
+   "bullets": [
+    "Compared urban and less urban areas in Delta State using literature data.",
+    "Urban areas showed more habitat loss, pollution, and lower species richness.",
+    "Shows uncontrolled growth damages vital ecosystem services like flood control."
+   ],
+   "plain": {
+    "question": "How does city growth affect local nature and ecosystem health in Delta State?",
+    "method": "Compared urban and less urban places using past data and literature.",
+    "finding": "City areas had worse habitat destruction, pollution, and fewer species.",
+    "why": "It shows city growth ruins nature and stops important ecosystem benefits."
+   },
+   "full": {
+    "explainer": "This paper looks at how city growth affects local nature and ecosystem health in Delta State, Nigeria. The researchers compared places with high urban development to less urban areas. They looked at species diversity, habitat quality, plants, pollution, and ecosystem function. Using a comparative descriptive approach and existing data, they found that urbanized areas suffer from much more habitat destruction, fragmentation, pollution, and loss of plants. These pressures lead to fewer species and less stable ecosystems. Specifically, wetlands, forests, and water systems near major cities face high risks from expansion. This damage hurts crucial services like flood control, water cleaning, climate control, and soil fertility. The authors conclude that uncontrolled city growth threatens nature, and they suggest better urban planning, green spaces, strict rules, and conservation efforts to protect the environment.",
+    "caveats": [
+     "The study relied on existing ecological data and literature rather than new field collection.",
+     "Not stated whether quantitative modeling software like InVEST was used."
+    ],
+    "jargon": [
+     {
+      "term": "habitat fragmentation",
+      "definition": "The breaking up of natural habitats into smaller, isolated patches."
+     },
+     {
+      "term": "species richness",
+      "definition": "The number of different species present in a specific area."
+     },
+     {
+      "term": "ecosystem resilience",
+      "definition": "The capacity of an ecosystem to recover from disturbances."
+     }
+    ],
+    "fit": "It links Global South urban development to declining biodiversity and ecosystem services, informing broader environmental planning goals."
+   },
+   "thesis": {
+    "why": "It connects urban growth pressures to declining ecosystem services in a Global South context, paralleling regional vulnerabilities studied in Kabul.",
+    "action": "Check how the study defines and measures ecosystem health compared to your chosen indicators.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How can a literature-based comparative study reliably quantify specific biodiversity losses without primary field data?",
+    "evidence": "The abstract states the study draws on existing ecological data and literature to assess varying degrees of urban development.",
+    "limit": "The abstract cannot establish direct causal mechanisms or exact measurements of biodiversity loss across the compared areas.",
+    "check": "Verify the specific data sources and literature used for the comparative assessment."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.64388/ire1726704",
+    "doi": "https://doi.org/10.64388/ire1726704",
+    "venue": "Iconic Research and Engineering Journals",
+    "date": "2026-12-11",
+    "authors": [
+     "N. E. Okwodu",
+     "Bruno",
+     "Ibeabuchi Anwuri",
+     "Edith Urakpo Nwaeze"
+    ],
+    "n_authors": 4,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7250741024",
+   "title": "An uncertainty-driven approach to assessing urban thermal comfort across intra- and inter-city scales: insights from multiple cities",
+   "headline": "Uncertainty in urban thermal comfort mapping",
+   "bullets": [
+    "Used 11 factors and expert weights to map thermal comfort across eight Iranian cities.",
+    "Found that weight choices and standardization scales greatly affect thermal comfort maps.",
+    "Shows why combining maps with weight sensitivity analysis is vital for good planning."
+   ],
+   "plain": {
+    "question": "How do expert choices and map scales change how we measure outdoor heat comfort across cities?",
+    "method": "Combined satellite, census, and weather data with expert weights to map heat comfort in eight cities.",
+    "finding": "Different weight choices and scales change the resulting heat comfort maps, especially in certain cities.",
+    "why": "Helps planners understand that heat comfort maps can change based on how they are calculated."
+   },
+   "full": {
+    "explainer": "As cities grow denser and heat waves increase, researchers study outdoor heat conditions to help with planning. This study looks at eight cities in Iran to map a relative thermal comfort index. Instead of using a direct physiological measure, the authors built a composite index from eleven factors using satellite images, digital elevation models, building data, census figures, and weather records. They used a method based on expert judgments to weigh these different factors and combine them into maps. Because maps can change based on the expert weights chosen and how the data is standardized, the researchers tested what happens when the weights vary. They found that changing weights causes different levels of uncertainty in different cities, depending on how the environmental factors are laid out. Furthermore, standardizing the data across all cities at once produced higher and more uniform values compared to standardizing within each city separately. The authors conclude that maps looking inside a single city help find bad hot spots, while maps comparing multiple cities help contrast different urban areas, and both should always be viewed alongside their sensitivity maps.",
+    "caveats": [
+     "The index is a relative spatial indicator, not a direct physiological measure like PET or UTCI.",
+     "Results depend on the specific judgments of the 15 experts surveyed.",
+     "Not stated whether these findings apply outside of the eight studied Iranian cities."
+    ],
+    "jargon": [
+     {
+      "term": "Thermal comfort index",
+      "definition": "A relative spatial indicator built from environmental and social factors, not a direct body heat measure."
+     },
+     {
+      "term": "Weighted Linear Combination",
+      "definition": "A GIS method that multiplies different factor maps by assigned weights and adds them together."
+     },
+     {
+      "term": "Standardization scale",
+      "definition": "The geographic scope used to normalize data values, either within each individual city or across all cities."
+     },
+     {
+      "term": "Sensitivity analysis",
+      "definition": "Testing how much the final map results change when input weights or parameters are varied."
+     }
+    ],
+    "fit": "Demonstrates spatial modelling, sensitivity analysis, and multi-criteria frameworks useful for urban cooling studies in the Global South."
+   },
+   "thesis": {
+    "why": "It models urban cooling and heat mitigation using spatial data and tests uncertainty, which directly links to the student's methods.",
+    "action": "Check the paper's weight variation steps to see how to run sensitivity analysis on cooling models.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Does relative thermal comfort reliably capture actual human heat stress without physiological validation?",
+    "evidence": "The abstract explicitly states that the thermal comfort index is a relative spatial indicator and not a physiological measure.",
+    "limit": "The abstract cannot establish whether the mapped comfort levels match actual human experiences of heat stress.",
+    "check": "Verify how the authors justify using a relative index instead of standard physiological metrics like UTCI."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.cacint.2026.100561",
+    "doi": "https://doi.org/10.1016/j.cacint.2026.100561",
+    "venue": "City and Environment Interactions",
+    "date": "2026-12-12",
+    "authors": [
+     "Mohammad Karimi Firozjaei",
+     "Hamide Mahmoodi",
+     "Jamal Jokar Arsanjani"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7252065241",
+   "title": "Nature-based solutions for coastal adaptation and climate transition in the Global South: a systematic review of the Brazilian case",
+   "headline": "Review on nature-based solutions in Brazilian cities",
+   "bullets": [
+    "Reviewed literature on nature-based solutions in Brazilian coastal cities.",
+    "Found uneven study distribution and strong governance challenges.",
+    "Argues for better integration of environmental policy and urban planning."
+   ],
+   "plain": {
+    "question": "How are nature-based solutions used in Brazilian coastal cities?",
+    "method": "A systematic review of academic and grey literature following standard guidelines.",
+    "finding": "Studies are unevenly spread, and projects face major governance and political hurdles.",
+    "why": "Helps cities adapt to climate change more fairly and effectively."
+   },
+   "full": {
+    "explainer": "This paper looks at how nature-based solutions are used to tackle climate change in vulnerable coastal regions of the Global South, focusing specifically on Brazil. The authors carried out a systematic review of existing research and reports to see how these environmental projects are carried out, where they are located, and what challenges they face. The results show that studies are unevenly spread across the country, clustering mostly in wealthier southern and southeastern regions, which highlights underlying social and economic inequalities. While ecosystem services are a popular concept, the actual projects are often small-scale efforts that help communities adapt to climate change. However, putting these ideas into practice is difficult due to poor political support, weak institutional teamwork, and conflicts over land use and housing. The paper also notes that traditional knowledge is important but rarely used in formal planning. Ultimately, the authors argue that successful climate adaptation requires blending environmental policies with urban planning and involving local communities more deeply.",
+    "caveats": [
+     "Geographically limited to Brazil's coastal cities.",
+     "Not stated whether findings apply to inland or arid Global South cities."
+    ],
+    "jargon": [
+     {
+      "term": "Nature-based solutions",
+      "definition": "Actions that protect, sustainably manage, and restore natural ecosystems to address societal challenges."
+     },
+     {
+      "term": "Systematic review",
+      "definition": "A structured and transparent method to gather and analyze all available studies on a specific topic."
+     },
+     {
+      "term": "Traditional Ecological Knowledge",
+      "definition": "A cumulative body of knowledge about the environment rooted in indigenous and local communities."
+     }
+    ],
+    "fit": "Provides a Global South perspective on environmental planning challenges, governance issues, and integrating nature into urban areas."
+   },
+   "thesis": {
+    "why": "It addresses urban environmental planning and governance challenges in the Global South, echoing the student's broader contextual themes.",
+    "action": "Check how their governance findings compare to data-scarce or conflict settings like Kabul.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Can findings from Brazilian coastal cities apply to semi-arid, conflict-affected cities like Kabul?",
+    "evidence": "The abstract focuses exclusively on vulnerable coastal regions in Brazil and their specific socio-economic inequalities.",
+    "limit": "It is not established whether these specific governance constraints apply outside coastal Brazil or in data-scarce settings.",
+    "check": "Verify if the full paper discusses transferability of its governance lessons to different types of Global South cities."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1007/s10113-026-02745-1",
+    "doi": "https://doi.org/10.1007/s10113-026-02745-1",
+    "venue": "Regional Environmental Change",
+    "date": "2026-12-14",
+    "authors": [
+     "Nicholas Beloso",
+     "Israa Hanafi Mahmoud",
+     "Angioletta Voghera"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
   }
  ],
- "more": []
+ "more": [
+  {
+   "title": "Scaling marine carbon dioxide removal through coastal ecosystems: a multisectoral approach to nature-based…",
+   "url": "https://doi.org/10.1038/s44183-026-00257-3",
+   "venue": "npj Ocean Sustainability",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Urban Sustainability through Smart Technologies: A Review of Global Practices and Research Progress",
+   "url": "https://doi.org/10.17051/jsies/03.01.05",
+   "venue": "Journal of Smart Infrastructure and Environmental Sustainability",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Artificial Intelligence and the New Global Digital Divide: Technological Dependency, Inequality, and…",
+   "url": "https://doi.org/10.71317/jgst.2.12.2026.1263",
+   "venue": "Journal of Global Social Transformation",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Proximity to Cool Land Covers, Thermal Anisotropy, and the Spatial Organization of Urban Heat in Portland,…",
+   "url": "https://doi.org/10.3390/land15122448",
+   "venue": "Land",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Shaded but Not Cooler: A GIS–Microclimate and Heat-Island Assessment of Pedestrian Heat and Walkability in…",
+   "url": "https://doi.org/10.12688/f1000research.194623.1",
+   "venue": "F1000Research",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Where does heat risk concentrate across Tashkent at the neighborhood scale, and how do constructional…",
+   "url": "https://doi.org/10.31223/x5zr7b",
+   "venue": "EarthArXiv (California Digital Library)",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Native Cacti Shape Rhizosphere Microbial Functionality Across an Edaphic Stress Gradient in Semiarid Soils…",
+   "url": "https://doi.org/10.3390/plants15243921",
+   "venue": "Plants",
+   "date": "2026-12-11"
+  }
+ ]
 }

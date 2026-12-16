@@ -1,64 +1,64 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "lessons": [
   {
-   "id": "60dd1bd34f",
-   "date": "2026-12-14",
-   "term": "Social-ecological systems framework in arid cities",
-   "area": "social-ecological systems framework",
-   "kind": "framework",
-   "definition": "The social-ecological systems framework views human and natural parts of a city as one interconnected, complex system.",
-   "plain": "In an arid city like Kabul, people and nature are closely linked. Nature provides benefits like cooling, but human activities like building informal settlements change the land. This framework helps us study how people and the environment affect each other.",
-   "example": "In an arid city, residents in informal hillside homes rely on nearby urban green spaces for cooling, while their housing growth alters stormwater runoff.",
-   "connects": "It links to the ecosystem service cascade and environmental justice to show how human settlement patterns affect nature benefits.",
-   "why_phd": "It provides the core lens needed to study how urban growth in Kabul alters nature's benefits and impacts human well-being.",
+   "id": "9fbafeda5c",
+   "date": "2026-12-16",
+   "term": "Semi-arid land-cover classification challenges",
+   "area": "land-cover change modeling",
+   "kind": "method",
+   "definition": "Semi-arid land-cover classification groups satellite image pixels into categories despite sparse vegetation and bare soil similarity.",
+   "plain": "In dry places like Kabul, it is hard for satellites to tell the difference between dry soil, sparse grass, and built-up mud bricks because they all look very similar from above. This makes mapping land changes tricky.",
+   "example": "Mapping how informal hillside settlements expand over bare, dry earth in Kabul using satellite data.",
+   "connects": "It connects remote sensing with land-change modeling and urban planning in data-scarce regions.",
+   "why_phd": "Accurate maps are needed to measure ecosystem services like cooling, but classification errors can ruin your models.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What two main parts does the social-ecological systems framework connect?",
-     "a": "Human societies and natural ecosystems, viewing them as a single, interdependent system."
+     "q": "Why is classifying land cover hard in semi-arid areas?",
+     "a": "Bare soil and sparse vegetation look very similar in satellite images."
     },
     {
-     "q": "Why is this framework useful for studying cities like Kabul?",
-     "a": "It helps us understand how rapid settlement changes and nature interact in data-scarce settings."
+     "q": "What data source is typically used for this classification?",
+     "a": "Satellite imagery and remote sensing data."
     }
    ],
-   "search": "social-ecological systems framework arid cities"
+   "search": "semi arid land cover classification"
   },
   {
-   "id": "b1d94e2720",
-   "date": "2026-12-14",
-   "term": "Spatial autocorrelation",
+   "id": "21dfd557b5",
+   "date": "2026-12-16",
+   "term": "Chi-square test of independence",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Spatial autocorrelation measures how much nearby locations have similar or dissimilar values for a specific variable.",
-   "plain": "Imagine mapping urban temperatures. Nearby neighborhoods usually have similar temperatures because weather and buildings overlap. Spatial autocorrelation is the statistical tool we use to measure and confirm this clustering pattern across a map.",
-   "example": "In a dense Global South city like Kabul, green spaces cluster in certain zones, meaning high cooling service levels are not randomly spread but geographically grouped together.",
-   "connects": "It links remote sensing data to landscape configuration and helps avoid statistical errors in spatial modelling.",
-   "why_phd": "Essential for your defence because ignoring spatial clustering leads to false statistical conclusions when analyzing ecosystem services.",
+   "definition": "A statistical test used to determine if there is a significant association between two categorical variables.",
+   "plain": "It helps you see if two categories are linked or independent. For instance, in an urban study, you might test if the type of settlement (formal versus informal) is related to the presence of green space access.",
+   "example": "Testing whether neighborhood type (hillside informal versus formal flatland) is related to whether households report having access to urban nature.",
+   "connects": "It connects spatial statistics and categorical data analysis in environmental planning.",
+   "why_phd": "Vital for testing relationships between categorical settlement types and environmental variables in data-scarce cities.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does positive spatial autocorrelation mean?",
-     "a": "Nearby locations have similar values."
+     "q": "What type of variables does a chi-square test analyze?",
+     "a": "Categorical variables."
     },
     {
-     "q": "Why is it important for mapping ecosystem services?",
-     "a": "It helps account for spatial clustering and prevents statistical errors."
+     "q": "What does the test evaluate?",
+     "a": "Whether two categorical variables are associated or independent."
     }
    ],
-   "search": "spatial autocorrelation urban ecosystem services"
+   "search": "chi square test urban planning"
   }
  ],
- "total_learned": 86,
+ "total_learned": 88,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Semi-arid land-cover classification challenges",
    "Urban heat island microclimate mechanisms",
    "Curve number method in data-scarce regions",
    "InVEST habitat quality model calibration",
-   "GIS-based accessibility metrics for green space"
+   "GIS-based accessibility metrics for green space",
+   "Informal hillside settlement morphology typologies"
   ],
   "stages": [
    "Foundation: understand concepts",
