@@ -326,6 +326,141 @@
   }
  },
  {
+  "id": "W7252555736",
+  "title": "Ecosystem service trade-offs/synergies and zoning enhancement at landscape scale: a case study of Rizhao coastal wetlands, eastern China",
+  "headline": "Wetland zoning and trade-offs in Rizhao, China",
+  "bullets": [
+   "Analyzed ecosystem service trade-offs, synergies, and landscape-scale zoning in Rizhao.",
+   "Mapped coastal wetland service relationships and proposed enhancements for landscape zoning.",
+   "Informs coastal wetland management and spatial planning using service trade-off analyses."
+  ],
+  "plain": {
+   "question": "How do coastal wetland ecosystem services trade off and how can zoning be improved?",
+   "method": "Studied the coastal wetlands of Rizhao using landscape-scale service analysis.",
+   "finding": "Found specific trade-offs and synergies among ecosystem services to enhance zoning.",
+   "why": "Helps improve how coastal areas are managed and protected."
+  },
+  "full": {
+   "explainer": "This paper looks at the coastal wetlands of Rizhao in eastern China. The study investigates how different ecosystem services—the benefits nature provides to people—relate to one another. Specifically, it examines trade-offs, where one service improves while another declines, and synergies, where multiple services improve together at a landscape scale. Based on these findings, the authors suggest ways to enhance landscape zoning. For a researcher studying urban ecosystem services, this work provides an example of how to evaluate service interactions and use those insights to improve spatial planning, even though the study focuses on a coastal wetland in China rather than an urban center like Kabul.",
+   "caveats": [
+    "not stated",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem service trade-offs",
+     "definition": "Situations where the increase in one ecosystem service results in the decrease of another."
+    },
+    {
+     "term": "Synergies",
+     "definition": "Situations where multiple ecosystem services increase or improve together."
+    },
+    {
+     "term": "Landscape scale",
+     "definition": "An analytical perspective covering a broad geographic area containing multiple interacting ecosystems."
+    }
+   ],
+   "fit": "Offers a coastal wetland case study on ecosystem service trade-offs and zoning enhancement, relevant for spatial planning approaches."
+  },
+  "thesis": {
+   "why": "Provides a landscape-scale example of evaluating ecosystem service trade-offs and synergies to inform spatial zoning, offering methodological insights for planning.",
+   "action": "Check how the authors mapped trade-offs to see if their zoning enhancement methods apply to semi-arid or urban contexts.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How transferable are coastal wetland zoning methods to inland, semi-arid, or conflict-affected cities?",
+   "evidence": "The abstract focuses exclusively on coastal wetlands in Rizhao, eastern China, without mentioning urban or semi-arid environments.",
+   "limit": "The abstract does not state the specific metrics, models, or data used to evaluate the trade-offs and zoning enhancements.",
+   "check": "Verify the exact spatial methods and models used to assess trade-offs and how zoning recommendations were derived."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.1007/s10668-026-08376-0",
+   "doi": "https://doi.org/10.1007/s10668-026-08376-0",
+   "venue": "Environment Development and Sustainability",
+   "date": "2026-12-16",
+   "authors": [
+    "Wang Ping",
+    "Tian Tang",
+    "Xiayun Pang",
+    "Jingyuan Li",
+    "Zhaoyi Li"
+   ],
+   "n_authors": 5,
+   "open_access": false,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7221713948",
+  "title": "Land Use/Land Cover Change, Carbon Storage Dynamics, and Future Urban Growth Simulation in Dhaka Metropolitan Area (1994–2044) Using CA-ANN and InVEST Models",
+  "headline": "Urban growth in Dhaka cut carbon storage by 46.5%",
+  "bullets": [
+   "Used satellite images and InVEST to track land cover and carbon storage from 1994 to 2044.",
+   "Found built-up areas grew 69.2% while water and vegetation shrank, halving carbon storage.",
+   "Shows urgent need to protect natural ecosystems and plan climate-resilient cities."
+  ],
+  "plain": {
+   "question": "How did city growth in Dhaka change land use and carbon storage from 1994 to 2044?",
+   "method": "Used old satellite photos, computer models, and carbon calculations to track past and future changes.",
+   "finding": "Cities expanded hugely, while water and plants decreased, causing carbon storage to drop by half.",
+   "why": "It proves cities must protect nature and water bodies to stop major environmental damage."
+  },
+  "full": {
+   "explainer": "This paper looks at how rapid city growth in Dhaka, a megacity in the Global South, changed the land and reduced carbon storage over fifty years from 1994 to 2044. The researchers used satellite images to map changes in land types over time. They measured how much carbon was stored in the landscape using a specialized computer tool. To see what the future might look like, they used a simulation model driven by physical and building factors. The results show that as built-up areas expanded dramatically, water bodies and plant cover shrank. This caused total carbon storage to drop by nearly half, mostly because wetlands were filled in for development. Even as city expansion slows down by 2044 because space runs out, the ongoing loss of wetlands will cause carbon storage to drop even further. The authors conclude that cities in the Global South need better planning to protect nature and build climate resilience.",
+   "caveats": [
+    "Future projections assume business-as-usual trends continue.",
+    "Alternative wetland carbon assumptions were tested but depend on model parameters."
+   ],
+   "jargon": [
+    {
+     "term": "LULC",
+     "definition": "Land use and land cover, meaning how human activities and natural plants shape the Earth's surface."
+    },
+    {
+     "term": "InVEST",
+     "definition": "A software model used to map and value the goods and services nature provides to people."
+    },
+    {
+     "term": "Cellular Automata",
+     "definition": "A computer method that simulates how complex patterns, like city growth, change over time on a grid."
+    }
+   ],
+   "fit": "It uses remote sensing, InVEST, and spatial simulation to study Global South urban land change and carbon ecosystem services."
+  },
+  "thesis": {
+   "why": "It provides a clear Global South case study using InVEST and spatial simulation to link urban expansion to ecosystem service losses.",
+   "action": "Examine how the authors calibrated the CA-ANN simulation model and handled alternative wetland carbon parameters.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How reliable are the future land-cover simulations given the moderate pixel-level agreement?",
+   "evidence": "The simulation model validation yielded an overall accuracy of 70.13% and a moderate pixel-level spatial allocation accuracy of Klocation = 0.612.",
+   "limit": "The abstract does not establish whether the simulated spatial patterns for 2044 match local zoning laws or actual policy interventions.",
+   "check": "Verify the detailed calibration steps and error matrix for the CA-ANN model in the full text."
+  },
+  "relevance": 5,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3390/earth7060211",
+   "doi": "https://doi.org/10.3390/earth7060211",
+   "venue": "Earth",
+   "date": "2026-12-16",
+   "authors": [
+    "Muhammad Ziaul Hoque",
+    "Md. Safiul Islam Afrad",
+    "Foyez Ahmed Prodhan",
+    "Farhana Yeasmin",
+    "Shahriar Hasan",
+    "Minhaz Ahmed"
+   ],
+   "n_authors": 11,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7252462741",
   "title": "Spatiotemporal Changes and Trade-Off/Synergy Relationships of Ecosystem Services in the Yellow River Basin from 2000 to 2022 Based on a Remote-Sensing-Driven Process Model",
   "headline": "Greening lowers water balance in the Yellow River Basin",
@@ -656,6 +791,335 @@
     "Abeer Yahya Ahmed"
    ],
    "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7221292950",
+  "title": "Environmental risk assessment of wild ungulates: a review of risks, impacts and management",
+  "headline": "Review of wild ungulate environmental risks and management",
+  "bullets": [
+   "Reviewed 345 scientific reviews using an environmental risk framework.",
+   "Found complex interactions among risk components and values at stake.",
+   "Proposes integrating the framework into adaptive wildlife management."
+  ],
+  "plain": {
+   "question": "How do wild animals like deer and similar hoofed species interact with humans and cause risks?",
+   "method": "The authors reviewed 345 past scientific review papers to study these risks.",
+   "finding": "Interactions are complex, involving vehicle crashes, diseases, and crop damage.",
+   "why": "This helps create balanced management plans for human and wildlife coexistence."
+  },
+  "full": {
+   "explainer": "Wild hoofed mammals live in many areas and help ecosystems, but they can also cause problems for humans, such as vehicle crashes, spreading diseases, and damaging crops. To understand these issues better, researchers looked at 345 previous review papers using a special environmental risk framework. This framework looks at these animals both as creatures facing dangers and as causes of risks, exposure, and vulnerability. The qualitative review shows that these risk parts interact in complex ways, and understanding what humans value is very important. Based on this, the authors suggest using this framework in wildlife management and environmental choices. This helps create balanced strategies that recognize both the good and bad sides of wild hoofed animals, supporting better conservation and peaceful coexistence.",
+   "caveats": [
+    "The review is qualitative based on 345 existing reviews.",
+    "Not stated: specific geographical locations or quantitative risk measurements."
+   ],
+   "jargon": [
+    {
+     "term": "Wild ungulates",
+     "definition": "Hoofed mammals living in the wild, such as deer."
+    },
+    {
+     "term": "Narrative umbrella review",
+     "definition": "A broad literature review that summarizes findings from many previous reviews."
+    },
+    {
+     "term": "Environmental risk framework",
+     "definition": "A structured way to evaluate hazards, exposure, and vulnerability in an environment."
+    }
+   ],
+   "fit": "Connects to human-nature interactions and environmental planning, though wild ungulates are not a core focus of the Kabul study context."
+  },
+  "thesis": {
+   "why": "The study touches on ecosystem benefits and human conflicts, but wild ungulates are outside the core focus of urban ecosystem services in Kabul.",
+   "action": "Check if the paper discusses urban wildlife or peri-urban conflicts relevant to cities.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How does a review on wild ungulates inform urban ecosystem planning in semi-arid, conflict-affected cities like Kabul?",
+   "evidence": "The abstract discusses ecosystem roles and human conflicts like crop damage and vehicle collisions across diverse biomes.",
+   "limit": "The abstract does not provide urban-specific data, spatial modeling, or details relevant to the Global South urban context.",
+   "check": "Verify if any reviewed literature addresses urban wildlife management or ecosystem disservices in cities."
+  },
+  "relevance": 1,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1139/er-2026-0021",
+   "doi": "https://doi.org/10.1139/er-2026-0021",
+   "venue": "Environmental Reviews",
+   "date": "2026-12-15",
+   "authors": [
+    "Anders Mårell",
+    "Christophe Baltzinger",
+    "Nadège C. Bonnot",
+    "Vincent Bourret",
+    "Éric Guinard",
+    "Éric Rigolot"
+   ],
+   "n_authors": 8,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7252562701",
+  "title": "Evaluating urban springs ecosystem services in a Brazilian municipality",
+  "headline": "Evaluating urban spring ecosystem services in Brazil",
+  "bullets": [
+   "Identified ecosystem services of four urban springs in a Brazilian municipality.",
+   "Found supporting services prominent and cultural services less prevalent but with potential.",
+   "Shows how public participation and education help map ecosystem services for planning."
+  ],
+  "plain": {
+   "question": "What benefits do urban springs provide in a Brazilian city?",
+   "method": "Used mapping software, expert views, and local actor perspectives over time.",
+   "finding": "Supporting benefits are strongest, while cultural benefits are fewer but possible.",
+   "why": "Helps local people understand and protect important natural water sources."
+  },
+  "full": {
+   "explainer": "Managing cities often involves nature-based benefits, but small urban springs are frequently ignored. In Brazil, special protected areas exist to safeguard watercourses and springs. This study looks at four urban springs in the municipality of São José dos Campos to identify their benefits. The researchers used geographic software, historical changes over time, and input from local people and experts to determine actual benefits. The results show that supporting benefits stand out the most in these protected zones. Meanwhile, cultural benefits are less common right now, but they still have good potential. Both experts and local actors shared this view, showing that involving people is a great way to map natural benefits and acts as a sign of good environmental education. Ultimately, combining environmental education with public policies encourages citizens to acknowledge and protect ecosystems and the vital benefits they provide to the community.",
+   "caveats": [
+    "Results focus on four specific urban springs in one Brazilian municipality.",
+    "Cultural ecosystem services were found to be less prevalent but had potential.",
+    "Not stated whether quantitative modeling tools like InVEST were used."
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem services",
+     "definition": "The direct and indirect contributions of ecosystems to human well-being."
+    },
+    {
+     "term": "Permanent preservation areas",
+     "definition": "Protected zones designated under Brazilian law to safeguard sensitive environments like watercourses."
+    }
+   ],
+   "fit": "It offers a Global South perspective on mapping urban spring ecosystem services through local participation and expert collaboration."
+  },
+  "thesis": {
+   "why": "It models how Global South cities evaluate urban water-related ecosystem services using participatory mapping and stakeholder perspectives.",
+   "action": "Check how the authors bridge local actor perceptions with actual mapped ecosystem service data.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How were potential ecosystem services systematically separated from actual service delivery?",
+   "evidence": "The abstract mentions determining actual ecosystem services and gathering local perspectives on potential services, but omits the exact criteria used.",
+   "limit": "The abstract does not state the specific methods used to measure or validate the temporal transformations of the ecosystem services.",
+   "check": "Review the full paper to see the exact methodology used for temporal analysis and mapping."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.6008/cbpc2318-3055.2026.001.0015",
+   "doi": "https://doi.org/10.6008/cbpc2318-3055.2026.001.0015",
+   "venue": "Engineering Sciences",
+   "date": "2026-12-15",
+   "authors": [
+    "Brunna Baliza",
+    "Fabiana Alves Fiore"
+   ],
+   "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7252480825",
+  "title": "Assessment of Climate Change Impacts on Land-Use and Land-Cover Changes at Kisiwapanza Pemba Island, Zanzibar from 1984 to 2024",
+  "headline": "Land and climate changes on Pemba Island from 1984-2024",
+  "bullets": [
+   "Used satellite data and household surveys to track land cover and climate over 40 years",
+   "Found coral rag forests dropped 43%, while farms and settlements grew by 6 percent",
+   "Shows how population growth and climate shifts harm local farming, fishing, and resources"
+  ],
+  "plain": {
+   "question": "How did land use, climate, and shorelines change in Kisiwapanza from 1984 to 2024?",
+   "method": "Used satellite images, maps, and household interviews to study changes over time.",
+   "finding": "Forests shrank while farms and towns grew, and rising seas caused shoreline erosion.",
+   "why": "It shows how human activity and climate change hurt local resources and communities."
+  },
+  "full": {
+   "explainer": "This study looks at how land use, climate, and shorelines changed in Kisiwapanza, Pemba Island, between 1984 and 2024. The researchers used a mix of methods, including satellite pictures from Landsat and Sentinel-2, computer mapping tools, and household surveys. They wanted to track shifts in mangroves, forests, farms, and towns. The results show that mangroves stayed mostly stable and still covered over sixty-five percent of the area. However, coral rag forests dropped by about forty-three percent. At the same time, farming land and settlements grew, raising human-used land from two percent to eight percent, while natural areas dropped from ninety-eight percent to ninety-two percent. The study also noted rising temperatures and sea levels, which caused shoreline erosion on the western and southwestern coasts. Local families reported lower crop harvests, harder fishing access, and fewer natural resources. The main drivers were population growth, farming expansion, and town building, made worse by changing climate. Communities tried to adapt by changing crops, building seawalls, and moving, but these fixes had low long-term success.",
+   "caveats": [
+    "Long-term effectiveness of community adaptation strategies is noted as limited, but specific quantitative data on this is not stated."
+   ],
+   "jargon": [
+    {
+     "term": "Remote sensing",
+     "definition": "Scanning the earth using satellites or aerial cameras to gather spatial data."
+    },
+    {
+     "term": "Coral rag forests",
+     "definition": "Natural woodland ecosystems growing over old coral limestone terrain."
+    },
+    {
+     "term": "Anthropogenic",
+     "definition": "Changes or impacts caused directly by human activity."
+    }
+   ],
+   "fit": "Connects land-cover change, climate impacts, and socioeconomic effects in a Global South island setting using remote sensing and surveys."
+  },
+  "thesis": {
+   "why": "It shows how land-cover change and human pressures interact with climate issues in a Global South setting, aligning with urban ecosystem and environmental planning themes.",
+   "action": "Check how they integrated household survey data with spatial satellite metrics in GIS.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How were household survey responses spatially linked to specific remote sensing land-cover changes?",
+   "evidence": "The abstract mentions using a mixed-methods approach with satellite imagery and household surveys, but does not explain the spatial integration method.",
+   "limit": "It cannot be established from the abstract whether the socioeconomic impacts are statistically correlated with specific local land cover losses.",
+   "check": "Verify the exact spatial analysis method used to connect household survey results with satellite-derived land-cover data."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.67693/bjssr-qkiwxkd7",
+   "doi": "https://doi.org/10.67693/bjssr-qkiwxkd7",
+   "venue": "",
+   "date": "2026-12-15",
+   "authors": [
+    "Omar Juma Omar",
+    "Mary Mtumwa Khatib",
+    "Kombo Hamad Kai"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7252408702",
+  "title": "Global patterns of non-monetary cultural ecosystem services provided by elasmobranchs: A systematic review",
+  "headline": "Shark cultural services mapped globally",
+  "bullets": [
+   "Reviewed global literature to find non-monetary cultural benefits from sharks, skates, and rays",
+   "Found spiritual enrichment was most common, and most areas lacked targeted shark protection",
+   "Integrating cultural values into conservation can help protect these threatened marine species"
+  ],
+  "plain": {
+   "question": "What non-monetary cultural benefits do sharks, skates, and rays provide to humans around the world?",
+   "method": "The researchers searched past published and grey literature globally to find reports of these cultural benefits.",
+   "finding": "They found spiritual enrichment, aesthetic beauty, food practices, and recreation across 40 countries.",
+   "why": "Knowing these cultural links helps improve conservation strategies by including human values in protection."
+  },
+  "full": {
+   "explainer": "Sharks, skates, and rays are globally threatened animals that play a vital role in marine ecosystems and offer non-monetary cultural benefits to humans. However, their cultural importance has not been well synthesized on a global scale. To address this, researchers conducted a systematic literature review without a start date restriction. They aimed to explore the types of cultural ecosystem services provided by these animals, see how these services co-occur, and check the spatial overlap between designated shark sanctuaries and reported cultural benefits. They identified 42 documents reporting 235 instances of cultural services across 40 countries and territories. Spiritual enrichment was the most common benefit, followed by aesthetic value, cultural food practices, and recreation. Most studies reported multiple benefits occurring together. These services were most often reported in Oceania, with fewer in Europe and South America. Importantly, many cultural benefits were documented in places without targeted shark protection, pointing to opportunities to integrate cultural values into future marine protection strategies. The study acknowledges biases from uneven geographic coverage, English-language use, and limited grey literature.",
+   "caveats": [
+    "Biases from uneven geographic coverage",
+    "Reliance on English-language literature",
+    "Limited representation of grey and oral knowledge"
+   ],
+   "jargon": [
+    {
+     "term": "Elasmobranchs",
+     "definition": "A subclass of fish characterized by cartilaginous skeletons, including sharks, skates, and rays."
+    },
+    {
+     "term": "Cultural Ecosystem Services",
+     "definition": "Non-material benefits people obtain from ecosystems, such as spiritual enrichment and recreation."
+    },
+    {
+     "term": "Grey literature",
+     "definition": "Information produced outside of traditional commercial or academic publishing channels."
+    },
+    {
+     "term": "Systematic literature review",
+     "definition": "A structured and reproducible method to identify, select, and critically appraise all research."
+    }
+   ],
+   "fit": "Demonstrates mapping non-material ecosystem services and spatial overlap with protection, useful for spatial planning and plural values."
+  },
+  "thesis": {
+   "why": "It evaluates non-material ecosystem benefits and spatial planning gaps, aligning broadly with valuing nature and assessing actual protection versus service delivery.",
+   "action": "Check how they mapped spatial overlap between sanctuaries and cultural ecosystem service reports.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How can the study claim global patterns when the data is heavily biased by geography and language?",
+   "evidence": "The abstract explicitly notes biases from uneven geographic coverage, English-language literature, and limited grey and oral knowledge representation.",
+   "limit": "It cannot establish a truly unbiased global distribution of cultural ecosystem services due to methodological search limitations.",
+   "check": "Verify how the search terms and language restrictions shaped the geographic distribution of findings in the full text."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.ecoser.2026.101950",
+   "doi": "https://doi.org/10.1016/j.ecoser.2026.101950",
+   "venue": "Ecosystem Services",
+   "date": "2026-12-15",
+   "authors": [
+    "Elizabeth M. Weldon",
+    "Esther E. Brooker",
+    "Neil M. Burns",
+    "Charlotte Rachael Hopkins"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7252461654",
+  "title": "Service-learning for urban ecology, policy, and management: a model for building a university–nonprofit partnership for urban conservation",
+  "headline": "University-nonprofit partnership course model",
+  "bullets": [
+   "Created a service-learning course with a botanical garden for urban conservation.",
+   "Students aided forest stewardship and held a fundraiser drawing up to 200 visitors.",
+   "Provided a model for building partnerships for urban ecology projects."
+  ],
+  "plain": {
+   "question": "How can universities partner with nonprofits for urban conservation education?",
+   "method": "A college course paired students with a botanical garden for weekly service and an event.",
+   "finding": "Students helped clear understory plants, raised money, and hosted a public event.",
+   "why": "It shows a practical model for schools and local groups to work together on nature."
+  },
+  "full": {
+   "explainer": "Urban green spaces are important for people and nature, but the groups that manage them often lack resources and need partners. Published examples of how to build these partnerships through college classes are rare. This paper describes a service-learning course co-taught by an urban ecologist and an environmental policy scholar at the University of South Alabama. They partnered with the Mobile Botanical Gardens, whose forest supports a protected animal species. Over one semester, students met with staff, did weekly on-site service labs, helped remove understory vegetation for a fire and plant sale, and planned a public outreach and fundraising event. The event brought in up to 200 visitors and raised money for forest care. The authors share lessons on building trust, sharing ownership, balancing interests, and staying flexible. From this, they offer nine core components for a general model that other instructors and community groups can use to build similar partnerships for urban conservation.",
+   "caveats": [
+    "Data is limited to a single course partnership instance.",
+    "Not stated whether the model transfers to the Global South or Kabul."
+   ],
+   "jargon": [
+    {
+     "term": "service-learning",
+     "definition": "An educational approach combining course work with community service."
+    },
+    {
+     "term": "understory vegetation",
+     "definition": "Plant life growing beneath the forest canopy."
+    },
+    {
+     "term": "transdisciplinary",
+     "definition": "Involving multiple academic disciplines and non-academic participants."
+    }
+   ],
+   "fit": "Connects to environmental planning and governance by exploring how institutional partnerships support urban conservation and green spaces."
+  },
+  "thesis": {
+   "why": "It deals with partnerships and management of urban green spaces, but lacks focus on spatial modeling, the Global South, or Kabul.",
+   "action": "Check if any governance or planning frameworks can apply to municipal environmental management.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How does a localized US educational partnership inform urban ecosystem planning in data-scarce settings like Kabul?",
+   "evidence": "The paper describes a specific US university course partnering with a local botanical garden.",
+   "limit": "It does not provide spatial data, ecosystem service modeling, or applicability to the Global South.",
+   "check": "Verify if the governance lessons scale beyond localized US community projects."
+  },
+  "relevance": 1,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1007/s11252-026-02204-z",
+   "doi": "https://doi.org/10.1007/s11252-026-02204-z",
+   "venue": "Urban Ecosystems",
+   "date": "2026-12-15",
+   "authors": [
+    "Holly L. Peterson",
+    "Adam D. Chupp",
+    "Darrien L. Caudle"
+   ],
+   "n_authors": 3,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1209,6 +1673,72 @@
   }
  },
  {
+  "id": "W7252469567",
+  "title": "Assessing technical maturity and KM-GBF reporting capacity for Nature’s Contributions to People",
+  "headline": "Evaluating data tools and policy gaps for nature contributions",
+  "bullets": [
+   "Analyzed 251 online resources across 17 Nature's Contributions to People categories.",
+   "Found major utility gaps in industry tools and a lack of data on management options.",
+   "Provides an interactive knowledge graph to help decision-makers find fit tools."
+  ],
+  "plain": {
+   "question": "Are current online data tools ready to support policies on human-nature relationships?",
+   "method": "The researchers built an AI-assisted knowledge graph to check 251 online resources.",
+   "finding": "Data is reusable, but tools lack practical usability, and policies lack management options.",
+   "why": "This helps people find the right data tools and shows where better environmental reporting is needed."
+  },
+  "full": {
+   "explainer": "This paper looks at how well current online data and tools can support the 'Nature's Contributions to People' framework. This framework looks at how humans and nature relate, using diverse worldviews. To see what is available without copying existing work, the authors built an artificial intelligence-assisted knowledge graph. They evaluated 251 online resources across 17 categories. They checked if these tools are mature, easy to find, access, and reuse, and if they are truly practical for decision-makers. They found that while data can often be reused, poor findability and accessibility create barriers. Furthermore, industry-focused tools and modeling platforms have big utility gaps, especially for non-material benefits. They also checked how these resources fit with global biodiversity goals using network analysis. They found that monitoring focuses mostly on reducing threats, while data lacks information on specific management options. Finally, they turned this inventory into an interactive decision-support tool for policymakers and researchers.",
+   "caveats": [
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Knowledge graph",
+     "definition": "A network of data used to connect information and show relationships between different concepts."
+    },
+    {
+     "term": "FAIR principles",
+     "definition": "Guidelines ensuring data is Findable, Accessible, Interoperable, and Reusable."
+    },
+    {
+     "term": "Network analysis",
+     "definition": "A method used to map and study relationships and connections between different items."
+    }
+   ],
+   "fit": "Connects to evaluating online data tools, resource availability, and policy frameworks for managing urban ecosystem services."
+  },
+  "thesis": {
+   "why": "It evaluates existing data resources, frameworks, and decision-support tools which relate to assessing environmental planning resources.",
+   "action": "Check the full paper to see which specific modeling platforms and databases were evaluated.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do the evaluation criteria for these online resources apply to data-scarce settings like Kabul?",
+   "evidence": "The abstract evaluates 251 online resources for maturity, FAIR principles, and utility gaps globally, but does not mention data-scarce or local urban settings.",
+   "limit": "It cannot be established from the abstract whether these tools work effectively in data-scarce or conflict-affected cities.",
+   "check": "Verify if any of the evaluated tools are suitable for local urban planning in data-scarce regions."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1080/26395916.2026.2773886",
+   "doi": "https://doi.org/10.1080/26395916.2026.2773886",
+   "venue": "Ecosystems and People",
+   "date": "2026-12-14",
+   "authors": [
+    "Sebastian Theis",
+    "Neil David Burgess",
+    "Arnout van Soesbergen",
+    "Kate Egan",
+    "Andrew Gonzalez"
+   ],
+   "n_authors": 5,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W4411387963",
   "title": "Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people",
   "headline": "Street beauty comes from varied plants and buildings",
@@ -1667,6 +2197,73 @@
     "Jamal Jokar Arsanjani"
    ],
    "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7252530884",
+  "title": "AVIAN ENGINEERS OF ARID LANDSCAPES: A REVIEW ON THE CONTRIBUTION OF WATERBIRDS TO THE WETLAND RESILIENCE IN RAJASTHAN",
+  "headline": "Waterbirds support wetland resilience in Rajasthan",
+  "bullets": [
+   "Reviewed waterbirds' roles in dryland wetland ecosystems and resilience.",
+   "Found waterbirds are critical for nutrient cycling and ecological integrity.",
+   "Shows bird conservation is essential for maintaining dryland wetlands."
+  ],
+  "plain": {
+   "question": "How do waterbirds help wetlands in dry areas stay healthy?",
+   "method": "A literature review on waterbirds and wetlands in Rajasthan.",
+   "finding": "Waterbirds are key to nutrient cycling, food webs, and ecosystem health.",
+   "why": "It shows that protecting birds is vital for keeping these wetlands alive."
+  },
+  "full": {
+   "explainer": "Wetlands in dry places like Rajasthan are very important because they act as safe spaces for nature and hotspots for biodiversity, especially for birds. This paper looks at how waterbirds help keep these wetland ecosystems working properly. The authors explain that waterbirds do much more than just live there; they actively help with things like recycling nutrients, spreading seeds, moving through food webs, and acting as living signs of how healthy the environment is. Because these wetlands face many threats from human actions and poor conservation, the paper argues that protecting waterbirds is the foundation for keeping these wetlands resilient. Even though these areas face growing pressures, the diverse species and their ecological roles prove how important birds are to maintaining the overall health and resilience of dryland wetlands.",
+   "caveats": [
+    "Not stated",
+    "Not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem services",
+     "definition": "Benefits that people and nature get from healthy ecosystems like water purification."
+    },
+    {
+     "term": "Trophic dynamics",
+     "definition": "The way energy and nutrients move through the food chain in an ecosystem."
+    },
+    {
+     "term": "Carbon sequestration",
+     "definition": "The process of capturing and storing carbon dioxide from the atmosphere."
+    },
+    {
+     "term": "Biological indicators",
+     "definition": "Species used to monitor changes in the health of an environment."
+    }
+   ],
+   "fit": "Connects to habitat quality and biodiversity in semi-arid settings, relevant for regional wetland and ecological studies."
+  },
+  "thesis": {
+   "why": "It touches on semi-arid environmental contexts and habitat quality, but lacks specific focus on urban ecosystem services, Kabul, or spatial modeling.",
+   "action": "Check if the paper discusses broader wetland landscape metrics or planning tools.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How does a conceptual review of waterbirds inform spatial planning or urban ecosystem service models?",
+   "evidence": "The abstract discusses the ecological importance and resilience roles of waterbirds in wetlands but mentions no spatial data or planning methods.",
+   "limit": "It cannot establish direct links between bird populations and quantified urban ecosystem service delivery.",
+   "check": "Verify if the full paper offers transferable frameworks for assessing habitat quality or biodiversity."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://ajeee.co.in/index.php/ajeee/article/view/6950",
+   "doi": null,
+   "venue": "ACCENT JOURNAL OF  ECONOMICS ECOLOGY  & ENGINEERING",
+   "date": "2026-12-12",
+   "authors": [
+    "Khushi Sarraf, Rajesh Yadav"
+   ],
+   "n_authors": 1,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3395,610 +3992,6 @@
     "Costa Hofisi"
    ],
    "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250209420",
-  "title": "Payments for Ecosystem Services in the Congo Basin: Economic Valuation Methods, Quantification Tools and Sustainable Financing Mechanisms for Forest Services",
-  "headline": "Financing and Valuing Forest Ecosystem Services",
-  "bullets": [
-   "Proposed an integrated model (MIVaR-SEF) with six components and eight steps.",
-   "Found payment lags cut present value by 25 to 40 percent in the Congo Basin.",
-   "Links economic valuation and sustainable financing for tropical forest services."
-  ],
-  "plain": {
-   "question": "How can we better value and pay for forest services in the Congo Basin?",
-   "method": "Used reviews, document analysis, a financial model, and conceptual modeling.",
-   "finding": "Payment lags reduce the present value of forest services by 25 to 40 percent.",
-   "why": "It helps design better payment systems to protect large tropical forests."
-  },
-  "full": {
-   "explainer": "This paper looks at how forest ecosystem services in the Congo Basin can be economically valued, measured, and sustainably financed. The author notes that these vital services are currently poorly rewarded and missing from public accounts. By drawing on previous regional reports and analyses, the study connects service identification with valuation and financing tools. It shows that payments for reducing emissions help deforestation frontiers, while payments for standing forests help countries with high forest cover and low deforestation. However, delays in payments reduce their actual present value by 25 to 40 percent. To fix these issues, the article proposes a new integrated model for valuing and paying for forest ecosystem services, which includes six components, eight steps, clear rules, five research hypotheses, and a validation protocol.",
-   "caveats": [
-    "Not stated whether findings apply directly to urban or semi-arid settings.",
-    "Not stated how the illustrative financial model's specific parameters were tested in the field."
-   ],
-   "jargon": [
-    {
-     "term": "Payments for Ecosystem Services",
-     "definition": "Voluntary transactions where a beneficiary pays a steward for managing ecosystem services."
-    },
-    {
-     "term": "Ecosystem services",
-     "definition": "The benefits that humans freely gain from a healthy natural environment."
-    },
-    {
-     "term": "Economic valuation",
-     "definition": "The process of assigning monetary values to environmental goods or services."
-    },
-    {
-     "term": "Deforestation frontiers",
-     "definition": "Areas where forest is actively being cleared for other land uses."
-    }
-   ],
-   "fit": "Connects to valuing ecosystem services and financing mechanisms, though focused on tropical forests rather than urban Kabul or semi-arid zones."
-  },
-  "thesis": {
-   "why": "It addresses valuation methods and financing mechanisms for ecosystem services, offering comparative insights on how payment structures affect actual value.",
-   "action": "Check the paper's valuation equations to see if any economic methods transfer to urban contexts.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do payment timing and valuation mechanisms for large tropical forests translate to data-scarce urban environments?",
-   "evidence": "The abstract focuses entirely on tropical forest stocks and emission reduction payments in the Congo Basin using documentary analysis and financial models.",
-   "limit": "The abstract does not provide empirical data or methods suited for urban land-cover change or municipal ecosystem service planning.",
-   "check": "Verify if the proposed MIVaR-SEF model contains any components that can be adapted for urban green-blue infrastructure financing."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-  "source": {
-   "url": "https://doi.org/10.47191/afmj/v11i12.03",
-   "doi": "https://doi.org/10.47191/afmj/v11i12.03",
-   "venue": "Account and Financial Management Journal",
-   "date": "2026-12-09",
-   "authors": [
-    "Nour, ABDRASSOUL, PHD"
-   ],
-   "n_authors": 1,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250132008",
-  "title": "Effects of Organic Material Maturity and Trichoderma Amendment on Vegetable Yield, Soil Organic Carbon Fractions, and Microbial Communities",
-  "headline": "Composted fertilizers boost vegetable yields and soil health",
-  "bullets": [
-   "Tested different organic materials and Trichoderma on a cabbage rotation.",
-   "Composted and Trichoderma-amended fertilizers increased yields and soil carbon.",
-   "Organic maturity and microbes improve soil fertility and crop yields."
-  ],
-  "plain": {
-   "question": "How do different organic fertilizers affect vegetable growth and soil?",
-   "method": "Grew cabbages using chemical, raw, organic, and microbe-added fertilizers.",
-   "finding": "Composted and microbe fertilizers raised crop yields and improved soil carbon.",
-   "why": "Helps us see how organic soil management boosts food growth."
-  },
-  "full": {
-   "explainer": "Researchers studied how replacing chemical fertilizers with organic materials affects vegetable growth, soil carbon, and soil microbes. They ran a cabbage and Chinese cabbage crop experiment using four treatments: standard chemical fertilizer, uncomposted raw material, standard organic fertilizer, and a special organic fertilizer mixed with a beneficial fungus called Trichoderma. They made sure nutrient amounts were equal across all treatments. They found that uncomposted raw material actually lowered vegetable yields, while standard and microbe-enhanced organic fertilizers increased yields in both seasons. The microbe-enhanced fertilizer gave the highest nutrient availability and the best Chinese cabbage yield. Furthermore, all organic materials increased overall soil organic carbon compared to chemicals, but the type of carbon changed depending on the treatment. Raw materials created more particulate and dissolved carbon, while the composted and microbe fertilizers created more mineral-associated carbon, which linked closely to soil microbe communities. In short, composting organic matter improves vegetable yields, and adding beneficial microbes boosts nutrients and crop growth even further.",
-   "caveats": [
-    "Study focused on cabbage rotations; results may vary for other crops.",
-    "Specific to soil and nutrient conditions in the described test."
-   ],
-   "jargon": [
-    {
-     "term": "Soil Organic Carbon",
-     "definition": "The carbon component of soil organic matter that helps plant growth and soil health."
-    },
-    {
-     "term": "Trichoderma",
-     "definition": "A type of fungus often used as a beneficial amendment to improve soil and plant health."
-    },
-    {
-     "term": "Mineral-Associated Organic Carbon",
-     "definition": "Carbon that is chemically bound to soil minerals and stays stored longer."
-    }
-   ],
-   "fit": "This agricultural soil study connects to peri-urban agriculture, soil organic carbon, and managing soil health in growing urban fringe areas."
-  },
-  "thesis": {
-   "why": "It addresses soil organic carbon and nutrient management, which touches on peri-urban agriculture and soil health in growing settlement areas.",
-   "action": "Check if the paper discusses peri-urban agricultural soil management or nutrient cycling applications.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Can these specific soil carbon fractions be directly linked to broader urban ecosystem services?",
-   "evidence": "The abstract measures soil organic carbon fractions and microbial communities after organic amendments in crop rotations.",
-   "limit": "The abstract does not measure urban ecosystem services, spatial patterns, or urban planning outcomes.",
-   "check": "Verify if the full paper links plot-scale soil treatments to broader landscape or ecosystem service benefits."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.3390/agriculture16242724",
-   "doi": "https://doi.org/10.3390/agriculture16242724",
-   "venue": "Agriculture",
-   "date": "2026-12-09",
-   "authors": [
-    "Zhen Meng",
-    "Zijian Lv",
-    "Jiesheng Wu",
-    "Ruifeng Gao",
-    "Han Yang",
-    "Jingjing Wang"
-   ],
-   "n_authors": 10,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7248766825",
-  "title": "From coral to sand: Multi-decadal degradation of a fringing reef system in Yoron Island, Central Ryukyus, Japan",
-  "headline": "Multi-decadal reef degradation on Yoron Island",
-  "bullets": [
-   "Tracked multi-decadal changes in a fringing reef system in Yoron Island, Japan.",
-   "Found multi-decadal degradation of the reef system from coral to sand.",
-   "Highlights long-term ecological decline in a specific island reef environment."
-  ],
-  "plain": {
-   "question": "How did the fringing reef system in Yoron Island change over many decades?",
-   "method": "Not stated in the abstract.",
-   "finding": "The reef system degraded from coral to sand over multiple decades.",
-   "why": "It shows long-term environmental decline in a specific marine area."
-  },
-  "full": {
-   "explainer": "This study looks at a fringing reef system on Yoron Island in the Central Ryukyus of Japan. The researchers investigated how this marine environment changed over many decades. According to the abstract, the main finding is a severe, multi-decadal degradation of the reef system. Specifically, the area shifted from being dominated by coral to being dominated by sand. This highlights a significant long-term decline in the local ecosystem. The abstract is very brief and does not mention the specific methods used to track these changes, the exact drivers behind the degradation, or any broader policy implications. However, it clearly documents the physical transformation of the seafloor habitat over time in this specific part of Japan.",
-   "caveats": [
-    "Methods and specific drivers of degradation are not stated.",
-    "Exact timeframes and data sources are not stated."
-   ],
-   "jargon": [
-    {
-     "term": "fringing reef",
-     "definition": "A coral reef that lies close to or directly borders the shoreline."
-    }
-   ],
-   "fit": "Not directly relevant to urban ecosystem services in the Global South or Kabul, as it focuses on marine coral reef degradation in Japan."
-  },
-  "thesis": {
-   "why": "This paper studies long-term environmental degradation, but it focuses on marine coral reefs rather than urban terrestrial ecosystem services or the Global South.",
-   "action": "Check if any land-cover change or coastal urban pressures are discussed in the full text.",
-   "relationship": "unclear"
-  },
-  "critical": {
-   "question": "How does a purely marine study on coral degradation relate to terrestrial urban planning in semi-arid settings?",
-   "evidence": "The abstract focuses exclusively on the multi-decadal degradation of a fringing reef system from coral to sand on Yoron Island, Japan.",
-   "limit": "The abstract does not mention urban development, land-cover change frameworks, or ecosystem services relevant to land-based planning.",
-   "check": "Verify whether the full paper discusses land-based drivers or runoff that connect coastal marine changes to terrestrial human activities."
-  },
-  "relevance": 1,
-  "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
-  "source": {
-   "url": "https://doi.org/10.1016/j.rsma.2026.105775",
-   "doi": "https://doi.org/10.1016/j.rsma.2026.105775",
-   "venue": "Regional Studies in Marine Science",
-   "date": "2026-12-09",
-   "authors": [
-    "Pingkan Mayestika Afgatiani",
-    "Ryuichi Shinjo",
-    "タツオ ナカイ"
-   ],
-   "n_authors": 3,
-   "open_access": false,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7248778887",
-  "title": "Drivers of ecosystem service trade-offs in Guangdong–Hong Kong–Macao region: an XGBoost-SHAP analysis",
-  "headline": "Ecosystem trade-offs studied in China using AI and InVEST",
-  "bullets": [
-   "Used InVEST model and AI tools to study ecosystem services in a Chinese region from 2000 to 2020",
-   "Found that trade-offs between services increased, driven mostly by vegetation, rain, and human…",
-   "Provides a scientific basis for ecosystem management by highlighting key climatic and human factors"
-  ],
-  "plain": {
-   "question": "What drives the trade-offs between different nature benefits in a busy Chinese region?",
-   "method": "Used computer models to estimate nature benefits and an advanced machine learning tool to find causes.",
-   "finding": "Most nature benefits dropped over time while trade-offs worsened, mostly driven by plant cover and rain.",
-   "why": "Helps leaders plan better by showing how human and natural factors affect benefits from nature."
-  },
-  "full": {
-   "explainer": "This paper looks at how different benefits from nature, called ecosystem services, change over time and compete with each other. The researchers studied the Guangdong-Hong Kong-Macao region for the years 2000, 2010, and 2020. They used a popular software tool called InVEST to estimate four key benefits: soil conservation, water retention, biodiversity conservation, and carbon sequestration. Then, they used an improved comparison method to see how these benefits interact. They found that interactions were mostly trade-offs, meaning one benefit went up while another went down, and these conflicts got worse over time. To figure out why, they used advanced machine learning tools known as XGBoost and SHAP. Their analysis showed that plant cover, measured by a greenness index, was the most important influencing factor, followed by annual rain and the human footprint index. The authors argue these insights help guide better environmental management.",
-   "caveats": [
-    "Study is limited to the Guangdong-Hong Kong-Macao region between 2000 and 2020.",
-    "Not stated whether these specific machine learning drivers apply to arid or conflict settings like Kabul."
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect contributions of ecosystems to human well-being."
-    },
-    {
-     "term": "InVEST",
-     "definition": "A software model used to map and value the goods and services from nature."
-    },
-    {
-     "term": "Trade-offs",
-     "definition": "Situations where the increase in one ecosystem service causes the decrease of another."
-    },
-    {
-     "term": "XGBoost-SHAP",
-     "definition": "Advanced machine learning and explanation tools used to find the main drivers of data patterns."
-    }
-   ],
-   "fit": "Demonstrates advanced modeling of ecosystem service trade-offs and machine learning drivers, relevant for spatial planning and scenarios."
-  },
-  "thesis": {
-   "why": "It shows how to pair InVEST modeling with machine learning to evaluate drivers of ecosystem service trade-offs, which connects to spatial modeling and scenario comparison goals.",
-   "action": "Check how they handled spatial data inputs and model calibration for the InVEST runs.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Can machine learning approaches like XGBoost establish true causal effects between human drivers and ecosystem service trade-offs?",
-   "evidence": "The abstract lists percentage contributions of factors like vegetation index and human footprint using XGBoost and SHAP without mentioning causal validation.",
-   "limit": "The abstract does not establish whether the identified drivers caused the changes or merely showed spatial correlation.",
-   "check": "Verify in the full text whether the authors claim correlation or causation when using the machine learning driver analysis."
-  },
-  "relevance": 4,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.7717/peerj.21966",
-   "doi": "https://doi.org/10.7717/peerj.21966",
-   "venue": "PeerJ",
-   "date": "2026-12-08",
-   "authors": [
-    "Li Wang",
-    "Zhu Zhenxiao",
-    "Ding Wen",
-    "Man Hong"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7248838533",
-  "title": "Assessing Multiple Values and Spatial Variation Within an Agricultural Heritage System: The Shexian Dryland Stone Terraces, China",
-  "headline": "Evaluating values within an agricultural heritage system",
-  "bullets": [
-   "Built a value framework with 5 dimensions and 23 indicators using expert input and data.",
-   "Found social and ecological values received the largest combined weights across zones.",
-   "Supports differentiated conservation that sustains local cultivation and institutions."
-  ],
-  "plain": {
-   "question": "How do multiple values vary across different parts of an agricultural heritage site?",
-   "method": "Used expert consultation, literature, fieldwork, and weighting methods across six zones.",
-   "finding": "Social and ecological values mattered most overall, but leading values varied by zone.",
-   "why": "Helps design better site-specific conservation plans that respect local differences."
-  },
-  "full": {
-   "explainer": "This paper looks at how to assess the diverse values of an agricultural heritage site by studying the Shexian Dryland Stone Terraced System in China from a social-ecological perspective. Often, assessments treat a whole site as if it is uniform. To fix this, the researchers created a detailed framework with five value dimensions, nine subcriteria, and twenty-three indicators. They used expert consultation, fieldwork, and mathematical weighting methods to figure out which values are most important. Their results show that social and ecological values received the highest overall weights, followed by aesthetic, cultural, and economic values. When looking at different zones within the site, the most important value changed depending on the location, showing that different areas have unique strengths. For example, social value led in some zones, while cultural, ecological, or aesthetic values led in others. These findings support targeted conservation approaches that protect local farming, community groups, and cultural traditions while acknowledging the expert-assessed nature of the value profiles.",
-   "caveats": [
-    "Value profiles rely on relative and expert-assessed weights.",
-    "Not stated how physical ecological health was measured directly on the ground."
-   ],
-   "jargon": [
-    {
-     "term": "analytic hierarchy process",
-     "definition": "A structured technique for organizing and analyzing complex decisions using math and preference ratings."
-    },
-    {
-     "term": "social-ecological systems",
-     "definition": "Integrated systems connecting human societies and natural ecological processes."
-    },
-    {
-     "term": "CRITIC weights",
-     "definition": "An objective weighting method based on the contrast and conflict between different data indicators."
-    }
-   ],
-   "fit": "Demonstrates multi-dimensional value assessment and spatial variation mapping, relevant for evaluating complex cultural landscapes."
-  },
-  "thesis": {
-   "why": "Connects to spatial variation, social-ecological systems, and plural values in environmental planning.",
-   "action": "Check how they handled spatial weighting and stakeholder values across different zones.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How were the subjective expert weights validated against actual community or ecological conditions?",
-   "evidence": "Weights from the analytic hierarchy process and Delphi consultation were combined with CRITIC weights derived from six zones.",
-   "limit": "The abstract does not establish direct causal links between the weighting schemes and actual long-term ecological or social outcomes.",
-   "check": "Verify how the six representative zones were selected and if the weighting results changed significantly with different local datasets."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-  "source": {
-   "url": "https://doi.org/10.3390/agriculture16242709",
-   "doi": "https://doi.org/10.3390/agriculture16242709",
-   "venue": "Agriculture",
-   "date": "2026-12-08",
-   "authors": [
-    "依梦 王",
-    "Yuhong Wang",
-    "Ying Wang",
-    "Wenxi Jiang",
-    "Ziyi Niu",
-    "佳琪 高"
-   ],
-   "n_authors": 8,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7248757808",
-  "title": "Reframing net-zero transitions in the global south: sustainable consumption and production pathways beyond the green investment paradox",
-  "headline": "Green investment alone fails to fix Global South emissions",
-  "bullets": [
-   "Synthesized literature on the green investment paradox in the Global South",
-   "Identified four systemic barriers and eight sustainable consumption pathways",
-   "Shifts focus from capital flow increases to governance and system changes"
-  ],
-  "plain": {
-   "question": "Why do green investments fail to stop emissions and inequality in the Global South?",
-   "method": "A structured review and thematic analysis of previous interdisciplinary research literature.",
-   "finding": "Short-term money rules, locked-in fossil fuels, fragmented rules, and unfair global finance block progress.",
-   "why": "We must change production, consumption, and governance systems, not just increase capital flows."
-  },
-  "full": {
-   "explainer": "Net-zero climate goals often fail to stop ongoing environmental damage and inequality, especially in countries of the Global South that face tight financial and development limits. This paper looks at why this happens—a problem called the green investment paradox—and builds a sustainable consumption and production framework to help create real change. Using a structured review of different fields of study, the work points out four major barriers: short-term financial thinking, reliance on fossil fuels and old institutions, fragmented governance, and unfair global financial systems. The authors argue that simply spending more money on green investments is not enough because financial choices are tied to larger production and consumption systems. To fix this, they suggest eight interconnected pathways, such as community governance, circular production, agroecology, and just consumption. Together, these pathways try to tackle structural barriers by changing the purpose of investments, improving governance, and supporting fair social outcomes and ecological health across the Global South.",
-   "caveats": [
-    "Implementation requires contextual adaptation and empirical testing across diverse settings",
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "green investment paradox",
-     "definition": "The situation where green investments fail to resolve emissions and inequality due to systemic barriers."
-    },
-    {
-     "term": "SCP framework",
-     "definition": "Sustainable consumption and production framework connecting finance with systemic societal change."
-    },
-    {
-     "term": "agroecology",
-     "definition": "An approach supporting sustainable agricultural practices within the pathways for systemic transition."
-    },
-    {
-     "term": "pluriversal learning",
-     "definition": "Learning approach supporting equitable and context-sensitive transitions across diverse settings."
-    }
-   ],
-   "fit": "Connects to Global South governance, environmental planning, and systemic barriers affecting urban and ecological transitions."
-  },
-  "thesis": {
-   "why": "It addresses governance, inequality, and systemic financial barriers in the Global South, offering broader context for environmental planning challenges.",
-   "action": "Check if the eight sustainable consumption pathways offer useful categories for evaluating urban planning scenarios.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do these broad national-level financial pathways translate to specific urban ecosystem service planning?",
-   "evidence": "The abstract discusses macro-level Global South mechanisms like global financial architectures and eight pathways, but does not detail urban applications.",
-   "limit": "The abstract cannot establish how these consumption and production pathways directly alter urban ecosystem services or local resilience.",
-   "check": "Verify whether the full text links the eight SCP pathways directly to urban planning, municipal governance, or land-cover change."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1177/27538931261514723",
-   "doi": "https://doi.org/10.1177/27538931261514723",
-   "venue": "Journal of Tropical Futures Sustainable Business Governance &amp Development",
-   "date": "2026-12-08",
-   "authors": [
-    "Kritish De",
-    "Arvind Kumar Dwivedi"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7249767239",
-  "title": "How human–nature relationships are associated with land management approaches: unravelling plural values in instrumental contexts",
-  "headline": "Land managers' nature values link to their practices",
-  "bullets": [
-   "Interviews with 15 foresters and 14 grassland farmers in Germany were analyzed.",
-   "Found eight distinct patterns linking nature values, specific entities, and contributions.",
-   "Helps include multiple ways of valuing nature into land-use policies."
-  ],
-  "plain": {
-   "question": "How do the ways land managers relate to nature connect to how they manage their land?",
-   "method": "The researchers interviewed 15 foresters and 14 grassland farmers in two parts of Germany.",
-   "finding": "They found eight clear patterns connecting how managers value nature and their everyday work.",
-   "why": "This helps policy makers include different human values about nature instead of just focusing on money."
-  },
-  "full": {
-   "explainer": "As climate change and biodiversity loss speed up, sustainable land management becomes more important. Land managers control how well ecosystems can support human well-being, so knowing how their personal relationships with nature shape their work is essential. This study looks at how land managers report their management approaches and how they value nature, specific parts of nature like plants and animals, and multiple ways nature helps people. The authors interviewed 15 foresters and 14 grassland farmers across two study sites in Germany. They found eight distinct patterns showing how a manager's values connect to interactions with specific natural entities and specific benefits resulting from their work, such as timber production, recreation, soil health, or climate regulation. By showing these patterns, the research helps policy makers include multiple and relational ways of valuing nature into policies, which usually only focus on narrow, practical uses.",
-   "caveats": [
-    "The study is based on interviews with a small group of 15 foresters and 14 grassland farmers in Germany.",
-    "Findings rely on self-reported management approaches and values."
-   ],
-   "jargon": [
-    {
-     "term": "nature's contributions to people",
-     "definition": "All the positive contributions, and occasionally negative effects, that nature has for human quality of life."
-    },
-    {
-     "term": "instrumental narratives",
-     "definition": "Stories or policies that treat nature mainly as a tool or resource to achieve human economic goals."
-    }
-   ],
-   "fit": "Connects via plural values and environmental planning, though it focuses on European land managers rather than the Global South or Kabul."
-  },
-  "thesis": {
-   "why": "It addresses plural values of nature, which is part of the foundational learning on values, but it lacks spatial modeling, Kabul focus, or Global South context.",
-   "action": "Check how the study defines and groups relational values to see if the approach helps structure stakeholder surveys.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Can qualitative findings from German foresters and farmers be transferred to data-scarce urban settings in the Global South?",
-   "evidence": "The study relies on interviews with 29 specific land managers across two German case study sites.",
-   "limit": "The abstract does not establish how these value patterns apply to urban ecosystems, informal settlements, or the Global South.",
-   "check": "Verify if the study discusses the transferability of these eight value patterns to very different socio-economic contexts."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1080/26395916.2026.2773297",
-   "doi": "https://doi.org/10.1080/26395916.2026.2773297",
-   "venue": "Ecosystems and People",
-   "date": "2026-12-08",
-   "authors": [
-    "Hannah Grunow",
-    "Nina Lampe",
-    "María R. Felipe‐Lucia",
-    "Berta Martín‐López",
-    "Roman Isaac"
-   ],
-   "n_authors": 5,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7248759442",
-  "title": "Urban Forests as Sustainable Urban Systems: Structure, Conservation Status and Economic Value of Ecosystem Services in Ebolowa, Cameroon",
-  "headline": "Ebolowa's urban forests supply high economic value",
-  "bullets": [
-   "Evaluated urban forest structure, IUCN status and total economic value in Ebolowa.",
-   "Found economic value reached USD 65,407/ha/yr, dominated by fuelwood and recreation.",
-   "Highlights need to integrate ecosystem values into municipal planning in the region."
-  ],
-  "plain": {
-   "question": "What are the structure, conservation status, and economic value of urban forests in Ebolowa, Cameroon?",
-   "method": "The researchers mapped trees, surveyed 158 local people, and used economic formulas to calculate the value of forest goods and services.",
-   "finding": "The forests are young and heavily used for fuelwood and recreation, generating high total economic value per hectare.",
-   "why": "This helps local leaders see the economic worth of nature so they can protect it in city planning."
-  },
-  "full": {
-   "explainer": "Urban forests are essential green spaces that help cities handle climate change and protect nature. However, in Central Africa's Congo Basin, we know very little about how these forests are structured, their conservation status, or their economic worth. This study looks at the urban and peri-urban forests of Ebolowa, Cameroon. The researchers counted trees and surveyed 158 local residents to see what benefits the forest provides. They found that the forest is mostly made up of young trees shaped by human activity, with very few threatened species. Using various economic methods, they calculated a total economic value of USD 65,407 per hectare each year. Most of this value comes from fuelwood and recreation, while climate and environmental regulation services make up only a small part. A sustainability check shows that people are cutting down wood much faster than the forest can regrow. The authors suggest that cities in the Congo Basin must integrate these economic values into municipal planning, diversify tree species, and reduce fuelwood pressure to achieve true urban sustainability.",
-   "caveats": [
-    "Fuelwood harvest relies on an estimated benchmark regeneration rate.",
-    "The study focuses on a single city in Cameroon, so results may not apply everywhere."
-   ],
-   "jargon": [
-    {
-     "term": "Total Economic Value (TEV)",
-     "definition": "A framework to estimate the monetary value of all ecosystem goods and services provided by nature."
-    },
-    {
-     "term": "DBH",
-     "definition": "Diameter at breast height, a standard measure of a tree's thickness."
-    },
-    {
-     "term": "IUCN conservation status",
-     "definition": "An international system that classifies how close a species is to extinction."
-    },
-    {
-     "term": "Ecosystem goods and services (EGS)",
-     "definition": "The direct and indirect benefits that humans freely gain from a healthy natural environment."
-    }
-   ],
-   "fit": "Provides a Global South case study on valuing urban forest ecosystem services and linking them to municipal planning and sustainability."
-  },
-  "thesis": {
-   "why": "It connects urban ecosystem services valuation and municipal planning in the Global South, offering a concrete model for assessing human benefits and supply.",
-   "action": "Check how the study values cultural and provisioning services to inform your own service bundle methods.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How reliable is the economic valuation when fuelwood harvest vastly exceeds estimated regeneration rates?",
-   "evidence": "The abstract notes that estimated fuelwood harvest is about 1.73 times a benchmark regeneration rate, threatening sustainability.",
-   "limit": "The abstract does not provide the full details of how the economic valuation models or survey methods were implemented.",
-   "check": "Verify the exact formulas and assumptions used for the market price and replacement cost valuations in the full text."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.66361/jiss.194",
-   "doi": "https://doi.org/10.66361/jiss.194",
-   "venue": "Journal of Intelligent and Sustainable Systems (JISS)",
-   "date": "2026-12-08",
-   "authors": [
-    "Christian Blaise Itock",
-    "Rodine Tchiofo Lontsi",
-    "Alain Heu",
-    "François Manga Essouma",
-    "Louis Paul Roger Kabelong Banoho",
-    "Jacques Michel Njankouo"
-   ],
-   "n_authors": 6,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250016919",
-  "title": "Comparing Erosion Control and Sediment Retention Ecosystem Services in Two Contrasting Mountainous Watersheds in the Atlantic Forest",
-  "headline": "Forests reduce soil erosion in mountain watersheds",
-  "bullets": [
-   "Used the InVEST SDR model to compare erosion in two Brazilian mountain watersheds.",
-   "Found that the heavily forested watershed had much lower soil loss than the fragmented one.",
-   "Shows how forest cover protects soil, supporting watershed management in tropical mountains."
-  ],
-  "plain": {
-   "question": "How does forest cover affect soil erosion and sediment in mountain areas?",
-   "method": "Used a computer model called InVEST to study soil loss in two mountain watersheds.",
-   "finding": "The watershed with more forests had much less soil erosion than the one with more farms.",
-   "why": "It shows that keeping forests protects soil and helps manage water resources."
-  },
-  "full": {
-   "explainer": "This study looks at how soil erosion and sediment transport happen in two different mountainous watersheds in the Atlantic Forest of southeastern Brazil: the Rio Grande and the Rio Macaé watersheds. Because mountain regions face heavy land-use pressures, the researchers wanted to understand how different levels of forest cover affect soil loss. To do this, they used a computer model called InVEST Sediment Delivery Ratio. The results showed a big difference between the two areas. The Rio Macaé watershed, which has about 75.8 percent forest cover, experienced much less soil erosion and sediment loss. In contrast, the Rio Grande watershed, which has only 46.6 percent forest cover and more fragmented pastures and mixed-use lands, suffered from much higher soil loss and sediment export. Pasture and mixed-use areas had very high mean soil loss, while forests kept soil loss extremely low. Ultimately, the study proves that maintaining forest cover is crucial for reducing sediment movement and protecting soil, supporting the use of this model for watershed management.",
-   "caveats": [
-    "The study focuses on two specific mountain watersheds in Brazil.",
-    "It relies on model estimates for soil loss and sediment export."
-   ],
-   "jargon": [
-    {
-     "term": "InVEST Sediment Delivery Ratio model",
-     "definition": "A computer tool used to map soil loss and calculate how much sediment reaches streams."
-    },
-    {
-     "term": "Sediment export",
-     "definition": "The amount of eroded soil that is transported out of a watershed and into water bodies."
-    },
-    {
-     "term": "Watershed",
-     "definition": "An area of land where all water drains to a common point, like a river or lake."
-    },
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect benefits that healthy natural environments provide to people."
-    }
-   ],
-   "fit": "Demonstrates the use of the InVEST model and spatial comparison of ecosystem services in mountainous, land-use pressured settings."
-  },
-  "thesis": {
-   "why": "It demonstrates how to apply the InVEST model to assess provisioning and regulating ecosystem services in sloped environments, aligning with spatial modeling goals.",
-   "action": "Check how the InVEST SDR model handles topographic data and spatial calibration.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Are the estimated sediment values validated against actual field observations of soil loss in these watersheds?",
-   "evidence": "The abstract details model outputs like soil loss t ha-1 year-1 and avoided erosion, but does not mention field data calibration.",
-   "limit": "The abstract does not establish whether the model outputs match real-world physical measurements of sediment in the rivers.",
-   "check": "Verify if the full paper includes empirical validation or ground-truthing for the InVEST model results."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1002/tqem.70532",
-   "doi": "https://doi.org/10.1002/tqem.70532",
-   "venue": "Environmental Quality Management",
-   "date": "2026-12-08",
-   "authors": [
-    "Monique Muniz Monteiro Dias",
-    "Cláudia Moster",
-    "Jorge León",
-    "Elpídio Inácio Fernandes Filho",
-    "Bruno Araújo Furtado de Mendonça"
-   ],
-   "n_authors": 5,
    "open_access": true,
    "basis": "abstract"
   }
