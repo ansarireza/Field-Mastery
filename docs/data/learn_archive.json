@@ -2154,5 +2154,53 @@
    }
   ],
   "search": "WEFE nexus urban planning"
+ },
+ {
+  "id": "66d90d92a4",
+  "date": "2026-12-18",
+  "term": "Curve number method in data-scarce regions",
+  "area": "stormwater runoff retention",
+  "kind": "method",
+  "definition": "The curve number method estimates stormwater runoff using land cover, soil type, and rainfall data in data-scarce areas.",
+  "plain": "When you lack detailed local water data, this method helps calculate how much rainwater flows off the land. It uses maps of soil types and land cover to estimate runoff. This is very helpful in places with limited data like Kabul.",
+  "example": "In a hillside settlement in Kabul, you use soil maps and satellite images to estimate how much rain runs off during a storm.",
+  "connects": "It links land-cover change with stormwater runoff retention and hydrological modeling in data-scarce settings.",
+  "why_phd": "Vital for assessing stormwater retention in data-scarce cities like Kabul where detailed hydrological records are missing.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What does the curve number method estimate?",
+    "a": "Stormwater runoff based on land cover, soil type, and rainfall."
+   },
+   {
+    "q": "Why is it useful in Kabul?",
+    "a": "It works well in data-scarce regions where detailed hydrological measurements are missing."
+   }
+  ],
+  "search": "curve number method stormwater data scarce"
+ },
+ {
+  "id": "e35dd101df",
+  "date": "2026-12-18",
+  "term": "Multimodal data pipeline",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "A multimodal data pipeline is an automated workflow that integrates diverse data types like satellite imagery and GIS layers for analysis.",
+  "plain": "Think of it as an assembly line for data. Instead of manually downloading maps and cleaning numbers one by one, researchers build a pipeline. It automatically gathers, cleans, and combines different types of information—like satellite pictures and local surveys—to prepare them for computer models.",
+  "example": "Combining satellite land cover maps with local field surveys to automatically prepare data for a Kabul urban heat model.",
+  "connects": "It feeds clean data into models like InVEST to study ecosystem services, land-cover change, and urban planning scenarios.",
+  "why_phd": "It saves time and reduces errors when handling complex, messy spatial data in data-scarce settings like Kabul.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What is the main purpose of a multimodal data pipeline?",
+    "a": "To automate the gathering, cleaning, and integration of diverse data types for analysis."
+   },
+   {
+    "q": "Why is this pipeline useful for research in places like Kabul?",
+    "a": "It handles complex, multi-source spatial data efficiently in data-scarce settings."
+   }
+  ],
+  "search": "multimodal data pipeline urban modeling"
  }
 ]

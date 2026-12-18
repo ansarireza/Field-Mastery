@@ -1,28 +1,30 @@
 {
- "generated_at": "2026-12-17",
+ "generated_at": "2026-12-18",
  "field": "Investigating urban ecosystem services, land-cover change, and environmental planning in the Global South with a focus on Kabul.",
  "sample": false,
- "errors": {},
+ "errors": {
+  "radar": "RuntimeError: section update failed; see the GitHub Actions log"
+ },
  "version": 2,
  "status": {
   "today": {
    "state": "ready",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "error": null
   },
   "radar": {
-   "state": "ready",
+   "state": "error",
    "date": "2026-12-17",
-   "error": null
+   "error": "RuntimeError: section update failed; see the GitHub Actions log"
   },
   "tools": {
    "state": "ready",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "error": null
   },
   "learn": {
    "state": "ready",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "error": null
   },
   "people": {
@@ -37,7 +39,7 @@
   },
   "defense": {
    "state": "ready",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "error": null
   },
   "weekly": {
@@ -52,7 +54,7 @@
   },
   "map": {
    "state": "ready",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "error": null
   }
  },

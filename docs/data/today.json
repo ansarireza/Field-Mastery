@@ -1,470 +1,71 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "summary": [
-  "Evaluated data tools and policy gaps for nature contributions.",
-  "Mapped wetland services and analyzed urban growth impacts.",
-  "Studied land and climate changes on Pemba Island."
+  "Today's papers explore ecosystem services, trade-offs, and conflicts.",
+  "They also examine urban planning, non-native pests, and farming.",
+  "Other topics include species models, hazards, and ancient cities."
  ],
  "items": [
   {
-   "id": "W7252469567",
-   "title": "Assessing technical maturity and KM-GBF reporting capacity for Nature’s Contributions to People",
-   "headline": "Evaluating data tools and policy gaps for nature contributions",
+   "id": "W7252564786",
+   "title": "A VALORAÇÃO PLURAL COMO TERRENO DE DISPUTA POLÍTICA: CONFLITOS DE VALOR SOBRE A NATUREZA EM COMUNIDADES COSTEIRAS TRADICIONAIS",
+   "headline": "Value conflicts over nature in coastal Brazil",
    "bullets": [
-    "Analyzed 251 online resources across 17 Nature's Contributions to People categories.",
-    "Found major utility gaps in industry tools and a lack of data on management options.",
-    "Provides an interactive knowledge graph to help decision-makers find fit tools."
+    "Used mixed methods to study nature value conflicts in two traditional communities",
+    "Found relational identity values fight real estate, while degradation forces tradeoffs",
+    "Argues plural valuation highlights power imbalances to support environmental justice"
    ],
    "plain": {
-    "question": "Are current online data tools ready to support policies on human-nature relationships?",
-    "method": "The researchers built an AI-assisted knowledge graph to check 251 online resources.",
-    "finding": "Data is reusable, but tools lack practical usability, and policies lack management options.",
-    "why": "This helps people find the right data tools and shows where better environmental reporting is needed."
+    "question": "How do traditional communities value nature, and how do these values cause conflicts?",
+    "method": "Used participatory tools and structured surveys in two communities in Brazil.",
+    "finding": "People value nature for identity and survival, but face pressures and power imbalances.",
+    "why": "Policies must respect local views and community power to achieve coastal sustainability."
    },
    "full": {
-    "explainer": "This paper looks at how well current online data and tools can support the 'Nature's Contributions to People' framework. This framework looks at how humans and nature relate, using diverse worldviews. To see what is available without copying existing work, the authors built an artificial intelligence-assisted knowledge graph. They evaluated 251 online resources across 17 categories. They checked if these tools are mature, easy to find, access, and reuse, and if they are truly practical for decision-makers. They found that while data can often be reused, poor findability and accessibility create barriers. Furthermore, industry-focused tools and modeling platforms have big utility gaps, especially for non-material benefits. They also checked how these resources fit with global biodiversity goals using network analysis. They found that monitoring focuses mostly on reducing threats, while data lacks information on specific management options. Finally, they turned this inventory into an interactive decision-support tool for policymakers and researchers.",
+    "explainer": "Traditional coastal communities face big changes and fights over how nature is valued. This study looks at how nature's values are built and argued over in two communities in Paraíba, Brazil: a traditional one and an indigenous one. The researchers used a mix of participatory methods and surveys to capture both qualitative and quantitative parts of these values. The results show different value profiles. In one place, relational values like identity and ties to the land act as cultural resistance against real estate speculation. In both places, practical survival values and identity values exist together under pressure from environmental harm, creating tough tradeoffs. Valuation acts as a political space that shows power imbalances and how local knowledge gets ignored in governance. The study concludes that using plural valuation through participatory ways is key to showing value conflicts and injustices. Coastal sustainability needs policies that respect local worldviews and share power fairly.",
     "caveats": [
-     "not stated"
+     "The study focuses on two specific coastal communities in Brazil, so findings may not apply everywhere.",
+     "Not stated how quantitative dimensions were specifically calculated from questionnaires."
     ],
     "jargon": [
      {
-      "term": "Knowledge graph",
-      "definition": "A network of data used to connect information and show relationships between different concepts."
+      "term": "Plural valuation",
+      "definition": "A method that captures multiple, diverse ways people value nature beyond just money."
      },
      {
-      "term": "FAIR principles",
-      "definition": "Guidelines ensuring data is Findable, Accessible, Interoperable, and Reusable."
+      "term": "Relational values",
+      "definition": "Values about meaningful connections, identity, and responsibility between humans and nature."
      },
      {
-      "term": "Network analysis",
-      "definition": "A method used to map and study relationships and connections between different items."
+      "term": "Epistemic injustices",
+      "definition": "Unfair treatment where certain people's knowledge is ignored or not believed in decisions."
      }
     ],
-    "fit": "Connects to evaluating online data tools, resource availability, and policy frameworks for managing urban ecosystem services."
+    "fit": "Shows how plural values and power asymmetries shape environmental planning and justice in Global South contexts."
    },
    "thesis": {
-    "why": "It evaluates existing data resources, frameworks, and decision-support tools which relate to assessing environmental planning resources.",
-    "action": "Check the full paper to see which specific modeling platforms and databases were evaluated.",
+    "why": "It links plural values and environmental justice, mirroring the student's need to understand plural values and governance in the Global South.",
+    "action": "Check how the authors combined qualitative participatory data with quantitative questionnaires.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How do the evaluation criteria for these online resources apply to data-scarce settings like Kabul?",
-    "evidence": "The abstract evaluates 251 online resources for maturity, FAIR principles, and utility gaps globally, but does not mention data-scarce or local urban settings.",
-    "limit": "It cannot be established from the abstract whether these tools work effectively in data-scarce or conflict-affected cities.",
-    "check": "Verify if any of the evaluated tools are suitable for local urban planning in data-scarce regions."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.1080/26395916.2026.2773886",
-    "doi": "https://doi.org/10.1080/26395916.2026.2773886",
-    "venue": "Ecosystems and People",
-    "date": "2026-12-14",
-    "authors": [
-     "Sebastian Theis",
-     "Neil David Burgess",
-     "Arnout van Soesbergen",
-     "Kate Egan",
-     "Andrew Gonzalez"
-    ],
-    "n_authors": 5,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7252555736",
-   "title": "Ecosystem service trade-offs/synergies and zoning enhancement at landscape scale: a case study of Rizhao coastal wetlands, eastern China",
-   "headline": "Wetland zoning and trade-offs in Rizhao, China",
-   "bullets": [
-    "Analyzed ecosystem service trade-offs, synergies, and landscape-scale zoning in Rizhao.",
-    "Mapped coastal wetland service relationships and proposed enhancements for landscape zoning.",
-    "Informs coastal wetland management and spatial planning using service trade-off analyses."
-   ],
-   "plain": {
-    "question": "How do coastal wetland ecosystem services trade off and how can zoning be improved?",
-    "method": "Studied the coastal wetlands of Rizhao using landscape-scale service analysis.",
-    "finding": "Found specific trade-offs and synergies among ecosystem services to enhance zoning.",
-    "why": "Helps improve how coastal areas are managed and protected."
-   },
-   "full": {
-    "explainer": "This paper looks at the coastal wetlands of Rizhao in eastern China. The study investigates how different ecosystem services—the benefits nature provides to people—relate to one another. Specifically, it examines trade-offs, where one service improves while another declines, and synergies, where multiple services improve together at a landscape scale. Based on these findings, the authors suggest ways to enhance landscape zoning. For a researcher studying urban ecosystem services, this work provides an example of how to evaluate service interactions and use those insights to improve spatial planning, even though the study focuses on a coastal wetland in China rather than an urban center like Kabul.",
-    "caveats": [
-     "not stated",
-     "not stated"
-    ],
-    "jargon": [
-     {
-      "term": "Ecosystem service trade-offs",
-      "definition": "Situations where the increase in one ecosystem service results in the decrease of another."
-     },
-     {
-      "term": "Synergies",
-      "definition": "Situations where multiple ecosystem services increase or improve together."
-     },
-     {
-      "term": "Landscape scale",
-      "definition": "An analytical perspective covering a broad geographic area containing multiple interacting ecosystems."
-     }
-    ],
-    "fit": "Offers a coastal wetland case study on ecosystem service trade-offs and zoning enhancement, relevant for spatial planning approaches."
-   },
-   "thesis": {
-    "why": "Provides a landscape-scale example of evaluating ecosystem service trade-offs and synergies to inform spatial zoning, offering methodological insights for planning.",
-    "action": "Check how the authors mapped trade-offs to see if their zoning enhancement methods apply to semi-arid or urban contexts.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How transferable are coastal wetland zoning methods to inland, semi-arid, or conflict-affected cities?",
-    "evidence": "The abstract focuses exclusively on coastal wetlands in Rizhao, eastern China, without mentioning urban or semi-arid environments.",
-    "limit": "The abstract does not state the specific metrics, models, or data used to evaluate the trade-offs and zoning enhancements.",
-    "check": "Verify the exact spatial methods and models used to assess trade-offs and how zoning recommendations were derived."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-   "source": {
-    "url": "https://doi.org/10.1007/s10668-026-08376-0",
-    "doi": "https://doi.org/10.1007/s10668-026-08376-0",
-    "venue": "Environment Development and Sustainability",
-    "date": "2026-12-16",
-    "authors": [
-     "Wang Ping",
-     "Tian Tang",
-     "Xiayun Pang",
-     "Jingyuan Li",
-     "Zhaoyi Li"
-    ],
-    "n_authors": 5,
-    "open_access": false,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7221292950",
-   "title": "Environmental risk assessment of wild ungulates: a review of risks, impacts and management",
-   "headline": "Review of wild ungulate environmental risks and management",
-   "bullets": [
-    "Reviewed 345 scientific reviews using an environmental risk framework.",
-    "Found complex interactions among risk components and values at stake.",
-    "Proposes integrating the framework into adaptive wildlife management."
-   ],
-   "plain": {
-    "question": "How do wild animals like deer and similar hoofed species interact with humans and cause risks?",
-    "method": "The authors reviewed 345 past scientific review papers to study these risks.",
-    "finding": "Interactions are complex, involving vehicle crashes, diseases, and crop damage.",
-    "why": "This helps create balanced management plans for human and wildlife coexistence."
-   },
-   "full": {
-    "explainer": "Wild hoofed mammals live in many areas and help ecosystems, but they can also cause problems for humans, such as vehicle crashes, spreading diseases, and damaging crops. To understand these issues better, researchers looked at 345 previous review papers using a special environmental risk framework. This framework looks at these animals both as creatures facing dangers and as causes of risks, exposure, and vulnerability. The qualitative review shows that these risk parts interact in complex ways, and understanding what humans value is very important. Based on this, the authors suggest using this framework in wildlife management and environmental choices. This helps create balanced strategies that recognize both the good and bad sides of wild hoofed animals, supporting better conservation and peaceful coexistence.",
-    "caveats": [
-     "The review is qualitative based on 345 existing reviews.",
-     "Not stated: specific geographical locations or quantitative risk measurements."
-    ],
-    "jargon": [
-     {
-      "term": "Wild ungulates",
-      "definition": "Hoofed mammals living in the wild, such as deer."
-     },
-     {
-      "term": "Narrative umbrella review",
-      "definition": "A broad literature review that summarizes findings from many previous reviews."
-     },
-     {
-      "term": "Environmental risk framework",
-      "definition": "A structured way to evaluate hazards, exposure, and vulnerability in an environment."
-     }
-    ],
-    "fit": "Connects to human-nature interactions and environmental planning, though wild ungulates are not a core focus of the Kabul study context."
-   },
-   "thesis": {
-    "why": "The study touches on ecosystem benefits and human conflicts, but wild ungulates are outside the core focus of urban ecosystem services in Kabul.",
-    "action": "Check if the paper discusses urban wildlife or peri-urban conflicts relevant to cities.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How does a review on wild ungulates inform urban ecosystem planning in semi-arid, conflict-affected cities like Kabul?",
-    "evidence": "The abstract discusses ecosystem roles and human conflicts like crop damage and vehicle collisions across diverse biomes.",
-    "limit": "The abstract does not provide urban-specific data, spatial modeling, or details relevant to the Global South urban context.",
-    "check": "Verify if any reviewed literature addresses urban wildlife management or ecosystem disservices in cities."
-   },
-   "relevance": 1,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.1139/er-2026-0021",
-    "doi": "https://doi.org/10.1139/er-2026-0021",
-    "venue": "Environmental Reviews",
-    "date": "2026-12-15",
-    "authors": [
-     "Anders Mårell",
-     "Christophe Baltzinger",
-     "Nadège C. Bonnot",
-     "Vincent Bourret",
-     "Éric Guinard",
-     "Éric Rigolot"
-    ],
-    "n_authors": 8,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7221713948",
-   "title": "Land Use/Land Cover Change, Carbon Storage Dynamics, and Future Urban Growth Simulation in Dhaka Metropolitan Area (1994–2044) Using CA-ANN and InVEST Models",
-   "headline": "Urban growth in Dhaka cut carbon storage by 46.5%",
-   "bullets": [
-    "Used satellite images and InVEST to track land cover and carbon storage from 1994 to 2044.",
-    "Found built-up areas grew 69.2% while water and vegetation shrank, halving carbon storage.",
-    "Shows urgent need to protect natural ecosystems and plan climate-resilient cities."
-   ],
-   "plain": {
-    "question": "How did city growth in Dhaka change land use and carbon storage from 1994 to 2044?",
-    "method": "Used old satellite photos, computer models, and carbon calculations to track past and future changes.",
-    "finding": "Cities expanded hugely, while water and plants decreased, causing carbon storage to drop by half.",
-    "why": "It proves cities must protect nature and water bodies to stop major environmental damage."
-   },
-   "full": {
-    "explainer": "This paper looks at how rapid city growth in Dhaka, a megacity in the Global South, changed the land and reduced carbon storage over fifty years from 1994 to 2044. The researchers used satellite images to map changes in land types over time. They measured how much carbon was stored in the landscape using a specialized computer tool. To see what the future might look like, they used a simulation model driven by physical and building factors. The results show that as built-up areas expanded dramatically, water bodies and plant cover shrank. This caused total carbon storage to drop by nearly half, mostly because wetlands were filled in for development. Even as city expansion slows down by 2044 because space runs out, the ongoing loss of wetlands will cause carbon storage to drop even further. The authors conclude that cities in the Global South need better planning to protect nature and build climate resilience.",
-    "caveats": [
-     "Future projections assume business-as-usual trends continue.",
-     "Alternative wetland carbon assumptions were tested but depend on model parameters."
-    ],
-    "jargon": [
-     {
-      "term": "LULC",
-      "definition": "Land use and land cover, meaning how human activities and natural plants shape the Earth's surface."
-     },
-     {
-      "term": "InVEST",
-      "definition": "A software model used to map and value the goods and services nature provides to people."
-     },
-     {
-      "term": "Cellular Automata",
-      "definition": "A computer method that simulates how complex patterns, like city growth, change over time on a grid."
-     }
-    ],
-    "fit": "It uses remote sensing, InVEST, and spatial simulation to study Global South urban land change and carbon ecosystem services."
-   },
-   "thesis": {
-    "why": "It provides a clear Global South case study using InVEST and spatial simulation to link urban expansion to ecosystem service losses.",
-    "action": "Examine how the authors calibrated the CA-ANN simulation model and handled alternative wetland carbon parameters.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How reliable are the future land-cover simulations given the moderate pixel-level agreement?",
-    "evidence": "The simulation model validation yielded an overall accuracy of 70.13% and a moderate pixel-level spatial allocation accuracy of Klocation = 0.612.",
-    "limit": "The abstract does not establish whether the simulated spatial patterns for 2044 match local zoning laws or actual policy interventions.",
-    "check": "Verify the detailed calibration steps and error matrix for the CA-ANN model in the full text."
-   },
-   "relevance": 5,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.3390/earth7060211",
-    "doi": "https://doi.org/10.3390/earth7060211",
-    "venue": "Earth",
-    "date": "2026-12-16",
-    "authors": [
-     "Muhammad Ziaul Hoque",
-     "Md. Safiul Islam Afrad",
-     "Foyez Ahmed Prodhan",
-     "Farhana Yeasmin",
-     "Shahriar Hasan",
-     "Minhaz Ahmed"
-    ],
-    "n_authors": 11,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7252562701",
-   "title": "Evaluating urban springs ecosystem services in a Brazilian municipality",
-   "headline": "Evaluating urban spring ecosystem services in Brazil",
-   "bullets": [
-    "Identified ecosystem services of four urban springs in a Brazilian municipality.",
-    "Found supporting services prominent and cultural services less prevalent but with potential.",
-    "Shows how public participation and education help map ecosystem services for planning."
-   ],
-   "plain": {
-    "question": "What benefits do urban springs provide in a Brazilian city?",
-    "method": "Used mapping software, expert views, and local actor perspectives over time.",
-    "finding": "Supporting benefits are strongest, while cultural benefits are fewer but possible.",
-    "why": "Helps local people understand and protect important natural water sources."
-   },
-   "full": {
-    "explainer": "Managing cities often involves nature-based benefits, but small urban springs are frequently ignored. In Brazil, special protected areas exist to safeguard watercourses and springs. This study looks at four urban springs in the municipality of São José dos Campos to identify their benefits. The researchers used geographic software, historical changes over time, and input from local people and experts to determine actual benefits. The results show that supporting benefits stand out the most in these protected zones. Meanwhile, cultural benefits are less common right now, but they still have good potential. Both experts and local actors shared this view, showing that involving people is a great way to map natural benefits and acts as a sign of good environmental education. Ultimately, combining environmental education with public policies encourages citizens to acknowledge and protect ecosystems and the vital benefits they provide to the community.",
-    "caveats": [
-     "Results focus on four specific urban springs in one Brazilian municipality.",
-     "Cultural ecosystem services were found to be less prevalent but had potential.",
-     "Not stated whether quantitative modeling tools like InVEST were used."
-    ],
-    "jargon": [
-     {
-      "term": "Ecosystem services",
-      "definition": "The direct and indirect contributions of ecosystems to human well-being."
-     },
-     {
-      "term": "Permanent preservation areas",
-      "definition": "Protected zones designated under Brazilian law to safeguard sensitive environments like watercourses."
-     }
-    ],
-    "fit": "It offers a Global South perspective on mapping urban spring ecosystem services through local participation and expert collaboration."
-   },
-   "thesis": {
-    "why": "It models how Global South cities evaluate urban water-related ecosystem services using participatory mapping and stakeholder perspectives.",
-    "action": "Check how the authors bridge local actor perceptions with actual mapped ecosystem service data.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How were potential ecosystem services systematically separated from actual service delivery?",
-    "evidence": "The abstract mentions determining actual ecosystem services and gathering local perspectives on potential services, but omits the exact criteria used.",
-    "limit": "The abstract does not state the specific methods used to measure or validate the temporal transformations of the ecosystem services.",
-    "check": "Review the full paper to see the exact methodology used for temporal analysis and mapping."
+    "question": "How do qualitative participatory results and quantitative survey data actually integrate methodologically?",
+    "evidence": "The abstract mentions a mixed-methods approach combining participatory techniques and structured questionnaires, but gives no detail on integration.",
+    "limit": "The abstract does not state the specific mechanisms used to merge qualitative and quantitative datasets.",
+    "check": "Read the full paper's methods section to see how both data types were synthesized."
    },
    "relevance": 4,
-   "watch": null,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.6008/cbpc2318-3055.2026.001.0015",
-    "doi": "https://doi.org/10.6008/cbpc2318-3055.2026.001.0015",
-    "venue": "Engineering Sciences",
+    "url": "https://doi.org/10.48075/hrjnx568",
+    "doi": "https://doi.org/10.48075/hrjnx568",
+    "venue": "Informe GEPEC",
     "date": "2026-12-15",
     "authors": [
-     "Brunna Baliza",
-     "Fabiana Alves Fiore"
-    ],
-    "n_authors": 2,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7252480825",
-   "title": "Assessment of Climate Change Impacts on Land-Use and Land-Cover Changes at Kisiwapanza Pemba Island, Zanzibar from 1984 to 2024",
-   "headline": "Land and climate changes on Pemba Island from 1984-2024",
-   "bullets": [
-    "Used satellite data and household surveys to track land cover and climate over 40 years",
-    "Found coral rag forests dropped 43%, while farms and settlements grew by 6 percent",
-    "Shows how population growth and climate shifts harm local farming, fishing, and resources"
-   ],
-   "plain": {
-    "question": "How did land use, climate, and shorelines change in Kisiwapanza from 1984 to 2024?",
-    "method": "Used satellite images, maps, and household interviews to study changes over time.",
-    "finding": "Forests shrank while farms and towns grew, and rising seas caused shoreline erosion.",
-    "why": "It shows how human activity and climate change hurt local resources and communities."
-   },
-   "full": {
-    "explainer": "This study looks at how land use, climate, and shorelines changed in Kisiwapanza, Pemba Island, between 1984 and 2024. The researchers used a mix of methods, including satellite pictures from Landsat and Sentinel-2, computer mapping tools, and household surveys. They wanted to track shifts in mangroves, forests, farms, and towns. The results show that mangroves stayed mostly stable and still covered over sixty-five percent of the area. However, coral rag forests dropped by about forty-three percent. At the same time, farming land and settlements grew, raising human-used land from two percent to eight percent, while natural areas dropped from ninety-eight percent to ninety-two percent. The study also noted rising temperatures and sea levels, which caused shoreline erosion on the western and southwestern coasts. Local families reported lower crop harvests, harder fishing access, and fewer natural resources. The main drivers were population growth, farming expansion, and town building, made worse by changing climate. Communities tried to adapt by changing crops, building seawalls, and moving, but these fixes had low long-term success.",
-    "caveats": [
-     "Long-term effectiveness of community adaptation strategies is noted as limited, but specific quantitative data on this is not stated."
-    ],
-    "jargon": [
-     {
-      "term": "Remote sensing",
-      "definition": "Scanning the earth using satellites or aerial cameras to gather spatial data."
-     },
-     {
-      "term": "Coral rag forests",
-      "definition": "Natural woodland ecosystems growing over old coral limestone terrain."
-     },
-     {
-      "term": "Anthropogenic",
-      "definition": "Changes or impacts caused directly by human activity."
-     }
-    ],
-    "fit": "Connects land-cover change, climate impacts, and socioeconomic effects in a Global South island setting using remote sensing and surveys."
-   },
-   "thesis": {
-    "why": "It shows how land-cover change and human pressures interact with climate issues in a Global South setting, aligning with urban ecosystem and environmental planning themes.",
-    "action": "Check how they integrated household survey data with spatial satellite metrics in GIS.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How were household survey responses spatially linked to specific remote sensing land-cover changes?",
-    "evidence": "The abstract mentions using a mixed-methods approach with satellite imagery and household surveys, but does not explain the spatial integration method.",
-    "limit": "It cannot be established from the abstract whether the socioeconomic impacts are statistically correlated with specific local land cover losses.",
-    "check": "Verify the exact spatial analysis method used to connect household survey results with satellite-derived land-cover data."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.67693/bjssr-qkiwxkd7",
-    "doi": "https://doi.org/10.67693/bjssr-qkiwxkd7",
-    "venue": "",
-    "date": "2026-12-15",
-    "authors": [
-     "Omar Juma Omar",
-     "Mary Mtumwa Khatib",
-     "Kombo Hamad Kai"
-    ],
-    "n_authors": 3,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7252408702",
-   "title": "Global patterns of non-monetary cultural ecosystem services provided by elasmobranchs: A systematic review",
-   "headline": "Shark cultural services mapped globally",
-   "bullets": [
-    "Reviewed global literature to find non-monetary cultural benefits from sharks, skates, and rays",
-    "Found spiritual enrichment was most common, and most areas lacked targeted shark protection",
-    "Integrating cultural values into conservation can help protect these threatened marine species"
-   ],
-   "plain": {
-    "question": "What non-monetary cultural benefits do sharks, skates, and rays provide to humans around the world?",
-    "method": "The researchers searched past published and grey literature globally to find reports of these cultural benefits.",
-    "finding": "They found spiritual enrichment, aesthetic beauty, food practices, and recreation across 40 countries.",
-    "why": "Knowing these cultural links helps improve conservation strategies by including human values in protection."
-   },
-   "full": {
-    "explainer": "Sharks, skates, and rays are globally threatened animals that play a vital role in marine ecosystems and offer non-monetary cultural benefits to humans. However, their cultural importance has not been well synthesized on a global scale. To address this, researchers conducted a systematic literature review without a start date restriction. They aimed to explore the types of cultural ecosystem services provided by these animals, see how these services co-occur, and check the spatial overlap between designated shark sanctuaries and reported cultural benefits. They identified 42 documents reporting 235 instances of cultural services across 40 countries and territories. Spiritual enrichment was the most common benefit, followed by aesthetic value, cultural food practices, and recreation. Most studies reported multiple benefits occurring together. These services were most often reported in Oceania, with fewer in Europe and South America. Importantly, many cultural benefits were documented in places without targeted shark protection, pointing to opportunities to integrate cultural values into future marine protection strategies. The study acknowledges biases from uneven geographic coverage, English-language use, and limited grey literature.",
-    "caveats": [
-     "Biases from uneven geographic coverage",
-     "Reliance on English-language literature",
-     "Limited representation of grey and oral knowledge"
-    ],
-    "jargon": [
-     {
-      "term": "Elasmobranchs",
-      "definition": "A subclass of fish characterized by cartilaginous skeletons, including sharks, skates, and rays."
-     },
-     {
-      "term": "Cultural Ecosystem Services",
-      "definition": "Non-material benefits people obtain from ecosystems, such as spiritual enrichment and recreation."
-     },
-     {
-      "term": "Grey literature",
-      "definition": "Information produced outside of traditional commercial or academic publishing channels."
-     },
-     {
-      "term": "Systematic literature review",
-      "definition": "A structured and reproducible method to identify, select, and critically appraise all research."
-     }
-    ],
-    "fit": "Demonstrates mapping non-material ecosystem services and spatial overlap with protection, useful for spatial planning and plural values."
-   },
-   "thesis": {
-    "why": "It evaluates non-material ecosystem benefits and spatial planning gaps, aligning broadly with valuing nature and assessing actual protection versus service delivery.",
-    "action": "Check how they mapped spatial overlap between sanctuaries and cultural ecosystem service reports.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How can the study claim global patterns when the data is heavily biased by geography and language?",
-    "evidence": "The abstract explicitly notes biases from uneven geographic coverage, English-language literature, and limited grey and oral knowledge representation.",
-    "limit": "It cannot establish a truly unbiased global distribution of cultural ecosystem services due to methodological search limitations.",
-    "check": "Verify how the search terms and language restrictions shaped the geographic distribution of findings in the full text."
-   },
-   "relevance": 2,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1016/j.ecoser.2026.101950",
-    "doi": "https://doi.org/10.1016/j.ecoser.2026.101950",
-    "venue": "Ecosystem Services",
-    "date": "2026-12-15",
-    "authors": [
-     "Elizabeth M. Weldon",
-     "Esther E. Brooker",
-     "Neil M. Burns",
-     "Charlotte Rachael Hopkins"
+     "Carlos Alberto Isaza",
+     "Márcia Batista da Fonsêca",
+     "George Emmanuel Cavalcanti de Miranda",
+     "Alexander Rincón Ruíz"
     ],
     "n_authors": 4,
     "open_access": true,
@@ -472,66 +73,328 @@
    }
   },
   {
-   "id": "W7252530884",
-   "title": "AVIAN ENGINEERS OF ARID LANDSCAPES: A REVIEW ON THE CONTRIBUTION OF WATERBIRDS TO THE WETLAND RESILIENCE IN RAJASTHAN",
-   "headline": "Waterbirds support wetland resilience in Rajasthan",
+   "id": "W7252729552",
+   "title": "Multi-scale ecosystem service trade-offs and synergies in coastal China: Spatial patterns, driving mechanisms and management implications",
+   "headline": "Ecosystem service trade-offs in coastal China",
    "bullets": [
-    "Reviewed waterbirds' roles in dryland wetland ecosystems and resilience.",
-    "Found waterbirds are critical for nutrient cycling and ecological integrity.",
-    "Shows bird conservation is essential for maintaining dryland wetlands."
+    "Examined multi-scale ecosystem service trade-offs and synergies in coastal China.",
+    "Found spatial patterns and driving mechanisms affecting coastal ecosystem services.",
+    "Provided management implications for improving coastal environmental planning."
    ],
    "plain": {
-    "question": "How do waterbirds help wetlands in dry areas stay healthy?",
-    "method": "A literature review on waterbirds and wetlands in Rajasthan.",
-    "finding": "Waterbirds are key to nutrient cycling, food webs, and ecosystem health.",
-    "why": "It shows that protecting birds is vital for keeping these wetlands alive."
+    "question": "How do ecosystem services trade off and work together across different scales in coastal China?",
+    "method": "The study analyzed spatial patterns and driving mechanisms.",
+    "finding": "It identified trade-offs, synergies, and driving mechanisms.",
+    "why": "This helps improve coastal management and environmental planning."
    },
    "full": {
-    "explainer": "Wetlands in dry places like Rajasthan are very important because they act as safe spaces for nature and hotspots for biodiversity, especially for birds. This paper looks at how waterbirds help keep these wetland ecosystems working properly. The authors explain that waterbirds do much more than just live there; they actively help with things like recycling nutrients, spreading seeds, moving through food webs, and acting as living signs of how healthy the environment is. Because these wetlands face many threats from human actions and poor conservation, the paper argues that protecting waterbirds is the foundation for keeping these wetlands resilient. Even though these areas face growing pressures, the diverse species and their ecological roles prove how important birds are to maintaining the overall health and resilience of dryland wetlands.",
+    "explainer": "This paper looks at coastal China to understand how different nature benefits relate to one another. These benefits, called ecosystem services, can either support each other or compete. The study examines spatial patterns across multiple scales and investigates the driving mechanisms behind these ecological relationships. By figuring out how these services interact and what causes these patterns, the authors provide management implications to help planners make better decisions for coastal regions. Although the study focuses on coastal China rather than the Global South or Kabul, it offers useful context on trade-offs and synergies among ecosystem services, spatial patterns, and management strategies.",
     "caveats": [
+     "not stated"
+    ],
+    "jargon": [
+     {
+      "term": "ecosystem service trade-offs",
+      "definition": "Situations where the increase in one ecological benefit causes a decrease in another."
+     },
+     {
+      "term": "synergies",
+      "definition": "Situations where multiple ecological benefits increase or improve together."
+     }
+    ],
+    "fit": "Offers methods and concepts on multi-scale ecosystem service trade-offs and synergies, useful for broad comparative environmental planning."
+   },
+   "thesis": {
+    "why": "It demonstrates how to analyze trade-offs and synergies across multiple spatial scales, which relates to understanding urban ecosystem service supply and bundles.",
+    "action": "Check the specific spatial scales and statistical methods used to see if they apply to urban land-cover change.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How transferable are coastal trade-off patterns to semi-arid, mountainous, or inland urban settings like Kabul?",
+    "evidence": "The abstract focuses entirely on coastal China without mentioning inland, semi-arid, or data-scarce urban environments.",
+    "limit": "The abstract does not state the specific metrics, models, or empirical findings discovered.",
+    "check": "Verify if the driving mechanisms identified in coastal China share any commonalities with urban land-cover drivers in Kabul."
+   },
+   "relevance": 3,
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+   "source": {
+    "url": "https://doi.org/10.1016/j.ocecoaman.2026.108481",
+    "doi": "https://doi.org/10.1016/j.ocecoaman.2026.108481",
+    "venue": "Ocean & Coastal Management",
+    "date": "2026-12-17",
+    "authors": [
+     "Xueying Zhang",
+     "Xiyong Hou",
+     "Xiaoli Wang",
+     "Dong Li",
+     "Kai Liu",
+     "Zhaoqian Zou"
+    ],
+    "n_authors": 6,
+    "open_access": false,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7252592340",
+   "title": "Predictions of species distributions: integrating traits underpinning ecosystem services",
+   "headline": "Integrating plant traits into species range models",
+   "bullets": [
+    "Proposed a framework integrating traits that underpin ecosystem services into models.",
+    "Showed current models overlook intentional human transport for ecosystem services.",
+    "Improves species range predictions under global change to aid conservation."
+   ],
+   "plain": {
+    "question": "How can we better predict where plants and animals will live when humans intentionally move them for benefits?",
+    "method": "We propose a new conceptual framework that adds traits linked to ecosystem services into species distribution models.",
+    "finding": "Current models miss intentional human transport driven by the useful services species provide to people.",
+    "why": "This helps us better predict species shifts under climate change and improve conservation planning."
+   },
+   "full": {
+    "explainer": "Predicting how species move and shift their ranges is very important as climate change and human activities accelerate. While many models project these shifts and some include natural or accidental movement by humans, they usually miss an important piece: intentional human transport. People often move plants and animals across long distances because of the benefits or ecosystem services they provide, such as food, medicine, beauty, or pest control. To fix this gap, this paper introduces a new conceptual framework. It integrates the specific traits of species that underpin these ecosystem services into distribution models. By also considering population numbers, cultural behaviors, and legal rules, this approach offers a better way to forecast species range shifts. To make this work in practice, current models may need to be heavily changed or replaced with a new generation of models. These advances can ultimately help decision-makers plan conservation efforts and manage intentional species movement or stop invasions.",
+    "caveats": [
+     "not stated"
+    ],
+    "jargon": [
+     {
+      "term": "Ecosystem services",
+      "definition": "The benefits that humans freely gain from the natural environment and from properly-functioning ecosystems."
+     },
+     {
+      "term": "Effect traits",
+      "definition": "Characteristics of an organism that determine its effects on ecosystem properties or services."
+     },
+     {
+      "term": "Spatial distribution models",
+      "definition": "Tools used to predict the geographical range where a species can live based on environmental conditions."
+     }
+    ],
+    "fit": "Connects via habitat quality, species distribution forecasting, and integrating human drivers into environmental planning."
+   },
+   "thesis": {
+    "why": "It addresses how human valuation and intentional transport of species shape geographic ranges, touching on habitat quality and human-environment interactions.",
+    "action": "Check if the paper discusses practical applications for urban nature access or urban ecosystem service planning.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How does intentional species transport alter urban habitat quality models in data-scarce settings?",
+    "evidence": "The abstract proposes integrating traits underpinning ecosystem services into models to account for intentional human-mediated dispersal.",
+    "limit": "The abstract does not provide specific empirical results, quantitative data, or tests involving urban settings or Kabul.",
+    "check": "Verify if the proposed conceptual framework has been empirically tested or if it remains purely theoretical."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "source": {
+    "url": "https://doi.org/10.1002/ppp3.70308",
+    "doi": "https://doi.org/10.1002/ppp3.70308",
+    "venue": "Plants People Planet",
+    "date": "2026-12-15",
+    "authors": [
+     "Mide Rao",
+     "Duo Ye",
+     "J. H. C. Cornelissen"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7252739195",
+   "title": "Assessing the perceived importance of climate justice for planning nature-based solutions to reduce urban heat risk",
+   "headline": "Hazard reduction beats justice in planning nature solutions",
+   "bullets": [
+    "Used surveys and workshops in five European cities to test views.",
+    "Found hazard reduction is seen as more important than justice.",
+    "Shows need to weigh stakeholder views when planning nature fixes."
+   ],
+   "plain": {
+    "question": "Do planners care as much about climate justice and vulnerability as other factors when using nature to cool cities?",
+    "method": "The researchers used surveys and participatory mapping workshops across five European cities.",
+    "finding": "Hazard reduction is seen as more important than justice, and biodiversity sometimes ranks higher too.",
+    "why": "It shows that fairness is often overlooked in practice, so planners must explicitly measure it."
+   },
+   "full": {
+    "explainer": "Cities are getting hotter, especially for vulnerable people. Nature-based solutions, like parks or green spaces, are used to lower these risks and promote fairness, known as climate justice. But do planners actually focus on justice and vulnerability in real life? This study looks at how important people think justice and risk are compared to other factors when planning, assessing, or locating nature fixes. The team used surveys and participatory mapping workshops in five European cities: Athens, Bologna, Leipzig, Prague, and Birmingham. They discovered that reducing physical hazards is usually seen as more important than reducing vulnerability or achieving climate justice. Sometimes, even factors like biodiversity rank higher than risk and justice considerations. Furthermore, these views change depending on the local context. This matters because it proves that planning theory does not always match practice, meaning we must actively include stakeholder views on justice when planning green spaces.",
+    "caveats": [
+     "Study is based on five European cities, which may not apply elsewhere.",
+     "Relies on perceived importance from surveys and workshops rather than measured impacts."
+    ],
+    "jargon": [
+     {
+      "term": "Nature-based solutions",
+      "definition": "Actions using nature to address societal challenges like urban heat."
+     },
+     {
+      "term": "Climate justice",
+      "definition": "Fair treatment of all people in dealing with climate change impacts."
+     },
+     {
+      "term": "Participatory GIS",
+      "definition": "Mapping methods that involve local stakeholders and public input."
+     }
+    ],
+    "fit": "Connects via urban cooling, stakeholder perceptions, and planning theory versus practice, though context is European."
+   },
+   "thesis": {
+    "why": "It examines how planning theory translates into practice regarding urban cooling and social vulnerability, aligning with environmental planning goals.",
+    "action": "Check how they measured stakeholder perceptions of vulnerability versus cooling benefits.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do you know perceived importance reflects actual policy outcomes or just survey bias?",
+    "evidence": "The abstract states they assess perceived relative importance using surveys and participatory workshops.",
+    "limit": "The abstract does not show whether these perceived priorities actually change physical urban cooling results.",
+    "check": "Verify how survey participants were selected and if their answers match real planning documents."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.uclim.2026.103267",
+    "doi": "https://doi.org/10.1016/j.uclim.2026.103267",
+    "venue": "Urban Climate",
+    "date": "2026-12-17",
+    "authors": [
+     "Jose Manuel Urrutia II",
+     "Carl Cyrus Anderson",
+     "Phoebe King",
+     "Christian Albert"
+    ],
+    "n_authors": 4,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7251706280",
+   "title": "Native and non-native insect pests threatening urban green infrastructure: Spatial patterns, infestation drivers and tree management",
+   "headline": "Non-native pests dominate urban tree infestations",
+   "bullets": [
+    "Surveyed tree insect pests across 39 Czech cities and 617 sites.",
+    "Found non-native pests caused 84.7 percent of all recorded incidences.",
+    "Shows urban tree pests need species-specific management strategies."
+   ],
+   "plain": {
+    "question": "How do insect pests affect trees in urban areas and what drives infestations?",
+    "method": "Checked tree pests across 39 towns and cities in the Czech Republic.",
+    "finding": "Non-native pests caused most infestations, though native species had more variety.",
+    "why": "Helps managers protect city trees that provide important benefits."
+   },
+   "full": {
+    "explainer": "Urban trees are vital parts of city green spaces because they provide helpful services that support city life and human well-being. However, insect pests pose a major threat to this natural infrastructure. Researchers studied the role of both native and non-native pest species by surveying trees across 39 towns and cities in the Czech Republic, covering 617 sites grouped into four main types like parks and hardscapes. The results showed that while native species had more different types of insects, non-native pests made up most of the actual attack cases. Many of the most common pests clustered together in space, and heavier pest damage was tied to poorer tree health for several species. Interestingly, overall urbanization levels did not consistently change pest scores, though different habitat types hosted different species. The study concludes that managing urban tree pests requires specific strategies for each pest type rather than just looking at whether a pest is native or non-native.",
+    "caveats": [
+     "Data comes from 39 cities and towns in the Czech Republic, which may not apply to all regions.",
+     "Altitude only affected one specific heat-loving species out of those studied."
+    ],
+    "jargon": [
+     {
+      "term": "Green infrastructure",
+      "definition": "A network of natural and semi-natural areas, including urban trees, that provide ecological services."
+     },
+     {
+      "term": "Thermophilous",
+      "definition": "Requiring or growing best in a warm environment or higher temperatures."
+     },
+     {
+      "term": "Spatial aggregation",
+      "definition": "The tendency of things, such as pest infestations, to cluster together in particular locations."
+     },
+     {
+      "term": "Habitat type",
+      "definition": "A specific kind of environment where organisms live, such as parks, wellsteads, or hardscapes."
+     }
+    ],
+    "fit": "Provides insight on threats to urban green infrastructure, though set in Europe rather than the Global South or Kabul."
+   },
+   "thesis": {
+    "why": "Connects to urban green infrastructure and management challenges, but lacks the Global South, Kabul, or specific service mapping focus of the student.",
+    "action": "Check if spatial clustering methods or monitoring frameworks can be adapted for urban nature access studies.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Can findings from European temperate towns be transferred to semi-arid, conflict-affected cities?",
+    "evidence": "The study relies entirely on data from 39 cities and towns in the Czech Republic with specific European habitat types.",
+    "limit": "The abstract does not provide transferable data or methods for arid climates, security issues, or informal settlements.",
+    "check": "Verify if the spatial clustering methods used for pests can apply to mapping urban ecosystem service supply."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.ufug.2026.129834",
+    "doi": "https://doi.org/10.1016/j.ufug.2026.129834",
+    "venue": "Urban forestry & urban greening",
+    "date": "2026-12-14",
+    "authors": [
+     "Adéla Samuelová",
+     "Barbora Dvořáková",
+     "Eliška Aubrechtová",
+     "Adam Véle",
+     "Tereza Brestovanská",
+     "Adéla Bubeníčková"
+    ],
+    "n_authors": 7,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7252646902",
+   "title": "Urban Morphology, Fortification, And Sociopolitical Organization In The Oxus Civilization",
+   "headline": "Oxus cities show complex organization without writing",
+   "bullets": [
+    "Analyzed architectural, spatial, and geoarchaeological data from Bronze Age sites.",
+    "Found heavily fortified compounds and oasis-level irrigation without a written script.",
+    "Challenges literacy-based state definitions and shows adaptation to arid fans."
+   ],
+   "plain": {
+    "question": "How did ancient cities in Central Asia organize society and power?",
+    "method": "Studied old maps, building designs, and irrigation ruins.",
+    "finding": "Elites used strong forts and managed water without writing.",
+    "why": "It shows states can form in dry areas differently than expected."
+   },
+   "full": {
+    "explainer": "This paper looks at how ancient cities were built in southern Central Asia during the Bronze Age, specifically the Oxus Civilization. Unlike other big ancient cities in Mesopotamia or the Indus Valley that grew in an unorganized way, Oxus cities were carefully planned with heavy walls, special ceremony areas, and advanced water systems. The researcher used existing building data and surveys of old river areas to understand how people lived and how leaders kept control. The results show that elites managed to run things and get people to do massive labor projects, even though they did not have a written language. Also, water irrigation was managed locally for each oasis instead of by one giant central government. This teaches us that early states could form in dry, desert-like environments using strong physical planning and local water control, rather than following the traditional rules of statehood that require writing.",
+    "caveats": [
+     "Not stated",
      "Not stated",
      "Not stated"
     ],
     "jargon": [
      {
-      "term": "Ecosystem services",
-      "definition": "Benefits that people and nature get from healthy ecosystems like water purification."
+      "term": "Oxus Civilization",
+      "definition": "An archaeological culture of Bronze Age urbanism in southern Central Asia."
      },
      {
-      "term": "Trophic dynamics",
-      "definition": "The way energy and nutrients move through the food chain in an ecosystem."
+      "term": "Bactria-Margiana Archaeological Complex",
+      "definition": "The formal archaeological designation for the Oxus Civilization."
      },
      {
-      "term": "Carbon sequestration",
-      "definition": "The process of capturing and storing carbon dioxide from the atmosphere."
-     },
-     {
-      "term": "Biological indicators",
-      "definition": "Species used to monitor changes in the health of an environment."
+      "term": "qalas",
+      "definition": "Heavily fortified monumental compounds built in Oxus cities."
      }
     ],
-    "fit": "Connects to habitat quality and biodiversity in semi-arid settings, relevant for regional wetland and ecological studies."
+    "fit": "Provides historical context on ancient urban planning, settlement morphology, and water management in a semi-arid Central Asian setting."
    },
    "thesis": {
-    "why": "It touches on semi-arid environmental contexts and habitat quality, but lacks specific focus on urban ecosystem services, Kabul, or spatial modeling.",
-    "action": "Check if the paper discusses broader wetland landscape metrics or planning tools.",
+    "why": "It provides a historical case study of ancient urban planning, settlement hierarchies, and water management in a semi-arid environment.",
+    "action": "Read the paper to compare ancient settlement morphology and regional water organization with modern urban forms.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How does a conceptual review of waterbirds inform spatial planning or urban ecosystem service models?",
-    "evidence": "The abstract discusses the ecological importance and resilience roles of waterbirds in wetlands but mentions no spatial data or planning methods.",
-    "limit": "It cannot establish direct links between bird populations and quantified urban ecosystem service delivery.",
-    "check": "Verify if the full paper offers transferable frameworks for assessing habitat quality or biodiversity."
+    "question": "How can sociopolitical control be reliably inferred from architectural remains alone?",
+    "evidence": "The study relies on architectural, stratigraphic, and spatial data to argue that elites exercised effective administrative control without a written script.",
+    "limit": "The abstract does not detail how social organization was directly measured beyond physical structures and settlement patterns.",
+    "check": "Verify how spatial data and settlement hierarchies were quantitatively linked to administrative control in the full text."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://ajeee.co.in/index.php/ajeee/article/view/6950",
+    "url": "https://manuscriptology.org/index.php/MHH/article/view/1151",
     "doi": null,
-    "venue": "ACCENT JOURNAL OF  ECONOMICS ECOLOGY  & ENGINEERING",
-    "date": "2026-12-12",
+    "venue": "Manuscript on History and Humanities",
+    "date": "2026-12-16",
     "authors": [
-     "Khushi Sarraf, Rajesh Yadav"
+     "Khurramov Khayitmurod Bobokul ughli"
     ],
     "n_authors": 1,
     "open_access": true,
@@ -539,101 +402,78 @@
    }
   },
   {
-   "id": "W7252461654",
-   "title": "Service-learning for urban ecology, policy, and management: a model for building a university–nonprofit partnership for urban conservation",
-   "headline": "University-nonprofit partnership course model",
+   "id": "W7252618645",
+   "title": "SOILLESS CULTIVATION IN URBAN ENVIRONMENT: A COMPREHENSIVE REVIEW OF HYDROPONIC SYSTEMS, INNOVATIONS, AND SUSTAINABLE FUTURE PATHWAYS",
+   "headline": "Review of hydroponic farming in cities",
    "bullets": [
-    "Created a service-learning course with a botanical garden for urban conservation.",
-    "Students aided forest stewardship and held a fundraiser drawing up to 200 visitors.",
-    "Provided a model for building partnerships for urban ecology projects."
+    "Reviewed urban and peri-urban hydroponic farming methods and implications.",
+    "Found hydroponics saves space and water but requires high energy and costs.",
+    "Helps evaluate food production methods in urban environments."
    ],
    "plain": {
-    "question": "How can universities partner with nonprofits for urban conservation education?",
-    "method": "A college course paired students with a botanical garden for weekly service and an event.",
-    "finding": "Students helped clear understory plants, raised money, and hosted a public event.",
-    "why": "It shows a practical model for schools and local groups to work together on nature."
+    "question": "How can cities grow food using soilless hydroponic systems?",
+    "method": "A review of existing studies on hydroponic farming in cities.",
+    "finding": "It saves space and water, but costs a lot and uses high energy.",
+    "why": "It shows how cities can feed themselves while facing resource limits."
    },
    "full": {
-    "explainer": "Urban green spaces are important for people and nature, but the groups that manage them often lack resources and need partners. Published examples of how to build these partnerships through college classes are rare. This paper describes a service-learning course co-taught by an urban ecologist and an environmental policy scholar at the University of South Alabama. They partnered with the Mobile Botanical Gardens, whose forest supports a protected animal species. Over one semester, students met with staff, did weekly on-site service labs, helped remove understory vegetation for a fire and plant sale, and planned a public outreach and fundraising event. The event brought in up to 200 visitors and raised money for forest care. The authors share lessons on building trust, sharing ownership, balancing interests, and staying flexible. From this, they offer nine core components for a general model that other instructors and community groups can use to build similar partnerships for urban conservation.",
+    "explainer": "As cities grow and face challenges like poverty and climate stress, feeding urban populations becomes harder. Urban and peri-urban agriculture offers a solution, particularly soilless farming methods like hydroponics. This paper reviews how hydroponic systems work in cities, looking at technology, society, and the environment. The findings show that hydroponic vegetable farming allows for high-quality crops using very little space, water, and nutrients while avoiding soil dependence and cutting down on food transport loss. However, these systems come with downsides. They need expensive initial investments, rely heavily on energy, face trouble getting good nutrient inputs, and deal with urban pollution. While using recycled city waste could help resource use, issues with safety, stability, and high energy costs remain major challenges for long-term sustainability.",
     "caveats": [
-     "Data is limited to a single course partnership instance.",
-     "Not stated whether the model transfers to the Global South or Kabul."
+     "High initial investment and energy dependence limit widespread use.",
+     "Safety, stability, and waste management are serious long-term issues.",
+     "Not stated: specific empirical data from Kabul or comparative case studies."
     ],
     "jargon": [
      {
-      "term": "service-learning",
-      "definition": "An educational approach combining course work with community service."
+      "term": "Hydroponic systems",
+      "definition": "Methods of growing plants without soil using nutrient-rich water solutions."
      },
      {
-      "term": "understory vegetation",
-      "definition": "Plant life growing beneath the forest canopy."
+      "term": "Soilless agriculture",
+      "definition": "Growing crops without using natural soil, often in water or artificial substrates."
      },
      {
-      "term": "transdisciplinary",
-      "definition": "Involving multiple academic disciplines and non-academic participants."
+      "term": "Urban and peri-urban agriculture",
+      "definition": "Growing food and raising animals in and around cities."
+     },
+     {
+      "term": "Circularly",
+      "definition": "Reusing waste streams as resources to prevent waste."
      }
     ],
-    "fit": "Connects to environmental planning and governance by exploring how institutional partnerships support urban conservation and green spaces."
+    "fit": "Connects to peri-urban agriculture and resource management in growing cities, though it focuses on food production rather than ecosystem services."
    },
    "thesis": {
-    "why": "It deals with partnerships and management of urban green spaces, but lacks focus on spatial modeling, the Global South, or Kabul.",
-    "action": "Check if any governance or planning frameworks can apply to municipal environmental management.",
+    "why": "It relates to peri-urban agriculture, a core focus of the student's background research on urban resource management.",
+    "action": "Check if the paper discusses specific applications in semi-arid or data-scarce settings.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How does a localized US educational partnership inform urban ecosystem planning in data-scarce settings like Kabul?",
-    "evidence": "The paper describes a specific US university course partnering with a local botanical garden.",
-    "limit": "It does not provide spatial data, ecosystem service modeling, or applicability to the Global South.",
-    "check": "Verify if the governance lessons scale beyond localized US community projects."
+    "question": "Does hydroponic food production truly integrate with urban ecosystem services or act as an isolated industrial input?",
+    "evidence": "The abstract highlights energy consumption, high costs, and technical inputs without linking them to broader ecosystem service flows.",
+    "limit": "The abstract does not provide empirical data on environmental trade-offs or actual energy-to-food ratios in developing countries.",
+    "check": "Verify whether the full text discusses how hydroponics affects urban water yield or interacts with green-blue infrastructure."
    },
-   "relevance": 1,
+   "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1007/s11252-026-02204-z",
-    "doi": "https://doi.org/10.1007/s11252-026-02204-z",
-    "venue": "Urban Ecosystems",
-    "date": "2026-12-15",
+    "url": "https://doi.org/10.38211/jiab.2026.01.251",
+    "doi": "https://doi.org/10.38211/jiab.2026.01.251",
+    "venue": "Journal of Innovative Agriculture and Biosciences",
+    "date": "2026-12-16",
     "authors": [
-     "Holly L. Peterson",
-     "Adam D. Chupp",
-     "Darrien L. Caudle"
+     "Muhammad John Raza",
+     "Zia Ul Haq",
+     "Tajwar Alam",
+     "Syed Mudassir Raza",
+     "Hafiz Sultan Mehmood",
+     "Muzammil Husain"
     ],
-    "n_authors": 3,
+    "n_authors": 8,
     "open_access": true,
     "basis": "abstract"
    }
   }
  ],
- "more": [
-  {
-   "title": "From density-driven heating to moisture-regulated cooling: spatial and seasonal reshaping of urban thermal…",
-   "url": "https://doi.org/10.1007/s00704-026-06818-3",
-   "venue": "Theoretical and Applied Climatology",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Influence of Phragmites australis density on organic matter removal in vertical flow constructed wetlands:…",
-   "url": "https://doi.org/10.60923/issn.2281-4485/25007",
-   "venue": "EQA - International Journal of Environmental Quality",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Water security and climate change in arid regions",
-   "url": "https://doi.org/10.1016/j.htopen.2026.100109",
-   "venue": "H2Open Journal",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Optimizing wastewater bioremediation through constructed wetland technology: investigating hydraulic…",
-   "url": "https://doi.org/10.60923/issn.2281-4485/26277",
-   "venue": "EQA - International Journal of Environmental Quality",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Settlement Land Use and Mine Proximity Are Associated with Different Surface-Soil Properties in an Arid…",
-   "url": "https://doi.org/10.3390/soilsystems10120163",
-   "venue": "Soil Systems",
-   "date": "2026-12-15"
-  }
- ]
+ "more": []
 }

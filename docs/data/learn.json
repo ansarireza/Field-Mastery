@@ -1,64 +1,64 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "lessons": [
   {
-   "id": "f1815ba9f2",
-   "date": "2026-12-17",
-   "term": "Urban heat island microclimate mechanisms",
-   "area": "urban cooling and heat mitigation",
-   "kind": "concept",
-   "definition": "The urban heat island mechanism is how built structures trap heat and raise city temperatures above surrounding rural areas.",
-   "plain": "Cities get hotter than the countryside because concrete and asphalt absorb the sun's energy, while a lack of trees and plants means less moisture is available to cool the air through evaporation. This creates a dome of warm air over urban areas, affecting local comfort and health.",
-   "example": "In Kabul, dense formal concrete zones and crowded informal hillside settlements trap intense heat compared to nearby peri-urban farm fields.",
-   "connects": "It links ecosystem service supply to green-blue infrastructure and thermal comfort.",
-   "why_phd": "Vital for proving how land-cover change alters thermal regulation and guiding heat mitigation planning.",
+   "id": "66d90d92a4",
+   "date": "2026-12-18",
+   "term": "Curve number method in data-scarce regions",
+   "area": "stormwater runoff retention",
+   "kind": "method",
+   "definition": "The curve number method estimates stormwater runoff using land cover, soil type, and rainfall data in data-scarce areas.",
+   "plain": "When you lack detailed local water data, this method helps calculate how much rainwater flows off the land. It uses maps of soil types and land cover to estimate runoff. This is very helpful in places with limited data like Kabul.",
+   "example": "In a hillside settlement in Kabul, you use soil maps and satellite images to estimate how much rain runs off during a storm.",
+   "connects": "It links land-cover change with stormwater runoff retention and hydrological modeling in data-scarce settings.",
+   "why_phd": "Vital for assessing stormwater retention in data-scarce cities like Kabul where detailed hydrological records are missing.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "Why are cities warmer than rural areas?",
-     "a": "Built surfaces absorb heat and lack of vegetation reduces cooling evaporation."
+     "q": "What does the curve number method estimate?",
+     "a": "Stormwater runoff based on land cover, soil type, and rainfall."
     },
     {
-     "q": "How does this affect urban ecosystem services?",
-     "a": "It reduces the supply of urban cooling and heat mitigation benefits."
+     "q": "Why is it useful in Kabul?",
+     "a": "It works well in data-scarce regions where detailed hydrological measurements are missing."
     }
    ],
-   "search": "urban heat island microclimate mechanisms"
+   "search": "curve number method stormwater data scarce"
   },
   {
-   "id": "ce09333e70",
-   "date": "2026-12-17",
-   "term": "WEFE nexus thinking",
+   "id": "e35dd101df",
+   "date": "2026-12-18",
+   "term": "Multimodal data pipeline",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "WEFE nexus thinking integrates water, energy, food, and ecosystem management to address scarcity.",
-   "plain": "The WEFE nexus links water, energy, food, and ecosystems together. In cities, green spaces need water and energy, while affecting food and cooling. Instead of looking at these sectors separately, this approach studies how they overlap and affect each other.",
-   "example": "In Kabul, urban agriculture depends on water supply and energy for irrigation, while also providing local food security and cooling the city.",
-   "connects": "It connects with urban ecosystem services and green-blue infrastructure planning.",
-   "why_phd": "It helps you design environmental plans that avoid solving one urban problem while worsening another.",
+   "definition": "A multimodal data pipeline is an automated workflow that integrates diverse data types like satellite imagery and GIS layers for analysis.",
+   "plain": "Think of it as an assembly line for data. Instead of manually downloading maps and cleaning numbers one by one, researchers build a pipeline. It automatically gathers, cleans, and combines different types of information—like satellite pictures and local surveys—to prepare them for computer models.",
+   "example": "Combining satellite land cover maps with local field surveys to automatically prepare data for a Kabul urban heat model.",
+   "connects": "It feeds clean data into models like InVEST to study ecosystem services, land-cover change, and urban planning scenarios.",
+   "why_phd": "It saves time and reduces errors when handling complex, messy spatial data in data-scarce settings like Kabul.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does WEFE stand for?",
-     "a": "Water, Energy, Food, and Ecosystems."
+     "q": "What is the main purpose of a multimodal data pipeline?",
+     "a": "To automate the gathering, cleaning, and integration of diverse data types for analysis."
     },
     {
-     "q": "Why use nexus thinking in Kabul?",
-     "a": "To balance scarce water and energy needs with urban green spaces and agriculture."
+     "q": "Why is this pipeline useful for research in places like Kabul?",
+     "a": "It handles complex, multi-source spatial data efficiently in data-scarce settings."
     }
    ],
-   "search": "WEFE nexus urban planning"
+   "search": "multimodal data pipeline urban modeling"
   }
  ],
- "total_learned": 90,
+ "total_learned": 92,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Curve number method in data-scarce regions",
    "InVEST habitat quality model calibration",
    "GIS-based accessibility metrics for green space",
    "Informal hillside settlement morphology typologies",
-   "Green-blue infrastructure definitions in semi-arid zones"
+   "Green-blue infrastructure definitions in semi-arid zones",
+   "Distributive environmental justice in urban planning"
   ],
   "stages": [
    "Foundation: understand concepts",
