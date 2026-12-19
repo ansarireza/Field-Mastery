@@ -2202,5 +2202,29 @@
    }
   ],
   "search": "multimodal data pipeline urban modeling"
+ },
+ {
+  "id": "c56a92183c",
+  "date": "2026-12-19",
+  "term": "InVEST habitat quality model calibration",
+  "area": "habitat quality assessment",
+  "kind": "method",
+  "definition": "Calibrating the InVEST habitat quality model involves adjusting parameters to local conditions for accurate biodiversity assessments.",
+  "plain": "Models like InVEST use maps and threat data to guess biodiversity levels. Calibration means tweaking its settings—like how far threats reach—so the computer's output matches real-world conditions in your study area, like Kabul.",
+  "example": "Adjusting the maximum distance that urban sprawl damages nearby natural habitats in a fast-growing city like Kabul.",
+  "connects": "Links land-cover change maps to real ecological functions and helps test future urban development scenarios.",
+  "why_phd": "Vital for defending your spatial models against data-scarce criticisms in conflict-affected cities.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "Why is model calibration necessary in data-scarce settings?",
+    "a": "To ensure generic computer estimates match local real-world conditions as closely as possible."
+   },
+   {
+    "q": "What InVEST parameter is commonly adjusted during calibration?",
+    "a": "The maximum distance and weight of threats to natural habitats."
+   }
+  ],
+  "search": "InVEST habitat quality model calibration"
  }
 ]
