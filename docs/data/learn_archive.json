@@ -2226,5 +2226,53 @@
    }
   ],
   "search": "InVEST habitat quality model calibration"
+ },
+ {
+  "id": "af9ddd108d",
+  "date": "2026-12-20",
+  "term": "GIS-based accessibility metrics for green space",
+  "area": "urban nature access",
+  "kind": "method",
+  "definition": "GIS-based accessibility metrics measure how easily people can reach green spaces using spatial data and network analysis.",
+  "plain": "Imagine checking how many parks you can walk to from your house within ten minutes. GIS-based accessibility metrics use digital maps and computer tools to calculate this for whole cities, helping planners see who has access to nature and who is left out.",
+  "example": "In a dense Global South city, a tool measures whether residents in informal settlements can walk to a public park within fifteen minutes.",
+  "connects": "It connects the supply of green space to actual human demand and environmental justice in urban planning.",
+  "why_phd": "It helps you show whether nature benefits are fairly distributed across formal and informal neighborhoods in Kabul.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What do GIS green space metrics calculate?",
+    "a": "How easily people can reach green areas using spatial data and networks."
+   },
+   {
+    "q": "Why is this important for environmental justice?",
+    "a": "It reveals which neighborhoods lack fair access to urban nature benefits."
+   }
+  ],
+  "search": "GIS green space accessibility Global South"
+ },
+ {
+  "id": "8e323b9725",
+  "date": "2026-12-20",
+  "term": "adaptive governance",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "Adaptive governance is a flexible system of rules and decision-making that adjusts to changing environmental and social conditions.",
+  "plain": "Adaptive governance means making rules and plans that can change quickly when new problems appear. Instead of sticking to a rigid plan, leaders learn from ongoing changes in nature and cities to update how they manage resources like water and green spaces.",
+  "example": "In a growing Global South city, water managers regularly update local rules as informal settlements expand and dry seasons get worse.",
+  "connects": "It connects to environmental planning and social-ecological systems by linking flexible management with ecosystem services.",
+  "why_phd": "Essential for designing plans that work in data-scarce, conflict-affected cities like Kabul where conditions change rapidly.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What is adaptive governance?",
+    "a": "A flexible decision-making system that adjusts to changing environmental conditions."
+   },
+   {
+    "q": "Why is it important for cities like Kabul?",
+    "a": "Because conditions change rapidly due to growth and conflict, requiring flexible planning."
+   }
+  ],
+  "search": "adaptive governance urban environmental planning"
  }
 ]
