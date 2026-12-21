@@ -1,64 +1,64 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "lessons": [
   {
-   "id": "af9ddd108d",
-   "date": "2026-12-20",
-   "term": "GIS-based accessibility metrics for green space",
-   "area": "urban nature access",
-   "kind": "method",
-   "definition": "GIS-based accessibility metrics measure how easily people can reach green spaces using spatial data and network analysis.",
-   "plain": "Imagine checking how many parks you can walk to from your house within ten minutes. GIS-based accessibility metrics use digital maps and computer tools to calculate this for whole cities, helping planners see who has access to nature and who is left out.",
-   "example": "In a dense Global South city, a tool measures whether residents in informal settlements can walk to a public park within fifteen minutes.",
-   "connects": "It connects the supply of green space to actual human demand and environmental justice in urban planning.",
-   "why_phd": "It helps you show whether nature benefits are fairly distributed across formal and informal neighborhoods in Kabul.",
+   "id": "4a9b06486b",
+   "date": "2026-12-21",
+   "term": "Informal hillside settlement morphology typologies",
+   "area": "informal settlement dynamics",
+   "kind": "classic_idea",
+   "definition": "Informal hillside settlement morphology typologies classify the physical patterns and structures of unplanned mountain communities.",
+   "plain": "These typologies categorize how homes, paths, and retaining walls cluster on steep, unplanned slopes. This helps researchers study how physical structures change environmental functions like water runoff in places like Kabul.",
+   "example": "In hilly areas of Kabul, unplanned neighborhoods feature tight clusters of mud-brick homes with narrow, winding footpaths on steep grades.",
+   "connects": "It links settlement patterns to stormwater retention and habitat quality on mountain slopes.",
+   "why_phd": "Essential for linking distinct physical settlement layouts to ecosystem service supply in mountainous, data-scarce settings.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What do GIS green space metrics calculate?",
-     "a": "How easily people can reach green areas using spatial data and networks."
+     "q": "What do informal hillside settlement morphology typologies classify?",
+     "a": "The physical patterns, structures, and layouts of unplanned communities built on steep slopes."
     },
     {
-     "q": "Why is this important for environmental justice?",
-     "a": "It reveals which neighborhoods lack fair access to urban nature benefits."
+     "q": "Why is this typology important for Kabul's environmental planning?",
+     "a": "It helps assess how steep, unplanned neighborhoods affect ecological functions like stormwater runoff."
     }
    ],
-   "search": "GIS green space accessibility Global South"
+   "search": "informal hillside settlement morphology typologies Kabul"
   },
   {
-   "id": "8e323b9725",
-   "date": "2026-12-20",
-   "term": "adaptive governance",
+   "id": "4d91dd9dc1",
+   "date": "2026-12-21",
+   "term": "Permanent preservation areas",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Adaptive governance is a flexible system of rules and decision-making that adjusts to changing environmental and social conditions.",
-   "plain": "Adaptive governance means making rules and plans that can change quickly when new problems appear. Instead of sticking to a rigid plan, leaders learn from ongoing changes in nature and cities to update how they manage resources like water and green spaces.",
-   "example": "In a growing Global South city, water managers regularly update local rules as informal settlements expand and dry seasons get worse.",
-   "connects": "It connects to environmental planning and social-ecological systems by linking flexible management with ecosystem services.",
-   "why_phd": "Essential for designing plans that work in data-scarce, conflict-affected cities like Kabul where conditions change rapidly.",
+   "definition": "Permanent preservation areas are legally protected zones designated to safeguard critical ecological functions from urban development.",
+   "plain": "These are areas set aside by law to protect nature. In cities, they stop building on important spots like hillsides or riverbanks so the environment can keep cleaning water, cooling the air, and protecting wildlife habitats.",
+   "example": "In a hillside settlement, steep slopes prone to erosion are marked as protected to prevent housing and keep the soil stable.",
+   "connects": "It links land-cover change and green-blue infrastructure with environmental planning and urban risk reduction.",
+   "why_phd": "Critical for evaluating how legal protection actually affects ecosystem service supply in rapidly growing, data-scarce cities.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is adaptive governance?",
-     "a": "A flexible decision-making system that adjusts to changing environmental conditions."
+     "q": "What is the primary purpose of a permanent preservation area in cities?",
+     "a": "To protect critical ecological functions and natural features from urban development."
     },
     {
-     "q": "Why is it important for cities like Kabul?",
-     "a": "Because conditions change rapidly due to growth and conflict, requiring flexible planning."
+     "q": "Why are these areas especially important in fragile urban settings?",
+     "a": "They help prevent hazards like soil erosion on steep slopes and protect water sources."
     }
    ],
-   "search": "adaptive governance urban environmental planning"
+   "search": "permanent preservation areas urban planning"
   }
  ],
- "total_learned": 95,
+ "total_learned": 97,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Informal hillside settlement morphology typologies",
    "Green-blue infrastructure definitions in semi-arid zones",
    "Distributive environmental justice in urban planning",
    "Ecosystem service cascade model applications",
-   "Vulnerability assessment in social-ecological systems"
+   "Vulnerability assessment in social-ecological systems",
+   "Cellular automata land change modeling"
   ],
   "stages": [
    "Foundation: understand concepts",

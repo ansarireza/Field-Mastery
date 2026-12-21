@@ -1,417 +1,184 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "summary": [
-  "Ecosystem studies show carbon deficits, soil surpluses, and changing water yields and habitat quality.",
-  "Urban planning highlights equity, governance, waterfront upgrades, and green-blue plans for sprawl.",
-  "Human utilisation lowers animal trends, while urban commons durability relies on access rules."
+  "Studies map reforestation priorities, land-cover changes, and ecosystem service values globally.",
+  "Research covers urban cooling, dryland greening, and wildlife habitat trends."
  ],
  "items": [
   {
-   "id": "W7252489975",
-   "title": "Linking ecosystem service supply–demand relationships to SDG performance: A case study of the Yangtze River Delta urban agglomeration, China",
-   "headline": "Ecosystem balance links to sustainable goals",
+   "id": "W7253378402",
+   "title": "Prioritizing Marginal Lands for Reforestation: A Multiscale Ecosystem Services and Suitability Framework for New York State",
+   "headline": "Mapping Reforestation Priority Areas via Ecosystem Services",
    "bullets": [
-    "Tracked ecosystem supply-demand and 37 local sustainable development goal indicators from 2005 to…",
-    "Found carbon storage faced severe deficits while soil conservation remained in surplus across cities",
-    "Provides a quantitative framework for regional ecosystem service and sustainable goal governance"
+    "Combined 10 ecosystem service indicators into a multi-metric restoration index.",
+    "Found significant spatial clustering of service potential hot and cold spots.",
+    "Guides land prioritization for state reforestation and climate laws."
    ],
    "plain": {
-    "question": "How do nature's benefits and sustainable development goals connect over time?",
-    "method": "We measured ecosystem supply and demand alongside local development indicators using various models.",
-    "finding": "Ecosystem supply and demand ratios show clear regional patterns and coordinate better with sustainable goals over time.",
-    "why": "This helps regions plan better by showing how managing nature influences overall development success."
+    "question": "How can we figure out the best places to replant forests on unused land?",
+    "method": "They reviewed 140 studies, picked ten benefits, and combined them into maps using statistics.",
+    "finding": "They found specific areas where replanting forests could provide the most benefits together.",
+    "why": "It helps governments choose the best spots for planting trees to fight climate change."
    },
    "full": {
-    "explainer": "Managing the benefits we get from nature is crucial for reaching Sustainable Development Goals, yet how they interact is not fully understood. Researchers studied the Yangtze River Delta Urban Agglomeration from 2005 to 2022 by measuring supply and demand ratios for four key natural benefits: water yield, carbon storage, soil conservation, and grain production. They used specific software models and self-organizing maps to group these benefits into balances. At the same time, they built a local assessment system using 37 indicators to track social, economic, and environmental changes. Using advanced regression and spatial analysis tools, they explored how ecosystem balances relate to sustainable development progress. Results showed that while soil conservation had a surplus, carbon storage faced a severe deficit across most cities. Overall sustainable development scores improved, and the coordination between ecosystem balances and sustainable goals strengthened by 2022, especially in environmental dimensions. Different natural benefits drove progress in different regions, offering a useful framework for regional decision-making.",
+    "explainer": "Researchers in New York State wanted to figure out the best places to plant new forests on unused or marginal lands to help meet climate goals. To do this, they first looked at 140 past studies to find ten important ways nature helps people, called ecosystem services. They combined these benefits into two different mathematical models to score the land. Next, they mapped these scores across the state using a 1-kilometer grid. By running spatial statistics, specifically a test called Getis-Ord, they were able to find statistically significant clusters of high and low restoration potential across sub-watersheds and towns. They pointed out specific shrublands and regions with the highest potential. However, they noted that their spatial correlations only show where high scores happen to sit near each other; the study cannot prove that replanting trees will actually cause multiple benefits to happen on the exact same patch of land. Ultimately, this work is meant to help put New York's climate laws into action.",
     "caveats": [
-     "Economic SDGs showed the highest volatility over the study period",
-     "Not stated"
+     "Correlations show spatial co-occurrence, not that reforestation causes multiple services on the same tract.",
+     "The study focuses strictly on New York State."
     ],
     "jargon": [
      {
       "term": "Ecosystem services",
-      "definition": "The direct and indirect contributions of ecosystems to human well-being."
+      "definition": "The many useful benefits that healthy natural environments provide to people."
      },
      {
-      "term": "Spatial heterogeneity",
-      "definition": "Variation in a variable across a given landscape or geographic space."
+      "term": "Getis-Ord statistics",
+      "definition": "Spatial math tools used to find clusters of high values (hot spots) or low values (cold spots)."
      },
      {
-      "term": "Coupling coordination",
-      "definition": "The degree of interaction and harmonious development between two or more systems."
+      "term": "PRISMA framework",
+      "definition": "A structured set of rules used to guide systematic reviews and literature searches."
      }
     ],
-    "fit": "Demonstrates quantitative spatial modeling of ecosystem service supply and demand bundles linked to planning and sustainability targets."
+    "fit": "Provides a transferable spatial framework and hotspot analysis method for prioritizing marginal lands based on multiple ecosystem services."
    },
    "thesis": {
-    "why": "It shows methods for linking ecosystem service supply-demand ratios to broader policy goals, mirroring spatial modeling and scenario aims.",
-    "action": "Check how they mapped and grouped supply-demand balance bundles using spatial software.",
+    "why": "It offers a clear spatial framework for mapping and prioritizing ecosystem service potential on marginal lands, which relates to landscape configuration methods.",
+    "action": "Check how they combined ten indicators into composite surfaces.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How do we know the link between ecosystem ratios and sustainable goals is causal rather than driven by shared regional trends?",
-    "evidence": "The study uses spatial regression models to reveal spatiotemporal relationships and spatially heterogeneous effects linking the ratios to goals.",
-    "limit": "The abstract does not prove direct causality between ecosystem service supply-demand ratios and sustainable development progress.",
-    "check": "Verify whether the spatial models control for confounding regional socio-economic variables."
+    "question": "Does correlation prove that reforestation actually delivers multiple stacked benefits?",
+    "evidence": "The text explicitly notes that Spearman's correlations only describe spatial co-occurrence and do not establish whether reforestation increases multiple services.",
+    "limit": "You cannot establish causal effects of land-cover change from spatial co-occurrence alone.",
+    "check": "Verify how they weighted and combined different indicators into the final composite index."
    },
-   "relevance": 4,
-   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+   "relevance": 3,
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
    "source": {
-    "url": "https://doi.org/10.1016/j.ecolind.2026.116012",
-    "doi": "https://doi.org/10.1016/j.ecolind.2026.116012",
-    "venue": "Ecological Indicators",
-    "date": "2026-12-15",
+    "url": "https://doi.org/10.3390/su182413055",
+    "doi": "https://doi.org/10.3390/su182413055",
+    "venue": "Sustainability",
+    "date": "2026-12-20",
     "authors": [
-     "Gang Xu",
-     "Jin Tian",
-     "Xiaoxi Xia",
-     "Xinyue Chang",
-     "Yunge Wang",
-     "Xin Xuan"
+     "Edward J. Zellar",
+     "Richard Ross Shaker",
+     "Eric Vaz"
     ],
-    "n_authors": 7,
+    "n_authors": 3,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7252935790",
-   "title": "Historic and ongoing impacts of human utilisation on population abundance",
-   "headline": "Human utilisation depresses animal population trends",
+   "id": "W7251835824",
+   "title": "Mapping and projecting land-use and land-cover change in semi-arid Tanzania: implications for potential loss and damage",
+   "headline": "Land-cover changes mapped in semi-arid Tanzania",
    "bullets": [
-    "Analyzed 2792 species populations from the Living Planet Database using a counterfactual approach.",
-    "Found utilisation depresses population abundance trends by over 50 percent since 1970.",
-    "Informs global monitoring indices and separates the direct impact of human use from stressors."
+    "Mapped and projected land-use and land-cover change in semi-arid Tanzania.",
+    "Not stated in the provided abstract text.",
+    "Helps understand potential loss and damage in semi-arid environments."
    ],
    "plain": {
-    "question": "What is the impact of human use on animal population trends over time compared to a scenario without use?",
-    "method": "Researchers used data on 2792 animal populations to compare actual trends against a counterfactual without human use.",
-    "finding": "Human use has lowered animal population abundance trends by more than 50 percent since 1970.",
-    "why": "It helps separate the direct harm of human use from other concurrent environmental pressures."
+    "question": "How do land use and land cover change over time in semi-arid Tanzania?",
+    "method": "Mapping and projecting land use and land cover changes.",
+    "finding": "Not stated in the provided abstract.",
+    "why": "It shows potential loss and damage related to environmental changes."
    },
    "full": {
-    "explainer": "Overexploitation is a major driver of the biodiversity crisis, but populations often face many stressors at once. This study asks what the counterfactual impact of human utilisation is on population abundance trends over time. Using data on 2792 species populations from the Living Planet Database, the authors examined populations where both the utilisation state and other concurrent threats are known. They found that human utilisation has depressed abundance trends by more than 50 percent since 1970 compared to a scenario without utilisation. This negative impact was consistent over the last 50 years in Actinopteri, birds, and Elasmobranchs, but was not detected in mammals and reptiles. These negative effects mainly persisted in North America, Europe, Asia, and Antarctica. The results also show that when use happens alongside land-use change, pollution, or disease, the impacts are higher, while population management only had a weak buffering effect on declines.",
+    "explainer": "This paper looks at land-use and land-cover change in semi-arid Tanzania, specifically exploring the implications for potential loss and damage. Because the provided text is only a title and a very short abstract, specific details about how the study was performed, what methods were used, and what numerical findings were discovered are not stated. However, the study focuses on tracking how land changes over time in a dry region and why those changes matter for environmental risks and potential losses. For researchers studying land-cover change in the Global South, papers like this provide useful regional comparisons on how landscapes are shifting in semi-arid areas. Even without the full results, it highlights the importance of projecting future land changes to anticipate environmental damage.",
     "caveats": [
-     "No detectable impact of utilisation was found in mammals and reptiles.",
-     "Population management only had a weak buffering effect on relative declines."
+     "Specific findings are not stated in the abstract.",
+     "Detailed methods and models used are not stated.",
+     "The exact types of loss and damage analyzed are not stated."
     ],
     "jargon": [
      {
-      "term": "Counterfactual",
-      "definition": "What would have happened in an alternative scenario without the specific factor being tested."
+      "term": "land-use and land-cover change",
+      "definition": "Changes in how human use and natural cover of the earth's surface are altered over time."
      },
      {
-      "term": "Actinopteri",
-      "definition": "Ray-finned fishes, a major group of backboned water animals."
-     },
-     {
-      "term": "Elasmobranchs",
-      "definition": "A subclass of fish with skeletons made of cartilage, including sharks and rays."
+      "term": "semi-arid",
+      "definition": "A dry climate region that receives low annual precipitation."
      }
     ],
-    "fit": "Connects to habitat quality and biodiversity aspects of urban ecosystem services and human impacts."
+    "fit": "It connects to land-cover change and environmental planning in the Global South, offering a comparative regional perspective."
    },
    "thesis": {
-    "why": "Provides a counterfactual method to separate specific pressures like land-use change from other stressors.",
-    "action": "Check how the study handles spatiotemporal dependencies and data gaps.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How can the study claim a counterfactual impact when multiple severe concurrent stressors affect populations?",
-    "evidence": "The abstract states it evaluated the counterfactual impact relative to other stressors using data on 2792 populations from the Living Planet Database.",
-    "limit": "The abstract does not detail the exact mathematical formula or variables used for the counterfactual estimation.",
-    "check": "Verify how the statistical model separates utilisation impacts from simultaneous land-use change or pollution."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.32942/x2871w",
-    "doi": "https://doi.org/10.32942/x2871w",
-    "venue": "EcoEvoRxiv",
-    "date": "2026-12-18",
-    "authors": [
-     "Oscar Morton",
-     "Louise McRae",
-     "Duncan A. O’Brien",
-     "Thomas Frederick Johnson"
-    ],
-    "n_authors": 4,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7252078750",
-   "title": "Planificación de obras civiles: Equidad, participación ciudadana e inclusión",
-   "headline": "Planning civil works for equity and inclusion",
-   "bullets": [
-    "Examined infrastructure planning as a decision about fairness, participation, and inclusion.",
-    "Covered six chapters on equity, citizen participation, intercultural approaches, and governance.",
-    "Informed civil engineering and territorial planning with evidence from Latin America and Ecuador."
-   ],
-   "plain": {
-    "question": "How can public infrastructure planning be fair, inclusive, and participatory?",
-    "method": "A six-chapter book analyzing concepts, rules, and case evidence from Latin America.",
-    "finding": "Civil works shape who accesses services and who faces risks, requiring equity rules.",
-    "why": "Helps planners ensure infrastructure benefits everyone fairly instead of exposing some to risks."
-   },
-   "full": {
-    "explainer": "This book examines how civil infrastructure projects permanently shape who gets access to jobs, public spaces, and essential services, and who is left exposed to environmental risks. It treats the planning of public works as a core decision about fairness and social equity. Structured across six chapters, the text explores the conceptual and legal foundations of equity in infrastructure, methods for citizen participation throughout the public works lifecycle, and intercultural approaches that integrate the knowledge of indigenous, Afro-descendant, and rural communities. It also addresses universal accessibility, gender perspectives, inclusive design, and how to identify and measure territorial gaps. Finally, it looks at governance, financing, and fair contracting criteria. Drawing on evidence primarily from Latin America with a specific illustration from Ecuador, the work targets students and professionals in civil engineering, architecture, territorial planning, public administration, and social organizations, stemming from a research project on sustainable civil works planning.",
-    "caveats": [
-     "Evidence is drawn mainly from Latin America and Ecuador, so generalizability to other regions like Kabul is not stated.",
-     "Specific quantitative results or empirical measurements are not stated in the abstract."
-    ],
-    "jargon": [
-     {
-      "term": "consulta previa",
-      "definition": "A legal right of indigenous and rural communities to be consulted about projects affecting them."
-     },
-     {
-      "term": "diseño inclusivo",
-      "definition": "Designing products and spaces to be usable by as many people as possible without adaptation."
-     },
-     {
-      "term": "brechas territoriales",
-      "definition": "Gaps or inequalities in development and services across different geographic areas."
-     },
-     {
-      "term": "obra derivada",
-      "definition": "A new work created from or building upon a previous research project."
-     }
-    ],
-    "fit": "Connects to environmental planning and governance in the Global South, linking public works to spatial access and territorial gaps."
-   },
-   "thesis": {
-    "why": "It connects infrastructure and planning to equity and access, which relates to how urban ecosystem services and human benefits are distributed.",
-    "action": "Check the book's chapters on identifying territorial gaps to see if methods apply to urban service access.",
+    "why": "It provides a comparative regional example of land-cover change and projecting future environmental risks in a semi-arid context of the Global South.",
+    "action": "Check the full text for specific modeling methods used for projections.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How do theoretical principles of equity in Latin American civil works translate to data-scarce, conflict-affected settings like Kabul?",
-    "evidence": "The abstract focuses on Latin American evidence, Ecuador, and general frameworks for public works without addressing fragile or conflict-affected contexts.",
-    "limit": "The abstract does not provide specific empirical methods for measuring spatial service access or environmental planning outcomes.",
-    "check": "Verify if the text provides transferable spatial methods or remains purely focused on administrative and legal governance frameworks."
+    "question": "How can we rely on these projections without knowing the underlying models?",
+    "evidence": "The abstract mentions mapping and projecting changes and implications for loss and damage, but shares no specific data, models, or results.",
+    "limit": "We cannot establish the accuracy, specific methods, or actual findings of the projections from this abstract.",
+    "check": "Verify the projection techniques and how loss and damage were quantified in the full paper."
    },
    "relevance": 2,
-   "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
+   "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
    "source": {
-    "url": "https://doi.org/10.5281/zenodo.25204810",
-    "doi": "https://doi.org/10.5281/zenodo.25204810",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.1007/s10113-026-02749-x",
+    "doi": "https://doi.org/10.1007/s10113-026-02749-x",
+    "venue": "Regional Environmental Change",
     "date": "2026-12-14",
     "authors": [
-     "Daniel David Carvajal Rivadeneira",
-     "Angie Elizabeth Veliz Saltos",
-     "Freddy Humberto Guillen Morales",
-     "Axel Giovanni Yépez Von Lippke",
-     "Verónica Pilar Indacochea Narváez",
-     "Manuel Octavio Cordero Garcés"
-    ],
-    "n_authors": 8,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7252866270",
-   "title": "Coupled modelling of land use dynamics and ecosystem service responses under changing development scenarios in the tropical river basin, India",
-   "headline": "Land changes alter ecosystem services in an Indian basin",
-   "bullets": [
-    "Used InVEST and machine learning to map ecosystem services from 2000 to 2024.",
-    "Water yield rose while habitat quality and carbon storage dropped over time.",
-    "Provides basin-scale evidence on how land shifts alter ecological functions."
-   ],
-   "plain": {
-    "question": "How do land changes and climate shifts affect nature's benefits in an Indian river basin?",
-    "method": "The researchers used computer software and past maps from 2000 to 2024 to calculate water, habitat, and carbon levels.",
-    "finding": "Water yield increased over time, but habitat quality and carbon storage both went down.",
-    "why": "It shows how human land use and weather changes impact the benefits that natural environments provide."
-   },
-   "full": {
-    "explainer": "This study looks at the Cauvery River Basin in India to see how changing land use and weather patterns have affected nature's benefits from 2000 to 2024. The researchers checked three key benefits: annual water yield, habitat quality, and carbon storage. To do this, they used a computer modeling program called InVEST along with satellite-derived data to map and measure changes over four different years. They also used a machine learning method to figure out which climate, human, and landscape factors drove these changes. The results show that dense forests shrank while agricultural land expanded. Over the 24-year study period, the average simulated annual water yield went up, but habitat quality and total carbon storage declined. The computer analysis revealed that precipitation and evaporation drove water yield, while population density and vegetation greenness influenced habitat quality and carbon storage. Ultimately, the study highlights how changing landscapes reshape ecological functions on a large basin scale.",
-    "caveats": [
-     "Model estimates are used rather than direct field observations.",
-     "The study notes a decline in dense forest and carbon storage, but does not state causal mechanisms beyond statistical associations."
-    ],
-    "jargon": [
-     {
-      "term": "InVEST model",
-      "definition": "A software tool used to map and value the goods and services that nature provides to people."
-     },
-     {
-      "term": "Ecosystem services",
-      "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
-     },
-     {
-      "term": "XGBoost",
-      "definition": "A machine learning method used here to identify key drivers of ecosystem service changes."
-     },
-     {
-      "term": "Evapotranspiration",
-      "definition": "The sum of water evaporation from the land surface and plant transpiration into the atmosphere."
-     }
-    ],
-    "fit": "Demonstrates basin-scale modeling of water yield and habitat quality using InVEST, relevant to spatial environmental planning."
-   },
-   "thesis": {
-    "why": "It applies the InVEST model and spatial drivers to assess land-cover change impacts on multiple ecosystem services, matching the student's methodological framework.",
-    "action": "Check how the authors handled spatial data integration and uncertainty checks for InVEST.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How were validation steps and model uncertainties addressed when reporting long-term ecosystem service changes?",
-    "evidence": "The abstract details model outputs for water yield, habitat quality, and carbon storage from 2000 to 2024 using InVEST and XGBoost-SHAP, but lacks detail on error bounds.",
-    "limit": "The abstract does not establish the exact accuracy assessment scores for the land-cover maps or model error margins.",
-    "check": "Verify the full paper's section on land-cover accuracy assessment and validation of InVEST model outputs."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1007/s10980-026-02507-8",
-    "doi": "https://doi.org/10.1007/s10980-026-02507-8",
-    "venue": "Landscape Ecology",
-    "date": "2026-12-18",
-    "authors": [
-     "Prabhat Ranjan",
-     "Surajmal Junawa",
-     "Pankaj Kumar",
-     "Swati Thakur",
-     "Ruishan Chen",
-     "Lilin Zheng"
+     "Upendo E. Lyimo",
+     "Edmund Bwanduruko Mabhuye",
+     "Noah M. Pauline",
+     "Joel K. Nobert",
+     "Catherine Aloyce Masao",
+     "Joseph Perfect"
     ],
     "n_authors": 6,
-    "open_access": true,
+    "open_access": false,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7160231628",
-   "title": "Evidence gaps in the health and ecosystem service provision of urban tree species under multiple stressors",
-   "headline": "Urban tree health studies have major gaps",
+   "id": "W7253020474",
+   "title": "Factors affecting the genetic diversity of wild boar (Sus scrofa) in Asia: A Review",
+   "headline": "Wild boar genetic diversity review",
    "bullets": [
-    "Reviewed 261 studies from 41 countries on urban tree responses to stressors.",
-    "Found heavy geographic bias and scarce data on most ecosystem services.",
-    "Better geographic spread and long-term monitoring are needed for urban forestry."
+    "Not stated in the provided abstract.",
+    "Not stated in the provided abstract.",
+    "Not stated in the provided abstract."
    ],
    "plain": {
-    "question": "How do stress factors affect urban trees and their benefits?",
-    "method": "The authors reviewed 261 past studies from 41 different countries.",
-    "finding": "Water is the main driver, and most research ignores Africa and most services.",
-    "why": "We need broader research to properly plan and manage urban trees."
+    "question": "What affects the genetic variety of wild boars in Asia?",
+    "method": "Not stated in the provided abstract.",
+    "finding": "Not stated in the provided abstract.",
+    "why": "Not stated in the provided abstract."
    },
    "full": {
-    "explainer": "City trees help us by cooling neighborhoods and cleaning the air, but they face heavy stress from things like heat, drought, pollution, and poor soil. To understand how these pressures affect tree health, researchers reviewed 261 previous studies from 41 countries. They discovered that water availability is the most important factor, controlling how heat and pollution affect trees, and setting limits on how much they can cool the air. Interestingly, where a tree grows often matters more than the specific species, though species do have different traits for handling stress. However, the existing research has massive gaps. Over a third of all studies come from just three countries—China, the USA, and Germany—while all of Africa is represented by only a single study. Furthermore, most studies only look at one data source, and services other than cooling, carbon storage, and air cleaning are rarely studied at all. The authors conclude that we need more long-term monitoring and studies from diverse locations.",
+    "explainer": "The provided text only contains a title, a journal name, and a publication date. There is no abstract text available to explain. Therefore, it is impossible to provide a summary of the background, methods, results, or conclusions of this paper. Every detail regarding what the authors did, what they discovered, and why it matters is currently missing from the provided material. As a research assistant, I can only report what is explicitly written in the prompt, and since the abstract is blank, no further details can be shared.",
     "caveats": [
-     "Africa is represented by only a single study out of the 261 reviewed.",
-     "No ecosystem service beyond cooling, carbon sequestration, and air purification was examined in more than five studies."
+     "The abstract is entirely missing from the provided text.",
+     "No study methods, results, or findings are stated."
     ],
-    "jargon": [
-     {
-      "term": "transpiration",
-      "definition": "The process where plants absorb water through roots and release vapor through leaves."
-     },
-     {
-      "term": "embolism resistance",
-      "definition": "A plant's ability to prevent air bubbles from blocking its internal water-carrying tubes."
-     },
-     {
-      "term": "phenological",
-      "definition": "Relating to the timing of periodic biological events in plants, like leafing or flowering."
-     },
-     {
-      "term": "ecosystem service",
-      "definition": "The direct or indirect benefits that humans freely gain from a healthy natural environment."
-     }
-    ],
-    "fit": "Highlights major data gaps and geographic biases in urban tree benefits, directly relevant to studying ecosystem services in the Global South."
+    "jargon": [],
+    "fit": "This paper focuses on wild boar genetics in Asia, which lacks a direct connection to urban ecosystem services and planning in Kabul."
    },
    "thesis": {
-    "why": "It shows severe geographic bias and a lack of data for many ecosystem services in the Global South, highlighting challenges in data-scarce regions.",
-    "action": "Check how the paper defines its study selection criteria for developing versus developed regions.",
-    "relationship": "context"
+    "why": "The paper studies wild boar genetics, which does not address urban ecosystem services, land-cover change, or environmental planning in Kabul.",
+    "action": "Check if the full text covers urban wildlife or habitat connectivity.",
+    "relationship": "unclear"
    },
    "critical": {
-    "question": "How can we trust global generalisations about urban trees when Africa has only one study in the review?",
-    "evidence": "The abstract explicitly states that Africa, home to 1.5 billion people, is represented by a single study, while China, the USA, and Germany account for 40%.",
-    "limit": "The abstract does not specify which regions outside China, the USA, Germany, and Africa contributed the remaining studies.",
-    "check": "Verify if any studies included in the review cover semi-arid, mountainous, or conflict-affected contexts similar to Kabul."
+    "question": "How does a study on wild boar genetics relate to urban ecosystem services or environmental planning?",
+    "evidence": "The title refers to factors affecting the genetic diversity of wild boar in Asia, but no abstract text is provided.",
+    "limit": "Nothing about urban areas, ecosystem services, planning, or Kabul can be established from the abstract.",
+    "check": "Verify whether the paper includes any spatial modeling, habitat quality assessments, or urban wildlife elements."
    },
-   "relevance": 4,
-   "watch": null,
+   "relevance": 1,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1016/j.cacint.2026.100575",
-    "doi": "https://doi.org/10.1016/j.cacint.2026.100575",
-    "venue": "City and Environment Interactions",
-    "date": "2026-12-18",
+    "url": "https://doi.org/10.5281/zenodo.25415749",
+    "doi": "https://doi.org/10.5281/zenodo.25415749",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-19",
     "authors": [
-     "Lenka Foltýnová",
-     "Marek Fajstavr",
-     "Ondřej Nezval",
-     "Sergei Mikhailov",
-     "Marko Stojanović"
-    ],
-    "n_authors": 5,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7252928160",
-   "title": "Reframing urban sustainability in high-density cities: a green urbanism framework for regenerating informal and waterfront districts in Cairo",
-   "headline": "Waterfront upgrades fail to help dense inland areas",
-   "bullets": [
-    "Combined precedents, land use, a user questionnaire, and spatial analysis.",
-    "Waterfront upgrading improved the river edge but left inland areas with severe deficits.",
-    "Provides a framework for green retrofits in dense informal districts without demolition."
-   ],
-   "plain": {
-    "question": "How can we bring green urbanism to dense, informal city districts?",
-    "method": "Studied international examples, mapped area changes from 2000 to 2025, and surveyed 28 users.",
-    "finding": "River edge upgrades look nice, but inland areas lack green space, shade, and clean air.",
-    "why": "It shows how to plan green retrofits in crowded neighborhoods without displacing people."
-   },
-   "full": {
-    "explainer": "In many growing cities of the Global South, rapid growth causes heavy heat and social division. Green urbanism—a planning approach focused on nature—is rarely tested in crowded, informally built neighborhoods. This paper looks at Cairo, Egypt, where a nice new Nile waterfront promenade was built, but the dense neighborhoods right behind it were left out. The researchers studied international examples, mapped how the study area changed between 2000 and 2025, and surveyed 28 users. They discovered that the waterfront improvements only helped the immediate river edge. The area behind it is split into bands parallel to the river, with tiny amounts of green space (under half a square meter per person) and major shortages of shade, clean air, and plants. To fix this, the study proposes seventeen retrofit ideas screened for feasibility, using effects taken from past studies rather than direct on-site measurement. The main contribution is a practical framework connecting environmental and social issues to spatial changes, designed for existing neighborhoods without needing demolition or forced moves.",
-    "caveats": [
-     "The effects of the proposed retrofit interventions come from published studies and were not measured on site.",
-     "The exploratory questionnaire only included 28 users."
-    ],
-    "jargon": [
-     {
-      "term": "Green urbanism",
-      "definition": "A planning approach that integrates nature and ecological principles into urban design."
-     },
-     {
-      "term": "Informally developed districts",
-      "definition": "Neighborhoods built without official planning, permits, or formal legal land titles."
-     },
-     {
-      "term": "Triangulated",
-      "definition": "Combining multiple research methods or data sources to check and strengthen findings."
-     }
-    ],
-    "fit": "It connects by examining green space access, informal urban areas, and planning frameworks in the Global South."
-   },
-   "thesis": {
-    "why": "It deals with informal settlements, green space access, and environmental planning in a Global South city, offering a parallel context to Kabul's challenges.",
-    "action": "Check how they structured the seventeen retrofit interventions and their feasibility criteria.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How reliable are the proposed retrofit effects if they were not measured on site?",
-    "evidence": "The abstract explicitly states that the effects of the seventeen proposed retrofit interventions come from published studies and were not measured on site.",
-    "limit": "We cannot establish the actual local effectiveness of the proposed retrofits from this abstract alone.",
-    "check": "Verify how the study sourced and applied the literature-based effects for the seventeen interventions."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.21203/rs.3.rs-11495296/v1",
-    "doi": "https://doi.org/10.21203/rs.3.rs-11495296/v1",
-    "venue": "Research Square",
-    "date": "2026-12-18",
-    "authors": [
-     "Amany Saker"
+     "Nurul 'Ain Binti Abu Bakar Sherlina Norris"
     ],
     "n_authors": 1,
     "open_access": true,
@@ -419,141 +186,65 @@
    }
   },
   {
-   "id": "W7253055552",
-   "title": "Urban commons across heterogeneous settlement landscapes: A scoping review of governance and SDG 11 pathways",
-   "headline": "Urban commons durability depends on rules, not formal ownership",
+   "id": "W7253022736",
+   "title": "Seasonal and intra-diurnal outdoor thermal performance provided by extensive green roofs under Mediterranean semi-arid conditions: Implications for urban Nature-based Solutions",
+   "headline": "Green roofs cool city air most in spring and summer",
    "bullets": [
-    "Reviewed 48 studies on urban commons across settlement landscapes since 2021",
-    "Durability relies on access rules, social relations, and protection from enclosure",
-    "Offers a framework for Global South cities with plural tenure and mixed governance"
+    "Tested green roofs versus normal roofs over ten months in southern Spain.",
+    "Found positive cooling effects in all seasons, highest in summer.",
+    "Supports using green roofs as passive cooling tools in dry climates."
    ],
    "plain": {
-    "question": "How are urban shared resources formed, governed, and linked to sustainable city goals across different settlement types?",
-    "method": "A review of 48 research studies published from 2021 onward, found through a database search and selected using specific criteria.",
-    "finding": "Shared resources survive better through clear access rules and social ties rather than formal ownership. Mixed rule systems have pros and cons.",
-    "why": "It helps us understand shared spaces in cities with varied housing, unequal infrastructure, and different types of land ownership."
+    "question": "How well do green roofs cool the air right above them across different seasons in a dry climate?",
+    "method": "Measured air temperatures every ten minutes for about ten months above green roofs and normal roofs at a test site.",
+    "finding": "Green roofs kept the air above them cooler all year, with the strongest cooling happening in spring and summer.",
+    "why": "This shows green roofs can help lower urban heat, though the cooling changes depending on the season."
    },
    "full": {
-    "explainer": "This paper looks at urban commons, which are shared spaces or resources in cities. Researchers noticed that past studies on this topic were scattered and hard to compare. To fix this, they performed a scoping review, searching a large database and filtering it down to 48 recent studies published from 2021 onward. They analyzed four main things: the types of shared spaces, everyday practices of sharing, how these spaces are governed, and how they connect to three specific Sustainable Development Goal 11 targets (participatory planning, public and green spaces, and urban resilience). The results show that a shared resource lasts longer when it has clear access rules, good social relations, proper maintenance, and protection from being taken over privately. Mixing different governance styles can help stabilize these spaces, but it can also cause administrative problems or unfair inclusion. This work provides a useful framework for cities in the Global South that deal with mixed land ownership and varied informal rules.",
+    "explainer": "Urban areas often get very hot, and green roofs are planted rooftops used to help cool cities down. However, scientists still need more data on how well they cool the air right above them throughout different times of the year, especially in dry climates like the Mediterranean. To answer this, researchers tested extensive green roofs alongside normal, conventional roofs at an experimental facility in southern Spain. They tracked air temperatures every ten minutes for about ten months, covering all four seasons. They found that the air above green roofs was cooler in every season, but the cooling power changed significantly over the year. The clearest and strongest cooling happened during spring and summer, especially from late morning through the afternoon. Summer had the highest cooling effect overall. In contrast, autumn and winter showed much weaker and more variable results, including some warmer temperatures on normal roofs during autumn days. Ultimately, the study proves that green roofs offer reliable, moderate air-cooling benefits, making them a useful tool for passive cooling in semi-arid cities.",
     "caveats": [
-     "Evidence is drawn only from 48 selected studies published from 2021 onward.",
-     "Not stated whether findings apply equally to all types of Global South cities."
+     "Tested only in a semi-arid Mediterranean setting in southern Spain.",
+     "Looked at extensive green roofs compared to conventional roofs."
     ],
     "jargon": [
      {
-      "term": "urban commons",
-      "definition": "Shared resources or spaces in cities managed collectively by communities."
+      "term": "Nature-based Solutions",
+      "definition": "Actions that use natural features to address environmental challenges like urban heat."
      },
      {
-      "term": "scoping review",
-      "definition": "A research method that maps existing literature on a broad topic to synthesize main findings."
+      "term": "Intra-diurnal",
+      "definition": "Changes or patterns that happen within the course of a single day."
      },
      {
-      "term": "hybrid governance",
-      "definition": "A system where multiple different groups, such as governments and communities, share control."
-     },
-     {
-      "term": "enclosure",
-      "definition": "The process of taking over shared public spaces or resources for private use."
+      "term": "Extensive green roofs",
+      "definition": "Rooftops covered with shallow, low-maintenance vegetation."
      }
     ],
-    "fit": "Connects governance, tenure, and public spaces to urban planning challenges in regions with mixed formal-informal settings."
+    "fit": "Connects to urban cooling, heat mitigation, and green-blue infrastructure in semi-arid settings."
    },
    "thesis": {
-    "why": "It connects institutional governance and settlement contexts to public green spaces, aligning with the study of urban ecosystem services and planning.",
-    "action": "Check how the review defines public and green space access in relation to urban ecosystem benefits.",
+    "why": "It provides empirical data on urban cooling and heat mitigation using green infrastructure in a semi-arid climate, aiding comparative studies for Kabul.",
+    "action": "Check how the study measures air cooling to inform your own urban cooling and thermal performance methods.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How can governance frameworks from diverse global studies be applied meaningfully to data-scarce and conflict-affected settings like Kabul?",
-    "evidence": "The abstract proposes a comparative framework for Global South cities with plural tenure and infrastructural inequality, but does not test it in conflict zones.",
-    "limit": "The abstract does not show primary empirical data from fragile, semi-arid, or mountainous cities like Kabul.",
-    "check": "Verify if any of the 48 reviewed papers cover cities with conflict-affected or mountainous settlement landscapes."
+    "question": "Does local air cooling above a roof significantly lower city-wide temperatures?",
+    "evidence": "The study measures near-surface air temperature at 30 cm above specific roof surfaces, not overall neighborhood temperatures.",
+    "limit": "You cannot establish broader urban microclimate impacts or city-wide heat mitigation from this single-facility roof data.",
+    "check": "Verify how the researchers scaled their local temperature findings to broader urban environments."
    },
    "relevance": 4,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1016/j.cities.2026.108030",
-    "doi": "https://doi.org/10.1016/j.cities.2026.108030",
-    "venue": "Cities",
+    "url": "https://doi.org/10.1016/j.uclim.2026.103271",
+    "doi": "https://doi.org/10.1016/j.uclim.2026.103271",
+    "venue": "Urban Climate",
     "date": "2026-12-19",
     "authors": [
-     "Ahmad Nizar Hilmi",
-     "Tauran",
-     "Muhammad Farid Ma’ruf",
-     "M. Noer Falaq Al Amin",
-     "Lili Nur Indah Sari"
-    ],
-    "n_authors": 5,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7252931537",
-   "title": "Integrating green–blue infrastructure in Dumbrăvița",
-   "headline": "Green-blue plans heal urban sprawl",
-   "bullets": [
-    "Combined spatial analysis, planning reviews, and SWOT to study urban sprawl.",
-    "Found green deficits, landscape fragmentation, and excessive soil sealing.",
-    "Shows integrated green-blue infrastructure improves urban resilience."
-   ],
-   "plain": {
-    "question": "How does fast housing growth affect the environment when green planning is missing?",
-    "method": "The researchers studied maps, air photos, official plans, and site visits.",
-    "finding": "They found too few parks, broken natural areas, and too much paved ground.",
-    "why": "It proves we need planned green spaces to make growing towns healthy."
-   },
-   "full": {
-    "explainer": "Fast urban growth in areas outside cities often changes the landscape and harms nature when planners do not include natural spaces. This study looks at Dumbrăvița commune to see how recent housing growth and ecological damage are linked when there is no working network of green and blue areas like parks and water features. The authors used maps, air photos, planning documents, and site visits to diagnose the area, along with tools like SWOT analysis. Their results show major problems, including a shortage and uneven spread of public green spaces, broken landscapes, missing ecological connections, and too much paved soil. To fix this, they suggest a strategic approach using nature-based solutions. Their findings show that building continuous nature corridors, managing stormwater sustainably, and adding plants to buildings can make towns more resilient, improve the local climate, and boost life quality. Overall, the paper stresses that green infrastructure must be a core part of how we plan growing territories.",
-    "caveats": [
-     "Not stated",
-     "Not stated",
-     "Not stated"
-    ],
-    "jargon": [
-     {
-      "term": "soil sealing",
-      "definition": "Covering the ground with impermeable materials like concrete and asphalt."
-     },
-     {
-      "term": "green-blue infrastructure",
-      "definition": "A planned network of natural areas like parks, trees, rivers, and lakes."
-     },
-     {
-      "term": "ecological connectivity",
-      "definition": "How easily wildlife and natural processes can move across a landscape."
-     },
-     {
-      "term": "nature-based solutions",
-      "definition": "Actions that use nature to address environmental and social challenges."
-     }
-    ],
-    "fit": "Shows diagnostic methods for linking residential sprawl to ecological degradation and the need for green-blue infrastructure."
-   },
-   "thesis": {
-    "why": "It provides a diagnostic approach to link rapid housing growth with ecological decline and shows the value of green-blue infrastructure, which aligns with urban ecosystem service goals.",
-    "action": "Check how the authors mapped landscape fragmentation and evaluated green space distribution.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How were the specific social and ecological benefits of the proposed green corridors measured?",
-    "evidence": "The abstract states that green corridors can significantly strengthen resilience and improve life quality, but does not detail the measurement metrics.",
-    "limit": "The abstract does not provide quantitative data or direct measurements of the claimed improvements in resilience or life quality.",
-    "check": "Verify what specific spatial or field indicators the full paper uses to evaluate the success of nature-based solutions."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.59463/x1z2x372",
-    "doi": "https://doi.org/10.59463/x1z2x372",
-    "venue": "JOURNAL OF HORTICULTURE FORESTRY AND BIOTECHNOLOGY",
-    "date": "2026-12-18",
-    "authors": [
-     "Roxana Carjan",
-     "Sorana-Maria Indrieș",
-     "Anamaria Pop",
-     "Andreea GHEORGHE"
+     "Francisco Sánchez-Cordero",
+     "Leonardo Nanía",
+     "David Hidalgo García",
+     "Esteban Sánchez-Cordero"
     ],
     "n_authors": 4,
     "open_access": true,
@@ -561,69 +252,342 @@
    }
   },
   {
-   "id": "W7253057307",
-   "title": "Design as cognitive translation: A methodological framework for interorganizational innovation ecosystem design",
-   "headline": "Design as cognitive translation in innovation ecosystems",
+   "id": "W7252230770",
+   "title": "Multi-scenario simulation and drivers of ecosystem service value in the Ningxia section of the Yellow River Basin, China: a forty-year cross-scale analysis and future outlook",
+   "headline": "Ecosystem service value declines in China's Yellow River",
    "bullets": [
-    "Evaluated a design method across 13 co-design cases in Brazil.",
-    "Found cognitive translation is core for aligning diverse actors.",
-    "Helps manage institutional complexity in Global South settings."
+    "Analyzed 40 years of land use change and future scenarios across four spatial scales.",
+    "Found total ecosystem service value dropped by 1.87 billion yuan from 1980 to 2020.",
+    "Highlights scale effects and the need for multi-scale ecological management and policy."
    ],
    "plain": {
-    "question": "How can designers help different groups work together in innovation projects?",
-    "method": "Used Research through Design across multiple co-design cases in a Brazilian university ecosystem.",
-    "finding": "Cognitive translation helps different groups understand each other by reframing ideas and making them clear.",
-    "why": "It shows a clear way to manage complex group projects when people have different goals and backgrounds."
+    "question": "How do land changes over forty years affect the value of nature's benefits in China's Ningxia region?",
+    "method": "They tracked past land changes, tested three future scenarios up to 2030, and measured driving factors at four different map scales.",
+    "finding": "Nature's total value dropped from 1980 to 2020, and urban growth scenarios will lower it further while protection scenarios raise it.",
+    "why": "This helps planners understand how different development choices and map scales change the value of nature over time."
    },
    "full": {
-    "explainer": "This paper looks at how to design innovation ecosystems when people from different organizations, backgrounds, and rules try to work together. It introduces a core idea called cognitive translation. This is the process designers use to help different groups understand each other when their ways of thinking and values do not match. The study uses three main mechanisms: epistemic reframing, progressive materialization, and directed asymmetric specification. Using a Research through Design approach, the authors tested a new method across 13 co-design initiatives inside a Brazilian public university ecosystem. This ecosystem represents a Global South context that is often underrepresented in design research. The findings show that the hardest parts of ecosystem innovation are translational. By making cognitive translation visible and structured across strategic, tactical, and operational levels, the new method helps teams navigate resource differences and diverse disciplinary backgrounds. Ultimately, the paper repositions design as a way to organize and orchestrate innovation ecosystems.",
+    "explainer": "Researchers looked at how the value of nature's benefits changed over forty years, from 1980 to 2020, in the Ningxia section of the Yellow River Basin in China. They studied different spatial scales, ranging from small local areas to entire counties. Their analysis showed that grassland and cultivated land were the main land types, and that active changes like urbanization and grassland degradation caused the total ecosystem service value to drop by about 1.87 billion yuan over four decades. To see what might happen next, they simulated three future scenarios for the year 2030: natural development, urban development, and ecological protection. The urban scenario leads to further drops in value, while the protection scenario increases it. They also used a statistical model to find out which factors drive these changes. They discovered that factors like slope, climate, and the amount of forest and grassland matter more at larger scales. Overall, the study shows that how we measure and manage ecosystems depends heavily on the scale we use.",
     "caveats": [
-     "The study focuses on a Brazilian public university ecosystem, so results may vary in other contexts.",
-     "Not stated whether the method applies directly to urban ecosystem services or environmental planning."
+     "Results are specific to the Ningxia section of the Yellow River Basin, China.",
+     "Future outcomes are based on modeled scenarios for 2030 rather than direct observations."
     ],
     "jargon": [
      {
-      "term": "Cognitive translation",
-      "definition": "The mechanism designers use to build mutual understanding between actors with different frameworks."
+      "term": "Ecosystem service value",
+      "definition": "A monetary measure of the benefits humans get from nature."
      },
      {
-      "term": "Innovation ecosystem",
-      "definition": "A network of organizations and individuals that co-create value and innovation together."
+      "term": "Spatial heterogeneity",
+      "definition": "The complexity and variation of a variable across physical space."
      },
      {
-      "term": "Research through Design",
-      "definition": "An approach where design practice is used as a primary method of inquiry and knowledge production."
-     },
-     {
-      "term": "Epistemic reframing",
-      "definition": "Changing the underlying ways of knowing or conceptualizing a problem to align different actors."
+      "term": "Geodetector model",
+      "definition": "A statistical tool used to detect and find the drivers behind spatial differences."
      }
     ],
-    "fit": "It relates to Global South institutional settings, but focuses on organizational innovation ecosystems rather than urban ecosystem services."
+    "fit": "Demonstrates multi-scale land-cover change analysis and scenario comparison relevant to spatial modeling and environmental planning."
    },
    "thesis": {
-    "why": "It offers a Global South organizational framework, but does not examine urban ecosystem services, land-cover change, or environmental planning in Kabul.",
-    "action": "Check if translational methods can apply to multi-stakeholder environmental planning in Kabul.",
+    "why": "It models land-cover change and future scenarios across multiple scales, offering a useful parallel for testing spatial simulation and scenario comparison methods.",
+    "action": "Check how the study handles multi-scale spatial modeling to inform scenario comparison methods.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "How do you separate the purely methodological effects of changing spatial scales from real-world ecological shifts?",
+    "evidence": "The abstract states that spatial heterogeneity of ecosystem service value diminishes and driving factors strengthen as the spatial scale increases.",
+    "limit": "The abstract does not provide the underlying spatial data layers or the specific mathematical formulas used in the improved Geodetector model.",
+    "check": "Verify how scale adjustments altered the baseline metrics and whether conclusions hold true at the finest planning units."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.7717/peerj.22023",
+    "doi": "https://doi.org/10.7717/peerj.22023",
+    "venue": "PeerJ",
+    "date": "2026-12-14",
+    "authors": [
+     "Menghao Yang",
+     "Ming Wang",
+     "Runhua Zhang",
+     "Zhihong Yao"
+    ],
+    "n_authors": 4,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253604524",
+   "title": "Land‐use and land‐cover dynamics and their impact on ecosystem services value in the Coello River Watershed, Colombia",
+   "headline": "Land-cover changes and ecosystem service values in Colombia",
+   "bullets": [
+    "Analyzed land-cover changes and ecosystem service values in a Colombian watershed from 2000 to 2018.",
+    "Found total natural capital value increased by 2.03%, while habitat services dropped by 33.99%.",
+    "Highlights that a higher total value does not mean better ecological conditions for biodiversity."
+   ],
+   "plain": {
+    "question": "How did land changes affect the value of nature benefits in a Colombian watershed from 2000 to 2018?",
+    "method": "They tracked land cover changes using spatial maps and calculated nature's value using adapted monetary coefficients.",
+    "finding": "Total nature value rose slightly, but services related to animal and plant habitats dropped sharply by 34%.",
+    "why": "It shows that higher total money values for nature can hide serious losses in biodiversity protection."
+   },
+   "full": {
+    "explainer": "This paper looks at how changes in land use and land cover affected the value of ecosystem services in the Coello River Watershed in Colombia between 2000 and 2018. The researchers used spatial mapping techniques and a specific land cover framework. To estimate the value of these services, they applied a benefit-transfer method using established economic coefficients adapted for Colombia. Their results showed major shifts in the landscape, including decreases in forests and pastures, and increases in mixed agricultural areas and shrub vegetation. Interestingly, the total value of natural capital increased slightly to nearly 967.8 million US dollars per hectare per year by 2018. However, services providing habitat and refuge for wildlife fell significantly by about 34 percent. Forests and mixed agricultural areas were most sensitive to these shifts. The authors warn that an overall increase in monetary value can hide major losses in biodiversity-related services. Therefore, conservation efforts should focus on saving remaining forests and promoting nature-friendly farming practices.",
+    "caveats": [
+     "The study period covers only 2000 to 2018 in a specific Colombian watershed.",
+     "Ecosystem service values were estimated using the benefit-transfer method, not direct local measurements."
+    ],
+    "jargon": [
+     {
+      "term": "benefit-transfer method",
+      "definition": "A technique that estimates economic values of ecosystem services by using values from past studies elsewhere."
+     },
+     {
+      "term": "natural capital",
+      "definition": "The world's stocks of natural assets, which include geology, soil, air, water and all living things."
+     },
+     {
+      "term": "heterogeneous agricultural areas",
+      "definition": "Complex farming landscapes made of mixed crops, pastures, and natural vegetation remnants."
+     }
+    ],
+    "fit": "Provides a Global South case study on land-cover change, ecosystem service valuation, and the masked risks to biodiversity."
+   },
+   "thesis": {
+    "why": "It provides a Global South case study showing how aggregate monetary values for ecosystem services can mask serious localized losses in habitat quality.",
+    "action": "Check how the authors handled spatial valuation data and separated total monetary gains from biodiversity losses.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How do methods designed for an organizational innovation ecosystem translate to urban environmental planning?",
-    "evidence": "The abstract tests its design framework across co-design cases in a Brazilian public university ecosystem rather than urban environments.",
-    "limit": "The abstract does not provide evidence that cognitive translation methods improve environmental outcomes or spatial planning.",
-    "check": "Verify if the study's institutional coordination techniques can address resource asymmetries in data-scarce cities."
+    "question": "Does an increase in total economic value reliably indicate successful environmental conservation?",
+    "evidence": "The abstract states that total natural capital value increased by 2.03% while habitat/refuge services declined markedly by 33.99%.",
+    "limit": "The abstract does not state the exact ecological mechanisms driving the severe 33.99% drop in habitat services.",
+    "check": "Review the full paper to see how the benefit-transfer coefficients were adapted and applied spatially."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1111/csp2.70496",
+    "doi": "https://doi.org/10.1111/csp2.70496",
+    "venue": "Conservation Science and Practice",
+    "date": "2026-12-19",
+    "authors": [
+     "Luis Adalberto Pérez Vásquez",
+     "Uriel Pérez-Gómez"
+    ],
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253350140",
+   "title": "Settlement expansion around Pteropus medius roosts in Bangladesh tracks the regional baseline: a matched-control analysis of land-cover change and Nipah virus spillover risk",
+   "headline": "Bat roost growth matches regional trends",
+   "bullets": [
+    "Compared land cover around bat roosts and control villages from 2017 to 2024 using maps.",
+    "Found that settlement grew near bat roosts, but no faster than around control villages.",
+    "Shows encroachment is a regional pattern, meaning we must focus on sap harvesting instead."
+   ],
+   "plain": {
+    "question": "Does city growth happen faster around bat homes that spread dangerous viruses?",
+    "method": "The team measured map changes around bat homes and compared them to normal villages.",
+    "finding": "Cities grew near bat homes, but at the exact same speed as everywhere else.",
+    "why": "This proves bat home areas are not uniquely overbuilt, so protection plans must change."
+   },
+   "full": {
+    "explainer": "Some people believe that human building growth around bat homes causes dangerous Nipah virus spread in Bangladesh, where bats contaminate raw date palm sap that people drink. To test this idea, researchers tracked land-cover changes from 2017 to 2024 around 14 bat roosts and compared them with 52 matched control villages. They used different global map products to check how much built-up areas, water, and trees changed over time. The results showed that while cities and buildings grew significantly around bat roosts, they grew at nearly the same speed around the control villages. The difference between them was basically zero. Furthermore, neighborhoods with more human disease cases did not have faster building growth than others. The authors conclude that human encroachment near bats is just part of a wider regional trend. Therefore, trying to stop virus spread by targeting rapidly changing bat colonies will not work. Instead, future efforts must focus on protecting the sap-harvesting interface where people and bats interact.",
+    "caveats": [
+     "Tree-cover trends disagreed in sign between 30-meter and 10-meter resolution products.",
+     "Short-water or vegetation controls showed mixed statistical results depending on adjustments."
+    ],
+    "jargon": [
+     {
+      "term": "Nipah virus spillover",
+      "definition": "The transmission of a virus from an animal reservoir, like fruit bats, to humans."
+     },
+     {
+      "term": "Matched-control analysis",
+      "definition": "A study design comparing treatment sites to similar control sites to isolate true effects."
+     },
+     {
+      "term": "Randomization inference",
+      "definition": "A statistical method to test hypotheses by randomly shuffling data within matched sets."
+     },
+     {
+      "term": "Covariance adjustment",
+      "definition": "A statistical technique used to control for confounding variables and improve accuracy."
+     }
+    ],
+    "fit": "Demonstrates matched-control methods for assessing land-cover change and human-nature interactions in a Global South setting."
+   },
+   "thesis": {
+    "why": "It models land-cover change and uses matched controls to separate local human impacts from regional trends, mirroring spatial analysis needs.",
+    "action": "Check how the authors selected matched villages and handled spatial scale issues.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Does controlling for regional growth fully capture the localized risks of habitat disruption?",
+    "evidence": "The study found built-up cover increased similarly around roosts and control villages, concluding encroachment is regional rather than roost-specific.",
+    "limit": "The abstract does not state the exact micro-scale distance dynamics or how human behaviors vary at the local household level.",
+    "check": "Examine how the matched control villages were chosen to ensure they truly shared the exact drivers of settlement growth."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.64898/2026.12.15.774401",
+    "doi": "https://doi.org/10.64898/2026.12.15.774401",
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "date": "2026-12-19",
+    "authors": [
+     "Johnny A. Uelmen",
+     "Chloe Tobin-Dowland",
+     "Madison Griepentrog",
+     "Arianna Barbosa",
+     "Simrik Bhandari",
+     "Sazeda Akter"
+    ],
+    "n_authors": 17,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7252889102",
+   "title": "Land Cover and Climate Shape Dryland Vegetation Greening on the Inner Mongolia–Xinjiang Drylands Through Space-Varying Effects and Threshold Responses",
+   "headline": "Dryland vegetation greening driven by climate and land use",
+   "bullets": [
+    "Used multi-source remote sensing data and machine learning to map vegetation changes.",
+    "Found that 74.5% of the drylands grew greener due to climate and human activities.",
+    "Provides scale-consistent evidence for targeted environmental monitoring and management."
+   ],
+   "plain": {
+    "question": "How do climate and human actions change plant cover in dry areas?",
+    "method": "Used satellite data and computer models from 2000 to 2002 to test drivers.",
+    "finding": "Plant cover increased across most of the region, driven by rain and land use.",
+    "why": "Helps us plan better ways to track and manage dryland environments."
+   },
+   "full": {
+    "explainer": "In dry regions, plant life changes due to shifts in climate and human activities. This study looked at satellite data from 2000 to 2022 across large dry areas to see how plant cover changed over time. The researchers found that most of the region actually grew greener, while only a small part suffered degradation. To figure out why, they used a machine learning approach to separate what causes different patterns in space from what drives long-term changes over time. They discovered that differences across space were mostly linked to land types and water-climate conditions. Meanwhile, long-term improvements over the years were tied closely to rainfall trends, changes in how land is used, and grazing practices. They also tested whether changing the map detail or resolution changed the results, and found the main drivers stayed steady. The study shows that dryland greening depends on a mix of natural climate limits and human management, with complex, non-straightforward responses. This gives researchers a solid basis for monitoring environments.",
+    "caveats": [
+     "Residual spatial dependence remained significant, so associations are non-causal.",
+     "Not stated for other regions outside the Inner Mongolia–Xinjiang drylands."
+    ],
+    "jargon": [
+     {
+      "term": "fractional vegetation cover",
+      "definition": "The percentage of ground covered by green vegetation viewed from above."
+     },
+     {
+      "term": "XGBoost–SHAP",
+      "definition": "A machine learning and explanation method used to find how different variables drive results."
+     },
+     {
+      "term": "GeoDetector",
+      "definition": "A statistical tool used to detect and find the drivers of spatial stratified heterogeneity."
+     }
+    ],
+    "fit": "Connects via land-cover change, remote sensing, spatial modelling, and scale validation relevant to urban ecosystem services and planning."
+   },
+   "thesis": {
+    "why": "Connects to spatial modelling, remote sensing accuracy, and land-cover change validation methods relevant to the student's study of environmental planning.",
+    "action": "Check how the authors handled spatial autocorrelation and validation in their remote sensing models.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Can we assume these statistical associations mean human activities and climate directly caused the greening?",
+    "evidence": "The abstract explicitly states that residual spatial dependence remained significant and associations are interpreted as spatially structured and non-causal.",
+    "limit": "Causal effects cannot be established from the statistical associations and spatial models alone.",
+    "check": "Verify how the authors addressed spatial autocorrelation and model uncertainty in the full paper."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.3390/plants15244039",
+    "doi": "https://doi.org/10.3390/plants15244039",
+    "venue": "Plants",
+    "date": "2026-12-18",
+    "authors": [
+     "Xinqian Wang",
+     "Ruijia Li",
+     "Da Lv",
+     "Yanbin Liu",
+     "Hongchao Zhen"
+    ],
+    "n_authors": 5,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253012033",
+   "title": "Knowledge, Beliefs, Attitudes and Practices Related to Rats and Their Role on Leptospirosis Transmission in an Urban Informal Settlement in a Tropical Metropolis",
+   "headline": "Rat Risks and Leptospirosis in Urban Slums",
+   "bullets": [
+    "Surveyed residents in an urban informal settlement in Brazil about rats and disease.",
+    "Found that most respondents engaged in risky behaviors despite knowing the hazards.",
+    "Shows the need for both resident education and structural improvements by authorities."
+   ],
+   "plain": {
+    "question": "What do people in a poor urban area know and do about rats and leptospirosis?",
+    "method": "A quantitative study using surveys with 102 local residents in Salvador, Brazil.",
+    "finding": "Most people knew about rats and disease risks, but still did things that exposed them.",
+    "why": "It shows that knowing the risks is not enough to stop exposure without better infrastructure."
+   },
+   "full": {
+    "explainer": "This paper looks at leptospirosis, an important disease spread by animals, which often happens in poor urban areas where bad housing and infrastructure lead to rat infestations and floods. The authors did a quantitative study in an informal community in Salvador, Brazil, to learn what residents know, believe, and do regarding rats and the disease. They surveyed 102 people. The results showed that most respondents had practices that exposed them to rat infestations, even though they knew about the risks and identified the brown rat as the carrier. People had common misconceptions, such as believing rats only urinate once in a while. Also, 21.5 percent said they or a family member had been bitten by a rat, and an illegal poison called Chumbinho was commonly used despite known dangers. The authors conclude that educational programs are needed, but they must be paired with structural upgrades from public authorities to lower human-rodent contact.",
+    "caveats": [
+     "Sample size is limited to 102 respondents in one specific community.",
+     "Not stated whether other informal settlements outside Brazil share these exact beliefs."
+    ],
+    "jargon": [
+     {
+      "term": "Leptospirosis",
+      "definition": "A re-emerging disease spread by animals, linked to urban poverty and floods."
+     },
+     {
+      "term": "Zoonosis",
+      "definition": "A disease that can be transmitted from animals to humans."
+     },
+     {
+      "term": "Informal settlement",
+      "definition": "An urban area with precarious infrastructure and housing, associated with poverty."
+     },
+     {
+      "term": "Quantitative study",
+      "definition": "A research approach focused on gathering numerical data through surveys or metrics."
+     }
+    ],
+    "fit": "Connects to informal settlements, urban poverty, and environmental planning in the Global South."
+   },
+   "thesis": {
+    "why": "The study addresses informal settlements in the Global South, offering context on how precarious infrastructure affects human well-being and environmental health.",
+    "action": "Check how the paper links informal settlement living conditions to disease risks.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How does this study on disease transmission relate to urban ecosystem services and planning?",
+    "evidence": "The abstract mentions that urban poverty, precarious infrastructure, and floods foster rodent infestations and disease risks in informal settlements.",
+    "limit": "The abstract does not measure environmental planning metrics, land-cover change, or ecosystem services directly.",
+    "check": "Verify if the full paper discusses specific infrastructure interventions or environmental planning strategies."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1016/j.destud.2026.101450",
-    "doi": "https://doi.org/10.1016/j.destud.2026.101450",
-    "venue": "Design Studies",
+    "url": "https://doi.org/10.1111/zph.70117",
+    "doi": "https://doi.org/10.1111/zph.70117",
+    "venue": "Zoonoses and Public Health",
     "date": "2026-12-19",
     "authors": [
-     "Maria Alice Camargo Gonzales",
-     "André Leme Fleury"
+     "Miraci Barbosa dos Santos",
+     "Patricia Rios Santos",
+     "Fábio Neves Souza",
+     "Fabiana Almerinda G. Palma",
+     "Everton Lima",
+     "Federico Costa"
     ],
-    "n_authors": 2,
+    "n_authors": 7,
     "open_access": true,
     "basis": "abstract"
    }
@@ -631,39 +595,21 @@
  ],
  "more": [
   {
-   "title": "Green–Blue infrastructure under pressure in Dumbrăvița",
-   "url": "https://doi.org/10.59463/j10wmb04",
-   "venue": "JOURNAL OF HORTICULTURE FORESTRY AND BIOTECHNOLOGY",
-   "date": "2026-12-18"
+   "title": "Decoupling Urban Heat Islands and Desert Oasis Dynamics: An Explainable Machine Learning and Remote Sensing…",
+   "url": "https://doi.org/10.5281/zenodo.25455306",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026-12-20"
   },
   {
-   "title": "Peri-urban agriculture, local identity and participatory governance in Timișoara",
-   "url": "https://doi.org/10.59463/76681419",
-   "venue": "JOURNAL OF HORTICULTURE FORESTRY AND BIOTECHNOLOGY",
-   "date": "2026-12-18"
+   "title": "A comparative study on the thermal patterns and spatial characteristics of lake-induced cooling in arid…",
+   "url": "https://doi.org/10.1007/s43621-026-05163-9",
+   "venue": "Discover Sustainability",
+   "date": "2026-12-20"
   },
   {
-   "title": "Causal attribution of baseflow variations in semi-arid catchments experiencing climate warming and…",
-   "url": "https://doi.org/10.1016/j.ejrh.2026.104347",
-   "venue": "Journal of Hydrology: Regional Studies",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Cross-scale screening of nutrient source areas under localized irrigation and crop management in an arid…",
-   "url": "https://doi.org/10.1016/j.agwat.2026.111029",
-   "venue": "Agricultural Water Management",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "The dual challenges of urbanization and ecological protection: a new path for optimizing ecological patterns…",
-   "url": "https://doi.org/10.1057/s41599-026-09857-3",
-   "venue": "Humanities and Social Sciences Communications",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Regional Suitability Assessment for Utility-Scale Solar Photovoltaic Development in Al-Madinah…",
-   "url": "https://doi.org/10.26389/ajsrp.s120926",
-   "venue": "مجلة العلوم الطبيعية و الحياتية والتطبيقية",
+   "title": "Toward Sustainable Coastal Agriculture: A Decision-Support Framework for Guiding Development Pathways of…",
+   "url": "https://doi.org/10.21203/rs.3.rs-12088690/v1",
+   "venue": "Research Square",
    "date": "2026-12-15"
   }
  ]

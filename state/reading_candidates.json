@@ -189,6 +189,71 @@
   }
  },
  {
+  "id": "W7253378402",
+  "title": "Prioritizing Marginal Lands for Reforestation: A Multiscale Ecosystem Services and Suitability Framework for New York State",
+  "headline": "Mapping Reforestation Priority Areas via Ecosystem Services",
+  "bullets": [
+   "Combined 10 ecosystem service indicators into a multi-metric restoration index.",
+   "Found significant spatial clustering of service potential hot and cold spots.",
+   "Guides land prioritization for state reforestation and climate laws."
+  ],
+  "plain": {
+   "question": "How can we figure out the best places to replant forests on unused land?",
+   "method": "They reviewed 140 studies, picked ten benefits, and combined them into maps using statistics.",
+   "finding": "They found specific areas where replanting forests could provide the most benefits together.",
+   "why": "It helps governments choose the best spots for planting trees to fight climate change."
+  },
+  "full": {
+   "explainer": "Researchers in New York State wanted to figure out the best places to plant new forests on unused or marginal lands to help meet climate goals. To do this, they first looked at 140 past studies to find ten important ways nature helps people, called ecosystem services. They combined these benefits into two different mathematical models to score the land. Next, they mapped these scores across the state using a 1-kilometer grid. By running spatial statistics, specifically a test called Getis-Ord, they were able to find statistically significant clusters of high and low restoration potential across sub-watersheds and towns. They pointed out specific shrublands and regions with the highest potential. However, they noted that their spatial correlations only show where high scores happen to sit near each other; the study cannot prove that replanting trees will actually cause multiple benefits to happen on the exact same patch of land. Ultimately, this work is meant to help put New York's climate laws into action.",
+   "caveats": [
+    "Correlations show spatial co-occurrence, not that reforestation causes multiple services on the same tract.",
+    "The study focuses strictly on New York State."
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem services",
+     "definition": "The many useful benefits that healthy natural environments provide to people."
+    },
+    {
+     "term": "Getis-Ord statistics",
+     "definition": "Spatial math tools used to find clusters of high values (hot spots) or low values (cold spots)."
+    },
+    {
+     "term": "PRISMA framework",
+     "definition": "A structured set of rules used to guide systematic reviews and literature searches."
+    }
+   ],
+   "fit": "Provides a transferable spatial framework and hotspot analysis method for prioritizing marginal lands based on multiple ecosystem services."
+  },
+  "thesis": {
+   "why": "It offers a clear spatial framework for mapping and prioritizing ecosystem service potential on marginal lands, which relates to landscape configuration methods.",
+   "action": "Check how they combined ten indicators into composite surfaces.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does correlation prove that reforestation actually delivers multiple stacked benefits?",
+   "evidence": "The text explicitly notes that Spearman's correlations only describe spatial co-occurrence and do not establish whether reforestation increases multiple services.",
+   "limit": "You cannot establish causal effects of land-cover change from spatial co-occurrence alone.",
+   "check": "Verify how they weighted and combined different indicators into the final composite index."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.3390/su182413055",
+   "doi": "https://doi.org/10.3390/su182413055",
+   "venue": "Sustainability",
+   "date": "2026-12-20",
+   "authors": [
+    "Edward J. Zellar",
+    "Richard Ross Shaker",
+    "Eric Vaz"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7253055552",
   "title": "Urban commons across heterogeneous settlement landscapes: A scoping review of governance and SDG 11 pathways",
   "headline": "Urban commons durability depends on rules, not formal ownership",
@@ -323,6 +388,330 @@
     "André Leme Fleury"
    ],
    "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253020474",
+  "title": "Factors affecting the genetic diversity of wild boar (Sus scrofa) in Asia: A Review",
+  "headline": "Wild boar genetic diversity review",
+  "bullets": [
+   "Not stated in the provided abstract.",
+   "Not stated in the provided abstract.",
+   "Not stated in the provided abstract."
+  ],
+  "plain": {
+   "question": "What affects the genetic variety of wild boars in Asia?",
+   "method": "Not stated in the provided abstract.",
+   "finding": "Not stated in the provided abstract.",
+   "why": "Not stated in the provided abstract."
+  },
+  "full": {
+   "explainer": "The provided text only contains a title, a journal name, and a publication date. There is no abstract text available to explain. Therefore, it is impossible to provide a summary of the background, methods, results, or conclusions of this paper. Every detail regarding what the authors did, what they discovered, and why it matters is currently missing from the provided material. As a research assistant, I can only report what is explicitly written in the prompt, and since the abstract is blank, no further details can be shared.",
+   "caveats": [
+    "The abstract is entirely missing from the provided text.",
+    "No study methods, results, or findings are stated."
+   ],
+   "jargon": [],
+   "fit": "This paper focuses on wild boar genetics in Asia, which lacks a direct connection to urban ecosystem services and planning in Kabul."
+  },
+  "thesis": {
+   "why": "The paper studies wild boar genetics, which does not address urban ecosystem services, land-cover change, or environmental planning in Kabul.",
+   "action": "Check if the full text covers urban wildlife or habitat connectivity.",
+   "relationship": "unclear"
+  },
+  "critical": {
+   "question": "How does a study on wild boar genetics relate to urban ecosystem services or environmental planning?",
+   "evidence": "The title refers to factors affecting the genetic diversity of wild boar in Asia, but no abstract text is provided.",
+   "limit": "Nothing about urban areas, ecosystem services, planning, or Kabul can be established from the abstract.",
+   "check": "Verify whether the paper includes any spatial modeling, habitat quality assessments, or urban wildlife elements."
+  },
+  "relevance": 1,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.5281/zenodo.25415749",
+   "doi": "https://doi.org/10.5281/zenodo.25415749",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026-12-19",
+   "authors": [
+    "Nurul 'Ain Binti Abu Bakar Sherlina Norris"
+   ],
+   "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253022736",
+  "title": "Seasonal and intra-diurnal outdoor thermal performance provided by extensive green roofs under Mediterranean semi-arid conditions: Implications for urban Nature-based Solutions",
+  "headline": "Green roofs cool city air most in spring and summer",
+  "bullets": [
+   "Tested green roofs versus normal roofs over ten months in southern Spain.",
+   "Found positive cooling effects in all seasons, highest in summer.",
+   "Supports using green roofs as passive cooling tools in dry climates."
+  ],
+  "plain": {
+   "question": "How well do green roofs cool the air right above them across different seasons in a dry climate?",
+   "method": "Measured air temperatures every ten minutes for about ten months above green roofs and normal roofs at a test site.",
+   "finding": "Green roofs kept the air above them cooler all year, with the strongest cooling happening in spring and summer.",
+   "why": "This shows green roofs can help lower urban heat, though the cooling changes depending on the season."
+  },
+  "full": {
+   "explainer": "Urban areas often get very hot, and green roofs are planted rooftops used to help cool cities down. However, scientists still need more data on how well they cool the air right above them throughout different times of the year, especially in dry climates like the Mediterranean. To answer this, researchers tested extensive green roofs alongside normal, conventional roofs at an experimental facility in southern Spain. They tracked air temperatures every ten minutes for about ten months, covering all four seasons. They found that the air above green roofs was cooler in every season, but the cooling power changed significantly over the year. The clearest and strongest cooling happened during spring and summer, especially from late morning through the afternoon. Summer had the highest cooling effect overall. In contrast, autumn and winter showed much weaker and more variable results, including some warmer temperatures on normal roofs during autumn days. Ultimately, the study proves that green roofs offer reliable, moderate air-cooling benefits, making them a useful tool for passive cooling in semi-arid cities.",
+   "caveats": [
+    "Tested only in a semi-arid Mediterranean setting in southern Spain.",
+    "Looked at extensive green roofs compared to conventional roofs."
+   ],
+   "jargon": [
+    {
+     "term": "Nature-based Solutions",
+     "definition": "Actions that use natural features to address environmental challenges like urban heat."
+    },
+    {
+     "term": "Intra-diurnal",
+     "definition": "Changes or patterns that happen within the course of a single day."
+    },
+    {
+     "term": "Extensive green roofs",
+     "definition": "Rooftops covered with shallow, low-maintenance vegetation."
+    }
+   ],
+   "fit": "Connects to urban cooling, heat mitigation, and green-blue infrastructure in semi-arid settings."
+  },
+  "thesis": {
+   "why": "It provides empirical data on urban cooling and heat mitigation using green infrastructure in a semi-arid climate, aiding comparative studies for Kabul.",
+   "action": "Check how the study measures air cooling to inform your own urban cooling and thermal performance methods.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does local air cooling above a roof significantly lower city-wide temperatures?",
+   "evidence": "The study measures near-surface air temperature at 30 cm above specific roof surfaces, not overall neighborhood temperatures.",
+   "limit": "You cannot establish broader urban microclimate impacts or city-wide heat mitigation from this single-facility roof data.",
+   "check": "Verify how the researchers scaled their local temperature findings to broader urban environments."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.uclim.2026.103271",
+   "doi": "https://doi.org/10.1016/j.uclim.2026.103271",
+   "venue": "Urban Climate",
+   "date": "2026-12-19",
+   "authors": [
+    "Francisco Sánchez-Cordero",
+    "Leonardo Nanía",
+    "David Hidalgo García",
+    "Esteban Sánchez-Cordero"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253604524",
+  "title": "Land‐use and land‐cover dynamics and their impact on ecosystem services value in the Coello River Watershed, Colombia",
+  "headline": "Land-cover changes and ecosystem service values in Colombia",
+  "bullets": [
+   "Analyzed land-cover changes and ecosystem service values in a Colombian watershed from 2000 to 2018.",
+   "Found total natural capital value increased by 2.03%, while habitat services dropped by 33.99%.",
+   "Highlights that a higher total value does not mean better ecological conditions for biodiversity."
+  ],
+  "plain": {
+   "question": "How did land changes affect the value of nature benefits in a Colombian watershed from 2000 to 2018?",
+   "method": "They tracked land cover changes using spatial maps and calculated nature's value using adapted monetary coefficients.",
+   "finding": "Total nature value rose slightly, but services related to animal and plant habitats dropped sharply by 34%.",
+   "why": "It shows that higher total money values for nature can hide serious losses in biodiversity protection."
+  },
+  "full": {
+   "explainer": "This paper looks at how changes in land use and land cover affected the value of ecosystem services in the Coello River Watershed in Colombia between 2000 and 2018. The researchers used spatial mapping techniques and a specific land cover framework. To estimate the value of these services, they applied a benefit-transfer method using established economic coefficients adapted for Colombia. Their results showed major shifts in the landscape, including decreases in forests and pastures, and increases in mixed agricultural areas and shrub vegetation. Interestingly, the total value of natural capital increased slightly to nearly 967.8 million US dollars per hectare per year by 2018. However, services providing habitat and refuge for wildlife fell significantly by about 34 percent. Forests and mixed agricultural areas were most sensitive to these shifts. The authors warn that an overall increase in monetary value can hide major losses in biodiversity-related services. Therefore, conservation efforts should focus on saving remaining forests and promoting nature-friendly farming practices.",
+   "caveats": [
+    "The study period covers only 2000 to 2018 in a specific Colombian watershed.",
+    "Ecosystem service values were estimated using the benefit-transfer method, not direct local measurements."
+   ],
+   "jargon": [
+    {
+     "term": "benefit-transfer method",
+     "definition": "A technique that estimates economic values of ecosystem services by using values from past studies elsewhere."
+    },
+    {
+     "term": "natural capital",
+     "definition": "The world's stocks of natural assets, which include geology, soil, air, water and all living things."
+    },
+    {
+     "term": "heterogeneous agricultural areas",
+     "definition": "Complex farming landscapes made of mixed crops, pastures, and natural vegetation remnants."
+    }
+   ],
+   "fit": "Provides a Global South case study on land-cover change, ecosystem service valuation, and the masked risks to biodiversity."
+  },
+  "thesis": {
+   "why": "It provides a Global South case study showing how aggregate monetary values for ecosystem services can mask serious localized losses in habitat quality.",
+   "action": "Check how the authors handled spatial valuation data and separated total monetary gains from biodiversity losses.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does an increase in total economic value reliably indicate successful environmental conservation?",
+   "evidence": "The abstract states that total natural capital value increased by 2.03% while habitat/refuge services declined markedly by 33.99%.",
+   "limit": "The abstract does not state the exact ecological mechanisms driving the severe 33.99% drop in habitat services.",
+   "check": "Review the full paper to see how the benefit-transfer coefficients were adapted and applied spatially."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1111/csp2.70496",
+   "doi": "https://doi.org/10.1111/csp2.70496",
+   "venue": "Conservation Science and Practice",
+   "date": "2026-12-19",
+   "authors": [
+    "Luis Adalberto Pérez Vásquez",
+    "Uriel Pérez-Gómez"
+   ],
+   "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253350140",
+  "title": "Settlement expansion around Pteropus medius roosts in Bangladesh tracks the regional baseline: a matched-control analysis of land-cover change and Nipah virus spillover risk",
+  "headline": "Bat roost growth matches regional trends",
+  "bullets": [
+   "Compared land cover around bat roosts and control villages from 2017 to 2024 using maps.",
+   "Found that settlement grew near bat roosts, but no faster than around control villages.",
+   "Shows encroachment is a regional pattern, meaning we must focus on sap harvesting instead."
+  ],
+  "plain": {
+   "question": "Does city growth happen faster around bat homes that spread dangerous viruses?",
+   "method": "The team measured map changes around bat homes and compared them to normal villages.",
+   "finding": "Cities grew near bat homes, but at the exact same speed as everywhere else.",
+   "why": "This proves bat home areas are not uniquely overbuilt, so protection plans must change."
+  },
+  "full": {
+   "explainer": "Some people believe that human building growth around bat homes causes dangerous Nipah virus spread in Bangladesh, where bats contaminate raw date palm sap that people drink. To test this idea, researchers tracked land-cover changes from 2017 to 2024 around 14 bat roosts and compared them with 52 matched control villages. They used different global map products to check how much built-up areas, water, and trees changed over time. The results showed that while cities and buildings grew significantly around bat roosts, they grew at nearly the same speed around the control villages. The difference between them was basically zero. Furthermore, neighborhoods with more human disease cases did not have faster building growth than others. The authors conclude that human encroachment near bats is just part of a wider regional trend. Therefore, trying to stop virus spread by targeting rapidly changing bat colonies will not work. Instead, future efforts must focus on protecting the sap-harvesting interface where people and bats interact.",
+   "caveats": [
+    "Tree-cover trends disagreed in sign between 30-meter and 10-meter resolution products.",
+    "Short-water or vegetation controls showed mixed statistical results depending on adjustments."
+   ],
+   "jargon": [
+    {
+     "term": "Nipah virus spillover",
+     "definition": "The transmission of a virus from an animal reservoir, like fruit bats, to humans."
+    },
+    {
+     "term": "Matched-control analysis",
+     "definition": "A study design comparing treatment sites to similar control sites to isolate true effects."
+    },
+    {
+     "term": "Randomization inference",
+     "definition": "A statistical method to test hypotheses by randomly shuffling data within matched sets."
+    },
+    {
+     "term": "Covariance adjustment",
+     "definition": "A statistical technique used to control for confounding variables and improve accuracy."
+    }
+   ],
+   "fit": "Demonstrates matched-control methods for assessing land-cover change and human-nature interactions in a Global South setting."
+  },
+  "thesis": {
+   "why": "It models land-cover change and uses matched controls to separate local human impacts from regional trends, mirroring spatial analysis needs.",
+   "action": "Check how the authors selected matched villages and handled spatial scale issues.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does controlling for regional growth fully capture the localized risks of habitat disruption?",
+   "evidence": "The study found built-up cover increased similarly around roosts and control villages, concluding encroachment is regional rather than roost-specific.",
+   "limit": "The abstract does not state the exact micro-scale distance dynamics or how human behaviors vary at the local household level.",
+   "check": "Examine how the matched control villages were chosen to ensure they truly shared the exact drivers of settlement growth."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.64898/2026.12.15.774401",
+   "doi": "https://doi.org/10.64898/2026.12.15.774401",
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "date": "2026-12-19",
+   "authors": [
+    "Johnny A. Uelmen",
+    "Chloe Tobin-Dowland",
+    "Madison Griepentrog",
+    "Arianna Barbosa",
+    "Simrik Bhandari",
+    "Sazeda Akter"
+   ],
+   "n_authors": 17,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253012033",
+  "title": "Knowledge, Beliefs, Attitudes and Practices Related to Rats and Their Role on Leptospirosis Transmission in an Urban Informal Settlement in a Tropical Metropolis",
+  "headline": "Rat Risks and Leptospirosis in Urban Slums",
+  "bullets": [
+   "Surveyed residents in an urban informal settlement in Brazil about rats and disease.",
+   "Found that most respondents engaged in risky behaviors despite knowing the hazards.",
+   "Shows the need for both resident education and structural improvements by authorities."
+  ],
+  "plain": {
+   "question": "What do people in a poor urban area know and do about rats and leptospirosis?",
+   "method": "A quantitative study using surveys with 102 local residents in Salvador, Brazil.",
+   "finding": "Most people knew about rats and disease risks, but still did things that exposed them.",
+   "why": "It shows that knowing the risks is not enough to stop exposure without better infrastructure."
+  },
+  "full": {
+   "explainer": "This paper looks at leptospirosis, an important disease spread by animals, which often happens in poor urban areas where bad housing and infrastructure lead to rat infestations and floods. The authors did a quantitative study in an informal community in Salvador, Brazil, to learn what residents know, believe, and do regarding rats and the disease. They surveyed 102 people. The results showed that most respondents had practices that exposed them to rat infestations, even though they knew about the risks and identified the brown rat as the carrier. People had common misconceptions, such as believing rats only urinate once in a while. Also, 21.5 percent said they or a family member had been bitten by a rat, and an illegal poison called Chumbinho was commonly used despite known dangers. The authors conclude that educational programs are needed, but they must be paired with structural upgrades from public authorities to lower human-rodent contact.",
+   "caveats": [
+    "Sample size is limited to 102 respondents in one specific community.",
+    "Not stated whether other informal settlements outside Brazil share these exact beliefs."
+   ],
+   "jargon": [
+    {
+     "term": "Leptospirosis",
+     "definition": "A re-emerging disease spread by animals, linked to urban poverty and floods."
+    },
+    {
+     "term": "Zoonosis",
+     "definition": "A disease that can be transmitted from animals to humans."
+    },
+    {
+     "term": "Informal settlement",
+     "definition": "An urban area with precarious infrastructure and housing, associated with poverty."
+    },
+    {
+     "term": "Quantitative study",
+     "definition": "A research approach focused on gathering numerical data through surveys or metrics."
+    }
+   ],
+   "fit": "Connects to informal settlements, urban poverty, and environmental planning in the Global South."
+  },
+  "thesis": {
+   "why": "The study addresses informal settlements in the Global South, offering context on how precarious infrastructure affects human well-being and environmental health.",
+   "action": "Check how the paper links informal settlement living conditions to disease risks.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How does this study on disease transmission relate to urban ecosystem services and planning?",
+   "evidence": "The abstract mentions that urban poverty, precarious infrastructure, and floods foster rodent infestations and disease risks in informal settlements.",
+   "limit": "The abstract does not measure environmental planning metrics, land-cover change, or ecosystem services directly.",
+   "check": "Verify if the full paper discusses specific infrastructure interventions or environmental planning strategies."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1111/zph.70117",
+   "doi": "https://doi.org/10.1111/zph.70117",
+   "venue": "Zoonoses and Public Health",
+   "date": "2026-12-19",
+   "authors": [
+    "Miraci Barbosa dos Santos",
+    "Patricia Rios Santos",
+    "Fábio Neves Souza",
+    "Fabiana Almerinda G. Palma",
+    "Everton Lima",
+    "Federico Costa"
+   ],
+   "n_authors": 7,
    "open_access": true,
    "basis": "abstract"
   }
@@ -798,6 +1187,73 @@
     "Andreea GHEORGHE"
    ],
    "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7252889102",
+  "title": "Land Cover and Climate Shape Dryland Vegetation Greening on the Inner Mongolia–Xinjiang Drylands Through Space-Varying Effects and Threshold Responses",
+  "headline": "Dryland vegetation greening driven by climate and land use",
+  "bullets": [
+   "Used multi-source remote sensing data and machine learning to map vegetation changes.",
+   "Found that 74.5% of the drylands grew greener due to climate and human activities.",
+   "Provides scale-consistent evidence for targeted environmental monitoring and management."
+  ],
+  "plain": {
+   "question": "How do climate and human actions change plant cover in dry areas?",
+   "method": "Used satellite data and computer models from 2000 to 2002 to test drivers.",
+   "finding": "Plant cover increased across most of the region, driven by rain and land use.",
+   "why": "Helps us plan better ways to track and manage dryland environments."
+  },
+  "full": {
+   "explainer": "In dry regions, plant life changes due to shifts in climate and human activities. This study looked at satellite data from 2000 to 2022 across large dry areas to see how plant cover changed over time. The researchers found that most of the region actually grew greener, while only a small part suffered degradation. To figure out why, they used a machine learning approach to separate what causes different patterns in space from what drives long-term changes over time. They discovered that differences across space were mostly linked to land types and water-climate conditions. Meanwhile, long-term improvements over the years were tied closely to rainfall trends, changes in how land is used, and grazing practices. They also tested whether changing the map detail or resolution changed the results, and found the main drivers stayed steady. The study shows that dryland greening depends on a mix of natural climate limits and human management, with complex, non-straightforward responses. This gives researchers a solid basis for monitoring environments.",
+   "caveats": [
+    "Residual spatial dependence remained significant, so associations are non-causal.",
+    "Not stated for other regions outside the Inner Mongolia–Xinjiang drylands."
+   ],
+   "jargon": [
+    {
+     "term": "fractional vegetation cover",
+     "definition": "The percentage of ground covered by green vegetation viewed from above."
+    },
+    {
+     "term": "XGBoost–SHAP",
+     "definition": "A machine learning and explanation method used to find how different variables drive results."
+    },
+    {
+     "term": "GeoDetector",
+     "definition": "A statistical tool used to detect and find the drivers of spatial stratified heterogeneity."
+    }
+   ],
+   "fit": "Connects via land-cover change, remote sensing, spatial modelling, and scale validation relevant to urban ecosystem services and planning."
+  },
+  "thesis": {
+   "why": "Connects to spatial modelling, remote sensing accuracy, and land-cover change validation methods relevant to the student's study of environmental planning.",
+   "action": "Check how the authors handled spatial autocorrelation and validation in their remote sensing models.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can we assume these statistical associations mean human activities and climate directly caused the greening?",
+   "evidence": "The abstract explicitly states that residual spatial dependence remained significant and associations are interpreted as spatially structured and non-causal.",
+   "limit": "Causal effects cannot be established from the statistical associations and spatial models alone.",
+   "check": "Verify how the authors addressed spatial autocorrelation and model uncertainty in the full paper."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3390/plants15244039",
+   "doi": "https://doi.org/10.3390/plants15244039",
+   "venue": "Plants",
+   "date": "2026-12-18",
+   "authors": [
+    "Xinqian Wang",
+    "Ruijia Li",
+    "Da Lv",
+    "Yanbin Liu",
+    "Hongchao Zhen"
+   ],
+   "n_authors": 5,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3218,6 +3674,137 @@
   }
  },
  {
+  "id": "W7251835824",
+  "title": "Mapping and projecting land-use and land-cover change in semi-arid Tanzania: implications for potential loss and damage",
+  "headline": "Land-cover changes mapped in semi-arid Tanzania",
+  "bullets": [
+   "Mapped and projected land-use and land-cover change in semi-arid Tanzania.",
+   "Not stated in the provided abstract text.",
+   "Helps understand potential loss and damage in semi-arid environments."
+  ],
+  "plain": {
+   "question": "How do land use and land cover change over time in semi-arid Tanzania?",
+   "method": "Mapping and projecting land use and land cover changes.",
+   "finding": "Not stated in the provided abstract.",
+   "why": "It shows potential loss and damage related to environmental changes."
+  },
+  "full": {
+   "explainer": "This paper looks at land-use and land-cover change in semi-arid Tanzania, specifically exploring the implications for potential loss and damage. Because the provided text is only a title and a very short abstract, specific details about how the study was performed, what methods were used, and what numerical findings were discovered are not stated. However, the study focuses on tracking how land changes over time in a dry region and why those changes matter for environmental risks and potential losses. For researchers studying land-cover change in the Global South, papers like this provide useful regional comparisons on how landscapes are shifting in semi-arid areas. Even without the full results, it highlights the importance of projecting future land changes to anticipate environmental damage.",
+   "caveats": [
+    "Specific findings are not stated in the abstract.",
+    "Detailed methods and models used are not stated.",
+    "The exact types of loss and damage analyzed are not stated."
+   ],
+   "jargon": [
+    {
+     "term": "land-use and land-cover change",
+     "definition": "Changes in how human use and natural cover of the earth's surface are altered over time."
+    },
+    {
+     "term": "semi-arid",
+     "definition": "A dry climate region that receives low annual precipitation."
+    }
+   ],
+   "fit": "It connects to land-cover change and environmental planning in the Global South, offering a comparative regional perspective."
+  },
+  "thesis": {
+   "why": "It provides a comparative regional example of land-cover change and projecting future environmental risks in a semi-arid context of the Global South.",
+   "action": "Check the full text for specific modeling methods used for projections.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How can we rely on these projections without knowing the underlying models?",
+   "evidence": "The abstract mentions mapping and projecting changes and implications for loss and damage, but shares no specific data, models, or results.",
+   "limit": "We cannot establish the accuracy, specific methods, or actual findings of the projections from this abstract.",
+   "check": "Verify the projection techniques and how loss and damage were quantified in the full paper."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
+  "source": {
+   "url": "https://doi.org/10.1007/s10113-026-02749-x",
+   "doi": "https://doi.org/10.1007/s10113-026-02749-x",
+   "venue": "Regional Environmental Change",
+   "date": "2026-12-14",
+   "authors": [
+    "Upendo E. Lyimo",
+    "Edmund Bwanduruko Mabhuye",
+    "Noah M. Pauline",
+    "Joel K. Nobert",
+    "Catherine Aloyce Masao",
+    "Joseph Perfect"
+   ],
+   "n_authors": 6,
+   "open_access": false,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7252230770",
+  "title": "Multi-scenario simulation and drivers of ecosystem service value in the Ningxia section of the Yellow River Basin, China: a forty-year cross-scale analysis and future outlook",
+  "headline": "Ecosystem service value declines in China's Yellow River",
+  "bullets": [
+   "Analyzed 40 years of land use change and future scenarios across four spatial scales.",
+   "Found total ecosystem service value dropped by 1.87 billion yuan from 1980 to 2020.",
+   "Highlights scale effects and the need for multi-scale ecological management and policy."
+  ],
+  "plain": {
+   "question": "How do land changes over forty years affect the value of nature's benefits in China's Ningxia region?",
+   "method": "They tracked past land changes, tested three future scenarios up to 2030, and measured driving factors at four different map scales.",
+   "finding": "Nature's total value dropped from 1980 to 2020, and urban growth scenarios will lower it further while protection scenarios raise it.",
+   "why": "This helps planners understand how different development choices and map scales change the value of nature over time."
+  },
+  "full": {
+   "explainer": "Researchers looked at how the value of nature's benefits changed over forty years, from 1980 to 2020, in the Ningxia section of the Yellow River Basin in China. They studied different spatial scales, ranging from small local areas to entire counties. Their analysis showed that grassland and cultivated land were the main land types, and that active changes like urbanization and grassland degradation caused the total ecosystem service value to drop by about 1.87 billion yuan over four decades. To see what might happen next, they simulated three future scenarios for the year 2030: natural development, urban development, and ecological protection. The urban scenario leads to further drops in value, while the protection scenario increases it. They also used a statistical model to find out which factors drive these changes. They discovered that factors like slope, climate, and the amount of forest and grassland matter more at larger scales. Overall, the study shows that how we measure and manage ecosystems depends heavily on the scale we use.",
+   "caveats": [
+    "Results are specific to the Ningxia section of the Yellow River Basin, China.",
+    "Future outcomes are based on modeled scenarios for 2030 rather than direct observations."
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem service value",
+     "definition": "A monetary measure of the benefits humans get from nature."
+    },
+    {
+     "term": "Spatial heterogeneity",
+     "definition": "The complexity and variation of a variable across physical space."
+    },
+    {
+     "term": "Geodetector model",
+     "definition": "A statistical tool used to detect and find the drivers behind spatial differences."
+    }
+   ],
+   "fit": "Demonstrates multi-scale land-cover change analysis and scenario comparison relevant to spatial modeling and environmental planning."
+  },
+  "thesis": {
+   "why": "It models land-cover change and future scenarios across multiple scales, offering a useful parallel for testing spatial simulation and scenario comparison methods.",
+   "action": "Check how the study handles multi-scale spatial modeling to inform scenario comparison methods.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How do you separate the purely methodological effects of changing spatial scales from real-world ecological shifts?",
+   "evidence": "The abstract states that spatial heterogeneity of ecosystem service value diminishes and driving factors strengthen as the spatial scale increases.",
+   "limit": "The abstract does not provide the underlying spatial data layers or the specific mathematical formulas used in the improved Geodetector model.",
+   "check": "Verify how scale adjustments altered the baseline metrics and whether conclusions hold true at the finest planning units."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.7717/peerj.22023",
+   "doi": "https://doi.org/10.7717/peerj.22023",
+   "venue": "PeerJ",
+   "date": "2026-12-14",
+   "authors": [
+    "Menghao Yang",
+    "Ming Wang",
+    "Runhua Zhang",
+    "Zhihong Yao"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W4411387963",
   "title": "Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people",
   "headline": "Street beauty comes from varied plants and buildings",
@@ -3413,591 +4000,6 @@
     "Wei Wang"
    ],
    "n_authors": 6,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250725630",
-  "title": "Ecology of Mountainous Forests in Italy with a Complex Land Use History: Implications for Sustainable Resource Management",
-  "headline": "Alpine forests show reforestation and recovery",
-  "bullets": [
-   "Used field data, FAO datasets, and GIS to track land-cover changes in Italy from 2000 to 2020.",
-   "Found a 58.78% drop in grasslands, a 212% rise in sparse vegetation, and slowing reforestation.",
-   "Shows how geospatial intelligence and SDG indicators help create predictive conservation models."
-  ],
-  "plain": {
-   "question": "How did mountain land cover and ecosystem resilience change in Italy from 2000 to 2020?",
-   "method": "Combined fieldwork, historical data, and computer mapping to track landscape shifts over time.",
-   "finding": "Grasslands shrank by nearly 59%, sparse vegetation doubled, and forests showed steady recovery.",
-   "why": "This helps experts build better computer models for protecting nature and managing resources."
-  },
-  "full": {
-   "explainer": "This study looks at how mountain landscapes in the Alps changed between 2000 and 2020. The researchers built a special computer pipeline that brings together field observations, historical records from the Food and Agriculture Organization, and geographic mapping tools. By treating landscape changes as a complex data problem, they spotted major shifts in the environment. Most notably, they found that grasslands decreased by nearly 59 percent, while sparse vegetation more than doubled, growing from 673 to over 1,427 square kilometers. They also tracked the annual rate of forest growth, which slowed down slightly, showing a shift toward forest recovery. Other features like snow-covered areas and shrubs stayed relatively stable. Ultimately, this work shows that combining mapping tools with sustainability indicators can turn raw environmental data into reliable models to help plan for conservation and resource management.",
-   "caveats": [
-    "The study focuses specifically on Italian Alpine mountainous domains.",
-    "Not stated how local climate variations directly caused specific land cover shifts."
-   ],
-   "jargon": [
-    {
-     "term": "Multimodal data pipeline",
-     "definition": "A system that combines different types of data sources, like fieldwork and maps, for analysis."
-    },
-    {
-     "term": "Geospatial intelligence",
-     "definition": "The collection and analysis of data related to geographic locations using mapping tools."
-    },
-    {
-     "term": "Regime transition",
-     "definition": "A shift from one stable state or pattern of an ecosystem to another."
-    }
-   ],
-   "fit": "It provides a GIS and spatial modeling method to track land-cover change and ecosystem recovery, though based in European mountains."
-  },
-  "thesis": {
-   "why": "It demonstrates GIS-based land-cover tracking and time-series modeling, which relates to land-change validation and spatial analysis techniques.",
-   "action": "Check how they handled land-cover classification accuracy in mountainous terrain.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Can a spatial data pipeline applied to Italian mountains be reliably transferred to semi-arid, conflict-affected settings like Kabul?",
-   "evidence": "The study relies heavily on longitudinal FAO datasets and long-term Alpine monitoring infrastructure that may not exist in data-scarce regions.",
-   "limit": "The abstract does not provide details on how data scarcity or urban pressures are handled in the model.",
-   "check": "Verify if the data pipeline requires high-resolution inputs unavailable in the Global South."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.32569/resilience.1781755",
-   "doi": "https://doi.org/10.32569/resilience.1781755",
-   "venue": "Resilience",
-   "date": "2026-12-12",
-   "authors": [
-    "Polina Lemenkova"
-   ],
-   "n_authors": 1,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7251109889",
-  "title": "Systematic Review of the Asian Houbara Bustard (Chlamydotis macqueenii) in Pakistan",
-  "headline": "Review on the Asian Houbara Bustard in Pakistan",
-  "bullets": [
-   "Reviewed 39 studies over three decades using PRISMA to assess Houbara Bustard trends.",
-   "Found severe population declines due to hunting and desert habitat fragmentation.",
-   "Highlights the critical need for cross-boundary conservation and urgent protection."
-  ],
-  "plain": {
-   "question": "What are the population trends and conservation needs of the migratory Asian Houbara Bustard in Pakistan?",
-   "method": "A systematic review that collected and summarized 39 past studies following the PRISMA protocol.",
-   "finding": "The bird's population has dropped severely because of hunting and loss of desert habitats.",
-   "why": "It shows that without urgent protection and cross-border cooperation, the bird may disappear from Pakistan."
-  },
-  "full": {
-   "explainer": "This paper provides a systematic review of the Asian Houbara Bustard, a migratory bird that spends its winters in the deserts of Pakistan. By analyzing 39 studies published over the past three decades using the PRISMA protocol, the authors looked at population trends, ecological needs, migration paths, physiology, and conservation efforts. Because the studies varied greatly in their design, the researchers summarized the findings narratively instead of using a statistical meta-analysis. The review reveals that the bird has suffered severe population declines driven by over-hunting, habitat degradation, and increasing desert fragmentation caused by agriculture and infrastructure. Migration studies highlight strong connections to breeding sites in Kazakhstan, Uzbekistan, and western China, pointing to a need for international cooperation. Other research covered seasonal hormone changes and disease in the birds. Conservation measures, such as breeding programs and protected areas, have had mixed results. Ultimately, the paper warns that the species faces possible local extinction in Pakistan unless urgent and decisive conservation actions are taken.",
-   "caveats": [
-    "Included studies were too heterogeneous in design for statistical pooling.",
-    "Lack of recent, standardized nationwide surveys limits current population status assessment."
-   ],
-   "jargon": [
-    {
-     "term": "PRISMA protocol",
-     "definition": "A structured set of rules for reporting systematic reviews and meta-analyses transparently."
-    },
-    {
-     "term": "meta-analysis",
-     "definition": "A statistical method combining results from multiple independent studies to find an overall effect."
-    },
-    {
-     "term": "extirpation",
-     "definition": "The local extinction of a species from a specific geographic area."
-    }
-   ],
-   "fit": "Not directly focused on urban ecosystem services, but touches on habitat loss from development and regional conservation planning frameworks."
-  },
-  "thesis": {
-   "why": "The paper deals with habitat fragmentation from development and conservation planning, which parallels spatial land-cover change and ecosystem protection concerns.",
-   "action": "Check how the review defines habitat degradation and fragmentation from infrastructure development.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How can habitat fragmentation threats be properly evaluated without current, standardized nationwide surveys?",
-   "evidence": "The abstract explicitly states that the lack of recent, standardized nationwide surveys limits assessment of the species' current population status.",
-   "limit": "It is impossible to establish the exact current population numbers or precise local extinction rates from this abstract alone.",
-   "check": "Verify how the paper substantiate habitat threats if comprehensive, recent population surveys are lacking."
-  },
-  "relevance": 1,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.17582/journal.pjf/2026/76.2.67.88",
-   "doi": "https://doi.org/10.17582/journal.pjf/2026/76.2.67.88",
-   "venue": "Pakistan journal of forestry/The Pakistan journal of forestry",
-   "date": "2026-12-12",
-   "authors": [
-    "Ayaz Ahmad",
-    "Barkat Ullah Khan"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7251918014",
-  "title": "Supply–Demand Mismatches in Urban Cooling Services and Identification of Priority Urban Blocks for Intervention: A Case Study of Urban Lanzhou",
-  "headline": "Cooling supply and demand mismatch in Lanzhou",
-  "bullets": [
-   "Combined remote sensing and spatial data to assess urban cooling supply and demand.",
-   "Found that 63.8% of high-heat-demand blocks suffered from low cooling supply.",
-   "Helps target green-blue infrastructure investments to protect vulnerable residents."
-  ],
-  "plain": {
-   "question": "Where do city areas need cooling the most and where is it actually cool?",
-   "method": "Used maps, satellite data, and population numbers to measure heat and cooling needs.",
-   "finding": "Many areas with high heat needs had very little natural cooling supply.",
-   "why": "This helps cities place trees and water features where people need them most."
-  },
-  "full": {
-   "explainer": "This paper looks at how cities can deal with urban heat by studying the mismatch between where cooling is supplied by nature and where people need it. Focusing on Lanzhou, a river-valley city in China, the researchers combined satellite data, land-use maps, population stats, and point-of-interest data. They used buffers around water and greenery, called blue-green spaces, to see how well they cool the area. They also built a demand index using hazard, exposure, and vulnerability. By looking at blocks and grids, they sorted areas into categories of supply and demand. They found that natural cooling was mainly found near rivers and edges, while high demand was clustered in the center. A large share of high-demand areas lacked enough cooling. High-priority areas held many residents and heat-sensitive people. The study used daytime summer temperatures to help planners choose where to put green-blue infrastructure.",
-   "caveats": [
-    "The study uses daytime land surface temperatures from three summer days.",
-    "It does not directly quantify reductions in air temperature.",
-    "It does not directly quantify reductions in residents' heat exposure."
-   ],
-   "jargon": [
-    {
-     "term": "Blue-green spaces",
-     "definition": "Natural water areas, woodland, grassland, and farmland that help cool urban environments."
-    },
-    {
-     "term": "Multiring buffer analysis",
-     "definition": "A method to measure cooling intensity and distance radiating outward from natural spaces."
-    },
-    {
-     "term": "Land surface temperature",
-     "definition": "How hot the ground or surface of the earth feels when measured by satellite remote sensing."
-    }
-   ],
-   "fit": "It matches methods for urban cooling services, heat mitigation, and spatial targeting of green-blue infrastructure."
-  },
-  "thesis": {
-   "why": "It shows how to map supply-demand mismatches for urban cooling services, helping prioritize interventions for vulnerable populations.",
-   "action": "Check how they scaled their demand index across different urban blocks.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does daytime surface temperature accurately reflect the actual heat exposure experienced by vulnerable residents?",
-   "evidence": "The study explicitly notes it uses daytime land surface temperatures from three summer days and does not directly quantify air temperature reductions or actual heat exposure.",
-   "limit": "It cannot establish true human heat exposure or actual air temperature changes from surface temperature metrics alone.",
-   "check": "Verify how the demand index weights hazard, exposure, and vulnerability components."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.3390/su182412724",
-   "doi": "https://doi.org/10.3390/su182412724",
-   "venue": "Sustainability",
-   "date": "2026-12-12",
-   "authors": [
-    "Jian Jun Cheng",
-    "Ding Li",
-    "Jinglei E"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250741024",
-  "title": "An uncertainty-driven approach to assessing urban thermal comfort across intra- and inter-city scales: insights from multiple cities",
-  "headline": "Uncertainty in urban thermal comfort mapping",
-  "bullets": [
-   "Used 11 factors and expert weights to map thermal comfort across eight Iranian cities.",
-   "Found that weight choices and standardization scales greatly affect thermal comfort maps.",
-   "Shows why combining maps with weight sensitivity analysis is vital for good planning."
-  ],
-  "plain": {
-   "question": "How do expert choices and map scales change how we measure outdoor heat comfort across cities?",
-   "method": "Combined satellite, census, and weather data with expert weights to map heat comfort in eight cities.",
-   "finding": "Different weight choices and scales change the resulting heat comfort maps, especially in certain cities.",
-   "why": "Helps planners understand that heat comfort maps can change based on how they are calculated."
-  },
-  "full": {
-   "explainer": "As cities grow denser and heat waves increase, researchers study outdoor heat conditions to help with planning. This study looks at eight cities in Iran to map a relative thermal comfort index. Instead of using a direct physiological measure, the authors built a composite index from eleven factors using satellite images, digital elevation models, building data, census figures, and weather records. They used a method based on expert judgments to weigh these different factors and combine them into maps. Because maps can change based on the expert weights chosen and how the data is standardized, the researchers tested what happens when the weights vary. They found that changing weights causes different levels of uncertainty in different cities, depending on how the environmental factors are laid out. Furthermore, standardizing the data across all cities at once produced higher and more uniform values compared to standardizing within each city separately. The authors conclude that maps looking inside a single city help find bad hot spots, while maps comparing multiple cities help contrast different urban areas, and both should always be viewed alongside their sensitivity maps.",
-   "caveats": [
-    "The index is a relative spatial indicator, not a direct physiological measure like PET or UTCI.",
-    "Results depend on the specific judgments of the 15 experts surveyed.",
-    "Not stated whether these findings apply outside of the eight studied Iranian cities."
-   ],
-   "jargon": [
-    {
-     "term": "Thermal comfort index",
-     "definition": "A relative spatial indicator built from environmental and social factors, not a direct body heat measure."
-    },
-    {
-     "term": "Weighted Linear Combination",
-     "definition": "A GIS method that multiplies different factor maps by assigned weights and adds them together."
-    },
-    {
-     "term": "Standardization scale",
-     "definition": "The geographic scope used to normalize data values, either within each individual city or across all cities."
-    },
-    {
-     "term": "Sensitivity analysis",
-     "definition": "Testing how much the final map results change when input weights or parameters are varied."
-    }
-   ],
-   "fit": "Demonstrates spatial modelling, sensitivity analysis, and multi-criteria frameworks useful for urban cooling studies in the Global South."
-  },
-  "thesis": {
-   "why": "It models urban cooling and heat mitigation using spatial data and tests uncertainty, which directly links to the student's methods.",
-   "action": "Check the paper's weight variation steps to see how to run sensitivity analysis on cooling models.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does relative thermal comfort reliably capture actual human heat stress without physiological validation?",
-   "evidence": "The abstract explicitly states that the thermal comfort index is a relative spatial indicator and not a physiological measure.",
-   "limit": "The abstract cannot establish whether the mapped comfort levels match actual human experiences of heat stress.",
-   "check": "Verify how the authors justify using a relative index instead of standard physiological metrics like UTCI."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.cacint.2026.100561",
-   "doi": "https://doi.org/10.1016/j.cacint.2026.100561",
-   "venue": "City and Environment Interactions",
-   "date": "2026-12-12",
-   "authors": [
-    "Mohammad Karimi Firozjaei",
-    "Hamide Mahmoodi",
-    "Jamal Jokar Arsanjani"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252530884",
-  "title": "AVIAN ENGINEERS OF ARID LANDSCAPES: A REVIEW ON THE CONTRIBUTION OF WATERBIRDS TO THE WETLAND RESILIENCE IN RAJASTHAN",
-  "headline": "Waterbirds support wetland resilience in Rajasthan",
-  "bullets": [
-   "Reviewed waterbirds' roles in dryland wetland ecosystems and resilience.",
-   "Found waterbirds are critical for nutrient cycling and ecological integrity.",
-   "Shows bird conservation is essential for maintaining dryland wetlands."
-  ],
-  "plain": {
-   "question": "How do waterbirds help wetlands in dry areas stay healthy?",
-   "method": "A literature review on waterbirds and wetlands in Rajasthan.",
-   "finding": "Waterbirds are key to nutrient cycling, food webs, and ecosystem health.",
-   "why": "It shows that protecting birds is vital for keeping these wetlands alive."
-  },
-  "full": {
-   "explainer": "Wetlands in dry places like Rajasthan are very important because they act as safe spaces for nature and hotspots for biodiversity, especially for birds. This paper looks at how waterbirds help keep these wetland ecosystems working properly. The authors explain that waterbirds do much more than just live there; they actively help with things like recycling nutrients, spreading seeds, moving through food webs, and acting as living signs of how healthy the environment is. Because these wetlands face many threats from human actions and poor conservation, the paper argues that protecting waterbirds is the foundation for keeping these wetlands resilient. Even though these areas face growing pressures, the diverse species and their ecological roles prove how important birds are to maintaining the overall health and resilience of dryland wetlands.",
-   "caveats": [
-    "Not stated",
-    "Not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "Benefits that people and nature get from healthy ecosystems like water purification."
-    },
-    {
-     "term": "Trophic dynamics",
-     "definition": "The way energy and nutrients move through the food chain in an ecosystem."
-    },
-    {
-     "term": "Carbon sequestration",
-     "definition": "The process of capturing and storing carbon dioxide from the atmosphere."
-    },
-    {
-     "term": "Biological indicators",
-     "definition": "Species used to monitor changes in the health of an environment."
-    }
-   ],
-   "fit": "Connects to habitat quality and biodiversity in semi-arid settings, relevant for regional wetland and ecological studies."
-  },
-  "thesis": {
-   "why": "It touches on semi-arid environmental contexts and habitat quality, but lacks specific focus on urban ecosystem services, Kabul, or spatial modeling.",
-   "action": "Check if the paper discusses broader wetland landscape metrics or planning tools.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does a conceptual review of waterbirds inform spatial planning or urban ecosystem service models?",
-   "evidence": "The abstract discusses the ecological importance and resilience roles of waterbirds in wetlands but mentions no spatial data or planning methods.",
-   "limit": "It cannot establish direct links between bird populations and quantified urban ecosystem service delivery.",
-   "check": "Verify if the full paper offers transferable frameworks for assessing habitat quality or biodiversity."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://ajeee.co.in/index.php/ajeee/article/view/6950",
-   "doi": null,
-   "venue": "ACCENT JOURNAL OF  ECONOMICS ECOLOGY  & ENGINEERING",
-   "date": "2026-12-12",
-   "authors": [
-    "Khushi Sarraf, Rajesh Yadav"
-   ],
-   "n_authors": 1,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250723471",
-  "title": "A harmonized species-resolved dataset for estimating carbon storage by woody species under Mediterranean dryland urban forestry conditions",
-  "headline": "New dataset links urban tree carbon to local planting rules",
-  "bullets": [
-   "Created a standardized table combining allometric equations and suitability scores for 40 taxa.",
-   "Provided a framework merging carbon estimates and suitability rules to address water-limited cities.",
-   "Helps water-scarce dryland cities select suitable woody species for urban forestry and climate…"
-  ],
-  "plain": {
-   "question": "How can dryland cities choose urban trees that both store carbon and survive local water limits?",
-   "method": "Built a single dataset framework combining carbon storage math with suitability rules for forty woody taxa.",
-   "finding": "Created a standardized table and workflow that calculates carbon stock and assigns suitability classes.",
-   "why": "It helps cities plant the right trees for climate goals without wasting scarce water resources."
-  },
-  "full": {
-   "explainer": "In water-limited Mediterranean cities, planting urban trees helps with climate mitigation and cooling. However, choosing the right trees is difficult because existing resources keep carbon estimates and planting rules separate. In dryland cities where water is scarce, both must be considered together. This paper presents a new dataset framework that combines these two aspects into a single standardized table for forty woody taxa relevant to Cyprus. For each plant, the system calculates biomass, carbon stock, and carbon dioxide equivalent storage using specific equations, size inputs, root-to-shoot ratios, and carbon fractions. It also assigns a suitability class using a transparent scoring rule with weighted criteria, thresholds, and vetoes. Furthermore, it tracks evidence classes to show if equations were fitted to the target species or a broader group, and it propagates uncertainty across all calculation steps. The main contribution is this table and workflow, though the specific numerical estimates apply only to Cyprus.",
-   "caveats": [
-    "Numerical estimates are specific to Cyprus and should not be read as universal reference values.",
-    "Not stated whether this framework applies directly to semi-arid mountainous regions like Kabul."
-   ],
-   "jargon": [
-    {
-     "term": "allometric equation",
-     "definition": "A mathematical formula used to estimate a plant's biomass or carbon storage based on size measurements."
-    },
-    {
-     "term": "woody taxa",
-     "definition": "Types or groups of plants that produce wood, such as trees and shrubs."
-    },
-    {
-     "term": "root-to-shoot ratio",
-     "definition": "The proportional relationship between the mass of a plant's roots and its above-ground parts."
-    }
-   ],
-   "fit": "Connects via urban ecosystem services, vegetation management, and planning methods under water-limited and data-scarce urban conditions."
-  },
-  "thesis": {
-   "why": "It demonstrates how to combine ecosystem service modeling with suitability rules and uncertainty propagation, relevant for urban vegetation planning.",
-   "action": "Check the paper's transparent scoring rules and uncertainty propagation methods for application ideas.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How transferable are these suitability scoring rules and uncertainty methods to semi-arid or conflict-affected cities like Kabul?",
-   "evidence": "The abstract notes the workflow is demonstrated for Cyprus and numerical estimates are specific to that region, but does not test it elsewhere.",
-   "limit": "It cannot be established from the abstract whether the scoring thresholds work outside Mediterranean drylands.",
-   "check": "Verify the exact criteria and vetoes used in the suitability scoring rules to see if they can be adapted."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.cacint.2026.100564",
-   "doi": "https://doi.org/10.1016/j.cacint.2026.100564",
-   "venue": "City and Environment Interactions",
-   "date": "2026-12-12",
-   "authors": [
-    "Hiva Hashemi Rezvani",
-    "Paris A. Fokaides"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250713366",
-  "title": "Closing the regional information gap: CORDEX-CORE globally consistent climate projections from CMIP5 to CMIP7",
-  "headline": "CORDEX-CORE: Closing regional climate data gaps",
-  "bullets": [
-   "Reviewed CORDEX-CORE phase 1 and introduced the CMIP6 framework.",
-   "Showed the ensemble captures warming and improves daily precipitation.",
-   "Provides standardized regional projections to support global adaptation."
-  ],
-  "plain": {
-   "question": "How can we get better, even regional climate data everywhere?",
-   "method": "Using a shared setup to downscale global climate models across the world.",
-   "finding": "The new model set captures temperature rises and improves daily rainfall data.",
-   "why": "Local areas need reliable climate data to plan for hazards."
-  },
-  "full": {
-   "explainer": "Local climate information is often unevenly available across the world, with severe data gaps in many regions. To fix this, an initiative called CORDEX-CORE was created to provide a consistent set of regional climate simulations using a shared method across all populated areas. Its first phase, based on older CMIP5 models, supplied data for major climate reports and numerous studies. This paper reviews that past work and introduces the next phase using newer CMIP6 models. The new driving models were carefully chosen based on performance and climate sensitivity to downscale information over nine regions. Initial results show that the model ensemble successfully captures observed increases in warm nights and average temperatures, while showing daily extreme rainfall much more realistically than coarse global models. However, precipitation remains the most uncertain variable. The project aims to evolve into the CORDEX-CMIP7 ensemble to support future climate reports and worldwide adaptation efforts.",
-   "caveats": [
-    "Precipitation remains the most uncertain variable with observational disagreement on regional trends.",
-    "Not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Downscaling",
-     "definition": "A method that takes coarse global climate data and translates it to a finer local scale."
-    },
-    {
-     "term": "Ensemble",
-     "definition": "A group of different climate model simulations used together to capture a range of possible outcomes."
-    },
-    {
-     "term": "Climate sensitivity",
-     "definition": "A measure of how much the Earth's average temperature will rise if greenhouse gases double."
-    }
-   ],
-   "fit": "Provides consistent regional climate projections that inform environmental planning and ecosystem service modeling in data-scarce areas."
-  },
-  "thesis": {
-   "why": "It supplies regional climate projections and downscaling approaches that can inform environmental planning and climate scenarios in the Global South.",
-   "action": "Check how the 0.11-degree resolution regional data can feed into local climate adaptation or water yield models.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How reliable are these regional projections for local-scale urban planning in data-scarce settings like Kabul?",
-   "evidence": "The abstract notes that precipitation remains the most uncertain variable, with a large inter-model spread and observational disagreement.",
-   "limit": "The abstract does not provide specific local validation data or urban-scale microclimate impacts for cities like Kabul.",
-   "check": "Verify how well the 0.11-degree resolution performs specifically in semi-arid and mountainous environments."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.31223/x5fr69",
-   "doi": "https://doi.org/10.31223/x5fr69",
-   "venue": "EarthArXiv (California Digital Library)",
-   "date": "2026-12-12",
-   "authors": [
-    "Erika Coppola",
-    "Claas Teichmann",
-    "Natalia Zazulie",
-    "Maria Leidinice da Silva",
-    "Moetasim Ashfaq",
-    "Jesús Fernández"
-   ],
-   "n_authors": 43,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250728078",
-  "title": "Predictive Analytics for Ecosystem Resilience and Land-Cover Dynamics",
-  "headline": "Land-cover changes and ecological recovery in Alpine regions",
-  "bullets": [
-   "Used a multimodal data pipeline with fieldwork, FAO data, and GIS analysis from 2000-2020.",
-   "Found a 58.78% reduction in grasslands and a 212% expansion of sparse vegetation.",
-   "Shows how geospatial intelligence transforms environmental observations into predictive models."
-  ],
-  "plain": {
-   "question": "How did land cover and ecosystem resilience change in Alpine mountainous domains between 2000 and 2020?",
-   "method": "Built a data pipeline using fieldwork, long-term food and agriculture data, and geographic information systems.",
-   "finding": "Grasslands dropped sharply while sparse vegetation expanded, and forests showed signs of recovery.",
-   "why": "It helps turn raw environmental data into useful models for conservation and resource management."
-  },
-  "full": {
-   "explainer": "This paper looks at how land cover changed in Alpine mountain regions between the years 2000 and 2020. The researchers created a computer data system that combines field studies, long-term data from the Food and Agriculture Organization, and geographic information systems. They treated changes in the landscape as a complex data problem to find important shifts. They discovered that grasslands decreased by nearly 59 percent, while sparse vegetation more than doubled. At the same time, the rate of change in annual forest area shifted, pointing toward forest regrowth and ecological recovery. Other features like snow-covered areas showed some volatility, while shrublands and croplands stayed mostly stable. Overall, the study shows that using geospatial tools and global sustainable development indicators can turn basic environmental observations into accurate models for protecting nature and managing resources sustainably.",
-   "caveats": [
-    "The study focuses on Alpine mountainous domains, which may differ from semi-arid urban settings.",
-    "Specific urban ecosystem services or urban contexts like Kabul are not mentioned."
-   ],
-   "jargon": [
-    {
-     "term": "Multimodal data pipeline",
-     "definition": "A system that combines multiple types of data sources to process information automatically."
-    },
-    {
-     "term": "Cryospheric features",
-     "definition": "Parts of the Earth's surface where water is in solid form, such as glaciers and snow."
-    },
-    {
-     "term": "Geospatial intelligence",
-     "definition": "The collection and analysis of data related to locations on the Earth's surface using mapping tools."
-    }
-   ],
-   "fit": "Demonstrates GIS and spatial analysis techniques for tracking land-cover changes, relevant to landscape configuration methods."
-  },
-  "thesis": {
-   "why": "Provides an example of longitudinal GIS-based land-cover analysis and landscape transition tracking, though it studies Alpine domains rather than urban Global South contexts.",
-   "action": "Check the full paper to see how the spatial data pipeline handles accuracy assessment and land-change validation.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How transferable are Alpine-focused spatial pipelines to data-scarce, semi-arid urban environments like Kabul?",
-   "evidence": "The study develops and tests its data pipeline exclusively in Alpine mountainous domains using long-term datasets.",
-   "limit": "The abstract does not establish whether these specific modeling methods work in urban, conflict-affected, or data-scarce settings.",
-   "check": "Verify if the data pipeline requirements rely heavily on extensive long-term FAO datasets that might be missing in Kabul."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.5281/zenodo.25133810",
-   "doi": "https://doi.org/10.5281/zenodo.25133810",
-   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-12",
-   "authors": [
-    "Polina Lemenkova"
-   ],
-   "n_authors": 1,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7250228074",
-  "title": "Reported occurrence and habitat associations of three small wild cats in Gujarat based on an online questionnaire survey",
-  "headline": "Wild cat occurrences mapped via online survey in Gujarat",
-  "bullets": [
-   "Used an online questionnaire survey to collect wild cat occurrence reports across Gujarat.",
-   "Found links between specific cat species, geographic regions, and habitat types.",
-   "Provides baseline distribution data to guide future field research and conservation."
-  ],
-  "plain": {
-   "question": "Where do three small wild cat species live and what habitats do they use in Gujarat?",
-   "method": "The researchers used an online questionnaire to gather sighting reports from people.",
-   "finding": "Cats show different patterns; some live everywhere while others prefer specific places.",
-   "why": "This helps scientists know where to look for these animals and protect them better."
-  },
-  "full": {
-   "explainer": "This paper looks at three small wild cat species in Gujarat: the Jungle Cat, the Rusty-spotted Cat, and the Asiatic Wildcat. Because these animals are not well-studied, the researchers used an online questionnaire survey to collect sighting reports from across five regions of Gujarat. Out of 84 total replies, 47 reliable responses were analyzed using statistical tests and mapping software like QGIS. The results show that the Jungle Cat is found in all five regions with broad habitat preferences. In contrast, the Rusty-spotted Cat and the Asiatic Wildcat have more concentrated reports, with the Asiatic Wildcat closely tied to dry and arid areas. The authors note that because they used an online survey rather than random sampling, these results are just baseline information that needs field checking. However, this data can help guide future field studies and conservation plans.",
-   "caveats": [
-    "The survey used non-random online sampling.",
-    "Findings are baseline information requiring field verification.",
-    "Data relies on reported occurrences from questionnaire respondents."
-   ],
-   "jargon": [
-    {
-     "term": "Correspondence Analysis",
-     "definition": "A statistical method used to visualize relationships between categorical variables in a low-dimensional space."
-    },
-    {
-     "term": "Chi-square test of independence",
-     "definition": "A statistical test used to determine if there is a significant association between two categorical variables."
-    }
-   ],
-   "fit": "It demonstrates how questionnaire surveys and mapping tools provide baseline species distribution data, though focused on wildlife rather than cities."
-  },
-  "thesis": {
-   "why": "This paper uses questionnaire surveys and spatial mapping to study species distribution, offering a methodological parallel for spatial data use.",
-   "action": "Check how the study handles non-random survey biases when evaluating spatial data reliability.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How reliable are presence maps derived from non-random online public surveys?",
-   "evidence": "The abstract notes that the survey used non-random online sampling and that only 47 out of 84 responses were considered sufficiently reliable.",
-   "limit": "The abstract does not establish actual population numbers, verified ecological density, or formal field observations.",
-   "check": "Verify how the authors filtered the raw survey responses to determine which 47 were reliable."
-  },
-  "relevance": 1,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.61577/jec.2026.100009",
-   "doi": "https://doi.org/10.61577/jec.2026.100009",
-   "venue": "Journal of Ecology and Conservation",
-   "date": "2026-12-11",
-   "authors": [
-    "Sweety Merrin Sam"
-   ],
-   "n_authors": 1,
    "open_access": true,
    "basis": "abstract"
   }
