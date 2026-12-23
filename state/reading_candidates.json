@@ -189,6 +189,145 @@
   }
  },
  {
+  "id": "W7253978013",
+  "title": "Exploring the research landscape of forest policy and economics via a citation network",
+  "headline": "Mapping the forest policy and economics research field",
+  "bullets": [
+   "Analyzed a citation network of 77,001 papers centered on Forest Policy and Economics.",
+   "Found 12 communities split between Global North theory and Global South empirical data.",
+   "Connects forest policy to broader fields like ecosystem services and sustainability."
+  ],
+  "plain": {
+   "question": "What topics and groups make up the research field of forest policy and economics?",
+   "method": "The researchers studied a large network of citations linking 77,001 papers published up to early 2026.",
+   "finding": "The field splits into Global North theory work and Global South empirical work on forest loss.",
+   "why": "It shows how forest research connects to bigger global challenges like climate change."
+  },
+  "full": {
+   "explainer": "This paper looks at what the research field of forest policy and economics actually covers by examining a massive citation network. Centered around a specific journal, the study analyzed 77,001 papers and over 891,000 citations collected between October 2025 and March 2026. The researchers found that the field is made up of 12 smaller communities. Geographically, the top contributors include China, the US, the EU, Germany, Brazil, and Finland, alongside leading organizations like Wageningen University and the Chinese Academy of Sciences. Interestingly, the study discovered that many of these smaller groups actually belong to larger external fields, such as sustainability transition, climate change, development studies, and ecosystem services. Furthermore, a clear divide emerged: research originating in the Global North tends to focus on theoretical concepts like resilience and governance, while Global South research is more empirical, focusing on forest loss, conservation, and conflicts. This highlights different ways knowledge is built across regions.",
+   "caveats": [
+    "Data collection was limited to the period between October 2025 and March 2026.",
+    "The analysis is centered primarily on the journal Forest Policy and Economics."
+   ],
+   "jargon": [
+    {
+     "term": "citation network",
+     "definition": "A map showing how academic papers connect to each other through their reference lists."
+    },
+    {
+     "term": "epistemic authority",
+     "definition": "The social standing or power that decides what counts as valid knowledge."
+    },
+    {
+     "term": "socio-ecological systems",
+     "definition": "Integrated systems linking human societies and natural ecological environments together."
+    }
+   ],
+   "fit": "Connects to Global South environmental planning, ecosystem services, and the structural split between North and South research approaches."
+  },
+  "thesis": {
+   "why": "It provides context on how ecosystem services and Global South research are framed and separated from Global North theory in academic literature.",
+   "action": "Check how the Global South community in this map addresses urban or peri-urban issues.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does the citation network accurately represent the actual on-the-ground realities of the Global South?",
+   "evidence": "The abstract notes that the Global South community is structured around empirical data on forest loss, conservation, and conflicts.",
+   "limit": "The abstract does not show whether these citation patterns reflect actual environmental outcomes or just publication biases.",
+   "check": "Verify if the study's definition of Global South research includes local journals or only internationally indexed papers."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.1016/j.forpol.2026.103985",
+   "doi": "https://doi.org/10.1016/j.forpol.2026.103985",
+   "venue": "Forest Policy and Economics",
+   "date": "2026-12-22",
+   "authors": [
+    "Marko Lovrić",
+    "Ivana Živojinović",
+    "Blas Mola",
+    "Dijana Vuletić",
+    "Radek Rinn",
+    "Sabaheta Ramcilovic‐Suominen"
+   ],
+   "n_authors": 12,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253958035",
+  "title": "Converging climatic and anthropogenic drivers of oasis ecosystem degradation and nature-based solutions in the Aïr Massif, Agadez, Niger",
+  "headline": "Oasis ecosystems show varied changes and solutions in Niger",
+  "bullets": [
+   "Combined satellite analysis and community interviews to study oasis changes in Niger.",
+   "Found different landscape changes, with some areas improving and others degrading.",
+   "Identified community-based nature approaches to protect and restore dryland ecosystems."
+  ],
+  "plain": {
+   "question": "How are climate and human actions changing mountain oases in the Sahara, and how can people respond?",
+   "method": "Used satellite images, maps, and group interviews with local people in Niger from 2017 to 2024.",
+   "finding": "Oasis areas changed differently; some lost plants and moisture while others gained them.",
+   "why": "Helps communities and planners protect vital water, food, and nature in dry regions."
+  },
+  "full": {
+   "explainer": "This paper looks at how mountain oases in the Sahara Desert of Niger are changing due to both weather shifts and human activities. The researchers studied the Agadez region from 2017 to 2024 by combining satellite images with interviews and discussions involving local people. They found that different oases experienced very different changes. For example, one site showed declines in plant health and moisture with more bare soil, while another site actually showed increases in vegetation and moisture. Overall, changes were not uniform everywhere. Through group discussions, the local people also pointed out ways to manage and protect these areas. These community-based ideas include protecting ecosystems, restoring them, managing them sustainably, and improving local governance and knowledge. The authors suggest that combining ecological monitoring and local knowledge into planning can help make dryland communities more resilient.",
+   "caveats": [
+    "The study only looks at specific oasis landscapes in northern Niger.",
+    "Not stated whether these exact findings apply to urban environments like Kabul."
+   ],
+   "jargon": [
+    {
+     "term": "Ecotones",
+     "definition": "Transition areas between different ecological communities or landscapes."
+    },
+    {
+     "term": "Satellite embeddings",
+     "definition": "Advanced numerical representations of satellite data used for machine learning and analysis."
+    },
+    {
+     "term": "Spectral indices",
+     "definition": "Mathematical combinations of light wavelengths from satellite images to measure plant health or soil."
+    },
+    {
+     "term": "Nature-based solutions",
+     "definition": "Actions to protect, sustainably manage, and restore natural ecosystems to address societal challenges."
+    }
+   ],
+   "fit": "Shows land-cover change, remote sensing, and community management in a dryland Global South setting, aligning with environmental planning."
+  },
+  "thesis": {
+   "why": "It uses remote sensing and landscape change analysis in a dryland setting, which relates to land-cover change methods.",
+   "action": "Check how they integrated satellite probabilities with community interviews for multi-source data use.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do local participatory responses translate into measurable improvements in ecosystem services?",
+   "evidence": "The abstract lists community-based nature approaches like restoration and governance, but does not measure their actual ecological outcomes.",
+   "limit": "It is not established whether the proposed community management strategies successfully reversed ecosystem degradation.",
+   "check": "Verify how the study linked qualitative community interviews with quantitative remote sensing trends."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1016/j.heliyon.2026.e45927",
+   "doi": "https://doi.org/10.1016/j.heliyon.2026.e45927",
+   "venue": "Heliyon",
+   "date": "2026-12-22",
+   "authors": [
+    "Hassane Yacoudima Abba Oumarou",
+    "Isimemen Osemwegie",
+    "Itohan‐Osa Abu",
+    "Inza Koné",
+    "Tidjani Adamou Didier"
+   ],
+   "n_authors": 5,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7253917287",
   "title": "Orman Amenajman Planlamasında Paradigma Değişimi: Küresel Gelişmelerin Türkiye Ormanlarının Planlanmasına Yansımaları",
   "headline": "Shift in Forest Planning Toward Ecosystems and Digital Twins",
@@ -511,6 +650,404 @@
     "Moumouni Guero Mohamed"
    ],
    "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253994657",
+  "title": "A methodological proposal for the territorial diagnosis of an arid peri-urban area in the face of urban sprawl in San Juan, Argentina",
+  "headline": "Method for assessing urban sprawl in arid peri-urban areas",
+  "bullets": [
+   "Proposed a method to assess environmental sensitivity in an arid peri-urban territory",
+   "Evaluated contrasting urban expansion scenarios (diffuse versus compact)",
+   "Helps improve urban planning criteria for sustainability in arid regions"
+  ],
+  "plain": {
+   "question": "How can we study the environmental impacts of city growth on farm and natural lands in dry areas?",
+   "method": "The authors created a way to combine spatial and ecological tools with models of urban growth.",
+   "finding": "They proposed a method to test different city expansion styles, like spread-out or tight growth.",
+   "why": "It helps make better planning rules to protect nature and services when cities grow in dry places."
+  },
+  "full": {
+   "explainer": "When cities grow outward into farming and natural lands, they change the landscape and harm the benefits we get from nature, known as ecosystem services. This happens a lot in areas outside cities, called peri-urban zones. To understand and fix this, the researchers propose a special way to study the environmental health of a dry region called the Pocito Department in San Juan, Argentina. Their approach brings together spatial and ecological analysis tools along with different models of how a city might grow. They look at two opposite futures: a spread-out, diffuse urban expansion and a tight, compact one. By doing this, the method aims to point out which areas and nature benefits are most at risk from building and development. Ultimately, using this approach can give local leaders better guidelines to make city planning much more sustainable, especially in dry and fragile regions.",
+   "caveats": [
+    "Specific numerical results or final data values are not stated in the abstract",
+    "The paper presents a methodological proposal rather than a completed empirical assessment"
+   ],
+   "jargon": [
+    {
+     "term": "peri-urban",
+     "definition": "The transition zone where urban and rural areas meet."
+    },
+    {
+     "term": "ecosystem services",
+     "definition": "The benefits that humans freely gain from a healthy natural environment."
+    },
+    {
+     "term": "territorial diagnosis",
+     "definition": "An evaluation of the physical and environmental conditions of a specific geographic area."
+    }
+   ],
+   "fit": "It shares methods like scenario comparison and addresses urban expansion challenges in arid Global South contexts."
+  },
+  "thesis": {
+   "why": "It tests scenario comparisons and urban expansion impacts in an arid setting, offering a parallel to arid, growing cities in the Global South.",
+   "action": "Check how they modeled diffuse versus compact scenarios for applicability to Kabul's spatial growth.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How does the proposed method validate the accuracy of its territorial and scenario models?",
+   "evidence": "The abstract mentions integrating spatial tools and territorial models under contrasting scenarios but gives no details on validation steps.",
+   "limit": "We cannot establish whether the method was successfully implemented with real-world data or what specific metrics were used.",
+   "check": "Verify the exact spatial tools and validation metrics applied in the full paper."
+  },
+  "relevance": 4,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.30972/fac.3629684",
+   "doi": "https://doi.org/10.30972/fac.3629684",
+   "venue": "FACENA",
+   "date": "2026-12-21",
+   "authors": [
+    "Nancy Verónica Marinero",
+    "Daniela Ríos",
+    "Noemí Viviana Fernández Maldonado",
+    "Stella Maris Giannoni"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253861392",
+  "title": "Land use/land cover change, ecosystem service value and landscape-based ecological vulnerability of the Apoi Creek Forests Ramsar Wetlands, Niger Delta, Nigeria (1987–2022)",
+  "headline": "Wetland ecosystem value sustained despite forest loss",
+  "bullets": [
+   "Analyzed LULC change, ecosystem service value, and vulnerability from 1987 to 2022 using Landsat.",
+   "Found vegetation declined while total ecosystem service value slightly increased due to wetlands.",
+   "Demonstrates how dominant wetland classes can sustain total ecological value despite local losses."
+  ],
+  "plain": {
+   "question": "How did land use and ecological value change in a Nigerian wetland over time?",
+   "method": "The researchers classified satellite images from 1987 to 2022 and calculated ecosystem values.",
+   "finding": "Vegetation shrank and bare soil grew, but overall ecosystem value slightly increased.",
+   "why": "It shows that protecting the main wetland class can help maintain overall ecological benefits."
+  },
+  "full": {
+   "explainer": "Researchers studied the Apoi Creek Forests Ramsar site, a protected wetland in Nigeria's Niger Delta, to see how land use, ecosystem service values, and ecological vulnerability changed between 1987 and 2022. Using Landsat satellite imagery, they tracked changes across six land categories over four time periods. They estimated the economic value of the nature provided using two different sets of monetary values and tested their results by changing those numbers by fifty percent. They also created a vulnerability index using measures like water and vegetation loss. The results showed that while vegetation decreased and bare soil and farmland increased, the total economic value of the ecosystem's services actually rose slightly. This happened mainly because the wetland class dominated the area and contributed the vast majority of the total value, proving that the wetland's strong presence kept overall values stable despite losses in other areas like forest cover.",
+   "caveats": [
+    "Not stated whether changes were driven by specific human activities or climate factors.",
+    "Not stated how local communities actually use or access these ecosystem services."
+   ],
+   "jargon": [
+    {
+     "term": "Ramsar Wetlands",
+     "definition": "Important wetlands protected internationally for their ecological and environmental value."
+    },
+    {
+     "term": "Benefit transfer",
+     "definition": "Using existing economic values from other studies to estimate value for a new area."
+    },
+    {
+     "term": "Sensitivity analysis",
+     "definition": "Testing how much the final results change when input numbers are intentionally altered."
+    },
+    {
+     "term": "Ecosystem service value",
+     "definition": "The estimated monetary worth of benefits that natural environments provide to people."
+    }
+   ],
+   "fit": "Provides a Global South case study on land-cover change, ecosystem service valuation methods, and ecological vulnerability assessment."
+  },
+  "thesis": {
+   "why": "It applies land-cover change and ecosystem service valuation methods in the Global South, offering a parallel framework for assessing environmental changes.",
+   "action": "Check how they performed the benefit transfer and sensitivity analysis for valuation.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How can total ecosystem service value increase while vegetation and forests decline?",
+   "evidence": "The abstract states vegetation declined by 1,215.7 ha while total ESV increased slightly under both global and modified coefficients.",
+   "limit": "The abstract does not explain the exact economic weighting formulas or how specific service categories moved individually.",
+   "check": "Verify how individual ecosystem services changed rather than just the aggregated monetary total."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.21203/rs.3.rs-11981826/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11981826/v1",
+   "venue": "Research Square",
+   "date": "2026-12-21",
+   "authors": [
+    "Johnson Adedeji Olusola",
+    "Olusola Onyema Agnes",
+    "Olufemi Olusegun Awotoye"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253859023",
+  "title": "Social vulnerability, energy poverty, and household coping strategies during urban heatwaves in Pakistan",
+  "headline": "Energy poverty limits urban heat coping in Pakistan",
+  "bullets": [
+   "Surveyed 400 households in the Islamabad-Rawalpindi area during peak summer heatwaves.",
+   "Found low-income groups rely on basic behavioral adjustments due to high power costs.",
+   "Informs urban policy and United Nations goals on inequality, cities, and climate."
+  ],
+  "plain": {
+   "question": "How do poor households in Pakistani cities cope with extreme summer heatwaves?",
+   "method": "A survey of 400 urban and peri-urban households in Pakistan using statistical analysis.",
+   "finding": "Poor families use cheap tricks like water and wet cloths because they cannot afford power.",
+   "why": "It helps shape better social policies and heat plans to protect vulnerable people."
+  },
+  "full": {
+   "explainer": "Extreme summer heatwaves are becoming worse in South Asian cities, creating health risks for poor people. While climate stress is known, there is little data on how household energy poverty and housing quality shape heat coping strategies in rapidly urbanizing Pakistani cities. This study looks at heat exposure and coping strategies in the Islamabad-Rawalpindi metropolitan region. It used a survey of 400 households to see how income, outdoor work, building materials, and electricity costs affect indoor comfort. Statistical tests and regression modeling found key predictors of heat distress and cooling deprivation. The results show that low-income households use low-cost behavioral tricks, such as drinking water, using wet cloths, and changing daily routines. They face structural barriers to active cooling because of high electricity bills and frequent power outages. By turning these vulnerability patterns into urban policies, passive cooling subsidies, and heat action plans, the research supports United Nations Sustainable Development Goals on inequality, sustainable cities, and climate action.",
+   "caveats": [
+    "Sample is limited to 400 households in the Islamabad-Rawalpindi region.",
+    "Focuses on quantitative survey data without extensive qualitative interviews."
+   ],
+   "jargon": [
+    {
+     "term": "Energy poverty",
+     "definition": "The lack of access to affordable, reliable, and modern energy services."
+    },
+    {
+     "term": "Cross-sectional quantitative survey",
+     "definition": "A research method collecting numerical data from a population at a single point in time."
+    }
+   ],
+   "fit": "Connects to Global South urban vulnerability, household thermal comfort, and planning in data-scarce and semi-arid contexts."
+  },
+  "thesis": {
+   "why": "It links socioeconomic vulnerability and infrastructure constraints to urban heat adaptation, matching the student's focus on human benefits in the Global South.",
+   "action": "Check how the study measures cooling deprivation and whether it links to urban green space.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does the study account for the role of surrounding urban green infrastructure or microclimate?",
+   "evidence": "The abstract mentions housing quality and electricity affordability, but does not state if neighborhood green-blue infrastructure was included.",
+   "limit": "We cannot establish whether urban vegetation or cooling services from nature mitigated heat exposure for any of the surveyed households.",
+   "check": "Verify if the full text analyzes spatial variables like vegetation cover or proximity to urban parks alongside household income."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.21203/rs.3.rs-11905158/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11905158/v1",
+   "venue": "Research Square",
+   "date": "2026-12-21",
+   "authors": [
+    "Hamza Itikhar",
+    "Abdul Rahman Nabizada",
+    "Muhammad Ali Zaidi"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253872609",
+  "title": "Nature, Memory and Environmental Justice in Buddhisagar’s Karnali Blues",
+  "headline": "Ecocritical study of Karnali Blues and environmental loss",
+  "bullets": [
+   "Used ecocriticism to analyze ecological experiences and environmental change in a novel.",
+   "Found that childhood memories and rivers record ecological degradation and social loss.",
+   "Shows how literature acts as an archive connecting environmental change to marginality."
+  ],
+  "plain": {
+   "question": "How does a Nepali novel show human-environment relationships and ecological change?",
+   "method": "A qualitative literary analysis using ecocriticism, ecological memory, and environmental justice.",
+   "finding": "The protagonist's memories show how rivers and forests degraded over time, linking to social loss.",
+   "why": "It helps us see how literature records environmental transformation and human-environment ties."
+  },
+  "full": {
+   "explainer": "This paper looks at the Nepali novel Karnali Blues through an environmental lens, exploring how the main character's memories reveal changes in nature over time. While past research focused mostly on family and social inequality, this study examines ecological experiences using ideas like ecological memory, material ecocriticism, and environmental justice. The research shows how the protagonist's childhood was deeply connected to nature, such as rivers, forests, and weather. A key element is the Amauri Khola river, which changes from a clean place for childhood play into a polluted, diminished, and degraded site. This shift turns personal memory into a record of environmental loss. The study argues that the novel serves as an ecological archive where environmental changes intersect with social marginality and a sense of belonging. Ultimately, it extends literary interpretations in Nepal by providing a framework to examine environmental transformation in stories.",
+   "caveats": [
+    "The study is based on a single literary text rather than empirical ecological data.",
+    "Not stated whether quantitative methods or field measurements were used.",
+    "Not stated how generalizable these literary frameworks are to other regions."
+   ],
+   "jargon": [
+    {
+     "term": "Ecocriticism",
+     "definition": "The study of literature and the environment from an interdisciplinary point of view."
+    },
+    {
+     "term": "Ecological memory",
+     "definition": "The storage of information about past environmental states within individual or social experiences."
+    },
+    {
+     "term": "Material ecocriticism",
+     "definition": "An approach examining the physical and material agency of natural elements in literature."
+    },
+    {
+     "term": "Environmental justice",
+     "definition": "The fair treatment and meaningful involvement of all people regarding environmental policies."
+    }
+   ],
+   "fit": "Connects to Global South environmental planning by showing how cultural narratives and memory archive environmental loss and social marginality."
+  },
+  "thesis": {
+   "why": "It explores environmental loss and social marginality in the Global South through a narrative lens, which relates to understanding plural values and human benefits.",
+   "action": "Check if the paper discusses qualitative methods for capturing plural values of nature.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can qualitative literary analysis provide measurable evidence for urban ecosystem service planning?",
+   "evidence": "The study uses a qualitative, interpretative approach based on a novel to examine ecological change and environmental loss.",
+   "limit": "Literary analysis does not provide spatial models, quantified ecosystem service flows, or empirical measurements.",
+   "check": "Verify if the paper offers transferable qualitative methods for capturing human values of nature in data-scarce settings."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3126/jns.v18i1.103713",
+   "doi": "https://doi.org/10.3126/jns.v18i1.103713",
+   "venue": "Journal of Nepalese Studies",
+   "date": "2026-12-21",
+   "authors": [
+    "Resham Bahadur Bist"
+   ],
+   "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253922882",
+  "title": "Participation to Performance: A Reliability-First Framework for Waste Governance in Informal Settlements, Gauteng, South Africa",
+  "headline": "Waste Governance in Gauteng Informal Settlements",
+  "bullets": [
+   "Surveyed 303 households and analyzed waste in two informal settlements.",
+   "Found organic waste made up over 54 percent of the total waste generated.",
+   "Highlights how poor infrastructure causes illegal dumping and dissatisfaction."
+  ],
+  "plain": {
+   "question": "How is solid waste managed in informal settlements in Gauteng, South Africa?",
+   "method": "Used household surveys, waste sorting, interviews, and field observations.",
+   "finding": "Over half of the waste is organic, and most residents are unhappy with cleanliness.",
+   "why": "It shows that bad infrastructure and local governments cause waste problems."
+  },
+  "full": {
+   "explainer": "This study looks at how solid waste is managed in two informal settlements in Gauteng, South Africa: Kya Sands and Mooiplaas. Often, people blame household habits for waste issues, but this paper checks the real institutional and spatial problems instead. The researchers used a mixed-method approach, completing 303 household surveys, checking waste types from 20 households over 29 days, interviewing eight stakeholders, and observing the field. They found that organic waste made up about 54.8% of waste in Kya Sands and 55.8% in Mooiplaas. Recyclable materials were around 14 to 15 percent, and non-recoverable materials made up about 30 percent. The average daily waste generation was about 0.30 kg per household, which totals thousands of tonnes per year for each settlement. Residents reported issues with waste bin placement, bad accessibility, and illegal dumping. Most people were unhappy with local cleanliness, but a large majority said they would support waste-reduction education programs.",
+   "caveats": [
+    "The abstract does not state the full details of the 9 percent education statistic due to text cutoff.",
+    "Not stated whether findings apply outside of Gauteng Province."
+   ],
+   "jargon": [
+    {
+     "term": "Informal settlements",
+     "definition": "Residential areas where housing has been built without official land rights or planning approval."
+    },
+    {
+     "term": "Municipal solid waste",
+     "definition": "Day-to-day items discarded by the public, managed by local government authorities."
+    },
+    {
+     "term": "Waste characterization",
+     "definition": "The process of identifying and sorting the different material types making up a waste stream."
+    }
+   ],
+   "fit": "Provides context on waste governance, infrastructure limits, and informal settlements in the Global South, relevant for urban planning."
+  },
+  "thesis": {
+   "why": "Provides empirical insights into informal settlements and environmental governance in the Global South, which connects broadly to urban planning challenges.",
+   "action": "Check how the study evaluates spatial governance factors alongside household behaviors.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do institutional and spatial factors directly cause environmental degradation in informal settlements?",
+   "evidence": "The abstract mentions that discussions usually focus on household behavior while institutional and spatial contexts should be considered, and notes issues with waste placement and illegal dumping.",
+   "limit": "The abstract does not establish a proven causal link between specific institutional failures and the exact scale of environmental damage.",
+   "check": "Verify how the full paper measures the link between institutional capacity and waste management outcomes."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3390/urbansci10120750",
+   "doi": "https://doi.org/10.3390/urbansci10120750",
+   "venue": "Urban Science",
+   "date": "2026-12-21",
+   "authors": [
+    "Ethinah Sibanda",
+    "Oisaemi Uduagele Izevbekhai",
+    "Joshua N. Edokpayi"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253856807",
+  "title": "Object-based multi-feature remote sensing for vegetation classification and spatial pattern mapping in the Horqin Sandy Land, northern China",
+  "headline": "Object-based mapping beats pixel methods in dry land",
+  "bullets": [
+   "Used object-based mapping with multi-features in sandy land",
+   "Achieved higher accuracy than pixel-based CART methods",
+   "Improves fine-scale monitoring in complex arid landscapes"
+  ],
+  "plain": {
+   "question": "How to map plants better in sandy, dry areas where standard methods fail?",
+   "method": "Used high-resolution images and grouped pixels into objects with extra features.",
+   "finding": "The new object-based method was more accurate than the traditional pixel method.",
+   "why": "It helps monitor vegetation more clearly in complex dry and sandy landscapes."
+  },
+  "full": {
+   "explainer": "Traditional mapping methods often mix up pixels and make mistakes in complex sandy areas because of bare sand and tricky terrain. To fix this, researchers tested a new approach in a semi-arid region in northern China called the Horqin Sandy Land. Instead of looking at single pixels, they grouped pixels into meaningful objects. They added extra details like color, texture, and special vegetation indices to help tell different plant communities apart. When they compared this new multi-feature method to a standard pixel-based method called CART, the new method worked much better. It reached a higher overall accuracy and a better Kappa score. The results also showed that plant patterns changed clearly across different land shapes. This proves that combining multiple dimensions of data helps map vegetation more accurately, which is very useful for monitoring delicate dry and semi-arid environments closely.",
+   "caveats": [
+    "Tested only in the Horqin Sandy Land in northern China",
+    "Not stated if this method works in urban environments",
+    "Not stated how it performs in data-scarce conflict settings"
+   ],
+   "jargon": [
+    {
+     "term": "Object-based classification",
+     "definition": "A mapping approach that groups pixels into objects before classifying them."
+    },
+    {
+     "term": "GLCM texture",
+     "definition": "A mathematical method used to measure patterns and spatial textures in images."
+    },
+    {
+     "term": "Pixel-based CART",
+     "definition": "A standard classification tree method that evaluates individual image pixels separately."
+    }
+   ],
+   "fit": "Demonstrates remote sensing methods and spatial pattern mapping relevant to semi-arid, complex landscapes, though not specifically urban."
+  },
+  "thesis": {
+   "why": "Provides a transferable remote sensing and classification method for handling complex, sparse vegetation in semi-arid environments.",
+   "action": "Check how they handled image segmentation parameters and feature selection.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does this object-based classification method transfer effectively to urban or built-up environments?",
+   "evidence": "The abstract explicitly tests the method in a rural, semi-arid desertified region (Horqin Sandy Land) using optical imagery and natural vegetation.",
+   "limit": "The abstract does not mention urban land-cover, buildings, informal settlements, or ecosystem services.",
+   "check": "Verify if the feature selection process can adapt to heterogeneous urban land-cover types."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1080/10106049.2026.2776734",
+   "doi": "https://doi.org/10.1080/10106049.2026.2776734",
+   "venue": "Geocarto International",
+   "date": "2026-12-21",
+   "authors": [
+    "Guanli Wang",
+    "Tingxi Liu",
+    "Wu Yajuan",
+    "Tong Xin",
+    "Dongfang Li",
+    "Zhang Yiran"
+   ],
+   "n_authors": 8,
    "open_access": true,
    "basis": "abstract"
   }
@@ -2518,6 +3055,77 @@
   }
  },
  {
+  "id": "W7252609691",
+  "title": "Seasonal variability in groundwater quality and irrigation suitability in a peri-urban agricultural zone, East Cameroon: A two-campaign hydrochemical assessment",
+  "headline": "Nitrate pollution limits irrigation water in East Cameroon",
+  "bullets": [
+   "Tested water quality across rainy and dry seasons in Bertoua, Cameroon",
+   "Found widespread nitrate pollution exceeding severe restriction thresholds",
+   "Provides a baseline and transferable framework for tropical regions"
+  ],
+  "plain": {
+   "question": "Is shallow water safe for watering crops across different seasons in Bertoua, Cameroon?",
+   "method": "Tested 30 water sources in the rainy and dry seasons for chemistry and pollutants.",
+   "finding": "Water has low salt but high nitrate pollution in most sources during both seasons.",
+   "why": "Helps manage irrigation safely and protects farm water supplies in tropical areas."
+  },
+  "full": {
+   "explainer": "This paper looks at how safe shallow groundwater and surface water are for watering crops in Bertoua, a humid tropical area in eastern Cameroon. Because small farmers rely heavily on these water sources, researchers tested 30 water sites across both the rainy and dry seasons. They checked things like physical traits, mineral chemistry, salt levels, and trace elements to see if the water is good for farming. The results showed that the water is generally low in minerals and salt. However, the biggest problem is nitrate pollution. Most of the tested water sources had very high nitrate levels that crossed severe restriction limits, especially in the dry season. While other toxic elements stayed below warning levels, nitrogen pollution stands out as the main danger for farming. By studying these two seasons, the researchers created a clear baseline for managing irrigation water in this area, offering a helpful framework for similar tropical settings.",
+   "caveats": [
+    "Trace-element concentrations were only assessed in the dry season.",
+    "Not stated whether surface water was tested in both seasons equally.",
+    "Not stated what specific human activities caused the high nitrate levels."
+   ],
+   "jargon": [
+    {
+     "term": "Hydrochemical facies",
+     "definition": "Zones of groundwater that have distinct chemical compositions."
+    },
+    {
+     "term": "Sodium adsorption ratio",
+     "definition": "A measure of the amount of sodium in water compared to calcium and magnesium."
+    },
+    {
+     "term": "Trace-element analysis",
+     "definition": "Testing to find tiny amounts of specific chemical elements in the water."
+    },
+    {
+     "term": "Base-flow",
+     "definition": "not stated"
+    }
+   ],
+   "fit": "Connects to peri-urban agriculture and water quality challenges in Global South settings, offering a comparative baseline framework."
+  },
+  "thesis": {
+   "why": "It examines peri-urban agricultural water quality and seasonal variability in the Global South, offering a seasonal assessment framework.",
+   "action": "Check how the study handles spatial data integration and seasonal comparisons.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do seasonal shifts directly alter pollution levels in peri-urban agriculture?",
+   "evidence": "The study compares rainy and dry seasons and notes dry-season nitrate concentrations reaching 705.4 mg/L.",
+   "limit": "The abstract does not establish the exact causal sources of the high nitrate levels or long-term trends.",
+   "check": "Verify how sampling locations were distributed between surface water and groundwater sources."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.hydrch.2026.100070",
+   "doi": "https://doi.org/10.1016/j.hydrch.2026.100070",
+   "venue": "Hydrology research",
+   "date": "2026-12-16",
+   "authors": [
+    "Sharon Ntube Ngwese",
+    "Hassina Mouri",
+    "Richard Ayuk II Akoachere",
+    "Carla Candeias"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7252462741",
   "title": "Spatiotemporal Changes and Trade-Off/Synergy Relationships of Ecosystem Services in the Yellow River Basin from 2000 to 2022 Based on a Remote-Sensing-Driven Process Model",
   "headline": "Greening lowers water balance in the Yellow River Basin",
@@ -3375,626 +3983,6 @@
     "Johana Drlíková"
    ],
    "n_authors": 8,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252463097",
-  "title": "Global synthesis and regional insights into urban green space contributions to the ecosystem services agenda with evidence from urban parks",
-  "headline": "Urban parks provide cultural and regulating services",
-  "bullets": [
-   "Reviewed 98 empirical studies from 2000 to 2025 on urban park ecosystem services.",
-   "Found cultural services are most studied, with distinct regional priorities.",
-   "Highlights the need for standardized frameworks in urban park assessments."
-  ],
-  "plain": {
-   "question": "How do urban parks help cities and people handle environmental challenges?",
-   "method": "The researchers reviewed 98 past studies published between 2000 and 2025.",
-   "finding": "Cultural benefits like recreation are studied most, and park size changes its role.",
-   "why": "It shows we need standard methods to measure and manage city green spaces."
-  },
-  "full": {
-   "explainer": "As cities grow quickly, they face problems like biodiversity loss and worse human well-being. Urban green spaces, especially parks, act as nature-based solutions that offer helpful ecosystem services to fight these issues. However, past research was spread out across different places and used many different methods. To fix this, a systematic review looked at 98 empirical studies from 2000 to 2025 to see trends, regional differences, and how park size affects service delivery. The results show that cultural services are reported the most, appearing in over sixty percent of the studies for things like recreation and mental well-being. Regulating services came next, while supporting and provisioning services were studied less. The review also found regional differences, with the Global North focusing on individual relaxation, while the Global South focuses on social functions and climate control. Furthermore, park size matters: small parks act as local cultural hubs, while large parks drive city-wide regulating services. This work calls for globally accepted standard methods for assessing urban parks.",
-   "caveats": [
-    "Evidence remains fragmented across localized geographies and diverse methodologies.",
-    "Not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "Benefits that humans freely obtain from the natural environment and properly functioning ecosystems."
-    },
-    {
-     "term": "Nature-based solutions",
-     "definition": "Actions to protect, sustainably manage, and restore natural ecosystems to address societal challenges."
-    },
-    {
-     "term": "Systematic review",
-     "definition": "A structured and reproducible way to search, appraise, and synthesize all empirical studies on a topic."
-    },
-    {
-     "term": "Regulating services",
-     "definition": "The benefits provided by ecosystem processes that moderate natural phenomena, like climate regulation."
-    }
-   ],
-   "fit": "Connects Global South priorities and urban green space benefits to urban ecosystem services and planning."
-  },
-  "thesis": {
-   "why": "It links Global South urban priorities to specific ecosystem services, offering comparative context for how cities value social functions and climate regulation.",
-   "action": "Check how the review defines the Global South regional priorities to inform your own study framework.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does focusing on urban parks alone capture the broader green-blue infrastructure needed in semi-arid settings?",
-   "evidence": "The abstract focuses strictly on urban parks as nature-based solutions, missing wider urban green-blue networks.",
-   "limit": "The abstract does not state how park definitions translate to arid or data-scarce urban settings like Kabul.",
-   "check": "Verify if the review includes studies from semi-arid or conflict-affected regions."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.indic.2026.101680",
-   "doi": "https://doi.org/10.1016/j.indic.2026.101680",
-   "venue": "Environmental and Sustainability Indicators",
-   "date": "2026-12-15",
-   "authors": [
-    "Manjul Panwar",
-    "Usha Mina",
-    "Rashmita Sharma",
-    "Shalini"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252489975",
-  "title": "Linking ecosystem service supply–demand relationships to SDG performance: A case study of the Yangtze River Delta urban agglomeration, China",
-  "headline": "Ecosystem balance links to sustainable goals",
-  "bullets": [
-   "Tracked ecosystem supply-demand and 37 local sustainable development goal indicators from 2005 to…",
-   "Found carbon storage faced severe deficits while soil conservation remained in surplus across cities",
-   "Provides a quantitative framework for regional ecosystem service and sustainable goal governance"
-  ],
-  "plain": {
-   "question": "How do nature's benefits and sustainable development goals connect over time?",
-   "method": "We measured ecosystem supply and demand alongside local development indicators using various models.",
-   "finding": "Ecosystem supply and demand ratios show clear regional patterns and coordinate better with sustainable goals over time.",
-   "why": "This helps regions plan better by showing how managing nature influences overall development success."
-  },
-  "full": {
-   "explainer": "Managing the benefits we get from nature is crucial for reaching Sustainable Development Goals, yet how they interact is not fully understood. Researchers studied the Yangtze River Delta Urban Agglomeration from 2005 to 2022 by measuring supply and demand ratios for four key natural benefits: water yield, carbon storage, soil conservation, and grain production. They used specific software models and self-organizing maps to group these benefits into balances. At the same time, they built a local assessment system using 37 indicators to track social, economic, and environmental changes. Using advanced regression and spatial analysis tools, they explored how ecosystem balances relate to sustainable development progress. Results showed that while soil conservation had a surplus, carbon storage faced a severe deficit across most cities. Overall sustainable development scores improved, and the coordination between ecosystem balances and sustainable goals strengthened by 2022, especially in environmental dimensions. Different natural benefits drove progress in different regions, offering a useful framework for regional decision-making.",
-   "caveats": [
-    "Economic SDGs showed the highest volatility over the study period",
-    "Not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect contributions of ecosystems to human well-being."
-    },
-    {
-     "term": "Spatial heterogeneity",
-     "definition": "Variation in a variable across a given landscape or geographic space."
-    },
-    {
-     "term": "Coupling coordination",
-     "definition": "The degree of interaction and harmonious development between two or more systems."
-    }
-   ],
-   "fit": "Demonstrates quantitative spatial modeling of ecosystem service supply and demand bundles linked to planning and sustainability targets."
-  },
-  "thesis": {
-   "why": "It shows methods for linking ecosystem service supply-demand ratios to broader policy goals, mirroring spatial modeling and scenario aims.",
-   "action": "Check how they mapped and grouped supply-demand balance bundles using spatial software.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How do we know the link between ecosystem ratios and sustainable goals is causal rather than driven by shared regional trends?",
-   "evidence": "The study uses spatial regression models to reveal spatiotemporal relationships and spatially heterogeneous effects linking the ratios to goals.",
-   "limit": "The abstract does not prove direct causality between ecosystem service supply-demand ratios and sustainable development progress.",
-   "check": "Verify whether the spatial models control for confounding regional socio-economic variables."
-  },
-  "relevance": 4,
-  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-  "source": {
-   "url": "https://doi.org/10.1016/j.ecolind.2026.116012",
-   "doi": "https://doi.org/10.1016/j.ecolind.2026.116012",
-   "venue": "Ecological Indicators",
-   "date": "2026-12-15",
-   "authors": [
-    "Gang Xu",
-    "Jin Tian",
-    "Xiaoxi Xia",
-    "Xinyue Chang",
-    "Yunge Wang",
-    "Xin Xuan"
-   ],
-   "n_authors": 7,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7223569370",
-  "title": "Spatiotemporal LULC Changes and Future Predictions in the Qassim Region, Saudi Arabia, Using Remote Sensing, GIS, and CA-Markov Modelling",
-  "headline": "Urban growth in arid Saudi Arabia tracks roads, not wadis",
-  "bullets": [
-   "Mapped land use changes from 2017 to 2025 using Sentinel-2 and modeled 2030-2035 growth.",
-   "Found built-up land grew while bare ground shrank; growth clustered heavily near roads.",
-   "Provides data to help manage urban growth and protect agricultural land sustainably."
-  ],
-  "plain": {
-   "question": "How do cities and nature change over time in dry regions, and what will they look like next?",
-   "method": "Used satellite pictures from different years and computer models to track and predict land changes.",
-   "finding": "Cities grew larger and closer to roads, while bare land and some farm fields shrank.",
-   "why": "This helps local leaders plan where cities should grow without ruining natural resources."
-  },
-  "full": {
-   "explainer": "This paper looks at how land use has changed in a dry region of Saudi Arabia and predicts what it will look like in the future. The researchers used high-resolution satellite images from 2017, 2021, and 2025 to study seven different types of land cover. They checked how land types changed and how these shifts related to roads and natural water channels, known as wadis. Between 2017 and 2025, city areas and rangelands grew larger, while bare ground and farmlands shrank. Urban growth happened mostly near existing cities and roads rather than wadis. Using these past trends, the researchers built a computer model to simulate future growth. When they tested the model against the real 2025 map, it matched overall city growth well, though it had some trouble predicting the exact spots of new buildings. Their future projections show cities continuing to expand by 2030 and 2035. This work gives useful information for managing urban sprawl and protecting farmland.",
-   "caveats": [
-    "The validation model showed uncertainty in predicting the exact locations of new urban development.",
-    "Cropland declined by approximately 70 km2, but local drivers of this specific loss are not detailed."
-   ],
-   "jargon": [
-    {
-     "term": "LULC",
-     "definition": "Land use and land cover, describing what is physically on the Earth's surface and how humans use it."
-    },
-    {
-     "term": "CA-Markov modelling",
-     "definition": "A computer method that combines spatial rules and historical transition rates to predict future land changes."
-    },
-    {
-     "term": "Wadis",
-     "definition": "Dry riverbeds or valleys that can temporarily hold water after rare rainfalls in arid regions."
-    },
-    {
-     "term": "Figure of Merit",
-     "definition": "A statistical measure used to evaluate the accuracy and agreement of a land-change prediction model."
-    }
-   ],
-   "fit": "Demonstrates methods for tracking land-cover change and modeling future urban expansion in arid, data-scarce settings."
-  },
-  "thesis": {
-   "why": "It applies remote sensing and spatial modeling in an arid setting, mirroring tools needed for analyzing rapid urban changes in data-scarce contexts.",
-   "action": "Check how they handled spatial validation metrics and transition probabilities in the full text.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How reliable are spatial predictions when the model's location accuracy metric is low?",
-   "evidence": "The abstract notes an overall built-up agreement of 96.02%, but a Figure of Merit of only 31.1%, indicating uncertainty in exact locations.",
-   "limit": "The abstract does not explain how this location uncertainty affects future urban policy recommendations.",
-   "check": "Verify how the authors interpret the low Figure of Merit when discussing future spatial projections."
-  },
-  "relevance": 4,
-  "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
-  "source": {
-   "url": "https://doi.org/10.3390/geographies6040136",
-   "doi": "https://doi.org/10.3390/geographies6040136",
-   "venue": "Geographies",
-   "date": "2026-12-14",
-   "authors": [
-    "Ragab Rabeiy",
-    "Abdullah S. Alnasser"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252289963",
-  "title": "Ecosystem services provided by crop-pasture rotation in integrated crop-livestock systems",
-  "headline": "Crop-pasture rotation benefits ecosystem services",
-  "bullets": [
-   "Systematically reviewed integrated crop-livestock systems using multiple databases.",
-   "Found benefits like better soil, reduced erosion, and enhanced nutrient cycling.",
-   "Reintegrating fallow land boosts food production and ecosystem services."
-  ],
-  "plain": {
-   "question": "What are the benefits and challenges of reconnecting livestock and crops on the same land?",
-   "method": "A systematic review of existing research literature from major databases.",
-   "finding": "Rotating crops and pastures improves soil, reduces erosion, and increases food production.",
-   "why": "It helps make farming more productive and sustainable without using new land."
-  },
-  "full": {
-   "explainer": "In many developed farming regions, growing crops and raising livestock have become completely separated. This leaves large areas of farmland sitting empty and unused for parts of the year. This paper reviews the practice of combining crops and pastures together again in what are called integrated crop-livestock systems. The authors looked at previous studies from various research databases to understand how this reconnection affects the environment and food production. They found that rotating crops with pastures brings many positive results. These include better soil health, improved nutrient cycling, less soil erosion, protection for pollinators, and higher overall crop and livestock yields. However, the study also notes that a lack of proper infrastructure, education, and market access can make it hard for farmers to adopt this practice on a large scale. Ultimately, putting unused fallow land back to work can increase food supply and improve environmental benefits without needing to clear any new land.",
-   "caveats": [
-    "Lack of infrastructure and skills hinders adoption.",
-    "Not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Agroecosystems",
-     "definition": "Managed ecosystems used primarily for producing food, fiber, and other agricultural products."
-    },
-    {
-     "term": "Biogeochemistry",
-     "definition": "The study of how chemical elements move through biotic and abiotic parts of Earth."
-    },
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
-    },
-    {
-     "term": "Nitrate leaching",
-     "definition": "The loss of water-soluble plant nutrients from the soil into deeper groundwater."
-    }
-   ],
-   "fit": "Connects to peri-urban agriculture, land-cover change, and ecosystem service delivery, though focused on rural agriculture."
-  },
-  "thesis": {
-   "why": "Provides a reference for how agricultural land-cover management influences ecosystem service delivery, though the focus is on rural agriculture rather than urban Kabul.",
-   "action": "Check if agricultural management parallels peri-urban farming practices in the student's study area.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does a review on rural agricultural rotations inform urban environmental planning in semi-arid cities?",
-   "evidence": "The abstract focuses entirely on rural crop-pasture integration and agricultural agroecosystems.",
-   "limit": "The abstract does not provide spatial modelling data, urban contexts, or transferability methods for cities like Kabul.",
-   "check": "Verify if the full text offers landscape management frameworks applicable to peri-urban zones."
-  },
-  "relevance": 1,
-  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-  "source": {
-   "url": "https://doi.org/10.1016/j.agsy.2026.105121",
-   "doi": "https://doi.org/10.1016/j.agsy.2026.105121",
-   "venue": "Agricultural Systems",
-   "date": "2026-12-14",
-   "authors": [
-    "José Carlos Batista Dubeux",
-    "M. A. Lira",
-    "Igor L. Bretas",
-    "Ana Cláudia Ruggieri",
-    "Márcio Vieira da Cunha",
-    "Liza Garcia"
-   ],
-   "n_authors": 13,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7251318319",
-  "title": "Geospatial Assessment of Urban Sprawl in Ibadan, Oyo State, Nigeria",
-  "headline": "Ibadan built-up areas doubled from 2010 to 2025",
-  "bullets": [
-   "Mapped land cover change in Ibadan using GEE and Random Forest.",
-   "Found built-up areas doubled, with edge expansion dominating at 60%.",
-   "Informs urban planning and highlights risks to ecosystem services."
-  ],
-  "plain": {
-   "question": "How did urban sprawl spread in Ibadan and what will it look like in 2035?",
-   "method": "Used satellite images and computer models to track and forecast city growth.",
-   "finding": "City buildings more than doubled, destroying plants and farm land.",
-   "why": "It helps city planners see how rapid growth harms nature and infrastructure."
-  },
-  "full": {
-   "explainer": "This paper looks at how the city of Ibadan in Nigeria grew rapidly between 2010 and 2025, and predicts where it will expand by 2035. The researchers used cloud computing to analyze satellite images. They combined vegetation and built-up indexes with a machine learning classification tool to map how land use changed over time. They also used a specific typology to figure out if new growth filled in empty spaces inside the city, expanded outward from the edges, or leaped far out into the countryside. A predictive computer model was then used to forecast future risks. The results show that built-up areas more than doubled, mostly through edge expansion where the city pushes outward into peri-urban zones. This rapid growth caused a heavy loss of vegetation and farm land, which makes the area more vulnerable to flooding and urban heat islands. If current trends continue, outward sprawl will keep threatening local ecosystem services and critical infrastructure. The study gives planners a useful digital framework for tracking urban growth.",
-   "caveats": [
-    "Vegetation health dynamics and flood or heat vulnerabilities are indicated by NDVI drops, not direct measurements of flood depth or temperature.",
-    "Projections rely on a business-as-usual scenario."
-   ],
-   "jargon": [
-    {
-     "term": "Google Earth Engine",
-     "definition": "A cloud-based platform for analyzing petabytes of satellite imagery and geospatial datasets."
-    },
-    {
-     "term": "NDVI",
-     "definition": "Normalized Difference Vegetation Index; a satellite measure used to assess plant health and greenness."
-    },
-    {
-     "term": "Cellular Automata-Markov",
-     "definition": "A hybrid computer model used to simulate and predict future land-cover changes over time."
-    },
-    {
-     "term": "Leapfrog development",
-     "definition": "A pattern of urban sprawl where new development jumps far past existing built-up areas into open land."
-    }
-   ],
-   "fit": "Connects Global South urban sprawl, land-cover change, and peri-urban agricultural loss relevant to environmental planning."
-  },
-  "thesis": {
-   "why": "It shows how rapid Global South urban expansion consumes peri-urban agriculture and alters vegetation health, mirroring pressures seen in rapidly developing cities.",
-   "action": "Check how they validated the future land-cover change projections.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does a drop in mean NDVI directly prove increased vulnerability to urban flooding and heat islands?",
-   "evidence": "The abstract claims that a decline in mean NDVI in peri-urban zones indicates increased vulnerability to urban flooding and heat islands.",
-   "limit": "The abstract does not provide direct hydrological or thermal measurements to prove actual flood events or temperature increases.",
-   "check": "Verify if the paper includes direct validation data for flood and heat risks alongside the vegetation index drops."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.64388/ire1726765",
-   "doi": "https://doi.org/10.64388/ire1726765",
-   "venue": "Iconic Research and Engineering Journals",
-   "date": "2026-12-14",
-   "authors": [
-    "Oyewole Citrat Abisoye",
-    "Aderemi Ojo"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252065241",
-  "title": "Nature-based solutions for coastal adaptation and climate transition in the Global South: a systematic review of the Brazilian case",
-  "headline": "Review on nature-based solutions in Brazilian cities",
-  "bullets": [
-   "Reviewed literature on nature-based solutions in Brazilian coastal cities.",
-   "Found uneven study distribution and strong governance challenges.",
-   "Argues for better integration of environmental policy and urban planning."
-  ],
-  "plain": {
-   "question": "How are nature-based solutions used in Brazilian coastal cities?",
-   "method": "A systematic review of academic and grey literature following standard guidelines.",
-   "finding": "Studies are unevenly spread, and projects face major governance and political hurdles.",
-   "why": "Helps cities adapt to climate change more fairly and effectively."
-  },
-  "full": {
-   "explainer": "This paper looks at how nature-based solutions are used to tackle climate change in vulnerable coastal regions of the Global South, focusing specifically on Brazil. The authors carried out a systematic review of existing research and reports to see how these environmental projects are carried out, where they are located, and what challenges they face. The results show that studies are unevenly spread across the country, clustering mostly in wealthier southern and southeastern regions, which highlights underlying social and economic inequalities. While ecosystem services are a popular concept, the actual projects are often small-scale efforts that help communities adapt to climate change. However, putting these ideas into practice is difficult due to poor political support, weak institutional teamwork, and conflicts over land use and housing. The paper also notes that traditional knowledge is important but rarely used in formal planning. Ultimately, the authors argue that successful climate adaptation requires blending environmental policies with urban planning and involving local communities more deeply.",
-   "caveats": [
-    "Geographically limited to Brazil's coastal cities.",
-    "Not stated whether findings apply to inland or arid Global South cities."
-   ],
-   "jargon": [
-    {
-     "term": "Nature-based solutions",
-     "definition": "Actions that protect, sustainably manage, and restore natural ecosystems to address societal challenges."
-    },
-    {
-     "term": "Systematic review",
-     "definition": "A structured and transparent method to gather and analyze all available studies on a specific topic."
-    },
-    {
-     "term": "Traditional Ecological Knowledge",
-     "definition": "A cumulative body of knowledge about the environment rooted in indigenous and local communities."
-    }
-   ],
-   "fit": "Provides a Global South perspective on environmental planning challenges, governance issues, and integrating nature into urban areas."
-  },
-  "thesis": {
-   "why": "It addresses urban environmental planning and governance challenges in the Global South, echoing the student's broader contextual themes.",
-   "action": "Check how their governance findings compare to data-scarce or conflict settings like Kabul.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Can findings from Brazilian coastal cities apply to semi-arid, conflict-affected cities like Kabul?",
-   "evidence": "The abstract focuses exclusively on vulnerable coastal regions in Brazil and their specific socio-economic inequalities.",
-   "limit": "It is not established whether these specific governance constraints apply outside coastal Brazil or in data-scarce settings.",
-   "check": "Verify if the full paper discusses transferability of its governance lessons to different types of Global South cities."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1007/s10113-026-02745-1",
-   "doi": "https://doi.org/10.1007/s10113-026-02745-1",
-   "venue": "Regional Environmental Change",
-   "date": "2026-12-14",
-   "authors": [
-    "Nicholas Beloso",
-    "Israa Hanafi Mahmoud",
-    "Angioletta Voghera"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252081470",
-  "title": "Infrastructure and Service Delivery as driving Factors for Rural-Urban Linkage and Peri-Urban Land Use Conversion: Evidence from Jinka, South Ethiopia",
-  "headline": "Roads drive town growth in South Ethiopia",
-  "bullets": [
-   "Used open data and spatial regression models in Jinka.",
-   "Found built-up expansion was driven by baseline built-up area and roads.",
-   "Helps measure rural-urban links and land conversion in data-scarce regions."
-  ],
-  "plain": {
-   "question": "How do basic infrastructure and services affect town growth and rural land loss in a small African town?",
-   "method": "Used open maps and satellite data from 2015 to 2025 to measure town expansion and rural land loss in Jinka, Ethiopia.",
-   "finding": "Town growth consumed rural vegetation and cropland, and was driven by existing buildings and nearby roads.",
-   "why": "It shows how to track town growth and land change using open data in places with little official information."
-  },
-  "full": {
-   "explainer": "This study looks at how small towns grow and affect surrounding rural areas in data-scarce regions, focusing on Jinka in South Ethiopia. Because underlying flows between towns and rural areas are hard to measure, the researchers used open-source satellite data and maps to track changes from 2015 to 2025. They examined how baseline infrastructure and services predicted subsequent town expansion and night-time light growth. Using distance rings and advanced spatial statistical models, they found that Jinka's built-up area grew significantly, consuming rural vegetation and cropland, mostly within a few kilometers of the town core. Spatial models showed that town expansion was driven by existing buildings and proximity to roads, while service diversity boosted night-time light growth. This work offers a practical way to quantify land-cover conversion and rural-urban linkages using open data.",
-   "caveats": [
-    "Service provision was not a significant factor for built-up expansion.",
-    "Data-scarce region context means underlying flows are not directly observable."
-   ],
-   "jargon": [
-    {
-     "term": "Global Human Settlement Layer",
-     "definition": "A dataset providing spatial information about human presence and built-up areas."
-    },
-    {
-     "term": "ESA WorldCover",
-     "definition": "A global land cover map product derived from satellite data."
-    },
-    {
-     "term": "Spatial error model",
-     "definition": "A statistical model that accounts for spatial correlation in the error terms."
-    },
-    {
-     "term": "Spatial lag model",
-     "definition": "A statistical model that includes a spatial weights matrix of the dependent variable."
-    }
-   ],
-   "fit": "Connects to Global South urban contexts, land-cover change, and spatial modeling using open-source geospatial data."
-  },
-  "thesis": {
-   "why": "It demonstrates open-source spatial modeling and land-cover change analysis in a data-scarce Global South context, matching the student's methodological interests.",
-   "action": "Check how the authors handled spatial autocorrelation and data-scarce validation steps.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does proximity to roads cause town expansion, or do towns simply grow outward along pre-existing infrastructure corridors?",
-   "evidence": "The abstract states that spatial error models showed built-up expansion was driven by baseline built-up area and proximity to a classified road.",
-   "limit": "The abstract relies on observational spatial regression, which cannot fully prove a causal effect of road placement versus other unobserved regional dynamics.",
-   "check": "Verify whether the full paper discusses potential endogeneity between road placement and urban growth."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.21203/rs.3.rs-10972630/v1",
-   "doi": "https://doi.org/10.21203/rs.3.rs-10972630/v1",
-   "venue": "Research Square",
-   "date": "2026-12-14",
-   "authors": [
-    "Afrasse Abate Deriz",
-    "Abenezer Wakuma Kitila",
-    "Solomon Asfaw Beza",
-    "Siyoum Girma Muleta"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7251577596",
-  "title": "Who Can Afford to Fail? Logics of Urban Resilience and Uneven Geographies of Experimentation",
-  "headline": "Urban resilience depends on local institutional capacities.",
-  "bullets": [
-   "Reviewed resilience frameworks and case studies across 17 cities using qualitative methods.",
-   "Found four recurring resilience logics and showed they require strong fiscal and legal spaces.",
-   "Shows resilience is context-dependent, challenging universally transferable policy models."
-  ],
-  "plain": {
-   "question": "How do cities put urban resilience ideas into practice and what makes these plans succeed or fail?",
-   "method": "The study used expert questionnaires, project documents, and published studies across 17 cities.",
-   "finding": "Cities with money and stable rules can adapt resilience plans, while weaker cities rely on temporary pilots.",
-   "why": "It proves that resilience policies cannot simply be copied from one city and pasted into another."
-  },
-  "full": {
-   "explainer": "This paper looks at how cities try to become resilient to disasters, climate change, and other shocks. The author reviews different theories and looks at 17 cities worldwide, with a strong focus on the Global South. By analyzing expert questionnaires, project documents, and other studies, the research finds four main approaches to resilience: disaster and infrastructure, governance, climate and nature-based, and preparedness. However, the study shows a major problem. These modern resilience strategies rely heavily on trial and error, learning over time, and flexible management. These processes only work well if a city has enough money, stable institutions, good data systems, strong laws, and social safety nets. In places where these supports are missing, local governments often have to rely on short-term pilot projects funded by outsiders or single huge megaprojects that do not create real, lasting change. Ultimately, the paper concludes that urban resilience is not a one-size-fits-all policy that can be moved easily from city to city; it depends heavily on local conditions.",
-   "caveats": [
-    "The study focuses mainly on mainstream resilience discourse and formal programs.",
-    "It relies on a qualitative-comparative design across 17 cities using questionnaires, documents, and published studies."
-   ],
-   "jargon": [
-    {
-     "term": "urban resilience",
-     "definition": "The capacity of cities to withstand, absorb, and recover from various shocks and stresses."
-    },
-    {
-     "term": "adaptive governance",
-     "definition": "A flexible system of decision-making that allows institutions to learn and adjust over time."
-    },
-    {
-     "term": "nature-based resilience",
-     "definition": "Resilience strategies that use natural systems and ecological features to handle environmental risks."
-    },
-    {
-     "term": "fiscal space",
-     "definition": "The financial room a government has to spend money on public programs without risking debt."
-    }
-   ],
-   "fit": "It connects by examining how governance, funding, and institutional capacities shape urban environmental and resilience planning."
-  },
-  "thesis": {
-   "why": "It shows that formal environmental plans require institutional stability and funding, which helps explain governance challenges in data-scarce and conflict settings.",
-   "action": "Check how the paper defines institutional capacity constraints in Global South cities.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do informal settlements manage resilience when formal institutional and fiscal capacities are absent?",
-   "evidence": "The abstract notes that dominant approaches require fiscal space, legal frameworks, and safety nets, but mentions that it focuses on formal programmes and mainstream discourse.",
-   "limit": "The abstract does not provide specific empirical evidence on how informal communities build or enact resilience without formal state support.",
-   "check": "Verify whether the full text discusses how informal settlements or marginalized areas cope outside of formal municipal projects."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.3390/land15122449",
-   "doi": "https://doi.org/10.3390/land15122449",
-   "venue": "Land",
-   "date": "2026-12-14",
-   "authors": [
-    "Gül Tuçaltan",
-    "Nebojša Čamprag"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7251829134",
-  "title": "Patch metrics and ecosystem service variability across a strategic water source basin: insights from geographically varying regression",
-  "headline": "Landscape patterns shape carbon and soil retention locally",
-  "bullets": [
-   "Used GIS, InVEST, and GTWR to link patch metrics to ecosystem services across 20 sub-basins.",
-   "Found that landscape fragmentation negatively affects carbon storage and soil retention.",
-   "Shows local variations that basin-wide averages hide, guiding spatial screening."
-  ],
-  "plain": {
-   "question": "How do landscape patterns relate to carbon storage, soil retention, and water yield in a water source region?",
-   "method": "Used maps, computer tools, and local regression models to study 20 sub-basins over two years.",
-   "finding": "Landscape fragmentation generally hurts carbon and soil retention, but effects vary greatly by location.",
-   "why": "Helps planners see that regional averages hide local differences, improving environmental planning."
-  },
-  "full": {
-   "explainer": "This study looks at how landscape patterns—the arrangement and size of natural patches of land—relate to important ecosystem services in a major water source region in central China. The researchers used remote sensing, geographic software, the InVEST toolset, and a special local regression model to study 20 sub-basins in 2010 and 2020. They examined carbon storage, soil retention, and water yield. The water yield model had errors and was left out. For carbon and soil retention, they found that landscape fragmentation generally had negative effects. However, the study's most important lesson is that local relationships change across space. For instance, a landscape measure called COHESion was positive in half the sub-basins and negative in the other half. This proves that looking only at basin-wide averages hides important local patterns. The authors caution that these findings are meant for local screening rather than universal management rules.",
-   "caveats": [
-    "The water-yield model showed overfitting and was excluded from interpretation.",
-    "Findings apply specifically to the 20 Danjiangkou sub-basins and 2010/2020 snapshots.",
-    "Local coefficients reversed sign, meaning basin-wide averages conceal contrasting patterns."
-   ],
-   "jargon": [
-    {
-     "term": "Patch metrics",
-     "definition": "Measurements describing the spatial configuration and structure of landscape patches."
-    },
-    {
-     "term": "GTWR",
-     "definition": "Geographically and temporally weighted regression, a model accounting for space and time variations."
-    },
-    {
-     "term": "InVEST suite",
-     "definition": "A software suite used to map and value the goods and services from nature."
-    },
-    {
-     "term": "Overfitting",
-     "definition": "When a statistical model describes random error or noise instead of the actual relationship."
-    }
-   ],
-   "fit": "Demonstrates spatial statistical modelling and local variability in ecosystem services, relevant to spatial planning and service mapping."
-  },
-  "thesis": {
-   "why": "It applies spatial regression and landscape metrics to evaluate ecosystem services, aligning with spatial modeling methods.",
-   "action": "Check how the authors handled model overfitting in the excluded water-yield model.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Why should local regression models be trusted when water-yield models failed with overfitting?",
-   "evidence": "The abstract notes the water-yield model showed overfitting signatures and was excluded, while carbon and soil-retention models passed screening.",
-   "limit": "The abstract does not explain the full ecological mechanisms driving the reversed sign coefficients in different sub-basins.",
-   "check": "Verify why the water-yield model overfit and how GTWR diagnostics were evaluated."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.3389/ffgc.2026.1994014",
-   "doi": "https://doi.org/10.3389/ffgc.2026.1994014",
-   "venue": "Frontiers in Forests and Global Change",
-   "date": "2026-12-14",
-   "authors": [
-    "Kun Sun",
-    "Zhiqiang Yu",
-    "Bojun Ma",
-    "Wenjie Zhang"
-   ],
-   "n_authors": 4,
    "open_access": true,
    "basis": "abstract"
   }

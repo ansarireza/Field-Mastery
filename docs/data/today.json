@@ -1,407 +1,70 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "summary": [
-  "Studies investigate ecosystem services, planning shifts, and digital twins.",
-  "Research covers farming biodiversity loss, carbon storage, and solar power."
+  "Today's papers explore urban expansion, landscape changes, and environmental planning.",
+  "Research covers waste governance, energy poverty, and ecosystem services in various regions."
  ],
  "items": [
   {
-   "id": "W7253917287",
-   "title": "Orman Amenajman Planlamasında Paradigma Değişimi: Küresel Gelişmelerin Türkiye Ormanlarının Planlanmasına Yansımaları",
-   "headline": "Shift in Forest Planning Toward Ecosystems and Digital Twins",
+   "id": "W7253994657",
+   "title": "A methodological proposal for the territorial diagnosis of an arid peri-urban area in the face of urban sprawl in San Juan, Argentina",
+   "headline": "Method for assessing urban sprawl in arid peri-urban areas",
    "bullets": [
-    "Evaluated the shift from timber-focused to multi-purpose forest planning.",
-    "Found current systems lack data integration and risk management tools.",
-    "Proposed Digital Twin-based Forest Management Planning for dynamic updates."
+    "Proposed a method to assess environmental sensitivity in an arid peri-urban territory",
+    "Evaluated contrasting urban expansion scenarios (diffuse versus compact)",
+    "Helps improve urban planning criteria for sustainability in arid regions"
    ],
    "plain": {
-    "question": "How should forest management planning change to meet modern needs?",
-    "method": "The study reviews global and local trends in planning techniques and decision systems.",
-    "finding": "Old methods focus too much on wood and fail to handle risks or changing conditions well.",
-    "why": "A new digital planning system is needed to keep forests healthy and useful over time."
+    "question": "How can we study the environmental impacts of city growth on farm and natural lands in dry areas?",
+    "method": "The authors created a way to combine spatial and ecological tools with models of urban growth.",
+    "finding": "They proposed a method to test different city expansion styles, like spread-out or tight growth.",
+    "why": "It helps make better planning rules to protect nature and services when cities grow in dry places."
    },
    "full": {
-    "explainer": "Forest planning is changing around the world. In the past, plans mainly focused on cutting wood. Now, they must consider many things at once, like nature, biodiversity, climate change, and human needs. This paper looks at how planning has evolved from simple wood production to complex ecosystem management. The authors find that current planning tools have big limits. They struggle with combining data, ongoing monitoring, economic analysis, and handling risks like climate change. To fix this, the study proposes a brand new approach called Digital Twin-based Forest Management Planning. This new idea combines real-time data, ecosystem models, scenario testing, and decision tools into one system. By doing this, forest plans can be updated continuously. This helps managers make smart, flexible choices that adapt to changing environmental and social conditions.",
+    "explainer": "When cities grow outward into farming and natural lands, they change the landscape and harm the benefits we get from nature, known as ecosystem services. This happens a lot in areas outside cities, called peri-urban zones. To understand and fix this, the researchers propose a special way to study the environmental health of a dry region called the Pocito Department in San Juan, Argentina. Their approach brings together spatial and ecological analysis tools along with different models of how a city might grow. They look at two opposite futures: a spread-out, diffuse urban expansion and a tight, compact one. By doing this, the method aims to point out which areas and nature benefits are most at risk from building and development. Ultimately, using this approach can give local leaders better guidelines to make city planning much more sustainable, especially in dry and fragile regions.",
     "caveats": [
-     "Current systems have limits in data integration and risk inclusion.",
-     "Not stated: empirical testing results of the proposed Digital Twin system."
+     "Specific numerical results or final data values are not stated in the abstract",
+     "The paper presents a methodological proposal rather than a completed empirical assessment"
     ],
     "jargon": [
      {
-      "term": "Orman amenajman planlaması",
-      "definition": "Forest management planning, traditionally focused on regulating timber production."
+      "term": "peri-urban",
+      "definition": "The transition zone where urban and rural areas meet."
      },
      {
-      "term": "Dijital İkiz",
-      "definition": "Digital Twin: A virtual model integrated with real-time data flows and ecosystem models."
+      "term": "ecosystem services",
+      "definition": "The benefits that humans freely gain from a healthy natural environment."
      },
      {
-      "term": "Ekosistem tabanlı planlama",
-      "definition": "Ecosystem-based planning that handles ecosystem services and biodiversity together."
+      "term": "territorial diagnosis",
+      "definition": "An evaluation of the physical and environmental conditions of a specific geographic area."
      }
     ],
-    "fit": "Connects via dynamic ecosystem planning, scenario analysis, and adaptive frameworks relevant to environmental planning and modeling."
+    "fit": "It shares methods like scenario comparison and addresses urban expansion challenges in arid Global South contexts."
    },
    "thesis": {
-    "why": "Links to environmental planning and scenario comparisons by offering a dynamic architecture for ecosystem services and adaptive management.",
-    "action": "Check how the proposed digital twin integrates spatial models and scenario analysis.",
+    "why": "It tests scenario comparisons and urban expansion impacts in an arid setting, offering a parallel to arid, growing cities in the Global South.",
+    "action": "Check how they modeled diffuse versus compact scenarios for applicability to Kabul's spatial growth.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How does the proposed Digital Twin architecture handle data-scarce settings?",
-    "evidence": "The abstract proposes a digital twin architecture integrating continuous data flows and models, but notes existing systems lack data integration.",
-    "limit": "The abstract does not provide empirical tests or implementation results for the proposed Digital Twin framework.",
-    "check": "Verify if the proposed architecture is tested in data-scarce or conflict-affected contexts."
+    "question": "How does the proposed method validate the accuracy of its territorial and scenario models?",
+    "evidence": "The abstract mentions integrating spatial tools and territorial models under contrasting scenarios but gives no details on validation steps.",
+    "limit": "We cannot establish whether the method was successfully implemented with real-world data or what specific metrics were used.",
+    "check": "Verify the exact spatial tools and validation metrics applied in the full paper."
    },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-   "source": {
-    "url": "https://doi.org/10.59751/agacorman.2067572",
-    "doi": "https://doi.org/10.59751/agacorman.2067572",
-    "venue": "Ağaç ve Orman",
-    "date": "2026-12-21",
-    "authors": [
-     "Emin Zeki Başkent"
-    ],
-    "n_authors": 1,
-    "open_access": false,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7253801496",
-   "title": "ADVANCING SPACEBORNE REMOTE SENSING FOR AGRO-SILVO-PASTORAL ECOSYSTEM ADAPTIVE MANAGEMENT",
-   "headline": "Hyperspectral sensors and AI improve ecosystem tracking",
-   "bullets": [
-    "Used spaceborne hyperspectral sensors and AI to track ecosystems",
-    "Hyperspectral data and advanced AI improved plant trait retrieval",
-    "Helps monitor ecosystem traits like nitrogen and carbon accurately"
-   ],
-   "plain": {
-    "question": "Can new satellite data and AI better measure plant and soil traits?",
-    "method": "Used new satellite imaging sensors and compared different computer learning models.",
-    "finding": "New satellite data combined with advanced computer models improved trait tracking.",
-    "why": "It helps manage ecosystems better using accurate data."
-   },
-   "full": {
-    "explainer": "Over the past twenty years, satellite technology has become vital for monitoring farming and natural lands. However, standard satellites often lack the detail needed to measure specific plant components like nitrogen or fiber. This study looks at the newest generation of high-detail satellite sensors, combined with advanced artificial intelligence and machine learning models, to see if they can solve this problem. The researcher tested these new tools across five different case studies, comparing them against older satellite types. The results show that combining high-detail satellite observations with modern computer models successfully improves the measurement of important ecosystem features, including plant productivity, biomass, soil carbon, and nutrient contents. Furthermore, advanced AI models performed very well without requiring complex setup, and hybrid models worked successfully when moving from lab tests to real satellite data.",
-    "caveats": [
-     "Scientific literature in this domain is still very limited due to data availability and complexity.",
-     "Not stated",
-     "Not stated"
-    ],
-    "jargon": [
-     {
-      "term": "Hyperspectral",
-      "definition": "Imaging that collects information across hundreds of narrow wavelength bands."
-     },
-     {
-      "term": "Biochemical traits",
-      "definition": "Chemical components of plants and soil, such as nitrogen and lignin."
-     },
-     {
-      "term": "Foundation models",
-      "definition": "Large-scale artificial intelligence models trained on broad data to perform many tasks."
-     },
-     {
-      "term": "Multispectral",
-      "definition": "Imaging that captures light in a few broad wavelength bands."
-     }
-    ],
-    "fit": "Connects via advanced remote sensing, spatial modelling, and machine learning methods useful for ecosystem service assessments."
-   },
-   "thesis": {
-    "why": "Provides advanced remote sensing and machine learning methods that can improve spatial modelling and land-cover assessments.",
-    "action": "Check the full paper for details on hybrid modeling frameworks and machine learning transferability.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How do these advanced AI and hyperspectral methods perform in data-scarce urban environments?",
-    "evidence": "The study evaluates methods across diverse ecosystems from field to global scale using sensors like EMIT, PRISMA, and EnMAP.",
-    "limit": "The abstract does not provide specific performance metrics for urban or semi-arid settings.",
-    "check": "Verify if the tested methods are applicable to fragmented urban land-covers and data-scarce regions."
-   },
-   "relevance": 3,
-   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-   "source": {
-    "url": "https://hdl.handle.net/2434/1279929",
-    "doi": null,
-    "venue": "Archivio Istituzionale della Ricerca (Universita Degli Studi Di Milano)",
-    "date": "2026-12-16",
-    "authors": [
-     "F.P. Fava",
-     "S.R. Pilu",
-     "R.I. Ceriani"
-    ],
-    "n_authors": 3,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7253833927",
-   "title": "Global Biodiversity Impacts of Agricultural Intensification Are Concentrated in a Few Crops and Regions: A Crop-Resolved Assessment (2000–2024)",
-   "headline": "Farming biodiversity loss concentrated in a few crops",
-   "bullets": [
-    "Used 25 years of data and species-loss factors to track global biodiversity impacts.",
-    "Found 85% of biodiversity increases occurred on 10% of agricultural land.",
-    "Targeting a few high-impact regions and crops can deliver major conservation gains."
-   ],
-   "plain": {
-    "question": "Which specific crops and places cause the most damage to global biodiversity through farming?",
-    "method": "Researchers combined 25 years of land-use data with crop management details and species loss rates.",
-    "finding": "Most global biodiversity loss from farming is concentrated in specific tropical regions and a few crops.",
-    "why": "This helps people design very focused conservation plans where they will do the most good."
-   },
-   "full": {
-    "explainer": "Land use is a major cause of global biodiversity loss, driven heavily by farming. However, until now, the exact contributions of different crops, regions, and land types had not been consistently measured over time. To solve this, researchers combined 25 years of high-resolution land-use data with information on how intensely crops are managed and how different ecoregions lose species. They estimated that farming potentially caused an additional 1.7 percent of species to be lost globally between 2000 and 2024. These losses were not spread evenly. Instead, they were heavily concentrated in tropical countries like Brazil and Indonesia, and driven mostly by high- and medium-intensity farming systems. In fact, 85 percent of the global increase in pressure happened on just 10 percent of agricultural land. A small group of crops, including oil palm, maize, and soy, caused nearly half of this increase. The results show that focusing protection efforts on a few high-impact areas can bring large global benefits.",
-    "caveats": [
-     "Results rely on estimated species-loss factors rather than direct field counts of every species.",
-     "The study focuses globally and does not detail local urban ecosystem services."
-    ],
-    "jargon": [
-     {
-      "term": "Agricultural intensification",
-      "definition": "Increasing the amount of inputs or production output per unit of agricultural land."
-     },
-     {
-      "term": "Ecoregion",
-      "definition": "A large area of land or water defined by its distinct climate, ecological features, and species."
-     },
-     {
-      "term": "Species-loss factors",
-      "definition": "Calculated metrics used to estimate the potential loss of species based on land-use changes."
-     }
-    ],
-    "fit": "Connects via land-cover change, spatial data integration, and understanding how human activities impact habitat quality and ecosystems."
-   },
-   "thesis": {
-    "why": "It shows how land-cover change and intensive management drive habitat loss, offering methods for tracking land-use pressures that parallel urban habitat quality assessments.",
-    "action": "Check how the authors modeled species-loss factors across regions to see if similar spatial metrics apply to urban habitat quality.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How do global agricultural species-loss models translate to local landscape configuration and habitat quality?",
-    "evidence": "The study uses ecoregion-specific species-loss factors applied to high-resolution land-use data over 25 years.",
-    "limit": "The abstract does not state how these global agricultural models apply to urban fringes or specific city ecosystems like Kabul.",
-    "check": "Verify if the data resolution and loss factors can be scaled down or adapted for urban and peri-urban land-cover assessments."
-   },
-   "relevance": 2,
+   "relevance": 4,
    "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1021/acs.est.6c14601",
-    "doi": "https://doi.org/10.1021/acs.est.6c14601",
-    "venue": "Environmental Science & Technology",
+    "url": "https://doi.org/10.30972/fac.3629684",
+    "doi": "https://doi.org/10.30972/fac.3629684",
+    "venue": "FACENA",
     "date": "2026-12-21",
     "authors": [
-     "Veronika Schlosser",
-     "Laura Scherer",
-     "Livia Cabernard"
-    ],
-    "n_authors": 3,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7253821791",
-   "title": "Scale Effects of Ecosystem Service Trade-Offs and Synergies in the Ji-Shaped Bend of the Yellow River",
-   "headline": "Scale and trade-offs of ecosystem services in China",
-   "bullets": [
-    "Used InVEST and statistics to map services across three spatial scales.",
-    "Found water yield synergies with food production, carbon, and soil.",
-    "Shows how spatial scale changes the measured trade-offs and inequality."
-   ],
-   "plain": {
-    "question": "How do nature's benefits trade off and change at different map sizes?",
-    "method": "Used computer models and data grids to measure nature benefits at three scales.",
-    "finding": "Water yield matched well with food and carbon, but habitat clashed with food.",
-    "why": "Helps planners see how scale affects environmental management choices."
-   },
-   "full": {
-    "explainer": "This paper looks at how different nature benefits, like water production, habitat quality, carbon storage, soil conservation, food production, and wind protection, relate to each other in a fragile region of China called the Ji-shaped Bend of the Yellow River. The researchers used computer models and data maps across five years from 2001 to 2020. They tested these relationships at three different map sizes: 5-kilometer grids, 10-kilometer grids, and whole counties. They found that water yield consistently worked well together with food, carbon, and soil conservation. However, habitat quality often clashed with food production and carbon storage. They also discovered that the size of the grid used to study these areas changes the results; for example, looking at things at a county level shows different trade-offs than looking at smaller grid cells. Finally, they found that differences within regions caused most of the inequality across the services.",
-    "caveats": [
-     "Not stated whether findings apply outside this specific study region.",
-     "Not stated how local-level policy interventions alter these trade-offs."
-    ],
-    "jargon": [
-     {
-      "term": "InVEST",
-      "definition": "A software suite used to map and value the goods and services from nature."
-     },
-     {
-      "term": "Ecosystem services",
-      "definition": "The direct and indirect contributions of ecosystems to human well-being."
-     },
-     {
-      "term": "Trade-offs",
-      "definition": "Situations where the increase in one ecosystem service results in the decrease of another."
-     },
-     {
-      "term": "Global Lee's L",
-      "definition": "A spatial statistical measure used to examine pairwise associations across areas."
-     }
-    ],
-    "fit": "Demonstrates scale effects and trade-off analysis using InVEST, relevant to spatial modeling and ecosystem service bundles."
-   },
-   "thesis": {
-    "why": "It models ecosystem services and tests scale effects using InVEST, helping the student understand spatial statistics, bundles, and trade-offs.",
-    "action": "Check how the authors handle spatial scale changes in their InVEST model outputs.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "Does changing the spatial grid scale fundamentally alter the ecological reality or just the statistical artifact?",
-    "evidence": "The abstract reports that four habitat quality pairs had higher shares of significant local trade-offs at grid scales than at the county scale, and windbreak pairs differed between 5 km and 10 km.",
-    "limit": "The abstract does not establish whether the observed trade-offs reflect actual ecological processes or are driven by modifiable areal unit problems in spatial statistics.",
-    "check": "Verify how spatial resolution choices alter the reliability of InVEST model outputs in the full text."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.3390/ijgi15120578",
-    "doi": "https://doi.org/10.3390/ijgi15120578",
-    "venue": "ISPRS International Journal of Geo-Information",
-    "date": "2026-12-20",
-    "authors": [
-     "Wenlong Yu",
-     "Chuang Wang",
-     "Donghui Shi",
-     "Zhenyang Li",
-     "Xiangyang Cao"
-    ],
-    "n_authors": 5,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7253878103",
-   "title": "Integrating Complementary Perspectives on Ecosystem Service–Human Well-Being Relationships to Inform Differentiated Management",
-   "headline": "Well-being rose while combined ecosystem services dipped",
-   "bullets": [
-    "Combined spatiotemporal, direct and indirect, and spatial analyses of ecosystem services and human…",
-    "Human well-being rose 170 percent while integrated ecosystem services fell slightly by 1.22 percent",
-    "Provides targeted management zones to balance ecological conservation with socioeconomic development"
-   ],
-   "plain": {
-    "question": "How do nature's benefits and human well-being connect over time and space?",
-    "method": "Studied changes in nature benefits and human well-being from 2005 to 2022 in a specific basin.",
-    "finding": "Human well-being greatly improved while integrated nature benefits dropped slightly.",
-    "why": "Helps leaders create better plans that protect nature while supporting people."
-   },
-   "full": {
-    "explainer": "Understanding how nature's benefits connect to human well-being helps balance conservation with economic development, but these links are often not studied together comprehensively. This paper looks at the Baiyangdian Basin from 2005 to 2022 to see how these factors change over time and space. The researchers found that while individual ecosystem services varied, human well-being improved dramatically by over 170 percent. In contrast, combined ecosystem services experienced a small decline of 1.22 percent. High scores for nature benefits were found mostly in mountain areas, while high well-being was concentrated in northern, eastern, and southern counties. The study also examined how different types of benefits directly or indirectly affect people. For example, provisioning services had a strong positive link to well-being, while cultural services showed no significant direct link. Based on how well-being and nature align across different zones, the authors suggest tailored management strategies, such as focusing on ecological enhancement where nature lags behind, to help regions balance ecological health with human development.",
-    "caveats": [
-     "Study area is the Baiyangdian Basin, so findings apply to similar regions",
-     "Not stated whether results apply directly to arid, conflict-affected, or informal urban areas"
-    ],
-    "jargon": [
-     {
-      "term": "Ecosystem services",
-      "definition": "The direct and indirect contributions of ecosystems to human well-being."
-     },
-     {
-      "term": "Coupling coordination degree",
-      "definition": "A metric measuring how harmoniously two or more systems interact and develop together."
-     },
-     {
-      "term": "Provisioning services",
-      "definition": "Products obtained from ecosystems, such as food, fresh water, wood, and fiber."
-     }
-    ],
-    "fit": "Connects by combining ecosystem services and human well-being assessments, offering scenario and spatial planning insights for management."
-   },
-   "thesis": {
-    "why": "It shows how to link ecosystem services with human well-being across space and time, offering integrated analysis methods relevant for environmental planning.",
-    "action": "Check the paper's specific spatial methods and zoning techniques to see if they apply to your study area.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How were the complex direct and indirect pathways between ecosystem services and well-being measured and separated?",
-    "evidence": "The abstract states that regulating services had a positive direct association offset by a negative indirect association through provisioning services.",
-    "limit": "The abstract does not explain the exact statistical equations or causal models used to isolate direct versus indirect pathways.",
-    "check": "Verify the statistical modelling approach used to determine direct, indirect, and total associations in the full paper."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.3390/land15122505",
-    "doi": "https://doi.org/10.3390/land15122505",
-    "venue": "Land",
-    "date": "2026-12-19",
-    "authors": [
-     "Bo Nan",
-     "Qingxin Zhang",
-     "Xianjin Zhang",
-     "Na Yao",
-     "Runhong Xu",
-     "Bo Li"
-    ],
-    "n_authors": 6,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7253428305",
-   "title": "Peri-urban livestock farming and land use governance in a South African secondary city’s municipal commonages",
-   "headline": "Livestock farming relies on informal governance rules",
-   "bullets": [
-    "Used interviews, document review, and field observations in a South African city.",
-    "Found commonages are managed via municipal discretion rather than formal planning.",
-    "Recognising peri-urban livestock is vital for inclusive urban governance."
-   ],
-   "plain": {
-    "question": "How is livestock farming on public municipal land governed in practice in a South African city?",
-    "method": "The study used interviews with farmers and officials, document checks, and field observations.",
-    "finding": "Land is managed through official complaints and flexible rules rather than clear planning laws.",
-    "why": "It shows farming is key for food and income, so rules must adapt to support urban farmers."
-   },
-   "full": {
-    "explainer": "This paper looks at how peri-urban livestock farming—raising animals on the edges of cities—is managed in Kimberley, a secondary city in South Africa. Animals provide critical food, income, and cultural value, acting as a safety net against unemployment. However, the land they graze on, called municipal commonages, is governed through fragmented and contradictory rules. By interviewing livestock farmers and municipal officials, reviewing policies, and observing the area, the researchers found that official planning instruments are rarely used. Instead, governance happens through municipal discretion, responses to complaints, and the adaptive practices of the farmers themselves. Because of insecure land rights, limited grazing space, and theft, farmers take on major risks and create their own collective rules. The authors call this \"experiential governance.\" They argue that farming on city edges is a normal part of urban life, not just a leftover rural habit. To improve planning, cities need to secure land rights and align different rules.",
-    "caveats": [
-     "Study is based on a single qualitative case study in Kimberley, South Africa.",
-     "Findings rely on interviews with 25 farmers and 4 municipal officials."
-    ],
-    "jargon": [
-     {
-      "term": "Municipal commonages",
-      "definition": "Public land owned by a local municipality used historically or practically for communal grazing."
-     },
-     {
-      "term": "Experiential governance",
-      "definition": "A mode of regulation where rules are learned and adapted from observed enforcement and practice."
-     },
-     {
-      "term": "Peri-urban",
-      "definition": "The transition zone where urban and rural land uses mix and interact at the edge of a city."
-     }
-    ],
-    "fit": "Connects to Global South urban contexts, informal land uses, and how governance shapes environmental practices in secondary cities."
-   },
-   "thesis": {
-    "why": "It illustrates how informal practices and institutional gaps shape land use in the Global South, offering a comparative perspective on peripheral urban areas.",
-    "action": "Check how the paper links informal land arrangements to wider municipal planning frameworks.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How can qualitative findings from a single city commonage inform broader planning models in other Global South contexts?",
-    "evidence": "The study relies on a single case study of Kimberley with 25 farmers and 4 officials, focusing on experiential governance.",
-    "limit": "It is not possible to establish whether these specific informal governance patterns apply broadly to other types of Global South cities.",
-    "check": "Verify how the qualitative themes were coded and validated across the 29 total interviews."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.21203/rs.3.rs-11650860/v1",
-    "doi": "https://doi.org/10.21203/rs.3.rs-11650860/v1",
-    "venue": "Research Square",
-    "date": "2026-12-20",
-    "authors": [
-     "Thendo Mafame",
-     "Manqhai Kraai",
-     "Pula Dlamini",
-     "Innocent Mugudamani"
+     "Nancy Verónica Marinero",
+     "Daniela Ríos",
+     "Noemí Viviana Fernández Maldonado",
+     "Stella Maris Giannoni"
     ],
     "n_authors": 4,
     "open_access": true,
@@ -409,65 +72,207 @@
    }
   },
   {
-   "id": "W7253861069",
-   "title": "The role of planning in sovereign urban developments: Actors and interests in Chinese large-scale urban developments in Lilongwe City, Malawi",
-   "headline": "Politics bypass planning in Chinese developments in Malawi",
+   "id": "W7253978013",
+   "title": "Exploring the research landscape of forest policy and economics via a citation network",
+   "headline": "Mapping the forest policy and economics research field",
    "bullets": [
-    "Examined statutory rules versus Chinese large developments using Lilongwe's stadium.",
-    "Found planning roles were severely constrained as official rules were bypassed for actors.",
-    "Shows that urban governance in the Global South is centralised and heavily negotiated."
+    "Analyzed a citation network of 77,001 papers centered on Forest Policy and Economics.",
+    "Found 12 communities split between Global North theory and Global South empirical data.",
+    "Connects forest policy to broader fields like ecosystem services and sustainability."
    ],
    "plain": {
-    "question": "How do laws and actors shape large Chinese urban building projects in Lilongwe, Malawi?",
-    "method": "The study used interviews with key people, newspaper articles, and official documents.",
-    "finding": "Planning rules were ignored because central government and Chinese investors pushed their own interests.",
-    "why": "It shows that urban planning in many African cities is driven by powerful, centralized negotiations."
+    "question": "What topics and groups make up the research field of forest policy and economics?",
+    "method": "The researchers studied a large network of citations linking 77,001 papers published up to early 2026.",
+    "finding": "The field splits into Global North theory work and Global South empirical work on forest loss.",
+    "why": "It shows how forest research connects to bigger global challenges like climate change."
    },
    "full": {
-    "explainer": "This paper looks at how different people and groups, including planners, politicians, and foreign investors, deal with urban planning laws in Malawi. The researchers studied the rules for urban planning in Lilongwe and compared them to how large Chinese building projects actually happen, using the Bingu National Stadium as a main case study. By reviewing documents, newspapers, and interviewing key people, the study asked how much formal planning laws actually affect these large projects. The findings reveal that when building the stadium, the official planning process was heavily restricted. The personal and political goals of the central government and Chinese investors took priority, and official planning steps were skipped completely. Overall, the paper demonstrates that big foreign investments in African cities are often decided through centralized deals rather than standard planning laws, showing how urban governance works across different levels of power in the Global South.",
+    "explainer": "This paper looks at what the research field of forest policy and economics actually covers by examining a massive citation network. Centered around a specific journal, the study analyzed 77,001 papers and over 891,000 citations collected between October 2025 and March 2026. The researchers found that the field is made up of 12 smaller communities. Geographically, the top contributors include China, the US, the EU, Germany, Brazil, and Finland, alongside leading organizations like Wageningen University and the Chinese Academy of Sciences. Interestingly, the study discovered that many of these smaller groups actually belong to larger external fields, such as sustainability transition, climate change, development studies, and ecosystem services. Furthermore, a clear divide emerged: research originating in the Global North tends to focus on theoretical concepts like resilience and governance, while Global South research is more empirical, focusing on forest loss, conservation, and conflicts. This highlights different ways knowledge is built across regions.",
     "caveats": [
-     "Focuses on a single case study of the Bingu National Stadium.",
-     "Relies on interviews, newspaper reviews, and document analysis.",
-     "Not stated whether findings apply to smaller-scale developments."
+     "Data collection was limited to the period between October 2025 and March 2026.",
+     "The analysis is centered primarily on the journal Forest Policy and Economics."
     ],
     "jargon": [
      {
-      "term": "Sovereign urban developments",
-      "definition": "Large building projects backed by national governments or foreign state actors."
+      "term": "citation network",
+      "definition": "A map showing how academic papers connect to each other through their reference lists."
      },
      {
-      "term": "Statutory frameworks",
-      "definition": "The official written laws and legal rules created by a government."
+      "term": "epistemic authority",
+      "definition": "The social standing or power that decides what counts as valid knowledge."
      },
      {
-      "term": "Transcalar",
-      "definition": "Involving multiple levels of governance, from local up to international."
+      "term": "socio-ecological systems",
+      "definition": "Integrated systems linking human societies and natural ecological environments together."
      }
     ],
-    "fit": "It connects by examining how environmental planning and urban development are shaped by powerful actors and governance in the Global South."
+    "fit": "Connects to Global South environmental planning, ecosystem services, and the structural split between North and South research approaches."
    },
    "thesis": {
-    "why": "It connects by highlighting how powerful actors bypass formal planning processes in the Global South, offering a governance perspective that can affect environmental planning.",
-    "action": "Check how the paper defines actor interests to see if environmental rules faced similar bypasses.",
+    "why": "It provides context on how ecosystem services and Global South research are framed and separated from Global North theory in academic literature.",
+    "action": "Check how the Global South community in this map addresses urban or peri-urban issues.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Does this study account for how environmental regulations were handled when planning rules were bypassed?",
-    "evidence": "The abstract states that planning processes were bypassed to secure the interests of the central government and Chinese investors for the stadium.",
-    "limit": "The abstract does not mention whether environmental assessments or ecosystem services were considered during these negotiations.",
-    "check": "Verify if the full paper discusses ecological impacts or environmental planning alongside the stadium development."
+    "question": "Does the citation network accurately represent the actual on-the-ground realities of the Global South?",
+    "evidence": "The abstract notes that the Global South community is structured around empirical data on forest loss, conservation, and conflicts.",
+    "limit": "The abstract does not show whether these citation patterns reflect actual environmental outcomes or just publication biases.",
+    "check": "Verify if the study's definition of Global South research includes local journals or only internationally indexed papers."
    },
    "relevance": 3,
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+   "source": {
+    "url": "https://doi.org/10.1016/j.forpol.2026.103985",
+    "doi": "https://doi.org/10.1016/j.forpol.2026.103985",
+    "venue": "Forest Policy and Economics",
+    "date": "2026-12-22",
+    "authors": [
+     "Marko Lovrić",
+     "Ivana Živojinović",
+     "Blas Mola",
+     "Dijana Vuletić",
+     "Radek Rinn",
+     "Sabaheta Ramcilovic‐Suominen"
+    ],
+    "n_authors": 12,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253958035",
+   "title": "Converging climatic and anthropogenic drivers of oasis ecosystem degradation and nature-based solutions in the Aïr Massif, Agadez, Niger",
+   "headline": "Oasis ecosystems show varied changes and solutions in Niger",
+   "bullets": [
+    "Combined satellite analysis and community interviews to study oasis changes in Niger.",
+    "Found different landscape changes, with some areas improving and others degrading.",
+    "Identified community-based nature approaches to protect and restore dryland ecosystems."
+   ],
+   "plain": {
+    "question": "How are climate and human actions changing mountain oases in the Sahara, and how can people respond?",
+    "method": "Used satellite images, maps, and group interviews with local people in Niger from 2017 to 2024.",
+    "finding": "Oasis areas changed differently; some lost plants and moisture while others gained them.",
+    "why": "Helps communities and planners protect vital water, food, and nature in dry regions."
+   },
+   "full": {
+    "explainer": "This paper looks at how mountain oases in the Sahara Desert of Niger are changing due to both weather shifts and human activities. The researchers studied the Agadez region from 2017 to 2024 by combining satellite images with interviews and discussions involving local people. They found that different oases experienced very different changes. For example, one site showed declines in plant health and moisture with more bare soil, while another site actually showed increases in vegetation and moisture. Overall, changes were not uniform everywhere. Through group discussions, the local people also pointed out ways to manage and protect these areas. These community-based ideas include protecting ecosystems, restoring them, managing them sustainably, and improving local governance and knowledge. The authors suggest that combining ecological monitoring and local knowledge into planning can help make dryland communities more resilient.",
+    "caveats": [
+     "The study only looks at specific oasis landscapes in northern Niger.",
+     "Not stated whether these exact findings apply to urban environments like Kabul."
+    ],
+    "jargon": [
+     {
+      "term": "Ecotones",
+      "definition": "Transition areas between different ecological communities or landscapes."
+     },
+     {
+      "term": "Satellite embeddings",
+      "definition": "Advanced numerical representations of satellite data used for machine learning and analysis."
+     },
+     {
+      "term": "Spectral indices",
+      "definition": "Mathematical combinations of light wavelengths from satellite images to measure plant health or soil."
+     },
+     {
+      "term": "Nature-based solutions",
+      "definition": "Actions to protect, sustainably manage, and restore natural ecosystems to address societal challenges."
+     }
+    ],
+    "fit": "Shows land-cover change, remote sensing, and community management in a dryland Global South setting, aligning with environmental planning."
+   },
+   "thesis": {
+    "why": "It uses remote sensing and landscape change analysis in a dryland setting, which relates to land-cover change methods.",
+    "action": "Check how they integrated satellite probabilities with community interviews for multi-source data use.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do local participatory responses translate into measurable improvements in ecosystem services?",
+    "evidence": "The abstract lists community-based nature approaches like restoration and governance, but does not measure their actual ecological outcomes.",
+    "limit": "It is not established whether the proposed community management strategies successfully reversed ecosystem degradation.",
+    "check": "Verify how the study linked qualitative community interviews with quantitative remote sensing trends."
+   },
+   "relevance": 3,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "source": {
+    "url": "https://doi.org/10.1016/j.heliyon.2026.e45927",
+    "doi": "https://doi.org/10.1016/j.heliyon.2026.e45927",
+    "venue": "Heliyon",
+    "date": "2026-12-22",
+    "authors": [
+     "Hassane Yacoudima Abba Oumarou",
+     "Isimemen Osemwegie",
+     "Itohan‐Osa Abu",
+     "Inza Koné",
+     "Tidjani Adamou Didier"
+    ],
+    "n_authors": 5,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253861392",
+   "title": "Land use/land cover change, ecosystem service value and landscape-based ecological vulnerability of the Apoi Creek Forests Ramsar Wetlands, Niger Delta, Nigeria (1987–2022)",
+   "headline": "Wetland ecosystem value sustained despite forest loss",
+   "bullets": [
+    "Analyzed LULC change, ecosystem service value, and vulnerability from 1987 to 2022 using Landsat.",
+    "Found vegetation declined while total ecosystem service value slightly increased due to wetlands.",
+    "Demonstrates how dominant wetland classes can sustain total ecological value despite local losses."
+   ],
+   "plain": {
+    "question": "How did land use and ecological value change in a Nigerian wetland over time?",
+    "method": "The researchers classified satellite images from 1987 to 2022 and calculated ecosystem values.",
+    "finding": "Vegetation shrank and bare soil grew, but overall ecosystem value slightly increased.",
+    "why": "It shows that protecting the main wetland class can help maintain overall ecological benefits."
+   },
+   "full": {
+    "explainer": "Researchers studied the Apoi Creek Forests Ramsar site, a protected wetland in Nigeria's Niger Delta, to see how land use, ecosystem service values, and ecological vulnerability changed between 1987 and 2022. Using Landsat satellite imagery, they tracked changes across six land categories over four time periods. They estimated the economic value of the nature provided using two different sets of monetary values and tested their results by changing those numbers by fifty percent. They also created a vulnerability index using measures like water and vegetation loss. The results showed that while vegetation decreased and bare soil and farmland increased, the total economic value of the ecosystem's services actually rose slightly. This happened mainly because the wetland class dominated the area and contributed the vast majority of the total value, proving that the wetland's strong presence kept overall values stable despite losses in other areas like forest cover.",
+    "caveats": [
+     "Not stated whether changes were driven by specific human activities or climate factors.",
+     "Not stated how local communities actually use or access these ecosystem services."
+    ],
+    "jargon": [
+     {
+      "term": "Ramsar Wetlands",
+      "definition": "Important wetlands protected internationally for their ecological and environmental value."
+     },
+     {
+      "term": "Benefit transfer",
+      "definition": "Using existing economic values from other studies to estimate value for a new area."
+     },
+     {
+      "term": "Sensitivity analysis",
+      "definition": "Testing how much the final results change when input numbers are intentionally altered."
+     },
+     {
+      "term": "Ecosystem service value",
+      "definition": "The estimated monetary worth of benefits that natural environments provide to people."
+     }
+    ],
+    "fit": "Provides a Global South case study on land-cover change, ecosystem service valuation methods, and ecological vulnerability assessment."
+   },
+   "thesis": {
+    "why": "It applies land-cover change and ecosystem service valuation methods in the Global South, offering a parallel framework for assessing environmental changes.",
+    "action": "Check how they performed the benefit transfer and sensitivity analysis for valuation.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "How can total ecosystem service value increase while vegetation and forests decline?",
+    "evidence": "The abstract states vegetation declined by 1,215.7 ha while total ESV increased slightly under both global and modified coefficients.",
+    "limit": "The abstract does not explain the exact economic weighting formulas or how specific service categories moved individually.",
+    "check": "Verify how individual ecosystem services changed rather than just the aggregated monetary total."
+   },
+   "relevance": 4,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.21861/hgg.2026.88.02.06",
-    "doi": "https://doi.org/10.21861/hgg.2026.88.02.06",
-    "venue": "Hrvatski geografski glasnik/Croatian Geographical Bulletin",
+    "url": "https://doi.org/10.21203/rs.3.rs-11981826/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-11981826/v1",
+    "venue": "Research Square",
     "date": "2026-12-21",
     "authors": [
-     "Lisa Njanji",
-     "Evance Mwathunga",
-     "Jennifer Robinson"
+     "Johnson Adedeji Olusola",
+     "Olusola Onyema Agnes",
+     "Olufemi Olusegun Awotoye"
     ],
     "n_authors": 3,
     "open_access": true,
@@ -475,134 +280,335 @@
    }
   },
   {
-   "id": "W7253899338",
-   "title": "Comparative Assessment of Above-Ground Carbon Sequestration Potential of Selected Tree Species in the Main Campus of Usmanu Danfodiyo University, Sokoto",
-   "headline": "Mangifera indica stores the most carbon among four trees",
+   "id": "W7253859023",
+   "title": "Social vulnerability, energy poverty, and household coping strategies during urban heatwaves in Pakistan",
+   "headline": "Energy poverty limits urban heat coping in Pakistan",
    "bullets": [
-    "Measured DBH and height of four tree species to calculate biomass and carbon stock.",
-    "Mangifera indica had the highest carbon storage; Eucalyptus camaldulensis had the lowest.",
-    "Supports prioritizing high-biomass species for greening and climate mitigation."
+    "Surveyed 400 households in the Islamabad-Rawalpindi area during peak summer heatwaves.",
+    "Found low-income groups rely on basic behavioral adjustments due to high power costs.",
+    "Informs urban policy and United Nations goals on inequality, cities, and climate."
    ],
    "plain": {
-    "question": "How much carbon do different tree types hold on a Nigerian university campus?",
-    "method": "Measured the trunk size and height of four tree types without cutting them down.",
-    "finding": "Mangifera indica held the most carbon, while Eucalyptus camaldulensis held the least.",
-    "why": "It helps us choose the best trees to plant for fighting climate change in dry areas."
+    "question": "How do poor households in Pakistani cities cope with extreme summer heatwaves?",
+    "method": "A survey of 400 urban and peri-urban households in Pakistan using statistical analysis.",
+    "finding": "Poor families use cheap tricks like water and wet cloths because they cannot afford power.",
+    "why": "It helps shape better social policies and heat plans to protect vulnerable people."
    },
    "full": {
-    "explainer": "Researchers wanted to find out how much carbon four common tree types store above the ground. They worked on a university campus in Nigeria, which has a semi-arid environment. Instead of cutting the trees down, the team used a field-based method. They measured each tree's height and trunk diameter at breast height. They used these measurements to calculate the above-ground biomass for each tree. Then, they converted that biomass into carbon stock and carbon dioxide equivalent values using standard conversion factors. The results showed clear differences among the species. Mangifera indica stored the most carbon, followed by Terminalia mantaly and Azadirachta indica. Eucalyptus camaldulensis stored the least amount of carbon. These findings show that tree species differ greatly in their carbon storage abilities. This information is useful for campus greening projects and climate change strategies in dry regions because it helps planners choose which tree species can store the most carbon.",
+    "explainer": "Extreme summer heatwaves are becoming worse in South Asian cities, creating health risks for poor people. While climate stress is known, there is little data on how household energy poverty and housing quality shape heat coping strategies in rapidly urbanizing Pakistani cities. This study looks at heat exposure and coping strategies in the Islamabad-Rawalpindi metropolitan region. It used a survey of 400 households to see how income, outdoor work, building materials, and electricity costs affect indoor comfort. Statistical tests and regression modeling found key predictors of heat distress and cooling deprivation. The results show that low-income households use low-cost behavioral tricks, such as drinking water, using wet cloths, and changing daily routines. They face structural barriers to active cooling because of high electricity bills and frequent power outages. By turning these vulnerability patterns into urban policies, passive cooling subsidies, and heat action plans, the research supports United Nations Sustainable Development Goals on inequality, sustainable cities, and climate action.",
     "caveats": [
-     "Only four tree species were tested.",
-     "The study only looked at above-ground carbon storage.",
-     "Not stated whether underground roots or soil carbon were measured."
+     "Sample is limited to 400 households in the Islamabad-Rawalpindi region.",
+     "Focuses on quantitative survey data without extensive qualitative interviews."
     ],
     "jargon": [
      {
-      "term": "Above-Ground Biomass",
-      "definition": "The total mass of living organic matter found above the soil, such as stems, branches, and leaves."
+      "term": "Energy poverty",
+      "definition": "The lack of access to affordable, reliable, and modern energy services."
      },
      {
-      "term": "Carbon Sequestration",
-      "definition": "The process of capturing and storing carbon dioxide from the atmosphere."
-     },
-     {
-      "term": "Diameter at Breast Height",
-      "definition": "The standard measurement of a tree's trunk diameter taken at chest height."
+      "term": "Cross-sectional quantitative survey",
+      "definition": "A research method collecting numerical data from a population at a single point in time."
      }
     ],
-    "fit": "It shows how specific tree species store carbon in a semi-arid setting, relating to urban nature and climate mitigation."
+    "fit": "Connects to Global South urban vulnerability, household thermal comfort, and planning in data-scarce and semi-arid contexts."
    },
    "thesis": {
-    "why": "It evaluates urban nature and tree benefits in a semi-arid context, which relates to green infrastructure performance in dry settings like Kabul.",
-    "action": "Check how species-level carbon data is integrated into broader urban ecosystem service models.",
+    "why": "It links socioeconomic vulnerability and infrastructure constraints to urban heat adaptation, matching the student's focus on human benefits in the Global South.",
+    "action": "Check how the study measures cooling deprivation and whether it links to urban green space.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Can findings from a specific campus tree sample be generalized to wider urban forestry planning?",
-    "evidence": "The study measured only four tree species within a single university campus in Sokoto, Nigeria.",
-    "limit": "It cannot establish broader city-wide ecosystem service delivery or spatial configuration effects.",
-    "check": "Verify if the study accounts for tree age, health, and local planting density variations."
+    "question": "Does the study account for the role of surrounding urban green infrastructure or microclimate?",
+    "evidence": "The abstract mentions housing quality and electricity affordability, but does not state if neighborhood green-blue infrastructure was included.",
+    "limit": "We cannot establish whether urban vegetation or cooling services from nature mitigated heat exposure for any of the surveyed households.",
+    "check": "Verify if the full text analyzes spatial variables like vegetation cover or proximity to urban parks alongside household income."
    },
-   "relevance": 3,
+   "relevance": 4,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.51244/ijrsi.2026.1312000182",
-    "doi": "https://doi.org/10.51244/ijrsi.2026.1312000182",
-    "venue": "International journal of research and scientific innovation",
+    "url": "https://doi.org/10.21203/rs.3.rs-11905158/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-11905158/v1",
+    "venue": "Research Square",
     "date": "2026-12-21",
     "authors": [
-     "Amina Rabe Musa",
-     "Shafiu Gatawa Salisu",
-     "Habsatu Shehu",
-     "Bara’u Yahaya",
-     "Habiba Maikudi Muhammad",
-     "M Ibrahim"
+     "Hamza Itikhar",
+     "Abdul Rahman Nabizada",
+     "Muhammad Ali Zaidi"
     ],
-    "n_authors": 6,
+    "n_authors": 3,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7253859897",
-   "title": "Compound heat-humidity extremes, cooling demand and photovoltaic derating in three Sahelian climates",
-   "headline": "Heat waves cut solar power while driving up cooling needs",
+   "id": "W7253872609",
+   "title": "Nature, Memory and Environmental Justice in Buddhisagar’s Karnali Blues",
+   "headline": "Ecocritical study of Karnali Blues and environmental loss",
    "bullets": [
-    "Analyzed ten years of weather data from three Sahelian climates in Niger.",
-    "Found heat waves reduce solar power output while raising cooling electricity needs.",
-    "Shows why energy systems need coupled demand and supply planning in hot regions."
+    "Used ecocriticism to analyze ecological experiences and environmental change in a novel.",
+    "Found that childhood memories and rivers record ecological degradation and social loss.",
+    "Shows how literature acts as an archive connecting environmental change to marginality."
    ],
    "plain": {
-    "question": "How do extreme heat and humidity affect cooling needs and solar power in hot places?",
-    "method": "The authors used ten years of daily weather records from Niger and built models for buildings and solar power.",
-    "finding": "Extreme heat drives up the need for air conditioning while lowering the output of solar panels.",
-    "why": "This helps planners design better buildings and reliable solar energy systems for hot climates."
+    "question": "How does a Nepali novel show human-environment relationships and ecological change?",
+    "method": "A qualitative literary analysis using ecocriticism, ecological memory, and environmental justice.",
+    "finding": "The protagonist's memories show how rivers and forests degraded over time, linking to social loss.",
+    "why": "It helps us see how literature records environmental transformation and human-environment ties."
    },
    "full": {
-    "explainer": "In very hot and dry regions like the Sahel, intense heat pushes indoor temperatures to levels that are dangerous for people and vaccines. At the same time, this heat reduces the power output of solar panels that are supposed to provide electricity for cooling. Researchers looked at ten years of daily weather records from three locations in Niger to study how these factors interact. They tested various building designs, cooling methods, and solar setups using computer models and simulated weather data. Their results show that keeping a health center cool requires a significant amount of electricity, and solar panels lose between 10 and 14 percent of their power on the hottest days because of high temperatures. Simple changes, like adding reflective roofs, can save a lot of energy, while indirect cooling methods can be risky if they add too much humidity. Furthermore, sizing a solar-powered vaccine refrigerator properly requires a much larger solar array when heat and power loss are factored in together. The authors note that these findings rely on models and need field validation.",
+    "explainer": "This paper looks at the Nepali novel Karnali Blues through an environmental lens, exploring how the main character's memories reveal changes in nature over time. While past research focused mostly on family and social inequality, this study examines ecological experiences using ideas like ecological memory, material ecocriticism, and environmental justice. The research shows how the protagonist's childhood was deeply connected to nature, such as rivers, forests, and weather. A key element is the Amauri Khola river, which changes from a clean place for childhood play into a polluted, diminished, and degraded site. This shift turns personal memory into a record of environmental loss. The study argues that the novel serves as an ecological archive where environmental changes intersect with social marginality and a sense of belonging. Ultimately, it extends literary interpretations in Nepal by providing a framework to examine environmental transformation in stories.",
     "caveats": [
-     "Every result except raw weather observations relies on reconstructed hourly weather and hypothetical models.",
-     "Findings are assumption-dependent ranges pending field validation.",
-     "Not stated whether these models apply outside the three Sahelian climates studied."
+     "The study is based on a single literary text rather than empirical ecological data.",
+     "Not stated whether quantitative methods or field measurements were used.",
+     "Not stated how generalizable these literary frameworks are to other regions."
     ],
     "jargon": [
      {
-      "term": "photovoltaic derating",
-      "definition": "The reduction in power output from solar panels when they get too hot."
+      "term": "Ecocriticism",
+      "definition": "The study of literature and the environment from an interdisciplinary point of view."
      },
      {
-      "term": "coefficient of performance",
-      "definition": "A measure of how efficiently a cooling system uses electricity to remove heat."
+      "term": "Ecological memory",
+      "definition": "The storage of information about past environmental states within individual or social experiences."
      },
      {
-      "term": "wet-bulb globe temperature",
-      "definition": "An index used to measure heat stress on the human body, factoring in temperature and humidity."
+      "term": "Material ecocriticism",
+      "definition": "An approach examining the physical and material agency of natural elements in literature."
+     },
+     {
+      "term": "Environmental justice",
+      "definition": "The fair treatment and meaningful involvement of all people regarding environmental policies."
      }
     ],
-    "fit": "Connects via microclimate heat stress, cooling demand, and renewable energy planning in semi-arid and hot Global South settings."
+    "fit": "Connects to Global South environmental planning by showing how cultural narratives and memory archive environmental loss and social marginality."
    },
    "thesis": {
-    "why": "It links climate extremes, thermal comfort, and energy supply, offering modeling techniques useful for assessing urban cooling and infrastructure needs.",
-    "action": "Check how the study models building energy performance and handles weather data reconstruction.",
+    "why": "It explores environmental loss and social marginality in the Global South through a narrative lens, which relates to understanding plural values and human benefits.",
+    "action": "Check if the paper discusses qualitative methods for capturing plural values of nature.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How reliable are the energy savings and solar penalties when most results rely on hypothetical models rather than direct measurements?",
-    "evidence": "The abstract explicitly states that every result outside raw observations rests on reconstructed hourly weather, hypothetical archetypes, and model simulations pending field validation.",
-    "limit": "It cannot be established whether these simulated energy outcomes match real-world building performance without field validation.",
-    "check": "Verify the exact assumptions and parameters used for the single-zone building and refrigerator models in the full text."
+    "question": "Can qualitative literary analysis provide measurable evidence for urban ecosystem service planning?",
+    "evidence": "The study uses a qualitative, interpretative approach based on a novel to examine ecological change and environmental loss.",
+    "limit": "Literary analysis does not provide spatial models, quantified ecosystem service flows, or empirical measurements.",
+    "check": "Verify if the paper offers transferable qualitative methods for capturing human values of nature in data-scarce settings."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1007/s44189-026-00123-4",
-    "doi": "https://doi.org/10.1007/s44189-026-00123-4",
-    "venue": "International Journal of Air-Conditioning and Refrigeration",
+    "url": "https://doi.org/10.3126/jns.v18i1.103713",
+    "doi": "https://doi.org/10.3126/jns.v18i1.103713",
+    "venue": "Journal of Nepalese Studies",
     "date": "2026-12-21",
     "authors": [
-     "Moumouni Guero Mohamed"
+     "Resham Bahadur Bist"
     ],
     "n_authors": 1,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253922882",
+   "title": "Participation to Performance: A Reliability-First Framework for Waste Governance in Informal Settlements, Gauteng, South Africa",
+   "headline": "Waste Governance in Gauteng Informal Settlements",
+   "bullets": [
+    "Surveyed 303 households and analyzed waste in two informal settlements.",
+    "Found organic waste made up over 54 percent of the total waste generated.",
+    "Highlights how poor infrastructure causes illegal dumping and dissatisfaction."
+   ],
+   "plain": {
+    "question": "How is solid waste managed in informal settlements in Gauteng, South Africa?",
+    "method": "Used household surveys, waste sorting, interviews, and field observations.",
+    "finding": "Over half of the waste is organic, and most residents are unhappy with cleanliness.",
+    "why": "It shows that bad infrastructure and local governments cause waste problems."
+   },
+   "full": {
+    "explainer": "This study looks at how solid waste is managed in two informal settlements in Gauteng, South Africa: Kya Sands and Mooiplaas. Often, people blame household habits for waste issues, but this paper checks the real institutional and spatial problems instead. The researchers used a mixed-method approach, completing 303 household surveys, checking waste types from 20 households over 29 days, interviewing eight stakeholders, and observing the field. They found that organic waste made up about 54.8% of waste in Kya Sands and 55.8% in Mooiplaas. Recyclable materials were around 14 to 15 percent, and non-recoverable materials made up about 30 percent. The average daily waste generation was about 0.30 kg per household, which totals thousands of tonnes per year for each settlement. Residents reported issues with waste bin placement, bad accessibility, and illegal dumping. Most people were unhappy with local cleanliness, but a large majority said they would support waste-reduction education programs.",
+    "caveats": [
+     "The abstract does not state the full details of the 9 percent education statistic due to text cutoff.",
+     "Not stated whether findings apply outside of Gauteng Province."
+    ],
+    "jargon": [
+     {
+      "term": "Informal settlements",
+      "definition": "Residential areas where housing has been built without official land rights or planning approval."
+     },
+     {
+      "term": "Municipal solid waste",
+      "definition": "Day-to-day items discarded by the public, managed by local government authorities."
+     },
+     {
+      "term": "Waste characterization",
+      "definition": "The process of identifying and sorting the different material types making up a waste stream."
+     }
+    ],
+    "fit": "Provides context on waste governance, infrastructure limits, and informal settlements in the Global South, relevant for urban planning."
+   },
+   "thesis": {
+    "why": "Provides empirical insights into informal settlements and environmental governance in the Global South, which connects broadly to urban planning challenges.",
+    "action": "Check how the study evaluates spatial governance factors alongside household behaviors.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do institutional and spatial factors directly cause environmental degradation in informal settlements?",
+    "evidence": "The abstract mentions that discussions usually focus on household behavior while institutional and spatial contexts should be considered, and notes issues with waste placement and illegal dumping.",
+    "limit": "The abstract does not establish a proven causal link between specific institutional failures and the exact scale of environmental damage.",
+    "check": "Verify how the full paper measures the link between institutional capacity and waste management outcomes."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.3390/urbansci10120750",
+    "doi": "https://doi.org/10.3390/urbansci10120750",
+    "venue": "Urban Science",
+    "date": "2026-12-21",
+    "authors": [
+     "Ethinah Sibanda",
+     "Oisaemi Uduagele Izevbekhai",
+     "Joshua N. Edokpayi"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7252609691",
+   "title": "Seasonal variability in groundwater quality and irrigation suitability in a peri-urban agricultural zone, East Cameroon: A two-campaign hydrochemical assessment",
+   "headline": "Nitrate pollution limits irrigation water in East Cameroon",
+   "bullets": [
+    "Tested water quality across rainy and dry seasons in Bertoua, Cameroon",
+    "Found widespread nitrate pollution exceeding severe restriction thresholds",
+    "Provides a baseline and transferable framework for tropical regions"
+   ],
+   "plain": {
+    "question": "Is shallow water safe for watering crops across different seasons in Bertoua, Cameroon?",
+    "method": "Tested 30 water sources in the rainy and dry seasons for chemistry and pollutants.",
+    "finding": "Water has low salt but high nitrate pollution in most sources during both seasons.",
+    "why": "Helps manage irrigation safely and protects farm water supplies in tropical areas."
+   },
+   "full": {
+    "explainer": "This paper looks at how safe shallow groundwater and surface water are for watering crops in Bertoua, a humid tropical area in eastern Cameroon. Because small farmers rely heavily on these water sources, researchers tested 30 water sites across both the rainy and dry seasons. They checked things like physical traits, mineral chemistry, salt levels, and trace elements to see if the water is good for farming. The results showed that the water is generally low in minerals and salt. However, the biggest problem is nitrate pollution. Most of the tested water sources had very high nitrate levels that crossed severe restriction limits, especially in the dry season. While other toxic elements stayed below warning levels, nitrogen pollution stands out as the main danger for farming. By studying these two seasons, the researchers created a clear baseline for managing irrigation water in this area, offering a helpful framework for similar tropical settings.",
+    "caveats": [
+     "Trace-element concentrations were only assessed in the dry season.",
+     "Not stated whether surface water was tested in both seasons equally.",
+     "Not stated what specific human activities caused the high nitrate levels."
+    ],
+    "jargon": [
+     {
+      "term": "Hydrochemical facies",
+      "definition": "Zones of groundwater that have distinct chemical compositions."
+     },
+     {
+      "term": "Sodium adsorption ratio",
+      "definition": "A measure of the amount of sodium in water compared to calcium and magnesium."
+     },
+     {
+      "term": "Trace-element analysis",
+      "definition": "Testing to find tiny amounts of specific chemical elements in the water."
+     },
+     {
+      "term": "Base-flow",
+      "definition": "not stated"
+     }
+    ],
+    "fit": "Connects to peri-urban agriculture and water quality challenges in Global South settings, offering a comparative baseline framework."
+   },
+   "thesis": {
+    "why": "It examines peri-urban agricultural water quality and seasonal variability in the Global South, offering a seasonal assessment framework.",
+    "action": "Check how the study handles spatial data integration and seasonal comparisons.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do seasonal shifts directly alter pollution levels in peri-urban agriculture?",
+    "evidence": "The study compares rainy and dry seasons and notes dry-season nitrate concentrations reaching 705.4 mg/L.",
+    "limit": "The abstract does not establish the exact causal sources of the high nitrate levels or long-term trends.",
+    "check": "Verify how sampling locations were distributed between surface water and groundwater sources."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.hydrch.2026.100070",
+    "doi": "https://doi.org/10.1016/j.hydrch.2026.100070",
+    "venue": "Hydrology research",
+    "date": "2026-12-16",
+    "authors": [
+     "Sharon Ntube Ngwese",
+     "Hassina Mouri",
+     "Richard Ayuk II Akoachere",
+     "Carla Candeias"
+    ],
+    "n_authors": 4,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253856807",
+   "title": "Object-based multi-feature remote sensing for vegetation classification and spatial pattern mapping in the Horqin Sandy Land, northern China",
+   "headline": "Object-based mapping beats pixel methods in dry land",
+   "bullets": [
+    "Used object-based mapping with multi-features in sandy land",
+    "Achieved higher accuracy than pixel-based CART methods",
+    "Improves fine-scale monitoring in complex arid landscapes"
+   ],
+   "plain": {
+    "question": "How to map plants better in sandy, dry areas where standard methods fail?",
+    "method": "Used high-resolution images and grouped pixels into objects with extra features.",
+    "finding": "The new object-based method was more accurate than the traditional pixel method.",
+    "why": "It helps monitor vegetation more clearly in complex dry and sandy landscapes."
+   },
+   "full": {
+    "explainer": "Traditional mapping methods often mix up pixels and make mistakes in complex sandy areas because of bare sand and tricky terrain. To fix this, researchers tested a new approach in a semi-arid region in northern China called the Horqin Sandy Land. Instead of looking at single pixels, they grouped pixels into meaningful objects. They added extra details like color, texture, and special vegetation indices to help tell different plant communities apart. When they compared this new multi-feature method to a standard pixel-based method called CART, the new method worked much better. It reached a higher overall accuracy and a better Kappa score. The results also showed that plant patterns changed clearly across different land shapes. This proves that combining multiple dimensions of data helps map vegetation more accurately, which is very useful for monitoring delicate dry and semi-arid environments closely.",
+    "caveats": [
+     "Tested only in the Horqin Sandy Land in northern China",
+     "Not stated if this method works in urban environments",
+     "Not stated how it performs in data-scarce conflict settings"
+    ],
+    "jargon": [
+     {
+      "term": "Object-based classification",
+      "definition": "A mapping approach that groups pixels into objects before classifying them."
+     },
+     {
+      "term": "GLCM texture",
+      "definition": "A mathematical method used to measure patterns and spatial textures in images."
+     },
+     {
+      "term": "Pixel-based CART",
+      "definition": "A standard classification tree method that evaluates individual image pixels separately."
+     }
+    ],
+    "fit": "Demonstrates remote sensing methods and spatial pattern mapping relevant to semi-arid, complex landscapes, though not specifically urban."
+   },
+   "thesis": {
+    "why": "Provides a transferable remote sensing and classification method for handling complex, sparse vegetation in semi-arid environments.",
+    "action": "Check how they handled image segmentation parameters and feature selection.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Does this object-based classification method transfer effectively to urban or built-up environments?",
+    "evidence": "The abstract explicitly tests the method in a rural, semi-arid desertified region (Horqin Sandy Land) using optical imagery and natural vegetation.",
+    "limit": "The abstract does not mention urban land-cover, buildings, informal settlements, or ecosystem services.",
+    "check": "Verify if the feature selection process can adapt to heterogeneous urban land-cover types."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1080/10106049.2026.2776734",
+    "doi": "https://doi.org/10.1080/10106049.2026.2776734",
+    "venue": "Geocarto International",
+    "date": "2026-12-21",
+    "authors": [
+     "Guanli Wang",
+     "Tingxi Liu",
+     "Wu Yajuan",
+     "Tong Xin",
+     "Dongfang Li",
+     "Zhang Yiran"
+    ],
+    "n_authors": 8,
     "open_access": true,
     "basis": "abstract"
    }
@@ -610,16 +616,28 @@
  ],
  "more": [
   {
-   "title": "Water-Constrained Sustainable Development Model for the Hexi Corridor: Evidence from Water Resources…",
-   "url": "https://doi.org/10.3390/su182412979",
-   "venue": "Sustainability",
-   "date": "2026-12-18"
+   "title": "Flood Risk and Everyday Life: Residents’ Experiences of Housing and Basic Services in Informal Settlements…",
+   "url": "https://doi.org/10.3126/jns.v18i1.103721",
+   "venue": "Journal of Nepalese Studies",
+   "date": "2026-12-21"
   },
   {
-   "title": "EUTROPHICATION AND PHOSPHORUS LOADING CAPACITY OF SIX RESERVOIRS OF THE SERIDÓ RIVER BASIN, RN.",
-   "url": "https://doi.org/10.18623/rvd.v23.20.119",
-   "venue": "Veredas do Direito Direito Ambiental e Desenvolvimento Sustentável",
-   "date": "2026-12-17"
+   "title": "Land-use restructuring and ecosystem service value changes in Shandong, China",
+   "url": "https://doi.org/10.3389/fenvs.2026.1979968",
+   "venue": "Frontiers in Environmental Science",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Determination of critical climate indicators causing acute depletion of soil-vegetation cover",
+   "url": "https://doi.org/10.17721/1728-2713.115.13",
+   "venue": "Visnyk of Taras Shevchenko National University of Kyiv Geology",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Feasibility of a business model for the production and marketing of bread made with mesquite flour [Neltuma…",
+   "url": "https://doi.org/10.35429/jurre.2026.10.16.3.1.7",
+   "venue": "Journal Urban-Rural and Regional Economy",
+   "date": "2026-12-30"
   }
  ]
 }

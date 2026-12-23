@@ -1,64 +1,64 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "lessons": [
   {
-   "id": "4690820121",
-   "date": "2026-12-22",
-   "term": "Green-blue infrastructure definitions in semi-arid zones",
-   "area": "green-blue infrastructure planning",
+   "id": "b7f6c98d38",
+   "date": "2026-12-23",
+   "term": "Distributive environmental justice in urban planning",
+   "area": "environmental justice and governance",
    "kind": "concept",
-   "definition": "Green-blue infrastructure combines natural and engineered water and vegetation networks to deliver ecological benefits in cities.",
-   "plain": "In semi-arid cities, green-blue infrastructure means planning vegetation and water features together to cool the air, manage rare stormwater, and provide public nature access despite dry conditions and water limits.",
-   "example": "Revitalizing a seasonal river channel and planting drought-hardy trees along it in an arid Global South city to manage runoff and cool local neighborhoods.",
-   "connects": "Links urban cooling and stormwater retention to social-ecological systems and ecosystem service supply in dry cities.",
-   "why_phd": "Crucial for evaluating how nature-based interventions perform in dry, data-scarce settings like Kabul.",
+   "definition": "Distributive environmental justice ensures the fair sharing of environmental benefits and burdens across all urban groups.",
+   "plain": "It looks at who gets the perks of nature, like parks and cool shade, and who suffers from harms, like pollution or heat. In many cities, rich neighborhoods get more green spaces while poor areas miss out.",
+   "example": "In a Global South city, wealthy districts have well-watered parks, while informal hillside settlements lack trees and face severe heat.",
+   "connects": "It links ecosystem service access with social equity and how urban planning shapes human benefits.",
+   "why_phd": "Vital for showing if green-blue infrastructure benefits everyone or deepens existing social divides in Kabul.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What two key elements does green-blue infrastructure combine?",
-     "a": "Vegetation (green) and water features (blue)."
+     "q": "What does distributive environmental justice focus on?",
+     "a": "The fair spread of environmental benefits and burdens across different groups."
     },
     {
-     "q": "Why is it challenging in semi-arid zones?",
-     "a": "Water scarcity and dry climates limit vegetation growth and require careful resource management."
+     "q": "Why is this important for Kabul's informal settlements?",
+     "a": "They often lack access to vital urban nature benefits like cooling and green space."
     }
    ],
-   "search": "green-blue infrastructure semi-arid cities"
+   "search": "distributive environmental justice urban green space"
   },
   {
-   "id": "6fd1a8780c",
-   "date": "2026-12-22",
-   "term": "Nature's Contributions to People",
+   "id": "4252eb5ee0",
+   "date": "2026-12-23",
+   "term": "consulta previa",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Nature's Contributions to People (NCP) is a broad framework encompassing all the positive and negative effects of nature on human life.",
-   "plain": "NCP looks at how nature helps people. It includes material benefits like food and water, and non-material ones like recreation. Unlike older terms, NCP highlights diverse cultural and local views of nature, which is vital for planning in places like Kabul.",
-   "example": "In Kabul, urban trees and green spaces provide crucial cooling during hot summers, directly benefiting local neighborhoods.",
-   "connects": "It builds on ecosystem services, linking ecological supply with human demand, benefits, and plural values.",
-   "why_phd": "Essential for your thesis to evaluate how urban land-cover changes in Kabul affect human well-being across diverse communities.",
+   "definition": "Consulta previa is a legal right of indigenous and local communities to be consulted before decisions affecting their lands occur.",
+   "plain": "Consulta previa means local people must be asked and consulted before big projects change their land or resources. It gives communities a voice in planning, which helps protect local nature and reduces social conflict in environmental decisions.",
+   "example": "In a Latin American city, the government must hold a consulta previa with local residents before building a new park that alters traditional land use.",
+   "connects": "It connects environmental justice, plural values, and urban governance in the Global South.",
+   "why_phd": "Vital for analyzing how land-cover changes and planning decisions impact local communities and equity.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "How does NCP differ from traditional ecosystem services?",
-     "a": "It more explicitly includes diverse cultural and local worldviews on how people relate to nature."
+     "q": "What does consulta previa mean for local communities?",
+     "a": "It is the right to be consulted before projects affect their lands."
     },
     {
-     "q": "Why is NCP important for Kabul research?",
-     "a": "It helps link physical green spaces to actual human benefits like heat relief in a data-scarce setting."
+     "q": "Why is it important in environmental planning?",
+     "a": "It promotes environmental justice and includes local voices in decisions."
     }
    ],
-   "search": "Natures contributions to people urban"
+   "search": "consulta previa urban environmental planning"
   }
  ],
- "total_learned": 99,
+ "total_learned": 101,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Distributive environmental justice in urban planning",
    "Ecosystem service cascade model applications",
    "Vulnerability assessment in social-ecological systems",
    "Cellular automata land change modeling",
-   "Remote sensing of land surface temperature"
+   "Remote sensing of land surface temperature",
+   "InVEST annual water yield model parameters"
   ],
   "stages": [
    "Foundation: understand concepts",
