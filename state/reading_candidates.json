@@ -189,6 +189,147 @@
   }
  },
  {
+  "id": "W7254194370",
+  "title": "Changing Spatial Relationships Between Human Activity Intensity and Ecological Security in the Inner Mongolia Section of the Yellow River Basin from 1990 to 2025",
+  "headline": "Human activity and ecological security grew together",
+  "bullets": [
+   "Examined spatiotemporal relationships between human activity and ecological security from 1990 to…",
+   "Found human activity and ecological security both increased, but their spatial link weakened",
+   "Supports spatially differentiated monitoring in arid and semi-arid regions"
+  ],
+  "plain": {
+   "question": "How do human activity and ecological security relate across space and time?",
+   "method": "Used satellite images, land-use maps, and data to measure human activity and ecological security from 1990 to 2025.",
+   "finding": "Both human activity and ecological security increased overall, but their spatial connection became weaker.",
+   "why": "Helps us understand how human actions and environmental health change together in dry regions over time."
+  },
+  "full": {
+   "explainer": "This paper looks at how human activity intensity and ecological security relate to each other over time in a specific region from 1990 to 2025. The researchers used different types of data, including satellite images and land-use information, to measure these two factors. They found that both human activity and ecological security actually increased at the same time across the study area. However, their spatial relationship became less consistent and weaker over the years. High human activity grew along agricultural and urban corridors, while low ecological security stayed in western desert areas. The study shows that even when overall scores go up together, the local spatial patterns can change and become less strongly linked. This helps scientists understand environmental conditions in dry regions and shows why monitoring needs to look at local spatial details rather than just broad trends.",
+   "caveats": [
+    "Results are specific to the Inner Mongolia section of the Yellow River Basin from 1990 to 2025",
+    "Not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Human activity intensity (HAI)",
+     "definition": "A measure of the level of human presence and use of the land."
+    },
+    {
+     "term": "Ecological security (ESI)",
+     "definition": "A measure of the health and safety of the natural environment."
+    },
+    {
+     "term": "Spatial autocorrelation",
+     "definition": "A statistical measure of whether things that are close together are similar."
+    }
+   ],
+   "fit": "Demonstrates spatial analysis methods, land-cover changes, and changing environmental conditions in an arid setting."
+  },
+  "thesis": {
+   "why": "It provides spatial analysis methods and explores how human activity and ecological conditions change over time in an arid setting.",
+   "action": "Check how they quantified ecological security to see if similar proxy metrics fit arid urban contexts.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does a statistical association between human activity and ecological security mean human actions caused the ecological changes?",
+   "evidence": "The abstract tracks spatial relationships and joint increases using autocorrelation and cross-classification without testing causal mechanisms.",
+   "limit": "Causal effects of human activity on ecological security cannot be established from this spatial association study.",
+   "check": "Verify whether the authors claim causal links or strictly discuss spatial correlations and associations."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+  "source": {
+   "url": "https://doi.org/10.3390/rs0004737894",
+   "doi": "https://doi.org/10.3390/rs0004737894",
+   "venue": "Remote Sensing",
+   "date": "2026-12-23",
+   "authors": [
+    "Hongger",
+    "Wenhui Kuang",
+    "王常顺",
+    "Yang Yuan",
+    "Kao Wang",
+    "Xinyu Zhao"
+   ],
+   "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254186119",
+  "title": "Environmental conditions associated with self-reported illness and community readiness for prevention in a peri-urban settlement of Malawi",
+  "headline": "Water treatment linked to lower reported diarrhea in Malawi",
+  "bullets": [
+   "Surveyed 125 households in Bangwe, Malawi using structured interviews and observations.",
+   "Found water treatment tied to lower reported diarrhea; 80% willing to use prevention.",
+   "Provides local evidence for intervention planning in comparable peri-urban settings."
+  ],
+  "plain": {
+   "question": "How do poor environment and water issues affect health in a growing settlement?",
+   "method": "Researchers surveyed 125 families in Malawi about their homes, health, and habits.",
+   "finding": "Treating drinking water was linked to lower reports of diarrhea among families.",
+   "why": "This helps local leaders plan better health and sanitation programs."
+  },
+  "full": {
+   "explainer": "In fast-growing areas with poor water, bad sanitation, and trash buildup, people face high health risks. Researchers looked at household environmental conditions, illnesses, and how ready a community is to prevent disease in Bangwe, an informal peri-urban settlement in Blantyre, Malawi. They surveyed 125 households across three areas using structured interviews and checked physical environmental conditions. They found serious environmental gaps, such as a lack of soap, missing handwashing facilities, many mosquitoes, and shared toilets. The most common illnesses people reported were diarrhea, fever, and malaria-like sickness. When looking at the data, treating drinking water was linked to lower odds of reported diarrhea. However, a sensitivity model made this link less certain. Most households said they were willing to adopt preventive measures. These findings give locally grounded evidence for planning and checking interventions in similar settings across Africa.",
+   "caveats": [
+    "Unverified recall periods for reported illnesses.",
+    "Uncertain alignment of recall periods for flooding and fever.",
+    "Small sample size with only six households reporting flooding."
+   ],
+   "jargon": [
+    {
+     "term": "peri-urban settlement",
+     "definition": "An area located between the suburbs and the countryside, often lacking basic infrastructure."
+    },
+    {
+     "term": "logistic regression",
+     "definition": "A statistical method used to predict the likelihood of an outcome occurring based on input data."
+    },
+    {
+     "term": "false-discovery-rate adjustment",
+     "definition": "A statistical correction used when running many tests to avoid false positive results."
+    },
+    {
+     "term": "penalized sensitivity model",
+     "definition": "A statistical model used to test how stable or robust research findings are."
+    }
+   ],
+   "fit": "Connects to Global South urban contexts, informal settlements, and health challenges linked to poor environmental conditions and planning."
+  },
+  "thesis": {
+   "why": "It shows how environmental conditions and sanitation in Global South informal settlements link to health outcomes, adding context on community readiness for planning.",
+   "action": "Check how the study measures environmental vulnerabilities compared to spatial indicators.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can we trust self-reported illness and water treatment links when recall periods are unverified?",
+   "evidence": "The abstract explicitly notes that reported outcomes had unverified recall periods and flooding had uncertain alignment with recall.",
+   "limit": "Causal effects of water treatment cannot be fully established due to wide confidence intervals and sensitivity model shifts.",
+   "check": "Verify how recall periods and confounding factors like drinking-water sources were controlled in the full paper."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3389/fpubh.2026.1967109",
+   "doi": "https://doi.org/10.3389/fpubh.2026.1967109",
+   "venue": "Frontiers in Public Health",
+   "date": "2026-12-23",
+   "authors": [
+    "Willard Mbewe",
+    "Petros Kingstone Chigwechokha",
+    "Jabulani Nyengere",
+    "Charity Kanyika-Mbewe",
+    "John L. Taulo",
+    "Mwayiwawo Madanitsa"
+   ],
+   "n_authors": 9,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7253978013",
   "title": "Exploring the research landscape of forest policy and economics via a citation network",
   "headline": "Mapping the forest policy and economics research field",
@@ -323,6 +464,203 @@
     "Tidjani Adamou Didier"
    ],
    "n_authors": 5,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253961166",
+  "title": "Agricultural productivity augmented by market access can conserve Amazonian tropical forests",
+  "headline": "Market access helps farm productivity conserve Amazon forests",
+  "bullets": [
+   "Analyzed floodplain farming among communities in the Amazon landscape.",
+   "Found productive farming can conserve forests without harming welfare.",
+   "Challenges the view that market access conflicts with forest protection."
+  ],
+  "plain": {
+   "question": "Can better market access and farming help protect tropical forests?",
+   "method": "Studied floodplain farming by local communities in the Amazon landscape.",
+   "finding": "Yes, better farming in flooded areas with markets protected forests without harm.",
+   "why": "It shows farming and conservation can work together using market access."
+  },
+  "full": {
+   "explainer": "People usually think that better market access for farmers leads to more destruction of tropical forests. However, this study suggests a different story. By looking at floodplain farming among Indigenous peoples and local communities in the Amazon, the researchers found that productive farming can actually help conserve forests. When farmers have good market access, they can shift away from using larger areas of non-floodable uplands for shifting cultivation. Instead, they use seasonally flooded lowlands where they get higher crop yields. This creates a win-no-lose situation because it protects forests while keeping human welfare, equity, and wild species safe. The study notes that this positive effect of markets on conservation grew stronger after the COVID-19 pandemic. These insights suggest that policymakers should reconsider how market access interacts with tropical conservation, opening doors for mutual benefits that support traditional conservation rules.",
+   "caveats": [
+    "Focuses specifically on floodplain farming by Indigenous peoples and local communities in the Amazon.",
+    "Not stated: details of specific quantitative thresholds or exact causal mechanisms beyond market-driven substitution."
+   ],
+   "jargon": [
+    {
+     "term": "Market integration",
+     "definition": "The degree to which local producers connect to broader regional or global economic markets."
+    },
+    {
+     "term": "Shifting cultivation",
+     "definition": "An agricultural system where plots of land are farmed temporarily and then allowed to recover."
+    },
+    {
+     "term": "Floodplain farming",
+     "definition": "Agriculture practiced along river plains that flood seasonally and provide high crop yields."
+    }
+   ],
+   "fit": "Explores how land-cover change, food production, and human benefits interact, offering lessons on managing land-use trade-offs."
+  },
+  "thesis": {
+   "why": "Provides a landscape-scale causal analysis of land-cover change and human benefits, relevant to weighing trade-offs in land use.",
+   "action": "Check how landscape-scale causal analysis was achieved and if methods apply to urban fringe agriculture.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does shifting farming locations genuinely lower overall environmental impact?",
+   "evidence": "The abstract claims farmers substitute upland areas with seasonally flooded lowlands for higher yields when market access is good.",
+   "limit": "It cannot be established from the abstract whether the total ecological footprint decreased permanently or caused displacement elsewhere.",
+   "check": "Examine how the causal analysis was performed and how substitution effects were measured across the landscape."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1038/s41467-026-79952-1",
+   "doi": "https://doi.org/10.1038/s41467-026-79952-1",
+   "venue": "Nature Communications",
+   "date": "2026-12-22",
+   "authors": [
+    "Yoshito Takasaki",
+    "Oliver T. Coomes",
+    "Christian Abizaid"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253996036",
+  "title": "Shifting baseline syndrome in the media: Evidence from Pacific saury, a commercially exploited fish in Japan",
+  "headline": "Media coverage may reinforce shifting baseline syndrome",
+  "bullets": [
+   "Analyzed 865 Japanese newspaper articles on Pacific saury catches from 1985 to 2025.",
+   "Found media tone reflected short-term catch changes rather than long-term declines.",
+   "Shows reporting low catches positively can inadvertently reinforce shifting baselines."
+  ],
+  "plain": {
+   "question": "Does news media coverage reflect long-term environmental decline or short-term changes?",
+   "method": "Researchers studied 865 Japanese newspaper articles about a declining fish and compared them to official catch records.",
+   "finding": "Articles focused on short-term changes, sometimes framing low catches positively if they beat the prior year.",
+   "why": "This can trick people into accepting degraded nature as normal, hurting conservation efforts."
+  },
+  "full": {
+   "explainer": "Biodiversity conservation relies on public support, but this support can be harmed by shifting baseline syndrome, where people slowly forget how healthy nature used to be as degradation happens over generations. While this idea is often studied in fishers or hunters, this study looks at how news media might cause it. The researchers examined 865 Japanese newspaper articles from 1985 to 2025 about the Pacific saury, a commercially fished species. They compared the tone and number of positive and negative articles against official government catch data. The results showed that newspaper reports tracked both total catch levels and year-to-year changes. Crucially, short-term changes strongly influenced article tone and attention. Even historically very low catches could be described in a positive light if they happened to be higher than the previous bad year. The authors argue that this kind of reporting can accidentally reinforce shifting baselines. To fix this, environmental news should always put short-term ups and downs into a much broader, long-term ecological perspective.",
+   "caveats": [
+    "Study focuses specifically on Pacific saury in Japanese newspapers.",
+    "Not stated whether other types of media or regions show the same effect."
+   ],
+   "jargon": [
+    {
+     "term": "Shifting baseline syndrome",
+     "definition": "Progressive environmental degradation that resets people's perceptions of a healthy ecosystem."
+    },
+    {
+     "term": "Pacific saury",
+     "definition": "A commercially exploited fish species studied in the Japanese newspaper articles."
+    }
+   ],
+   "fit": "Connects to framing, public perception, and communication of environmental baselines relevant to urban ecosystem planning and awareness."
+  },
+  "thesis": {
+   "why": "It addresses how baselines and public perceptions shift over time, which relates to understanding ecosystem service demand and societal values.",
+   "action": "Check how media or public communication affects urban environmental baselines in data-scarce settings.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does media framing actually alter public behavior or conservation support, or just reflect it?",
+   "evidence": "The abstract notes shifting baseline syndrome undermines conservation and examines media text, but does not test public behavioral changes.",
+   "limit": "The study establishes a link between catches and newspaper tone, but cannot prove public behavioral changes.",
+   "check": "Verify if the full paper measures actual public perception changes alongside the media content analysis."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1016/j.biocon.2026.112271",
+   "doi": "https://doi.org/10.1016/j.biocon.2026.112271",
+   "venue": "Biological Conservation",
+   "date": "2026-12-22",
+   "authors": [
+    "Shun Ota",
+    "Kenta Okubo",
+    "Masashi Soga"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253989586",
+  "title": "IMPROVING THE ACCURACY OF DESERTIFICATION PREDICTION BY INTEGRATING THE IMDPA WITH MACHINE LEARNING: AN EVALUATION AGAINST TRADITIONAL AND MODIFIED MEDALUS MODELS",
+  "headline": "AI and desertification models in arid regions",
+  "bullets": [
+   "Tested multiple desertification models using remote sensing, GIS, and field data in Iraq.",
+   "Found the hybrid IMDPA and Random Forest model had the highest correlation with soil salinity.",
+   "Shows how advanced modeling helps understand land degradation for sustainable management."
+  ],
+  "plain": {
+   "question": "How can we better predict and assess land degradation and desertification in dry areas?",
+   "method": "Compared different models like IMDPA and MEDALUS, using satellite images, soil data, and machine learning algorithms.",
+   "finding": "Combining a desertification model with a machine learning tool (Random Forest) matched ground soil data the best.",
+   "why": "Reliable models help us understand land changes and improve environmental management in dry regions."
+  },
+  "full": {
+   "explainer": "Desertification is a growing disaster in dry regions, making it important to have reliable tools to assess current damage and predict future changes. This study looked at different ways to map and predict desertification in southern Iraq. The researchers used remote sensing, Geographic Information Systems, satellite images, soil and climate data, and field observations. They tested several models, including the Iranian Model for Desertification Potential Assessment, the MEDALUS model, Markov chain models, and hybrid versions that combined these models with machine learning tools like Random Forest. Their results showed that different models produced different spatial classifications. Specifically, the hybrid model joining IMDPA with Random Forest achieved the highest correlation with actual ground-truth soil salinity. Meanwhile, models integrated with Markov chains helped predict future drivers like sand dune expansion and vegetation loss. Ultimately, these descriptive and predictive models give a strong framework for managing land use in arid zones.",
+   "caveats": [
+    "Study area is limited to southern Iraq.",
+    "Focuses on specific models like IMDPA and MEDALUS.",
+    "Not stated how other regional variables outside soil and climate were controlled."
+   ],
+   "jargon": [
+    {
+     "term": "IMDPA",
+     "definition": "Iranian Model for Desertification Potential Assessment, used to evaluate land degradation."
+    },
+    {
+     "term": "MEDALUS",
+     "definition": "A methodology used to map and assess areas sensitive to desertification."
+    },
+    {
+     "term": "Markov chain",
+     "definition": "A mathematical system used to predict future states based on current conditions."
+    },
+    {
+     "term": "Random Forest",
+     "definition": "A machine learning algorithm that uses multiple decision trees for better predictions."
+    }
+   ],
+   "fit": "Demonstrates advanced spatial modeling, remote sensing, and hybrid machine learning techniques relevant to arid land-cover change."
+  },
+  "thesis": {
+   "why": "It shows how GIS, remote sensing, and hybrid modeling can be integrated to track land degradation, which parallels spatial modelling goals in urban and environmental planning.",
+   "action": "Check how they handled spatial validation and uncertainty in their combined machine learning models.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does high correlation with soil salinity mean the hybrid model accurately predicts all forms of desertification?",
+   "evidence": "The abstract notes the hybrid model achieved the highest Spearman correlation with ground-truth soil salinity, but does not detail other validation metrics for different degradation factors.",
+   "limit": "We cannot establish whether the model performs equally well for vegetation loss or water scarcity without reading the full paper's breakdown.",
+   "check": "Verify if the validation tested multiple indicators of desertification beyond just soil salinity."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.21660/2026.148.5783",
+   "doi": "https://doi.org/10.21660/2026.148.5783",
+   "venue": "International Journal of Geomate",
+   "date": "2026-12-22",
+   "authors": [
+    "Raad A. Abbood",
+    "Ali Asghar Jafarzadeh",
+    "Shahin Oustan",
+    "Abdulghafour Ibrahim Hamad"
+   ],
+   "n_authors": 4,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1048,6 +1386,72 @@
     "Zhang Yiran"
    ],
    "n_authors": 8,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253920909",
+  "title": "Livability in the peri-urban areas of a postsocialist Romanian city: the case of Timișoara",
+  "headline": "Growth brings a quality-of-life paradox in Timișoara",
+  "bullets": [
+   "Surveyed peri-urban residents to map socioeconomic and territorial disparities.",
+   "Found improved functional livability alongside stronger perceptions of disorder.",
+   "Informs sustainable metropolitan planning strategies and decisions."
+  ],
+  "plain": {
+   "question": "How does livability look in the growing outer areas of Timișoara?",
+   "method": "Used a survey given to local residents to map living conditions and gaps.",
+   "finding": "Better services exist, but traffic and chaotic growth cause complaints.",
+   "why": "It helps cities plan better for sustainable regional growth."
+  },
+  "full": {
+   "explainer": "Recent studies point to a lack of research on livability in areas outside cities, known as peri-urban areas. Livability means how well built and natural environments match human needs. This study looks at Timișoara, a postsocialist city in Romania, to see how people in these outer areas live. The researchers used a detailed survey to document and map differences between the outer areas and the city itself. Their findings show a 'quality-of-life paradox.' This means that while fast-growing outer areas got better services, shops, recreation, and infrastructure, they also suffered from worse traffic jams, crowded schools and transport, poor alternative travel options, and a general feeling of chaotic development. These results give a helpful base for making better decisions and plans for sustainable metropolitan growth.",
+   "caveats": [
+    "The study focuses on a postsocialist European city, which may differ from other regions.",
+    "Not stated whether environmental ecosystem services were directly measured alongside human surveys."
+   ],
+   "jargon": [
+    {
+     "term": "Livability",
+     "definition": "The current state of a location regarding human needs and expectations at a given time."
+    },
+    {
+     "term": "Peri-urban areas",
+     "definition": "Zones immediately surrounding the boundaries of a city or urban area."
+    },
+    {
+     "term": "Quality-of-life paradox",
+     "definition": "The coexistence of improved functional services and stronger perceptions of social disorder."
+    }
+   ],
+   "fit": "It connects by showing how rapid residential growth and changing settlement morphology impact human benefits and spatial planning."
+  },
+  "thesis": {
+   "why": "It connects to settlement morphology, human benefits, and planning strategies, providing a survey-based view of how growth affects human satisfaction.",
+   "action": "Check how the paper links subjective resident perceptions of disorder to physical land-cover changes.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does improved functional livability actually reduce environmental quality?",
+   "evidence": "The abstract mentions better services alongside increased traffic congestion and perceptions of chaotic development.",
+   "limit": "The abstract does not provide ecological data or measure physical environmental changes directly.",
+   "check": "Verify if the full paper links survey responses to actual spatial land-cover data or metrics."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1057/s41599-026-10122-w",
+   "doi": "https://doi.org/10.1057/s41599-026-10122-w",
+   "venue": "Humanities and Social Sciences Communications",
+   "date": "2026-12-21",
+   "authors": [
+    "Alexandru Drăgan",
+    "David Chasciar",
+    "Remus Creţan",
+    "Marius Lupsa Matichescu"
+   ],
+   "n_authors": 4,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3585,404 +3989,6 @@
     "Fabiana Alves Fiore"
    ],
    "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252480825",
-  "title": "Assessment of Climate Change Impacts on Land-Use and Land-Cover Changes at Kisiwapanza Pemba Island, Zanzibar from 1984 to 2024",
-  "headline": "Land and climate changes on Pemba Island from 1984-2024",
-  "bullets": [
-   "Used satellite data and household surveys to track land cover and climate over 40 years",
-   "Found coral rag forests dropped 43%, while farms and settlements grew by 6 percent",
-   "Shows how population growth and climate shifts harm local farming, fishing, and resources"
-  ],
-  "plain": {
-   "question": "How did land use, climate, and shorelines change in Kisiwapanza from 1984 to 2024?",
-   "method": "Used satellite images, maps, and household interviews to study changes over time.",
-   "finding": "Forests shrank while farms and towns grew, and rising seas caused shoreline erosion.",
-   "why": "It shows how human activity and climate change hurt local resources and communities."
-  },
-  "full": {
-   "explainer": "This study looks at how land use, climate, and shorelines changed in Kisiwapanza, Pemba Island, between 1984 and 2024. The researchers used a mix of methods, including satellite pictures from Landsat and Sentinel-2, computer mapping tools, and household surveys. They wanted to track shifts in mangroves, forests, farms, and towns. The results show that mangroves stayed mostly stable and still covered over sixty-five percent of the area. However, coral rag forests dropped by about forty-three percent. At the same time, farming land and settlements grew, raising human-used land from two percent to eight percent, while natural areas dropped from ninety-eight percent to ninety-two percent. The study also noted rising temperatures and sea levels, which caused shoreline erosion on the western and southwestern coasts. Local families reported lower crop harvests, harder fishing access, and fewer natural resources. The main drivers were population growth, farming expansion, and town building, made worse by changing climate. Communities tried to adapt by changing crops, building seawalls, and moving, but these fixes had low long-term success.",
-   "caveats": [
-    "Long-term effectiveness of community adaptation strategies is noted as limited, but specific quantitative data on this is not stated."
-   ],
-   "jargon": [
-    {
-     "term": "Remote sensing",
-     "definition": "Scanning the earth using satellites or aerial cameras to gather spatial data."
-    },
-    {
-     "term": "Coral rag forests",
-     "definition": "Natural woodland ecosystems growing over old coral limestone terrain."
-    },
-    {
-     "term": "Anthropogenic",
-     "definition": "Changes or impacts caused directly by human activity."
-    }
-   ],
-   "fit": "Connects land-cover change, climate impacts, and socioeconomic effects in a Global South island setting using remote sensing and surveys."
-  },
-  "thesis": {
-   "why": "It shows how land-cover change and human pressures interact with climate issues in a Global South setting, aligning with urban ecosystem and environmental planning themes.",
-   "action": "Check how they integrated household survey data with spatial satellite metrics in GIS.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How were household survey responses spatially linked to specific remote sensing land-cover changes?",
-   "evidence": "The abstract mentions using a mixed-methods approach with satellite imagery and household surveys, but does not explain the spatial integration method.",
-   "limit": "It cannot be established from the abstract whether the socioeconomic impacts are statistically correlated with specific local land cover losses.",
-   "check": "Verify the exact spatial analysis method used to connect household survey results with satellite-derived land-cover data."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.67693/bjssr-qkiwxkd7",
-   "doi": "https://doi.org/10.67693/bjssr-qkiwxkd7",
-   "venue": "",
-   "date": "2026-12-15",
-   "authors": [
-    "Omar Juma Omar",
-    "Mary Mtumwa Khatib",
-    "Kombo Hamad Kai"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252408702",
-  "title": "Global patterns of non-monetary cultural ecosystem services provided by elasmobranchs: A systematic review",
-  "headline": "Shark cultural services mapped globally",
-  "bullets": [
-   "Reviewed global literature to find non-monetary cultural benefits from sharks, skates, and rays",
-   "Found spiritual enrichment was most common, and most areas lacked targeted shark protection",
-   "Integrating cultural values into conservation can help protect these threatened marine species"
-  ],
-  "plain": {
-   "question": "What non-monetary cultural benefits do sharks, skates, and rays provide to humans around the world?",
-   "method": "The researchers searched past published and grey literature globally to find reports of these cultural benefits.",
-   "finding": "They found spiritual enrichment, aesthetic beauty, food practices, and recreation across 40 countries.",
-   "why": "Knowing these cultural links helps improve conservation strategies by including human values in protection."
-  },
-  "full": {
-   "explainer": "Sharks, skates, and rays are globally threatened animals that play a vital role in marine ecosystems and offer non-monetary cultural benefits to humans. However, their cultural importance has not been well synthesized on a global scale. To address this, researchers conducted a systematic literature review without a start date restriction. They aimed to explore the types of cultural ecosystem services provided by these animals, see how these services co-occur, and check the spatial overlap between designated shark sanctuaries and reported cultural benefits. They identified 42 documents reporting 235 instances of cultural services across 40 countries and territories. Spiritual enrichment was the most common benefit, followed by aesthetic value, cultural food practices, and recreation. Most studies reported multiple benefits occurring together. These services were most often reported in Oceania, with fewer in Europe and South America. Importantly, many cultural benefits were documented in places without targeted shark protection, pointing to opportunities to integrate cultural values into future marine protection strategies. The study acknowledges biases from uneven geographic coverage, English-language use, and limited grey literature.",
-   "caveats": [
-    "Biases from uneven geographic coverage",
-    "Reliance on English-language literature",
-    "Limited representation of grey and oral knowledge"
-   ],
-   "jargon": [
-    {
-     "term": "Elasmobranchs",
-     "definition": "A subclass of fish characterized by cartilaginous skeletons, including sharks, skates, and rays."
-    },
-    {
-     "term": "Cultural Ecosystem Services",
-     "definition": "Non-material benefits people obtain from ecosystems, such as spiritual enrichment and recreation."
-    },
-    {
-     "term": "Grey literature",
-     "definition": "Information produced outside of traditional commercial or academic publishing channels."
-    },
-    {
-     "term": "Systematic literature review",
-     "definition": "A structured and reproducible method to identify, select, and critically appraise all research."
-    }
-   ],
-   "fit": "Demonstrates mapping non-material ecosystem services and spatial overlap with protection, useful for spatial planning and plural values."
-  },
-  "thesis": {
-   "why": "It evaluates non-material ecosystem benefits and spatial planning gaps, aligning broadly with valuing nature and assessing actual protection versus service delivery.",
-   "action": "Check how they mapped spatial overlap between sanctuaries and cultural ecosystem service reports.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How can the study claim global patterns when the data is heavily biased by geography and language?",
-   "evidence": "The abstract explicitly notes biases from uneven geographic coverage, English-language literature, and limited grey and oral knowledge representation.",
-   "limit": "It cannot establish a truly unbiased global distribution of cultural ecosystem services due to methodological search limitations.",
-   "check": "Verify how the search terms and language restrictions shaped the geographic distribution of findings in the full text."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.ecoser.2026.101950",
-   "doi": "https://doi.org/10.1016/j.ecoser.2026.101950",
-   "venue": "Ecosystem Services",
-   "date": "2026-12-15",
-   "authors": [
-    "Elizabeth M. Weldon",
-    "Esther E. Brooker",
-    "Neil M. Burns",
-    "Charlotte Rachael Hopkins"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252461654",
-  "title": "Service-learning for urban ecology, policy, and management: a model for building a university–nonprofit partnership for urban conservation",
-  "headline": "University-nonprofit partnership course model",
-  "bullets": [
-   "Created a service-learning course with a botanical garden for urban conservation.",
-   "Students aided forest stewardship and held a fundraiser drawing up to 200 visitors.",
-   "Provided a model for building partnerships for urban ecology projects."
-  ],
-  "plain": {
-   "question": "How can universities partner with nonprofits for urban conservation education?",
-   "method": "A college course paired students with a botanical garden for weekly service and an event.",
-   "finding": "Students helped clear understory plants, raised money, and hosted a public event.",
-   "why": "It shows a practical model for schools and local groups to work together on nature."
-  },
-  "full": {
-   "explainer": "Urban green spaces are important for people and nature, but the groups that manage them often lack resources and need partners. Published examples of how to build these partnerships through college classes are rare. This paper describes a service-learning course co-taught by an urban ecologist and an environmental policy scholar at the University of South Alabama. They partnered with the Mobile Botanical Gardens, whose forest supports a protected animal species. Over one semester, students met with staff, did weekly on-site service labs, helped remove understory vegetation for a fire and plant sale, and planned a public outreach and fundraising event. The event brought in up to 200 visitors and raised money for forest care. The authors share lessons on building trust, sharing ownership, balancing interests, and staying flexible. From this, they offer nine core components for a general model that other instructors and community groups can use to build similar partnerships for urban conservation.",
-   "caveats": [
-    "Data is limited to a single course partnership instance.",
-    "Not stated whether the model transfers to the Global South or Kabul."
-   ],
-   "jargon": [
-    {
-     "term": "service-learning",
-     "definition": "An educational approach combining course work with community service."
-    },
-    {
-     "term": "understory vegetation",
-     "definition": "Plant life growing beneath the forest canopy."
-    },
-    {
-     "term": "transdisciplinary",
-     "definition": "Involving multiple academic disciplines and non-academic participants."
-    }
-   ],
-   "fit": "Connects to environmental planning and governance by exploring how institutional partnerships support urban conservation and green spaces."
-  },
-  "thesis": {
-   "why": "It deals with partnerships and management of urban green spaces, but lacks focus on spatial modeling, the Global South, or Kabul.",
-   "action": "Check if any governance or planning frameworks can apply to municipal environmental management.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does a localized US educational partnership inform urban ecosystem planning in data-scarce settings like Kabul?",
-   "evidence": "The paper describes a specific US university course partnering with a local botanical garden.",
-   "limit": "It does not provide spatial data, ecosystem service modeling, or applicability to the Global South.",
-   "check": "Verify if the governance lessons scale beyond localized US community projects."
-  },
-  "relevance": 1,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1007/s11252-026-02204-z",
-   "doi": "https://doi.org/10.1007/s11252-026-02204-z",
-   "venue": "Urban Ecosystems",
-   "date": "2026-12-15",
-   "authors": [
-    "Holly L. Peterson",
-    "Adam D. Chupp",
-    "Darrien L. Caudle"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252564786",
-  "title": "A VALORAÇÃO PLURAL COMO TERRENO DE DISPUTA POLÍTICA: CONFLITOS DE VALOR SOBRE A NATUREZA EM COMUNIDADES COSTEIRAS TRADICIONAIS",
-  "headline": "Value conflicts over nature in coastal Brazil",
-  "bullets": [
-   "Used mixed methods to study nature value conflicts in two traditional communities",
-   "Found relational identity values fight real estate, while degradation forces tradeoffs",
-   "Argues plural valuation highlights power imbalances to support environmental justice"
-  ],
-  "plain": {
-   "question": "How do traditional communities value nature, and how do these values cause conflicts?",
-   "method": "Used participatory tools and structured surveys in two communities in Brazil.",
-   "finding": "People value nature for identity and survival, but face pressures and power imbalances.",
-   "why": "Policies must respect local views and community power to achieve coastal sustainability."
-  },
-  "full": {
-   "explainer": "Traditional coastal communities face big changes and fights over how nature is valued. This study looks at how nature's values are built and argued over in two communities in Paraíba, Brazil: a traditional one and an indigenous one. The researchers used a mix of participatory methods and surveys to capture both qualitative and quantitative parts of these values. The results show different value profiles. In one place, relational values like identity and ties to the land act as cultural resistance against real estate speculation. In both places, practical survival values and identity values exist together under pressure from environmental harm, creating tough tradeoffs. Valuation acts as a political space that shows power imbalances and how local knowledge gets ignored in governance. The study concludes that using plural valuation through participatory ways is key to showing value conflicts and injustices. Coastal sustainability needs policies that respect local worldviews and share power fairly.",
-   "caveats": [
-    "The study focuses on two specific coastal communities in Brazil, so findings may not apply everywhere.",
-    "Not stated how quantitative dimensions were specifically calculated from questionnaires."
-   ],
-   "jargon": [
-    {
-     "term": "Plural valuation",
-     "definition": "A method that captures multiple, diverse ways people value nature beyond just money."
-    },
-    {
-     "term": "Relational values",
-     "definition": "Values about meaningful connections, identity, and responsibility between humans and nature."
-    },
-    {
-     "term": "Epistemic injustices",
-     "definition": "Unfair treatment where certain people's knowledge is ignored or not believed in decisions."
-    }
-   ],
-   "fit": "Shows how plural values and power asymmetries shape environmental planning and justice in Global South contexts."
-  },
-  "thesis": {
-   "why": "It links plural values and environmental justice, mirroring the student's need to understand plural values and governance in the Global South.",
-   "action": "Check how the authors combined qualitative participatory data with quantitative questionnaires.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do qualitative participatory results and quantitative survey data actually integrate methodologically?",
-   "evidence": "The abstract mentions a mixed-methods approach combining participatory techniques and structured questionnaires, but gives no detail on integration.",
-   "limit": "The abstract does not state the specific mechanisms used to merge qualitative and quantitative datasets.",
-   "check": "Read the full paper's methods section to see how both data types were synthesized."
-  },
-  "relevance": 4,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.48075/hrjnx568",
-   "doi": "https://doi.org/10.48075/hrjnx568",
-   "venue": "Informe GEPEC",
-   "date": "2026-12-15",
-   "authors": [
-    "Carlos Alberto Isaza",
-    "Márcia Batista da Fonsêca",
-    "George Emmanuel Cavalcanti de Miranda",
-    "Alexander Rincón Ruíz"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252592340",
-  "title": "Predictions of species distributions: integrating traits underpinning ecosystem services",
-  "headline": "Integrating plant traits into species range models",
-  "bullets": [
-   "Proposed a framework integrating traits that underpin ecosystem services into models.",
-   "Showed current models overlook intentional human transport for ecosystem services.",
-   "Improves species range predictions under global change to aid conservation."
-  ],
-  "plain": {
-   "question": "How can we better predict where plants and animals will live when humans intentionally move them for benefits?",
-   "method": "We propose a new conceptual framework that adds traits linked to ecosystem services into species distribution models.",
-   "finding": "Current models miss intentional human transport driven by the useful services species provide to people.",
-   "why": "This helps us better predict species shifts under climate change and improve conservation planning."
-  },
-  "full": {
-   "explainer": "Predicting how species move and shift their ranges is very important as climate change and human activities accelerate. While many models project these shifts and some include natural or accidental movement by humans, they usually miss an important piece: intentional human transport. People often move plants and animals across long distances because of the benefits or ecosystem services they provide, such as food, medicine, beauty, or pest control. To fix this gap, this paper introduces a new conceptual framework. It integrates the specific traits of species that underpin these ecosystem services into distribution models. By also considering population numbers, cultural behaviors, and legal rules, this approach offers a better way to forecast species range shifts. To make this work in practice, current models may need to be heavily changed or replaced with a new generation of models. These advances can ultimately help decision-makers plan conservation efforts and manage intentional species movement or stop invasions.",
-   "caveats": [
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The benefits that humans freely gain from the natural environment and from properly-functioning ecosystems."
-    },
-    {
-     "term": "Effect traits",
-     "definition": "Characteristics of an organism that determine its effects on ecosystem properties or services."
-    },
-    {
-     "term": "Spatial distribution models",
-     "definition": "Tools used to predict the geographical range where a species can live based on environmental conditions."
-    }
-   ],
-   "fit": "Connects via habitat quality, species distribution forecasting, and integrating human drivers into environmental planning."
-  },
-  "thesis": {
-   "why": "It addresses how human valuation and intentional transport of species shape geographic ranges, touching on habitat quality and human-environment interactions.",
-   "action": "Check if the paper discusses practical applications for urban nature access or urban ecosystem service planning.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does intentional species transport alter urban habitat quality models in data-scarce settings?",
-   "evidence": "The abstract proposes integrating traits underpinning ecosystem services into models to account for intentional human-mediated dispersal.",
-   "limit": "The abstract does not provide specific empirical results, quantitative data, or tests involving urban settings or Kabul.",
-   "check": "Verify if the proposed conceptual framework has been empirically tested or if it remains purely theoretical."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1002/ppp3.70308",
-   "doi": "https://doi.org/10.1002/ppp3.70308",
-   "venue": "Plants People Planet",
-   "date": "2026-12-15",
-   "authors": [
-    "Mide Rao",
-    "Duo Ye",
-    "J. H. C. Cornelissen"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252629097",
-  "title": "Iterative participatory assessment of nature‘s contributions to people in protected landscape areas: stakeholders’ perception of trade-offs, preferences, and governance",
-  "headline": "Stakeholders value water and learning in protected areas",
-  "bullets": [
-   "Engaged local and regional stakeholders across 12 participatory workshops.",
-   "Found water, learning, and habitat creation were prioritized by groups.",
-   "Highlights the need for long-term participatory approaches in governance."
-  ],
-  "plain": {
-   "question": "How do stakeholders view the benefits of nature and trade-offs in protected areas?",
-   "method": "They held 12 participatory workshops with local and regional stakeholders from 2022 to 2024.",
-   "finding": "People prioritized water regulation, learning, and habitats, and noticed trade-offs.",
-   "why": "It shows that long-term participation helps improve environmental governance."
-  },
-  "full": {
-   "explainer": "This study looks at how people value the contributions of nature to human well-being in three Protected Landscape Areas in the Czech Republic. Because managing ecosystems sustainably relies on working with local people, the researchers used a series of 12 participatory workshops from 2022 to 2024. They engaged local and regional stakeholders to identify these natural benefits, understand trade-offs, and examine collaboration and governance. The results show that stakeholders care deeply about regulating and non-material benefits, especially water-related benefits like freshwater quality and quantity, learning and inspiration, and habitat creation. However, the workshops also revealed clear trade-offs between material and non-material benefits, proving that complex management strategies are required. Furthermore, the study found big differences in how much influence stakeholders felt they had compared to actual collaboration. Ultimately, the research shows that long-term, step-by-step participatory methods help improve environmental decision-making and ecosystem management in protected landscapes.",
-   "caveats": [
-    "Study is based on stakeholder perceptions in Czech protected landscape areas.",
-    "Not stated how quantitative data beyond workshops was measured."
-   ],
-   "jargon": [
-    {
-     "term": "nature's contributions to people",
-     "definition": "All the positive contributions of nature to human quality of life."
-    },
-    {
-     "term": "participatory matrix assessment",
-     "definition": "A collaborative tool where stakeholders evaluate and score different options or values."
-    },
-    {
-     "term": "environmental governance",
-     "definition": "The rules, practices, and institutions that shape how environmental decisions are made."
-    }
-   ],
-   "fit": "Provides transferable methods for stakeholder engagement and participatory governance useful for urban ecosystem service planning."
-  },
-  "thesis": {
-   "why": "It demonstrates participatory methods for capturing stakeholder preferences and governance dynamics regarding ecosystem service trade-offs.",
-   "action": "Check if their workshop approach to trade-offs can be adapted for urban green-blue infrastructure planning.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Can subjective stakeholder preferences in rural Czech protected areas transfer to data-scarce urban settings?",
-   "evidence": "The study relies on 12 workshops with local and regional stakeholders in Czech Protected Landscape Areas.",
-   "limit": "The abstract does not provide quantitative ecological data or model-based supply estimates of ecosystem services.",
-   "check": "Verify if the workshop framework distinguishes between perceived values and actual biophysical service supply."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1080/26395916.2026.2773309",
-   "doi": "https://doi.org/10.1080/26395916.2026.2773309",
-   "venue": "Ecosystems and People",
-   "date": "2026-12-15",
-   "authors": [
-    "Blanka Loučková",
-    "Eliška Fňukalová",
-    "David Stella",
-    "Jan Daněk",
-    "Aneta Blažka",
-    "Johana Drlíková"
-   ],
-   "n_authors": 8,
    "open_access": true,
    "basis": "abstract"
   }

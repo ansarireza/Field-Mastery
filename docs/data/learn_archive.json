@@ -2418,5 +2418,53 @@
    }
   ],
   "search": "consulta previa urban environmental planning"
+ },
+ {
+  "id": "efed490747",
+  "date": "2026-12-24",
+  "term": "Ecosystem service cascade model applications",
+  "area": "urban ecosystem service theory",
+  "kind": "framework",
+  "definition": "The ecosystem service cascade model traces the pathway from biophysical structures to human benefits.",
+  "plain": "This framework shows how nature's physical features turn into functions, then into services that nature supplies, and finally into real benefits people enjoy. It helps us see the gap between what nature can provide and what humans actually get.",
+  "example": "In a dry city like Kabul, mountain vegetation structures function as cooling, supply microclimate regulation, and benefit residents by reducing heat stress.",
+  "connects": "It connects ecological structures with human well-being, helping separate potential supply from actual delivery.",
+  "why_phd": "It helps you map how land-cover changes in Kabul affect human benefits, guiding fair and effective environmental planning.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What does the ecosystem service cascade model trace?",
+    "a": "The pathway from ecological structures and functions to human services and benefits."
+   },
+   {
+    "q": "Why is distinguishing supply from delivery important?",
+    "a": "Because modeled potential supply does not always equal actual service delivery to people."
+   }
+  ],
+  "search": "ecosystem service cascade model urban"
+ },
+ {
+  "id": "61a4344734",
+  "date": "2026-12-24",
+  "term": "Getis-Ord statistics",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "Getis-Ord statistics are spatial tools used to find statistically significant hot spots and cold spots in geographic data.",
+  "plain": "Imagine you have a map of city temperatures or green spaces. This tool helps you see if high or low values cluster together in specific neighborhoods more than they would by random chance, showing clear spatial patterns.",
+  "example": "In a Global South city, it can map clusters of very high surface temperatures to identify severe urban heat island zones.",
+  "connects": "It links to spatial modeling and landscape configuration to map urban ecosystem services.",
+  "why_phd": "It helps you rigorously identify spatial clusters of ecosystem service supply or deficits, vital for targeted environmental planning in Kabul.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What do Getis-Ord statistics help identify?",
+    "a": "Statistically significant spatial clusters of high values (hot spots) or low values (cold spots)."
+   },
+   {
+    "q": "Why use this tool in urban environmental planning?",
+    "a": "To find concentrated areas of high heat or ecosystem service supply to guide interventions."
+   }
+  ],
+  "search": "Getis Ord spatial statistics urban"
  }
 ]
