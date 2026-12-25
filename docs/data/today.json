@@ -1,270 +1,399 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "summary": [
-  "Human activity and ecological security grew together while their spatial link weakened.",
-  "Studies examine farm productivity, media coverage, and AI desertification models.",
-  "Research covers water treatment in Malawi and a quality-of-life paradox in Timișoara."
+  "Forest expansion balances nature and fairness, while urban growth destroys ecosystems and lowers values.",
+  "Higher heat resilience lowers illnesses; trees affect summer temperatures, cooling, and daylight."
  ],
  "items": [
   {
-   "id": "W7254194370",
-   "title": "Changing Spatial Relationships Between Human Activity Intensity and Ecological Security in the Inner Mongolia Section of the Yellow River Basin from 1990 to 2025",
-   "headline": "Human activity and ecological security grew together",
+   "id": "W7253998305",
+   "title": "Optimizing landscape configuration to harmonize ecosystem service multifunctionality and social equity in the Three Gorges Reservoir Area",
+   "headline": "Forest expansion balances nature and fairness",
    "bullets": [
-    "Examined spatiotemporal relationships between human activity and ecological security from 1990 to…",
-    "Found human activity and ecological security both increased, but their spatial link weakened",
-    "Supports spatially differentiated monitoring in arid and semi-arid regions"
+    "Tested 12 landscape types and 14 stakeholder groups to balance ecology and social equity.",
+    "Found that 92% of landscapes reduce multifunctionality or worsen distribution inequity.",
+    "Expanding forests and canopy cover optimizes both ecological benefits and social equity."
    ],
    "plain": {
-    "question": "How do human activity and ecological security relate across space and time?",
-    "method": "Used satellite images, land-use maps, and data to measure human activity and ecological security from 1990 to 2025.",
-    "finding": "Both human activity and ecological security increased overall, but their spatial connection became weaker.",
-    "why": "Helps us understand how human actions and environmental health change together in dry regions over time."
+    "question": "How can land use planning give people fair access to nature's benefits while also protecting the environment?",
+    "method": "We measured ecosystem values for 12 land types and surveyed 14 groups about what nature benefits they need most.",
+    "finding": "Most landscapes create trade-offs, but planting more forests helps both the environment and social fairness.",
+    "why": "This helps planners design landscapes that keep nature healthy while sharing its benefits fairly among groups."
    },
    "full": {
-    "explainer": "This paper looks at how human activity intensity and ecological security relate to each other over time in a specific region from 1990 to 2025. The researchers used different types of data, including satellite images and land-use information, to measure these two factors. They found that both human activity and ecological security actually increased at the same time across the study area. However, their spatial relationship became less consistent and weaker over the years. High human activity grew along agricultural and urban corridors, while low ecological security stayed in western desert areas. The study shows that even when overall scores go up together, the local spatial patterns can change and become less strongly linked. This helps scientists understand environmental conditions in dry regions and shows why monitoring needs to look at local spatial details rather than just broad trends.",
+    "explainer": "When planning land use, it is hard to protect the environment while making sure everyone gets a fair share of nature's benefits. This study looks at how to balance these goals to avoid social conflicts. The researchers evaluated the ecosystem service value of twelve different landscape types and studied what fourteen different stakeholder groups prioritized. They used multifunctionality indicators, Gini coefficients, and landscape modeling to find strategies that blend ecological health with social fairness. The study used China's Three Gorges Reservoir Area as a case study because it has faced massive changes from a huge water project and migration. The results showed that food production and water supply are top priorities for all groups. However, about 92% of current landscape layouts either lower overall ecological functions or make the distribution of benefits unfair. For example, dryland areas can make sharing fairer but hurt ecological functions, while water bodies and wetlands help ecological functions. The best solution is to expand forests and canopy cover, which increases total benefits and improves fairness across all groups.",
     "caveats": [
-     "Results are specific to the Inner Mongolia section of the Yellow River Basin from 1990 to 2025",
-     "Not stated"
+     "Study is based on the specific context of the Three Gorges Reservoir Area in China.",
+     "Individual stakeholder groups experience varying levels of gains from forest expansion."
     ],
     "jargon": [
      {
-      "term": "Human activity intensity (HAI)",
-      "definition": "A measure of the level of human presence and use of the land."
+      "term": "ecosystem service value",
+      "definition": "The monetary or relative value of benefits that natural environments provide to people."
      },
      {
-      "term": "Ecological security (ESI)",
-      "definition": "A measure of the health and safety of the natural environment."
+      "term": "Gini coefficients",
+      "definition": "A statistical measure often used to show inequality in the distribution of resources or benefits."
      },
      {
-      "term": "Spatial autocorrelation",
-      "definition": "A statistical measure of whether things that are close together are similar."
+      "term": "multifunctionality indicators",
+      "definition": "Measures of how many different ecological benefits a landscape can provide at the same time."
      }
     ],
-    "fit": "Demonstrates spatial analysis methods, land-cover changes, and changing environmental conditions in an arid setting."
+    "fit": "Connects by linking landscape configurations, ecosystem service bundles, and environmental planning for equitable human well-being."
    },
    "thesis": {
-    "why": "It provides spatial analysis methods and explores how human activity and ecological conditions change over time in an arid setting.",
-    "action": "Check how they quantified ecological security to see if similar proxy metrics fit arid urban contexts.",
+    "why": "It models how landscape patterns affect both ecosystem services and social equity, relating directly to spatial planning and service distribution in urban-environmental systems.",
+    "action": "Check how they modeled stakeholder demand priorities alongside spatial landscape metrics.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Does a statistical association between human activity and ecological security mean human actions caused the ecological changes?",
-    "evidence": "The abstract tracks spatial relationships and joint increases using autocorrelation and cross-classification without testing causal mechanisms.",
-    "limit": "Causal effects of human activity on ecological security cannot be established from this spatial association study.",
-    "check": "Verify whether the authors claim causal links or strictly discuss spatial correlations and associations."
+    "question": "How were the 14 stakeholder groups' demand priorities quantified and mapped spatially alongside the landscape models?",
+    "evidence": "The abstract mentions examining demand priorities for different ecosystem services among 14 stakeholder groups and using landscape modeling, but omits the exact integration steps.",
+    "limit": "The abstract does not state the exact method used to translate qualitative stakeholder preferences into spatial map inputs for the landscape model.",
+    "check": "Verify in the full paper how stakeholder demand priorities were spatially linked to the 12 landscape types."
    },
-   "relevance": 3,
+   "relevance": 4,
    "watch": "Cites your reference doi:10.1073/pnas.0907284107",
    "source": {
-    "url": "https://doi.org/10.3390/rs0004737894",
-    "doi": "https://doi.org/10.3390/rs0004737894",
-    "venue": "Remote Sensing",
-    "date": "2026-12-23",
+    "url": "https://doi.org/10.1057/s41599-026-10192-w",
+    "doi": "https://doi.org/10.1057/s41599-026-10192-w",
+    "venue": "Humanities and Social Sciences Communications",
+    "date": "2026-12-22",
     "authors": [
-     "Hongger",
-     "Wenhui Kuang",
-     "王常顺",
-     "Yang Yuan",
-     "Kao Wang",
-     "Xinyu Zhao"
+     "Dongjie Guan",
+     "冶岱蔚",
+     "Lilei Zhou",
+     "Xiujuan He",
+     "Xinyu Liu",
+     "Zhifeng Liu"
     ],
-    "n_authors": 6,
+    "n_authors": 12,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7253961166",
-   "title": "Agricultural productivity augmented by market access can conserve Amazonian tropical forests",
-   "headline": "Market access helps farm productivity conserve Amazon forests",
+   "id": "W7254262876",
+   "title": "Beyond mine boundaries: Linking mining-associated ecological influence and ecosystem service responses to scenario-based restoration management",
+   "headline": "Mining impacts and restoration scenarios studied",
    "bullets": [
-    "Analyzed floodplain farming among communities in the Amazon landscape.",
-    "Found productive farming can conserve forests without harming welfare.",
-    "Challenges the view that market access conflicts with forest protection."
+    "Examined mining-associated ecological influence and ecosystem service responses.",
+    "Not stated in the provided abstract text.",
+    "Helps inform scenario-based restoration management beyond mine boundaries."
    ],
    "plain": {
-    "question": "Can better market access and farming help protect tropical forests?",
-    "method": "Studied floodplain farming by local communities in the Amazon landscape.",
-    "finding": "Yes, better farming in flooded areas with markets protected forests without harm.",
-    "why": "It shows farming and conservation can work together using market access."
+    "question": "How do mining impacts affect nature and ecosystem services, and how can scenario-based restoration help?",
+    "method": "Not stated in the provided text.",
+    "finding": "Not stated in the provided text.",
+    "why": "It guides better management and restoration of areas affected by mining."
    },
    "full": {
-    "explainer": "People usually think that better market access for farmers leads to more destruction of tropical forests. However, this study suggests a different story. By looking at floodplain farming among Indigenous peoples and local communities in the Amazon, the researchers found that productive farming can actually help conserve forests. When farmers have good market access, they can shift away from using larger areas of non-floodable uplands for shifting cultivation. Instead, they use seasonally flooded lowlands where they get higher crop yields. This creates a win-no-lose situation because it protects forests while keeping human welfare, equity, and wild species safe. The study notes that this positive effect of markets on conservation grew stronger after the COVID-19 pandemic. These insights suggest that policymakers should reconsider how market access interacts with tropical conservation, opening doors for mutual benefits that support traditional conservation rules.",
+    "explainer": "This paper looks at how mining activities affect nature and the benefits ecosystems provide to people, extending beyond the boundaries of the mines themselves. The study uses scenario-based restoration management to explore solutions. Because the provided text is only a title and abstract snippet without the full findings, the exact methods and results are not detailed. However, the study focuses on linking the ecological influence of mining to ecosystem service responses. This type of research is useful for understanding how environmental planning and restoration can address large-scale ecological changes caused by industrial activities.",
     "caveats": [
-     "Focuses specifically on floodplain farming by Indigenous peoples and local communities in the Amazon.",
-     "Not stated: details of specific quantitative thresholds or exact causal mechanisms beyond market-driven substitution."
+     "Specific findings are not stated in the abstract.",
+     "Detailed methods are not stated in the abstract."
     ],
     "jargon": [
      {
-      "term": "Market integration",
-      "definition": "The degree to which local producers connect to broader regional or global economic markets."
+      "term": "Ecosystem services",
+      "definition": "The benefits that people freely gain from a healthy natural environment."
      },
      {
-      "term": "Shifting cultivation",
-      "definition": "An agricultural system where plots of land are farmed temporarily and then allowed to recover."
-     },
-     {
-      "term": "Floodplain farming",
-      "definition": "Agriculture practiced along river plains that flood seasonally and provide high crop yields."
+      "term": "Scenario-based",
+      "definition": "Using possible future situations to test how different management choices might work."
      }
     ],
-    "fit": "Explores how land-cover change, food production, and human benefits interact, offering lessons on managing land-use trade-offs."
+    "fit": "It connects via ecosystem services and scenario comparison for environmental planning, though it focuses on mining rather than urban Kabul."
    },
    "thesis": {
-    "why": "Provides a landscape-scale causal analysis of land-cover change and human benefits, relevant to weighing trade-offs in land use.",
-    "action": "Check how landscape-scale causal analysis was achieved and if methods apply to urban fringe agriculture.",
+    "why": "It uses scenario-based management, which connects to the student's interest in scenario comparison for environmental planning, though focused on mining.",
+    "action": "Check if the scenario methods can be adapted for urban land-cover change.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Does shifting farming locations genuinely lower overall environmental impact?",
-    "evidence": "The abstract claims farmers substitute upland areas with seasonally flooded lowlands for higher yields when market access is good.",
-    "limit": "It cannot be established from the abstract whether the total ecological footprint decreased permanently or caused displacement elsewhere.",
-    "check": "Examine how the causal analysis was performed and how substitution effects were measured across the landscape."
+    "question": "How do mining impacts relate to urban ecosystem services?",
+    "evidence": "The abstract addresses mining-associated ecological influence and ecosystem service responses using scenario-based restoration management.",
+    "limit": "The abstract does not provide specific results, numerical values, or details on how mining parallels urban pressures.",
+    "check": "Verify if the restoration scenarios share transferable modeling techniques with urban land-cover change studies."
    },
    "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
    "source": {
-    "url": "https://doi.org/10.1038/s41467-026-79952-1",
-    "doi": "https://doi.org/10.1038/s41467-026-79952-1",
-    "venue": "Nature Communications",
-    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.jenvman.2026.131713",
+    "doi": "https://doi.org/10.1016/j.jenvman.2026.131713",
+    "venue": "Journal of Environmental Management",
+    "date": "2026-12-24",
     "authors": [
-     "Yoshito Takasaki",
-     "Oliver T. Coomes",
-     "Christian Abizaid"
+     "Luyao Cheng",
+     "Yingshuang Li",
+     "Lunche Wang",
+     "Zigeng Niu",
+     "Liu Yang"
     ],
-    "n_authors": 3,
-    "open_access": true,
+    "n_authors": 5,
+    "open_access": false,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7253996036",
-   "title": "Shifting baseline syndrome in the media: Evidence from Pacific saury, a commercially exploited fish in Japan",
-   "headline": "Media coverage may reinforce shifting baseline syndrome",
+   "id": "W7253920306",
+   "title": "Sensitivity of the endangered tree species Rhododendron protistum var. giganteum to climate change over the past 200 years",
+   "headline": "Tree sensitivity to climate change over past 200 years",
    "bullets": [
-    "Analyzed 865 Japanese newspaper articles on Pacific saury catches from 1985 to 2025.",
-    "Found media tone reflected short-term catch changes rather than long-term declines.",
-    "Shows reporting low catches positively can inadvertently reinforce shifting baselines."
+    "Analyzed an endangered tree species over the past 200 years",
+    "Not stated in the abstract",
+    "Helps understand climate impacts on endangered species"
    ],
    "plain": {
-    "question": "Does news media coverage reflect long-term environmental decline or short-term changes?",
-    "method": "Researchers studied 865 Japanese newspaper articles about a declining fish and compared them to official catch records.",
-    "finding": "Articles focused on short-term changes, sometimes framing low catches positively if they beat the prior year.",
-    "why": "This can trick people into accepting degraded nature as normal, hurting conservation efforts."
+    "question": "How sensitive is the endangered tree species to climate change over time?",
+    "method": "Not stated",
+    "finding": "Not stated",
+    "why": "It helps us see how climate change affects rare trees over long periods."
    },
    "full": {
-    "explainer": "Biodiversity conservation relies on public support, but this support can be harmed by shifting baseline syndrome, where people slowly forget how healthy nature used to be as degradation happens over generations. While this idea is often studied in fishers or hunters, this study looks at how news media might cause it. The researchers examined 865 Japanese newspaper articles from 1985 to 2025 about the Pacific saury, a commercially fished species. They compared the tone and number of positive and negative articles against official government catch data. The results showed that newspaper reports tracked both total catch levels and year-to-year changes. Crucially, short-term changes strongly influenced article tone and attention. Even historically very low catches could be described in a positive light if they happened to be higher than the previous bad year. The authors argue that this kind of reporting can accidentally reinforce shifting baselines. To fix this, environmental news should always put short-term ups and downs into a much broader, long-term ecological perspective.",
+    "explainer": "This study looks at the endangered tree species Rhododendron protistum var. giganteum and its sensitivity to climate change over the past 200 years. Climate change is a major global concern, and understanding how vulnerable plant species respond to historical climate shifts provides important insights into their survival and long-term ecological trends. Although the abstract does not detail the exact methods used or the specific findings discovered, the research focuses on dendrochronology, which generally involves studying tree rings to reconstruct past climates and tree growth patterns. Such historical perspectives are valuable for conservation efforts, helping scientists evaluate how rare trees endure environmental shifts over centuries. This knowledge can guide future ecological planning and plant protection strategies in a changing world.",
     "caveats": [
-     "Study focuses specifically on Pacific saury in Japanese newspapers.",
-     "Not stated whether other types of media or regions show the same effect."
+     "not stated",
+     "not stated"
     ],
     "jargon": [
      {
-      "term": "Shifting baseline syndrome",
-      "definition": "Progressive environmental degradation that resets people's perceptions of a healthy ecosystem."
+      "term": "Dendrochronologia",
+      "definition": "A scientific journal focused on tree-ring analysis and related research."
      },
      {
-      "term": "Pacific saury",
-      "definition": "A commercially exploited fish species studied in the Japanese newspaper articles."
+      "term": "Endangered tree species",
+      "definition": "A type of tree at serious risk of extinction."
      }
     ],
-    "fit": "Connects to framing, public perception, and communication of environmental baselines relevant to urban ecosystem planning and awareness."
+    "fit": "Not stated"
    },
    "thesis": {
-    "why": "It addresses how baselines and public perceptions shift over time, which relates to understanding ecosystem service demand and societal values.",
-    "action": "Check how media or public communication affects urban environmental baselines in data-scarce settings.",
-    "relationship": "context"
+    "why": "The abstract lacks details on urban ecosystem services, land-cover change, or the Global South, making its direct connection unclear.",
+    "action": "Check the full text to see if any spatial or climate analysis methods apply.",
+    "relationship": "unclear"
    },
    "critical": {
-    "question": "Does media framing actually alter public behavior or conservation support, or just reflect it?",
-    "evidence": "The abstract notes shifting baseline syndrome undermines conservation and examines media text, but does not test public behavioral changes.",
-    "limit": "The study establishes a link between catches and newspaper tone, but cannot prove public behavioral changes.",
-    "check": "Verify if the full paper measures actual public perception changes alongside the media content analysis."
+    "question": "How does a study on tree species sensitivity over 200 years inform urban planning or ecosystem services?",
+    "evidence": "The abstract focuses entirely on an endangered tree species and climate change over two centuries without mentioning urban areas.",
+    "limit": "It is impossible to establish any connection to urban land-cover change, ecosystem services, or Kabul from this text.",
+    "check": "Verify if the full paper discusses regional climate data or methods that can be adapted for spatial modeling."
    },
-   "relevance": 2,
+   "relevance": 1,
    "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1016/j.biocon.2026.112271",
-    "doi": "https://doi.org/10.1016/j.biocon.2026.112271",
-    "venue": "Biological Conservation",
-    "date": "2026-12-22",
+    "url": "https://doi.org/10.1016/j.dendro.2026.126654",
+    "doi": "https://doi.org/10.1016/j.dendro.2026.126654",
+    "venue": "Dendrochronologia",
+    "date": "2026-12-21",
     "authors": [
-     "Shun Ota",
-     "Kenta Okubo",
-     "Masashi Soga"
+     "Zhuoya Zhang",
+     "Yuhui Hou",
+     "Yi He",
+     "Hailong Ge",
+     "Wanxiong Zhang",
+     "Jingjing Wang"
     ],
-    "n_authors": 3,
+    "n_authors": 11,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7253989586",
-   "title": "IMPROVING THE ACCURACY OF DESERTIFICATION PREDICTION BY INTEGRATING THE IMDPA WITH MACHINE LEARNING: AN EVALUATION AGAINST TRADITIONAL AND MODIFIED MEDALUS MODELS",
-   "headline": "AI and desertification models in arid regions",
+   "id": "W7253817365",
+   "title": "Spatiotemporal analysis of urban expansion and its impacts on land-use/land-cover and ecosystem service values",
+   "headline": "Urban expansion destroys ecosystems and reduces value",
    "bullets": [
-    "Tested multiple desertification models using remote sensing, GIS, and field data in Iraq.",
-    "Found the hybrid IMDPA and Random Forest model had the highest correlation with soil salinity.",
-    "Shows how advanced modeling helps understand land degradation for sustainable management."
+    "Used machine learning and satellite data to track land cover and ecosystem values in Ethiopia.",
+    "Found built-up areas grew 136 percent while total ecosystem service values dropped significantly.",
+    "Provides a transferable framework to support urban planning and wetland conservation."
    ],
    "plain": {
-    "question": "How can we better predict and assess land degradation and desertification in dry areas?",
-    "method": "Compared different models like IMDPA and MEDALUS, using satellite images, soil data, and machine learning algorithms.",
-    "finding": "Combining a desertification model with a machine learning tool (Random Forest) matched ground soil data the best.",
-    "why": "Reliable models help us understand land changes and improve environmental management in dry regions."
+    "question": "How does city growth affect nature and its value to humans?",
+    "method": "Used satellite pictures and computer tools to map changes and calculate nature's economic value over time.",
+    "finding": "Cities grew a lot while the total value of nature dropped from 30.13 million dollars down to 25.33 million dollars.",
+    "why": "It shows how expanding cities hurt natural habitats, which helps leaders plan better land use."
    },
    "full": {
-    "explainer": "Desertification is a growing disaster in dry regions, making it important to have reliable tools to assess current damage and predict future changes. This study looked at different ways to map and predict desertification in southern Iraq. The researchers used remote sensing, Geographic Information Systems, satellite images, soil and climate data, and field observations. They tested several models, including the Iranian Model for Desertification Potential Assessment, the MEDALUS model, Markov chain models, and hybrid versions that combined these models with machine learning tools like Random Forest. Their results showed that different models produced different spatial classifications. Specifically, the hybrid model joining IMDPA with Random Forest achieved the highest correlation with actual ground-truth soil salinity. Meanwhile, models integrated with Markov chains helped predict future drivers like sand dune expansion and vegetation loss. Ultimately, these descriptive and predictive models give a strong framework for managing land use in arid zones.",
+    "explainer": "This study looks at how fast city growth changes the land and harms nature's benefits. The researchers focused on Bahir Dar City in Ethiopia from 2015 to 2025. They used computer programs and satellite pictures to map land changes. To figure out the changing value of nature, they used a valuation method with adjusted numbers. The results show that built-up areas grew rapidly, increasing by over 136 percent across the decade. At the same time, the total value of ecosystem services dropped from 30.13 million dollars in 2015 to 25.33 million dollars by 2025. Landscape measures also showed that the land became more broken up into smaller pieces, which hurts natural habitats and ecotourism. The authors suggest that combining satellite data and machine learning can help cities plan better, protect wetlands, and manage land use sustainably.",
     "caveats": [
-     "Study area is limited to southern Iraq.",
-     "Focuses on specific models like IMDPA and MEDALUS.",
-     "Not stated how other regional variables outside soil and climate were controlled."
+     "Value changes are estimated using a transfer method with adjusted coefficients, not direct economic measurements.",
+     "Not stated whether these economic values reflect actual monetary flows or theoretical benefits."
     ],
     "jargon": [
      {
-      "term": "IMDPA",
-      "definition": "Iranian Model for Desertification Potential Assessment, used to evaluate land degradation."
+      "term": "Benefit Value Transfer",
+      "definition": "A method that applies values estimated in other studies to calculate ecosystem values for a new study area."
      },
      {
-      "term": "MEDALUS",
-      "definition": "A methodology used to map and assess areas sensitive to desertification."
+      "term": "Patch Density",
+      "definition": "A landscape metric measuring the number of habitat patches in a given area to show landscape fragmentation."
      },
      {
-      "term": "Markov chain",
-      "definition": "A mathematical system used to predict future states based on current conditions."
-     },
-     {
-      "term": "Random Forest",
-      "definition": "A machine learning algorithm that uses multiple decision trees for better predictions."
+      "term": "Sentinel-1 SAR and Sentinel-2 MSI",
+      "definition": "Types of satellites used to capture radar and optical images of the Earth's surface over time."
      }
     ],
-    "fit": "Demonstrates advanced spatial modeling, remote sensing, and hybrid machine learning techniques relevant to arid land-cover change."
+    "fit": "Provides a Global South case study on urban expansion, land-cover change, and ecosystem service values using advanced satellite data."
    },
    "thesis": {
-    "why": "It shows how GIS, remote sensing, and hybrid modeling can be integrated to track land degradation, which parallels spatial modelling goals in urban and environmental planning.",
-    "action": "Check how they handled spatial validation and uncertainty in their combined machine learning models.",
+    "why": "It models urban expansion and land-cover changes in a Global South city, offering a transferable framework for assessing ecosystem service values.",
+    "action": "Check how they adjusted the ecosystem service coefficients for the benefit value transfer method.",
     "relationship": "method"
    },
    "critical": {
-    "question": "Does high correlation with soil salinity mean the hybrid model accurately predicts all forms of desertification?",
-    "evidence": "The abstract notes the hybrid model achieved the highest Spearman correlation with ground-truth soil salinity, but does not detail other validation metrics for different degradation factors.",
-    "limit": "We cannot establish whether the model performs equally well for vegetation loss or water scarcity without reading the full paper's breakdown.",
-    "check": "Verify if the validation tested multiple indicators of desertification beyond just soil salinity."
+    "question": "How reliable are the monetary values derived from benefit value transfer in this specific region?",
+    "evidence": "The study estimated ecosystem service values using the Benefit Value Transfer method with adjusted ecosystem service coefficients.",
+    "limit": "The abstract does not explain how local economic realities or plural values were integrated into the transferred coefficients.",
+    "check": "Verify the exact sources used for the benefit value transfer coefficients and how adjustments were made for local conditions."
+   },
+   "relevance": 5,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.indic.2026.101692",
+    "doi": "https://doi.org/10.1016/j.indic.2026.101692",
+    "venue": "Environmental and Sustainability Indicators",
+    "date": "2026-12-21",
+    "authors": [
+     "Aschalew Alelign Kassa",
+     "Francis Moyo",
+     "Issakwisa Bernard Ngondya",
+     "Mwema Felix Mwema",
+     "Getachew Bayable"
+    ],
+    "n_authors": 5,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253991854",
+   "title": "Urban heat resilience index and its association with acute heat-related illnesses in Taiwan",
+   "headline": "Higher heat resilience lowers acute illnesses",
+   "bullets": [
+    "Combined national data and a survey of heat-adaptive behaviors across 19 regions.",
+    "Higher Heat Resilience Index was linked to lower acute heat-related illness rates.",
+    "Provides a framework for local heat-risk assessment and mitigation planning."
+   ],
+   "plain": {
+    "question": "How does urban heat resilience relate to acute heat-related illnesses?",
+    "method": "The researchers combined official statistics and a resident survey to build a resilience score for 19 areas.",
+    "finding": "Areas with higher heat resilience scores experienced fewer acute heat-related illnesses.",
+    "why": "It helps communities plan better ways to protect public health from extreme heat."
+   },
+   "full": {
+    "explainer": "As extreme heat worsens with climate change and growing cities, existing tools to measure heat resilience often miss how individual people actually respond and adapt to high temperatures. To address this, researchers in Taiwan created a practical framework called the Heat Resilience Index. They looked at 19 cities and counties, bringing together national statistics and a survey of nearly 1,000 residents reporting their heat-adaptive behaviors. Using advanced statistical methods like principal component analysis and structural equation modeling, they tested how environmental conditions, population vulnerability, and human behavior combined to affect health outcomes. They found that higher heat resilience significantly reduced the number of acute heat-related illnesses, explaining almost half of the variance. Furthermore, the study mapped these patterns geographically, showing that resilience was generally higher in northern and central Taiwan and lower in eastern Taiwan. This approach offers useful insights for creating better heat-risk assessments and local planning strategies to protect communities.",
+    "caveats": [
+     "The survey relied on self-reported heat-adaptive behaviors from 991 residents.",
+     "The analysis was cross-sectional, examining data for the year 2023.",
+     "Spatial associations between socioeconomic conditions and illness incidence varied across areas."
+    ],
+    "jargon": [
+     {
+      "term": "Heat Resilience Index",
+      "definition": "A composite score measuring an area's ability to withstand extreme heat."
+     },
+     {
+      "term": "Principal component analysis",
+      "definition": "A statistical method used to simplify complex data by combining multiple indicators."
+     },
+     {
+      "term": "Geographically weighted regression",
+      "definition": "A statistical technique that accounts for spatial variations in relationships."
+     }
+    ],
+    "fit": "Connects by studying urban heat, vulnerability, and spatial modeling to inform environmental planning and urban cooling strategies."
+   },
+   "thesis": {
+    "why": "It demonstrates how to integrate human behavior and vulnerability into spatial resilience indexes, aligning with urban ecosystem service and planning goals.",
+    "action": "Check how the study handles spatial heterogeneity and vulnerability weighting for potential application.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "How can individual adaptive behaviors be reliably scaled to area-level indices without bias?",
+    "evidence": "The study integrated a nationwide survey of 991 individuals with 19 area-level observations using partial least squares structural equation modeling.",
+    "limit": "The abstract does not state the exact survey sampling strategy or how individual responses were aggregated to larger regional units.",
+    "check": "Verify the survey sampling methodology and how individual survey weights were applied to the regional index."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.uclim.2026.103284",
+    "doi": "https://doi.org/10.1016/j.uclim.2026.103284",
+    "venue": "Urban Climate",
+    "date": "2026-12-23",
+    "authors": [
+     "Bo‐Yu Hsiao",
+     "Yao-Yuan Wang",
+     "Hsiao-Yu Yang"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W4404966799",
+   "title": "Effects of Heat Waves on Global Terrestrial Ecosystem Services and the Driving Mechanism of Spatial Heterogeneity",
+   "headline": "Heat waves impact global ecosystem services",
+   "bullets": [
+    "Used OLS regression and geographical detectors to study heat wave impacts globally.",
+    "Found that human activity and land use change the impact of heat waves.",
+    "Shows that protected areas help lower the bad impacts of heat waves."
+   ],
+   "plain": {
+    "question": "How do heat waves affect the benefits we get from nature across the world?",
+    "method": "We used statistical computer models to study data on heat, nature benefits, and human activities.",
+    "finding": "Human activities and land use change how heat waves affect nature benefits, while protected areas help.",
+    "why": "It helps us see how climate extremes damage nature benefits and how protection helps."
+   },
+   "full": {
+    "explainer": "As extreme heat events like heat waves happen more often, they create major challenges for the benefits that nature provides to people worldwide. Even so, there has not been much systematic research on how heat waves specifically impact these global ecosystem services. This study examines the problem by using a heat wave intensity index as the main independent variable, looking at global terrestrial ecosystem services as the dependent variable, and controlling for natural, bioclimatic, and socio-economic factors. The researchers used ordinary least squares regression, optimal parameter geographic detectors, and geographically weighted regression to see how heat waves affect ecosystem services. They also explored why these effects vary across space by looking at land use intensity, human activities, and global protected areas. The results show that human activity and land use change how heat waves affect nature's benefits. Crucially, global protected areas play a key role in reducing the negative impacts of heat waves on these services.",
+    "caveats": [
+     "The abstract does not state specific geographic locations outside of a global scale.",
+     "The abstract does not state exact numerical values or metrics for the impacts.",
+     "not stated"
+    ],
+    "jargon": [
+     {
+      "term": "ecosystem services",
+      "definition": "The benefits that humans freely gain from a healthy natural environment."
+     },
+     {
+      "term": "spatial heterogeneity",
+      "definition": "The variation of a variable across different geographic locations or space."
+     },
+     {
+      "term": "geographically weighted regression",
+      "definition": "A statistical method that allows relationships between variables to vary across geographic space."
+     }
+    ],
+    "fit": "Connects via global climate impacts, land use degree, human activity, and protected areas relevant to environmental planning."
+   },
+   "thesis": {
+    "why": "It links land use and protected areas to climate stress on ecosystem services, offering a global baseline for local urban and regional environmental planning studies.",
+    "action": "Check how the global protected area findings apply to local urban green spaces or peri-urban zones.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How can global-scale findings on heat waves inform local urban planning in specific cities like Kabul?",
+    "evidence": "The abstract examines global terrestrial ecosystem services and global protected areas using broad spatial regression models.",
+    "limit": "The abstract does not establish how global-scale patterns translate to local urban microclimates or specific cities.",
+    "check": "Verify if the full paper discusses downscaling methods or urban applications for its global spatial models."
    },
    "relevance": 3,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.21660/2026.148.5783",
-    "doi": "https://doi.org/10.21660/2026.148.5783",
-    "venue": "International Journal of Geomate",
-    "date": "2026-12-22",
+    "url": "https://doi.org/10.5814/j.issn.1674-764x.2026.06.001",
+    "doi": "https://doi.org/10.5814/j.issn.1674-764x.2026.06.001",
+    "venue": "Journal of Resources and Ecology",
+    "date": "2026-12-24",
     "authors": [
-     "Raad A. Abbood",
-     "Ali Asghar Jafarzadeh",
-     "Shahin Oustan",
-     "Abdulghafour Ibrahim Hamad"
+     "Yaomin Zheng",
+     "Yanhui Zhang",
+     "Tianjie Zhao",
+     "Qiuyun Zhao"
     ],
     "n_authors": 4,
     "open_access": true,
@@ -272,72 +401,67 @@
    }
   },
   {
-   "id": "W7254186119",
-   "title": "Environmental conditions associated with self-reported illness and community readiness for prevention in a peri-urban settlement of Malawi",
-   "headline": "Water treatment linked to lower reported diarrhea in Malawi",
+   "id": "W7254189421",
+   "title": "From summer cooling to seasonal thermal balance: Climate-adaptive landscape configurations in urban plaza",
+   "headline": "Balancing summer cooling and winter warmth in plazas",
    "bullets": [
-    "Surveyed 125 households in Bangwe, Malawi using structured interviews and observations.",
-    "Found water treatment tied to lower reported diarrhea; 80% willing to use prevention.",
-    "Provides local evidence for intervention planning in comparable peri-urban settings."
+    "Tested eight landscape scenarios using ENVI-met in a Zhengzhou park plaza.",
+    "Found water, tree types, and paving create seasonal thermal trade-offs.",
+    "Helps design climate-adaptive public spaces for both hot and cold seasons."
    ],
    "plain": {
-    "question": "How do poor environment and water issues affect health in a growing settlement?",
-    "method": "Researchers surveyed 125 families in Malawi about their homes, health, and habits.",
-    "finding": "Treating drinking water was linked to lower reports of diarrhea among families.",
-    "why": "This helps local leaders plan better health and sanitation programs."
+    "question": "How can public plazas be designed to handle both summer heat and winter cold?",
+    "method": "Simulated eight different landscape layouts using a microclimate computer model.",
+    "finding": "Different trees and water features help in summer or winter, requiring a careful mix.",
+    "why": "People need comfortable public spaces all year, not just during hot summer months."
    },
    "full": {
-    "explainer": "In fast-growing areas with poor water, bad sanitation, and trash buildup, people face high health risks. Researchers looked at household environmental conditions, illnesses, and how ready a community is to prevent disease in Bangwe, an informal peri-urban settlement in Blantyre, Malawi. They surveyed 125 households across three areas using structured interviews and checked physical environmental conditions. They found serious environmental gaps, such as a lack of soap, missing handwashing facilities, many mosquitoes, and shared toilets. The most common illnesses people reported were diarrhea, fever, and malaria-like sickness. When looking at the data, treating drinking water was linked to lower odds of reported diarrhea. However, a sensitivity model made this link less certain. Most households said they were willing to adopt preventive measures. These findings give locally grounded evidence for planning and checking interventions in similar settings across Africa.",
+    "explainer": "This paper looks at how to design urban plazas so they feel comfortable for people in both hot summers and cold winters. Often, city planners only focus on cooling down hot summer days, but winter cold can also harm public health. The researchers studied the entrance plaza of a park in Zhengzhou as a test case. They used a computer simulation tool called ENVI-met to test eight different landscape scenarios. These scenarios looked at how water features, different types of trees, and ground materials affect the local climate. They measured thermal comfort and daily stress using specific temperature indexes. The results showed that still water helps reduce both summer heat and winter cold stress. Tall trees are best for summer cooling, while short evergreen trees protect people from cold winter winds. Paving materials with high light reflection lower summer air temperatures but can increase cold stress in winter. By combining these elements carefully, the authors created an optimized design that balances comfort across seasons. This gives practical ideas for making public spaces adaptable to different climates.",
     "caveats": [
-     "Unverified recall periods for reported illnesses.",
-     "Uncertain alignment of recall periods for flooding and fever.",
-     "Small sample size with only six households reporting flooding."
+     "Study is based on computer simulations of a single specific park plaza.",
+     "Not stated whether findings translate to different climate zones or cities like Kabul."
     ],
     "jargon": [
      {
-      "term": "peri-urban settlement",
-      "definition": "An area located between the suburbs and the countryside, often lacking basic infrastructure."
+      "term": "Physiological equivalent temperature",
+      "definition": "An index used to measure how the thermal environment feels to the human body."
      },
      {
-      "term": "logistic regression",
-      "definition": "A statistical method used to predict the likelihood of an outcome occurring based on input data."
+      "term": "ENVI-met",
+      "definition": "A software model used to simulate microclimates and surface-plant-air interactions in urban areas."
      },
      {
-      "term": "false-discovery-rate adjustment",
-      "definition": "A statistical correction used when running many tests to avoid false positive results."
-     },
-     {
-      "term": "penalized sensitivity model",
-      "definition": "A statistical model used to test how stable or robust research findings are."
+      "term": "High-albedo paving",
+      "definition": "Ground surfaces that reflect a high amount of solar radiation."
      }
     ],
-    "fit": "Connects to Global South urban contexts, informal settlements, and health challenges linked to poor environmental conditions and planning."
+    "fit": "Connects to urban ecosystem services and climate adaptation in public spaces, offering design insights for thermal regulation."
    },
    "thesis": {
-    "why": "It shows how environmental conditions and sanitation in Global South informal settlements link to health outcomes, adding context on community readiness for planning.",
-    "action": "Check how the study measures environmental vulnerabilities compared to spatial indicators.",
+    "why": "It addresses urban cooling and thermal comfort, which relates to urban ecosystem services and environmental planning.",
+    "action": "Check how the simulation scenarios account for local microclimate variations.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Can we trust self-reported illness and water treatment links when recall periods are unverified?",
-    "evidence": "The abstract explicitly notes that reported outcomes had unverified recall periods and flooding had uncertain alignment with recall.",
-    "limit": "Causal effects of water treatment cannot be fully established due to wide confidence intervals and sensitivity model shifts.",
-    "check": "Verify how recall periods and confounding factors like drinking-water sources were controlled in the full paper."
+    "question": "Can simulation-based landscape configurations from a single Chinese city apply to semi-arid or conflict-affected settings?",
+    "evidence": "The study tests eight scenarios using ENVI-met exclusively on an entrance plaza in Zhengzhou.",
+    "limit": "The abstract does not provide real-world post-implementation monitoring data or test other geographic contexts.",
+    "check": "Verify if the simulation parameters and validation methods align with your remote sensing and spatial modeling approach."
    },
-   "relevance": 2,
+   "relevance": 3,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.3389/fpubh.2026.1967109",
-    "doi": "https://doi.org/10.3389/fpubh.2026.1967109",
-    "venue": "Frontiers in Public Health",
+    "url": "https://doi.org/10.1016/j.csite.2026.108832",
+    "doi": "https://doi.org/10.1016/j.csite.2026.108832",
+    "venue": "Case Studies in Thermal Engineering",
     "date": "2026-12-23",
     "authors": [
-     "Willard Mbewe",
-     "Petros Kingstone Chigwechokha",
-     "Jabulani Nyengere",
-     "Charity Kanyika-Mbewe",
-     "John L. Taulo",
-     "Mwayiwawo Madanitsa"
+     "Rongzhen Lin",
+     "Wei Yang",
+     "凌朝杰",
+     "Siyu Chen",
+     "Xiang Li",
+     "Jiaoyun Gu"
     ],
     "n_authors": 9,
     "open_access": true,
@@ -345,71 +469,160 @@
    }
   },
   {
-   "id": "W7253920909",
-   "title": "Livability in the peri-urban areas of a postsocialist Romanian city: the case of Timișoara",
-   "headline": "Growth brings a quality-of-life paradox in Timișoara",
+   "id": "W7254344815",
+   "title": "Existing Vegetation as Environmental Infrastructure in Early Childhood Education: A Cross-Scale Assessment of Building Performance and Ecosystem Services",
+   "headline": "Trees at a preschool lower summer indoor temperatures",
    "bullets": [
-    "Surveyed peri-urban residents to map socioeconomic and territorial disparities.",
-    "Found improved functional livability alongside stronger perceptions of disorder.",
-    "Informs sustainable metropolitan planning strategies and decisions."
+    "Used building simulations and tool-based ecosystem modeling around a Milan preschool.",
+    "Found trees lowered summer indoor temperatures by up to 2.5 °C while reducing daylight.",
+    "Proves existing vegetation acts as key environmental infrastructure for buildings."
    ],
    "plain": {
-    "question": "How does livability look in the growing outer areas of Timișoara?",
-    "method": "Used a survey given to local residents to map living conditions and gaps.",
-    "finding": "Better services exist, but traffic and chaotic growth cause complaints.",
-    "why": "It helps cities plan better for sustainable regional growth."
+    "question": "How do existing trees around a school building affect indoor climate and provide environmental benefits?",
+    "method": "The study tested indoor temperatures and light using computer models, and estimated nature benefits using special tools.",
+    "finding": "Trees lowered summer indoor temperatures by about 2.5 °C, provided yearly financial benefits, and reduced daylight.",
+    "why": "It shows that plants near buildings act as useful environmental infrastructure that affects indoor conditions."
    },
    "full": {
-    "explainer": "Recent studies point to a lack of research on livability in areas outside cities, known as peri-urban areas. Livability means how well built and natural environments match human needs. This study looks at Timișoara, a postsocialist city in Romania, to see how people in these outer areas live. The researchers used a detailed survey to document and map differences between the outer areas and the city itself. Their findings show a 'quality-of-life paradox.' This means that while fast-growing outer areas got better services, shops, recreation, and infrastructure, they also suffered from worse traffic jams, crowded schools and transport, poor alternative travel options, and a general feeling of chaotic development. These results give a helpful base for making better decisions and plans for sustainable metropolitan growth.",
+    "explainer": "This paper looks at how trees around a school building affect both the building itself and the environment. The researcher studied a classroom in Milan to see what happens when trees are present compared to when they are removed. Using computer simulations, the study checked indoor air temperature and light levels. It also used specific tools to measure benefits like carbon reduction, stormwater management, and air cleaning from 14 surrounding trees. The results showed that trees help cool indoor spaces during summer, dropping average temperatures by up to 2.5 °C in July, though they also block some sunlight. Furthermore, the trees provided yearly site-scale benefits valued at about €940. The study concludes that existing plants should be viewed as vital infrastructure for buildings, but their impact on indoor conditions must be carefully balanced with seasonal changes and building design.",
     "caveats": [
-     "The study focuses on a postsocialist European city, which may differ from other regions.",
-     "Not stated whether environmental ecosystem services were directly measured alongside human surveys."
+     "Building-energy component is noted as having less certainty.",
+     "Not stated for other seasons beyond the assessed summer condition.",
+     "Not stated for locations outside of the specific Milan case study."
     ],
     "jargon": [
      {
-      "term": "Livability",
-      "definition": "The current state of a location regarding human needs and expectations at a given time."
+      "term": "Ecosystem services",
+      "definition": "The benefits that people freely gain from the natural environment and healthy ecosystems."
      },
      {
-      "term": "Peri-urban areas",
-      "definition": "Zones immediately surrounding the boundaries of a city or urban area."
+      "term": "Building performance simulation",
+      "definition": "Computer modeling used to predict how a building will behave regarding energy and climate."
      },
      {
-      "term": "Quality-of-life paradox",
-      "definition": "The coexistence of improved functional services and stronger perceptions of social disorder."
+      "term": "Environmental infrastructure",
+      "definition": "Natural and semi-natural features planned and managed to provide ecological and building benefits."
      }
     ],
-    "fit": "It connects by showing how rapid residential growth and changing settlement morphology impact human benefits and spatial planning."
+    "fit": "Connects via cross-scale assessment of urban nature, building conditions, and ecosystem service benefits for environmental planning."
    },
    "thesis": {
-    "why": "It connects to settlement morphology, human benefits, and planning strategies, providing a survey-based view of how growth affects human satisfaction.",
-    "action": "Check how the paper links subjective resident perceptions of disorder to physical land-cover changes.",
+    "why": "Connects to evaluating ecosystem service benefits and cross-scale spatial planning, though it focuses on indoor building performance in Europe rather than the Global South.",
+    "action": "Check how the study couples building simulation tools with ecosystem service modeling methods.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Does improved functional livability actually reduce environmental quality?",
-    "evidence": "The abstract mentions better services alongside increased traffic congestion and perceptions of chaotic development.",
-    "limit": "The abstract does not provide ecological data or measure physical environmental changes directly.",
-    "check": "Verify if the full paper links survey responses to actual spatial land-cover data or metrics."
+    "question": "How can localized indoor thermal benefits of trees be reliably scaled up to urban neighborhood planning in different climates?",
+    "evidence": "The abstract combines indoor building performance simulation with site-scale ecosystem tools like i-Tree for a single preschool in Milan.",
+    "limit": "The abstract does not establish how these micro-scale building interactions translate to wider urban ecosystem service bundles.",
+    "check": "Verify how the paper accounts for varying architectural configurations and climate zones beyond the single case study."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1057/s41599-026-10122-w",
-    "doi": "https://doi.org/10.1057/s41599-026-10122-w",
-    "venue": "Humanities and Social Sciences Communications",
-    "date": "2026-12-21",
+    "url": "https://doi.org/10.3390/buildings0004774075",
+    "doi": "https://doi.org/10.3390/buildings0004774075",
+    "venue": "Buildings",
+    "date": "2026-12-23",
     "authors": [
-     "Alexandru Drăgan",
-     "David Chasciar",
-     "Remus Creţan",
-     "Marius Lupsa Matichescu"
+     "Federica Bertuzzi",
+     "Giuliana Iannaccone",
+     "Eugenia Victoria Ellis"
     ],
-    "n_authors": 4,
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7254257514",
+   "title": "Municipal readiness for small language models in the global south",
+   "headline": "Small language models for Global South cities",
+   "bullets": [
+    "Reviewed municipal readiness frameworks for small language models using India.",
+    "Found six interdependent dimensions for municipal language service adoption.",
+    "Helps resource-constrained cities adopt AI safely and responsibly."
+   ],
+   "plain": {
+    "question": "How can resource-poor cities use small AI language models?",
+    "method": "A critical review of readiness frameworks and public guidance using India as an example.",
+    "finding": "Six areas like data, funding, and trust shape municipal AI readiness.",
+    "why": "Cities need proper conditions and oversight, not just small AI models."
+   },
+   "full": {
+    "explainer": "Small language models might help cities with limited resources, but just having a smaller model does not mean it is affordable, multilingual, or under public control. This paper looks at the technical and institutional conditions needed for municipal language services, using India as a detailed example. The authors look at readiness frameworks, municipal guidance, and public finance research to create a framework with six key dimensions: local data, human capital, governance, financial sustainability, citizen trust, and compute resources. The framework helps cities choose models based on application evidence, target device performance, and language needs, rather than just looking at how many parameters a model has. It also examines three propositions about service gaps, national versus local mismatches, and local computation limits. Smaller authorities might have fewer resources but benefit from quicker decisions. Overall, the framework is a diagnostic proposal. Responsible adoption requires comparing models, funded oversight, and focusing on actual service improvement rather than just deploying technology.",
+    "caveats": [
+     "It is a diagnostic proposal, not a validated index.",
+     "Not stated: empirical testing outside of the Indian illustration."
+    ],
+    "jargon": [
+     {
+      "term": "Small language models",
+      "definition": "Compact artificial intelligence systems designed to process and generate human-like text."
+     },
+     {
+      "term": "Retrieval augmentation",
+      "definition": "A technique that improves AI responses by fetching external data before generating text."
+     },
+     {
+      "term": "Fine-tuning",
+      "definition": "Adapting a pre-trained machine learning model on a specific dataset for a specialized task."
+     }
+    ],
+    "fit": "Connects via resource-constrained municipal governance and institutional readiness in the Global South, though it focuses on AI rather than ecology."
+   },
+   "thesis": {
+    "why": "It addresses municipal institutional readiness and resource constraints in the Global South, offering a parallel for local environmental planning capacity.",
+    "action": "Check how institutional dimensions of municipal readiness apply to environmental management agencies.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Can municipal readiness frameworks for digital technologies apply to environmental planning governance?",
+    "evidence": "The abstract outlines six interdependent institutional and financial dimensions for municipal technology adoption in the Global South.",
+    "limit": "The abstract does not establish empirical links between digital readiness and ecological service delivery or environmental planning outcomes.",
+    "check": "Verify if the institutional governance dimensions discussed translate directly to environmental service delivery challenges."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.3389/frsc.2026.1938110",
+    "doi": "https://doi.org/10.3389/frsc.2026.1938110",
+    "venue": "Frontiers in Sustainable Cities",
+    "date": "2026-12-24",
+    "authors": [
+     "Alok Tiwari",
+     "Yasser Qaffas"
+    ],
+    "n_authors": 2,
     "open_access": true,
     "basis": "abstract"
    }
   }
  ],
- "more": []
+ "more": [
+  {
+   "title": "Strengthening policy capacity for SDG implementation in the Global South",
+   "url": "https://doi.org/10.1080/25741292.2026.2765021",
+   "venue": "Policy Design and Practice",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Construction of an Ecological Security Pattern for Ecosystem Restoration and Human Well-Being Improvement: A…",
+   "url": "https://doi.org/10.5814/j.issn.1674-764x.2026.06.011",
+   "venue": "Journal of Resources and Ecology",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "JNSS 73 Misitilde Jonas and Jarkko Saarinen - Conservation of Desert Fauna Through Indigenous Knowledge and…",
+   "url": "https://doi.org/10.66365/jnss.2026.03",
+   "venue": "Journal of the Namibia Scientific Society",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Sources and partitioning of CO2 sequestered during pedogenic carbonate formation in saline–alkali soils…",
+   "url": "https://doi.org/10.1016/j.geoderma.2026.118189",
+   "venue": "Geoderma",
+   "date": "2026-12-23"
+  }
+ ]
 }

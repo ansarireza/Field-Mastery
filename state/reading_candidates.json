@@ -189,6 +189,200 @@
   }
  },
  {
+  "id": "W7254262876",
+  "title": "Beyond mine boundaries: Linking mining-associated ecological influence and ecosystem service responses to scenario-based restoration management",
+  "headline": "Mining impacts and restoration scenarios studied",
+  "bullets": [
+   "Examined mining-associated ecological influence and ecosystem service responses.",
+   "Not stated in the provided abstract text.",
+   "Helps inform scenario-based restoration management beyond mine boundaries."
+  ],
+  "plain": {
+   "question": "How do mining impacts affect nature and ecosystem services, and how can scenario-based restoration help?",
+   "method": "Not stated in the provided text.",
+   "finding": "Not stated in the provided text.",
+   "why": "It guides better management and restoration of areas affected by mining."
+  },
+  "full": {
+   "explainer": "This paper looks at how mining activities affect nature and the benefits ecosystems provide to people, extending beyond the boundaries of the mines themselves. The study uses scenario-based restoration management to explore solutions. Because the provided text is only a title and abstract snippet without the full findings, the exact methods and results are not detailed. However, the study focuses on linking the ecological influence of mining to ecosystem service responses. This type of research is useful for understanding how environmental planning and restoration can address large-scale ecological changes caused by industrial activities.",
+   "caveats": [
+    "Specific findings are not stated in the abstract.",
+    "Detailed methods are not stated in the abstract."
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem services",
+     "definition": "The benefits that people freely gain from a healthy natural environment."
+    },
+    {
+     "term": "Scenario-based",
+     "definition": "Using possible future situations to test how different management choices might work."
+    }
+   ],
+   "fit": "It connects via ecosystem services and scenario comparison for environmental planning, though it focuses on mining rather than urban Kabul."
+  },
+  "thesis": {
+   "why": "It uses scenario-based management, which connects to the student's interest in scenario comparison for environmental planning, though focused on mining.",
+   "action": "Check if the scenario methods can be adapted for urban land-cover change.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do mining impacts relate to urban ecosystem services?",
+   "evidence": "The abstract addresses mining-associated ecological influence and ecosystem service responses using scenario-based restoration management.",
+   "limit": "The abstract does not provide specific results, numerical values, or details on how mining parallels urban pressures.",
+   "check": "Verify if the restoration scenarios share transferable modeling techniques with urban land-cover change studies."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.1016/j.jenvman.2026.131713",
+   "doi": "https://doi.org/10.1016/j.jenvman.2026.131713",
+   "venue": "Journal of Environmental Management",
+   "date": "2026-12-24",
+   "authors": [
+    "Luyao Cheng",
+    "Yingshuang Li",
+    "Lunche Wang",
+    "Zigeng Niu",
+    "Liu Yang"
+   ],
+   "n_authors": 5,
+   "open_access": false,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W4404966799",
+  "title": "Effects of Heat Waves on Global Terrestrial Ecosystem Services and the Driving Mechanism of Spatial Heterogeneity",
+  "headline": "Heat waves impact global ecosystem services",
+  "bullets": [
+   "Used OLS regression and geographical detectors to study heat wave impacts globally.",
+   "Found that human activity and land use change the impact of heat waves.",
+   "Shows that protected areas help lower the bad impacts of heat waves."
+  ],
+  "plain": {
+   "question": "How do heat waves affect the benefits we get from nature across the world?",
+   "method": "We used statistical computer models to study data on heat, nature benefits, and human activities.",
+   "finding": "Human activities and land use change how heat waves affect nature benefits, while protected areas help.",
+   "why": "It helps us see how climate extremes damage nature benefits and how protection helps."
+  },
+  "full": {
+   "explainer": "As extreme heat events like heat waves happen more often, they create major challenges for the benefits that nature provides to people worldwide. Even so, there has not been much systematic research on how heat waves specifically impact these global ecosystem services. This study examines the problem by using a heat wave intensity index as the main independent variable, looking at global terrestrial ecosystem services as the dependent variable, and controlling for natural, bioclimatic, and socio-economic factors. The researchers used ordinary least squares regression, optimal parameter geographic detectors, and geographically weighted regression to see how heat waves affect ecosystem services. They also explored why these effects vary across space by looking at land use intensity, human activities, and global protected areas. The results show that human activity and land use change how heat waves affect nature's benefits. Crucially, global protected areas play a key role in reducing the negative impacts of heat waves on these services.",
+   "caveats": [
+    "The abstract does not state specific geographic locations outside of a global scale.",
+    "The abstract does not state exact numerical values or metrics for the impacts.",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "ecosystem services",
+     "definition": "The benefits that humans freely gain from a healthy natural environment."
+    },
+    {
+     "term": "spatial heterogeneity",
+     "definition": "The variation of a variable across different geographic locations or space."
+    },
+    {
+     "term": "geographically weighted regression",
+     "definition": "A statistical method that allows relationships between variables to vary across geographic space."
+    }
+   ],
+   "fit": "Connects via global climate impacts, land use degree, human activity, and protected areas relevant to environmental planning."
+  },
+  "thesis": {
+   "why": "It links land use and protected areas to climate stress on ecosystem services, offering a global baseline for local urban and regional environmental planning studies.",
+   "action": "Check how the global protected area findings apply to local urban green spaces or peri-urban zones.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How can global-scale findings on heat waves inform local urban planning in specific cities like Kabul?",
+   "evidence": "The abstract examines global terrestrial ecosystem services and global protected areas using broad spatial regression models.",
+   "limit": "The abstract does not establish how global-scale patterns translate to local urban microclimates or specific cities.",
+   "check": "Verify if the full paper discusses downscaling methods or urban applications for its global spatial models."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.5814/j.issn.1674-764x.2026.06.001",
+   "doi": "https://doi.org/10.5814/j.issn.1674-764x.2026.06.001",
+   "venue": "Journal of Resources and Ecology",
+   "date": "2026-12-24",
+   "authors": [
+    "Yaomin Zheng",
+    "Yanhui Zhang",
+    "Tianjie Zhao",
+    "Qiuyun Zhao"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254257514",
+  "title": "Municipal readiness for small language models in the global south",
+  "headline": "Small language models for Global South cities",
+  "bullets": [
+   "Reviewed municipal readiness frameworks for small language models using India.",
+   "Found six interdependent dimensions for municipal language service adoption.",
+   "Helps resource-constrained cities adopt AI safely and responsibly."
+  ],
+  "plain": {
+   "question": "How can resource-poor cities use small AI language models?",
+   "method": "A critical review of readiness frameworks and public guidance using India as an example.",
+   "finding": "Six areas like data, funding, and trust shape municipal AI readiness.",
+   "why": "Cities need proper conditions and oversight, not just small AI models."
+  },
+  "full": {
+   "explainer": "Small language models might help cities with limited resources, but just having a smaller model does not mean it is affordable, multilingual, or under public control. This paper looks at the technical and institutional conditions needed for municipal language services, using India as a detailed example. The authors look at readiness frameworks, municipal guidance, and public finance research to create a framework with six key dimensions: local data, human capital, governance, financial sustainability, citizen trust, and compute resources. The framework helps cities choose models based on application evidence, target device performance, and language needs, rather than just looking at how many parameters a model has. It also examines three propositions about service gaps, national versus local mismatches, and local computation limits. Smaller authorities might have fewer resources but benefit from quicker decisions. Overall, the framework is a diagnostic proposal. Responsible adoption requires comparing models, funded oversight, and focusing on actual service improvement rather than just deploying technology.",
+   "caveats": [
+    "It is a diagnostic proposal, not a validated index.",
+    "Not stated: empirical testing outside of the Indian illustration."
+   ],
+   "jargon": [
+    {
+     "term": "Small language models",
+     "definition": "Compact artificial intelligence systems designed to process and generate human-like text."
+    },
+    {
+     "term": "Retrieval augmentation",
+     "definition": "A technique that improves AI responses by fetching external data before generating text."
+    },
+    {
+     "term": "Fine-tuning",
+     "definition": "Adapting a pre-trained machine learning model on a specific dataset for a specialized task."
+    }
+   ],
+   "fit": "Connects via resource-constrained municipal governance and institutional readiness in the Global South, though it focuses on AI rather than ecology."
+  },
+  "thesis": {
+   "why": "It addresses municipal institutional readiness and resource constraints in the Global South, offering a parallel for local environmental planning capacity.",
+   "action": "Check how institutional dimensions of municipal readiness apply to environmental management agencies.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can municipal readiness frameworks for digital technologies apply to environmental planning governance?",
+   "evidence": "The abstract outlines six interdependent institutional and financial dimensions for municipal technology adoption in the Global South.",
+   "limit": "The abstract does not establish empirical links between digital readiness and ecological service delivery or environmental planning outcomes.",
+   "check": "Verify if the institutional governance dimensions discussed translate directly to environmental service delivery challenges."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3389/frsc.2026.1938110",
+   "doi": "https://doi.org/10.3389/frsc.2026.1938110",
+   "venue": "Frontiers in Sustainable Cities",
+   "date": "2026-12-24",
+   "authors": [
+    "Alok Tiwari",
+    "Yasser Qaffas"
+   ],
+   "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7254194370",
   "title": "Changing Spatial Relationships Between Human Activity Intensity and Ecological Security in the Inner Mongolia Section of the Yellow River Basin from 1990 to 2025",
   "headline": "Human activity and ecological security grew together",
@@ -325,6 +519,206 @@
     "Mwayiwawo Madanitsa"
    ],
    "n_authors": 9,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253991854",
+  "title": "Urban heat resilience index and its association with acute heat-related illnesses in Taiwan",
+  "headline": "Higher heat resilience lowers acute illnesses",
+  "bullets": [
+   "Combined national data and a survey of heat-adaptive behaviors across 19 regions.",
+   "Higher Heat Resilience Index was linked to lower acute heat-related illness rates.",
+   "Provides a framework for local heat-risk assessment and mitigation planning."
+  ],
+  "plain": {
+   "question": "How does urban heat resilience relate to acute heat-related illnesses?",
+   "method": "The researchers combined official statistics and a resident survey to build a resilience score for 19 areas.",
+   "finding": "Areas with higher heat resilience scores experienced fewer acute heat-related illnesses.",
+   "why": "It helps communities plan better ways to protect public health from extreme heat."
+  },
+  "full": {
+   "explainer": "As extreme heat worsens with climate change and growing cities, existing tools to measure heat resilience often miss how individual people actually respond and adapt to high temperatures. To address this, researchers in Taiwan created a practical framework called the Heat Resilience Index. They looked at 19 cities and counties, bringing together national statistics and a survey of nearly 1,000 residents reporting their heat-adaptive behaviors. Using advanced statistical methods like principal component analysis and structural equation modeling, they tested how environmental conditions, population vulnerability, and human behavior combined to affect health outcomes. They found that higher heat resilience significantly reduced the number of acute heat-related illnesses, explaining almost half of the variance. Furthermore, the study mapped these patterns geographically, showing that resilience was generally higher in northern and central Taiwan and lower in eastern Taiwan. This approach offers useful insights for creating better heat-risk assessments and local planning strategies to protect communities.",
+   "caveats": [
+    "The survey relied on self-reported heat-adaptive behaviors from 991 residents.",
+    "The analysis was cross-sectional, examining data for the year 2023.",
+    "Spatial associations between socioeconomic conditions and illness incidence varied across areas."
+   ],
+   "jargon": [
+    {
+     "term": "Heat Resilience Index",
+     "definition": "A composite score measuring an area's ability to withstand extreme heat."
+    },
+    {
+     "term": "Principal component analysis",
+     "definition": "A statistical method used to simplify complex data by combining multiple indicators."
+    },
+    {
+     "term": "Geographically weighted regression",
+     "definition": "A statistical technique that accounts for spatial variations in relationships."
+    }
+   ],
+   "fit": "Connects by studying urban heat, vulnerability, and spatial modeling to inform environmental planning and urban cooling strategies."
+  },
+  "thesis": {
+   "why": "It demonstrates how to integrate human behavior and vulnerability into spatial resilience indexes, aligning with urban ecosystem service and planning goals.",
+   "action": "Check how the study handles spatial heterogeneity and vulnerability weighting for potential application.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How can individual adaptive behaviors be reliably scaled to area-level indices without bias?",
+   "evidence": "The study integrated a nationwide survey of 991 individuals with 19 area-level observations using partial least squares structural equation modeling.",
+   "limit": "The abstract does not state the exact survey sampling strategy or how individual responses were aggregated to larger regional units.",
+   "check": "Verify the survey sampling methodology and how individual survey weights were applied to the regional index."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.uclim.2026.103284",
+   "doi": "https://doi.org/10.1016/j.uclim.2026.103284",
+   "venue": "Urban Climate",
+   "date": "2026-12-23",
+   "authors": [
+    "Bo‐Yu Hsiao",
+    "Yao-Yuan Wang",
+    "Hsiao-Yu Yang"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254189421",
+  "title": "From summer cooling to seasonal thermal balance: Climate-adaptive landscape configurations in urban plaza",
+  "headline": "Balancing summer cooling and winter warmth in plazas",
+  "bullets": [
+   "Tested eight landscape scenarios using ENVI-met in a Zhengzhou park plaza.",
+   "Found water, tree types, and paving create seasonal thermal trade-offs.",
+   "Helps design climate-adaptive public spaces for both hot and cold seasons."
+  ],
+  "plain": {
+   "question": "How can public plazas be designed to handle both summer heat and winter cold?",
+   "method": "Simulated eight different landscape layouts using a microclimate computer model.",
+   "finding": "Different trees and water features help in summer or winter, requiring a careful mix.",
+   "why": "People need comfortable public spaces all year, not just during hot summer months."
+  },
+  "full": {
+   "explainer": "This paper looks at how to design urban plazas so they feel comfortable for people in both hot summers and cold winters. Often, city planners only focus on cooling down hot summer days, but winter cold can also harm public health. The researchers studied the entrance plaza of a park in Zhengzhou as a test case. They used a computer simulation tool called ENVI-met to test eight different landscape scenarios. These scenarios looked at how water features, different types of trees, and ground materials affect the local climate. They measured thermal comfort and daily stress using specific temperature indexes. The results showed that still water helps reduce both summer heat and winter cold stress. Tall trees are best for summer cooling, while short evergreen trees protect people from cold winter winds. Paving materials with high light reflection lower summer air temperatures but can increase cold stress in winter. By combining these elements carefully, the authors created an optimized design that balances comfort across seasons. This gives practical ideas for making public spaces adaptable to different climates.",
+   "caveats": [
+    "Study is based on computer simulations of a single specific park plaza.",
+    "Not stated whether findings translate to different climate zones or cities like Kabul."
+   ],
+   "jargon": [
+    {
+     "term": "Physiological equivalent temperature",
+     "definition": "An index used to measure how the thermal environment feels to the human body."
+    },
+    {
+     "term": "ENVI-met",
+     "definition": "A software model used to simulate microclimates and surface-plant-air interactions in urban areas."
+    },
+    {
+     "term": "High-albedo paving",
+     "definition": "Ground surfaces that reflect a high amount of solar radiation."
+    }
+   ],
+   "fit": "Connects to urban ecosystem services and climate adaptation in public spaces, offering design insights for thermal regulation."
+  },
+  "thesis": {
+   "why": "It addresses urban cooling and thermal comfort, which relates to urban ecosystem services and environmental planning.",
+   "action": "Check how the simulation scenarios account for local microclimate variations.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can simulation-based landscape configurations from a single Chinese city apply to semi-arid or conflict-affected settings?",
+   "evidence": "The study tests eight scenarios using ENVI-met exclusively on an entrance plaza in Zhengzhou.",
+   "limit": "The abstract does not provide real-world post-implementation monitoring data or test other geographic contexts.",
+   "check": "Verify if the simulation parameters and validation methods align with your remote sensing and spatial modeling approach."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.csite.2026.108832",
+   "doi": "https://doi.org/10.1016/j.csite.2026.108832",
+   "venue": "Case Studies in Thermal Engineering",
+   "date": "2026-12-23",
+   "authors": [
+    "Rongzhen Lin",
+    "Wei Yang",
+    "凌朝杰",
+    "Siyu Chen",
+    "Xiang Li",
+    "Jiaoyun Gu"
+   ],
+   "n_authors": 9,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254344815",
+  "title": "Existing Vegetation as Environmental Infrastructure in Early Childhood Education: A Cross-Scale Assessment of Building Performance and Ecosystem Services",
+  "headline": "Trees at a preschool lower summer indoor temperatures",
+  "bullets": [
+   "Used building simulations and tool-based ecosystem modeling around a Milan preschool.",
+   "Found trees lowered summer indoor temperatures by up to 2.5 °C while reducing daylight.",
+   "Proves existing vegetation acts as key environmental infrastructure for buildings."
+  ],
+  "plain": {
+   "question": "How do existing trees around a school building affect indoor climate and provide environmental benefits?",
+   "method": "The study tested indoor temperatures and light using computer models, and estimated nature benefits using special tools.",
+   "finding": "Trees lowered summer indoor temperatures by about 2.5 °C, provided yearly financial benefits, and reduced daylight.",
+   "why": "It shows that plants near buildings act as useful environmental infrastructure that affects indoor conditions."
+  },
+  "full": {
+   "explainer": "This paper looks at how trees around a school building affect both the building itself and the environment. The researcher studied a classroom in Milan to see what happens when trees are present compared to when they are removed. Using computer simulations, the study checked indoor air temperature and light levels. It also used specific tools to measure benefits like carbon reduction, stormwater management, and air cleaning from 14 surrounding trees. The results showed that trees help cool indoor spaces during summer, dropping average temperatures by up to 2.5 °C in July, though they also block some sunlight. Furthermore, the trees provided yearly site-scale benefits valued at about €940. The study concludes that existing plants should be viewed as vital infrastructure for buildings, but their impact on indoor conditions must be carefully balanced with seasonal changes and building design.",
+   "caveats": [
+    "Building-energy component is noted as having less certainty.",
+    "Not stated for other seasons beyond the assessed summer condition.",
+    "Not stated for locations outside of the specific Milan case study."
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem services",
+     "definition": "The benefits that people freely gain from the natural environment and healthy ecosystems."
+    },
+    {
+     "term": "Building performance simulation",
+     "definition": "Computer modeling used to predict how a building will behave regarding energy and climate."
+    },
+    {
+     "term": "Environmental infrastructure",
+     "definition": "Natural and semi-natural features planned and managed to provide ecological and building benefits."
+    }
+   ],
+   "fit": "Connects via cross-scale assessment of urban nature, building conditions, and ecosystem service benefits for environmental planning."
+  },
+  "thesis": {
+   "why": "Connects to evaluating ecosystem service benefits and cross-scale spatial planning, though it focuses on indoor building performance in Europe rather than the Global South.",
+   "action": "Check how the study couples building simulation tools with ecosystem service modeling methods.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How can localized indoor thermal benefits of trees be reliably scaled up to urban neighborhood planning in different climates?",
+   "evidence": "The abstract combines indoor building performance simulation with site-scale ecosystem tools like i-Tree for a single preschool in Milan.",
+   "limit": "The abstract does not establish how these micro-scale building interactions translate to wider urban ecosystem service bundles.",
+   "check": "Verify how the paper accounts for varying architectural configurations and climate zones beyond the single case study."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.3390/buildings0004774075",
+   "doi": "https://doi.org/10.3390/buildings0004774075",
+   "venue": "Buildings",
+   "date": "2026-12-23",
+   "authors": [
+    "Federica Bertuzzi",
+    "Giuliana Iannaccone",
+    "Eugenia Victoria Ellis"
+   ],
+   "n_authors": 3,
    "open_access": true,
    "basis": "abstract"
   }
@@ -661,6 +1055,74 @@
     "Abdulghafour Ibrahim Hamad"
    ],
    "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253998305",
+  "title": "Optimizing landscape configuration to harmonize ecosystem service multifunctionality and social equity in the Three Gorges Reservoir Area",
+  "headline": "Forest expansion balances nature and fairness",
+  "bullets": [
+   "Tested 12 landscape types and 14 stakeholder groups to balance ecology and social equity.",
+   "Found that 92% of landscapes reduce multifunctionality or worsen distribution inequity.",
+   "Expanding forests and canopy cover optimizes both ecological benefits and social equity."
+  ],
+  "plain": {
+   "question": "How can land use planning give people fair access to nature's benefits while also protecting the environment?",
+   "method": "We measured ecosystem values for 12 land types and surveyed 14 groups about what nature benefits they need most.",
+   "finding": "Most landscapes create trade-offs, but planting more forests helps both the environment and social fairness.",
+   "why": "This helps planners design landscapes that keep nature healthy while sharing its benefits fairly among groups."
+  },
+  "full": {
+   "explainer": "When planning land use, it is hard to protect the environment while making sure everyone gets a fair share of nature's benefits. This study looks at how to balance these goals to avoid social conflicts. The researchers evaluated the ecosystem service value of twelve different landscape types and studied what fourteen different stakeholder groups prioritized. They used multifunctionality indicators, Gini coefficients, and landscape modeling to find strategies that blend ecological health with social fairness. The study used China's Three Gorges Reservoir Area as a case study because it has faced massive changes from a huge water project and migration. The results showed that food production and water supply are top priorities for all groups. However, about 92% of current landscape layouts either lower overall ecological functions or make the distribution of benefits unfair. For example, dryland areas can make sharing fairer but hurt ecological functions, while water bodies and wetlands help ecological functions. The best solution is to expand forests and canopy cover, which increases total benefits and improves fairness across all groups.",
+   "caveats": [
+    "Study is based on the specific context of the Three Gorges Reservoir Area in China.",
+    "Individual stakeholder groups experience varying levels of gains from forest expansion."
+   ],
+   "jargon": [
+    {
+     "term": "ecosystem service value",
+     "definition": "The monetary or relative value of benefits that natural environments provide to people."
+    },
+    {
+     "term": "Gini coefficients",
+     "definition": "A statistical measure often used to show inequality in the distribution of resources or benefits."
+    },
+    {
+     "term": "multifunctionality indicators",
+     "definition": "Measures of how many different ecological benefits a landscape can provide at the same time."
+    }
+   ],
+   "fit": "Connects by linking landscape configurations, ecosystem service bundles, and environmental planning for equitable human well-being."
+  },
+  "thesis": {
+   "why": "It models how landscape patterns affect both ecosystem services and social equity, relating directly to spatial planning and service distribution in urban-environmental systems.",
+   "action": "Check how they modeled stakeholder demand priorities alongside spatial landscape metrics.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How were the 14 stakeholder groups' demand priorities quantified and mapped spatially alongside the landscape models?",
+   "evidence": "The abstract mentions examining demand priorities for different ecosystem services among 14 stakeholder groups and using landscape modeling, but omits the exact integration steps.",
+   "limit": "The abstract does not state the exact method used to translate qualitative stakeholder preferences into spatial map inputs for the landscape model.",
+   "check": "Verify in the full paper how stakeholder demand priorities were spatially linked to the 12 landscape types."
+  },
+  "relevance": 4,
+  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+  "source": {
+   "url": "https://doi.org/10.1057/s41599-026-10192-w",
+   "doi": "https://doi.org/10.1057/s41599-026-10192-w",
+   "venue": "Humanities and Social Sciences Communications",
+   "date": "2026-12-22",
+   "authors": [
+    "Dongjie Guan",
+    "冶岱蔚",
+    "Lilei Zhou",
+    "Xiujuan He",
+    "Xinyu Liu",
+    "Zhifeng Liu"
+   ],
+   "n_authors": 12,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1452,6 +1914,137 @@
     "Marius Lupsa Matichescu"
    ],
    "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253920306",
+  "title": "Sensitivity of the endangered tree species Rhododendron protistum var. giganteum to climate change over the past 200 years",
+  "headline": "Tree sensitivity to climate change over past 200 years",
+  "bullets": [
+   "Analyzed an endangered tree species over the past 200 years",
+   "Not stated in the abstract",
+   "Helps understand climate impacts on endangered species"
+  ],
+  "plain": {
+   "question": "How sensitive is the endangered tree species to climate change over time?",
+   "method": "Not stated",
+   "finding": "Not stated",
+   "why": "It helps us see how climate change affects rare trees over long periods."
+  },
+  "full": {
+   "explainer": "This study looks at the endangered tree species Rhododendron protistum var. giganteum and its sensitivity to climate change over the past 200 years. Climate change is a major global concern, and understanding how vulnerable plant species respond to historical climate shifts provides important insights into their survival and long-term ecological trends. Although the abstract does not detail the exact methods used or the specific findings discovered, the research focuses on dendrochronology, which generally involves studying tree rings to reconstruct past climates and tree growth patterns. Such historical perspectives are valuable for conservation efforts, helping scientists evaluate how rare trees endure environmental shifts over centuries. This knowledge can guide future ecological planning and plant protection strategies in a changing world.",
+   "caveats": [
+    "not stated",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Dendrochronologia",
+     "definition": "A scientific journal focused on tree-ring analysis and related research."
+    },
+    {
+     "term": "Endangered tree species",
+     "definition": "A type of tree at serious risk of extinction."
+    }
+   ],
+   "fit": "Not stated"
+  },
+  "thesis": {
+   "why": "The abstract lacks details on urban ecosystem services, land-cover change, or the Global South, making its direct connection unclear.",
+   "action": "Check the full text to see if any spatial or climate analysis methods apply.",
+   "relationship": "unclear"
+  },
+  "critical": {
+   "question": "How does a study on tree species sensitivity over 200 years inform urban planning or ecosystem services?",
+   "evidence": "The abstract focuses entirely on an endangered tree species and climate change over two centuries without mentioning urban areas.",
+   "limit": "It is impossible to establish any connection to urban land-cover change, ecosystem services, or Kabul from this text.",
+   "check": "Verify if the full paper discusses regional climate data or methods that can be adapted for spatial modeling."
+  },
+  "relevance": 1,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1016/j.dendro.2026.126654",
+   "doi": "https://doi.org/10.1016/j.dendro.2026.126654",
+   "venue": "Dendrochronologia",
+   "date": "2026-12-21",
+   "authors": [
+    "Zhuoya Zhang",
+    "Yuhui Hou",
+    "Yi He",
+    "Hailong Ge",
+    "Wanxiong Zhang",
+    "Jingjing Wang"
+   ],
+   "n_authors": 11,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7253817365",
+  "title": "Spatiotemporal analysis of urban expansion and its impacts on land-use/land-cover and ecosystem service values",
+  "headline": "Urban expansion destroys ecosystems and reduces value",
+  "bullets": [
+   "Used machine learning and satellite data to track land cover and ecosystem values in Ethiopia.",
+   "Found built-up areas grew 136 percent while total ecosystem service values dropped significantly.",
+   "Provides a transferable framework to support urban planning and wetland conservation."
+  ],
+  "plain": {
+   "question": "How does city growth affect nature and its value to humans?",
+   "method": "Used satellite pictures and computer tools to map changes and calculate nature's economic value over time.",
+   "finding": "Cities grew a lot while the total value of nature dropped from 30.13 million dollars down to 25.33 million dollars.",
+   "why": "It shows how expanding cities hurt natural habitats, which helps leaders plan better land use."
+  },
+  "full": {
+   "explainer": "This study looks at how fast city growth changes the land and harms nature's benefits. The researchers focused on Bahir Dar City in Ethiopia from 2015 to 2025. They used computer programs and satellite pictures to map land changes. To figure out the changing value of nature, they used a valuation method with adjusted numbers. The results show that built-up areas grew rapidly, increasing by over 136 percent across the decade. At the same time, the total value of ecosystem services dropped from 30.13 million dollars in 2015 to 25.33 million dollars by 2025. Landscape measures also showed that the land became more broken up into smaller pieces, which hurts natural habitats and ecotourism. The authors suggest that combining satellite data and machine learning can help cities plan better, protect wetlands, and manage land use sustainably.",
+   "caveats": [
+    "Value changes are estimated using a transfer method with adjusted coefficients, not direct economic measurements.",
+    "Not stated whether these economic values reflect actual monetary flows or theoretical benefits."
+   ],
+   "jargon": [
+    {
+     "term": "Benefit Value Transfer",
+     "definition": "A method that applies values estimated in other studies to calculate ecosystem values for a new study area."
+    },
+    {
+     "term": "Patch Density",
+     "definition": "A landscape metric measuring the number of habitat patches in a given area to show landscape fragmentation."
+    },
+    {
+     "term": "Sentinel-1 SAR and Sentinel-2 MSI",
+     "definition": "Types of satellites used to capture radar and optical images of the Earth's surface over time."
+    }
+   ],
+   "fit": "Provides a Global South case study on urban expansion, land-cover change, and ecosystem service values using advanced satellite data."
+  },
+  "thesis": {
+   "why": "It models urban expansion and land-cover changes in a Global South city, offering a transferable framework for assessing ecosystem service values.",
+   "action": "Check how they adjusted the ecosystem service coefficients for the benefit value transfer method.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How reliable are the monetary values derived from benefit value transfer in this specific region?",
+   "evidence": "The study estimated ecosystem service values using the Benefit Value Transfer method with adjusted ecosystem service coefficients.",
+   "limit": "The abstract does not explain how local economic realities or plural values were integrated into the transferred coefficients.",
+   "check": "Verify the exact sources used for the benefit value transfer coefficients and how adjustments were made for local conditions."
+  },
+  "relevance": 5,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.indic.2026.101692",
+   "doi": "https://doi.org/10.1016/j.indic.2026.101692",
+   "venue": "Environmental and Sustainability Indicators",
+   "date": "2026-12-21",
+   "authors": [
+    "Aschalew Alelign Kassa",
+    "Francis Moyo",
+    "Issakwisa Bernard Ngondya",
+    "Mwema Felix Mwema",
+    "Getachew Bayable"
+   ],
+   "n_authors": 5,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3384,611 +3977,6 @@
     "Darragh Hare"
    ],
    "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253801496",
-  "title": "ADVANCING SPACEBORNE REMOTE SENSING FOR AGRO-SILVO-PASTORAL ECOSYSTEM ADAPTIVE MANAGEMENT",
-  "headline": "Hyperspectral sensors and AI improve ecosystem tracking",
-  "bullets": [
-   "Used spaceborne hyperspectral sensors and AI to track ecosystems",
-   "Hyperspectral data and advanced AI improved plant trait retrieval",
-   "Helps monitor ecosystem traits like nitrogen and carbon accurately"
-  ],
-  "plain": {
-   "question": "Can new satellite data and AI better measure plant and soil traits?",
-   "method": "Used new satellite imaging sensors and compared different computer learning models.",
-   "finding": "New satellite data combined with advanced computer models improved trait tracking.",
-   "why": "It helps manage ecosystems better using accurate data."
-  },
-  "full": {
-   "explainer": "Over the past twenty years, satellite technology has become vital for monitoring farming and natural lands. However, standard satellites often lack the detail needed to measure specific plant components like nitrogen or fiber. This study looks at the newest generation of high-detail satellite sensors, combined with advanced artificial intelligence and machine learning models, to see if they can solve this problem. The researcher tested these new tools across five different case studies, comparing them against older satellite types. The results show that combining high-detail satellite observations with modern computer models successfully improves the measurement of important ecosystem features, including plant productivity, biomass, soil carbon, and nutrient contents. Furthermore, advanced AI models performed very well without requiring complex setup, and hybrid models worked successfully when moving from lab tests to real satellite data.",
-   "caveats": [
-    "Scientific literature in this domain is still very limited due to data availability and complexity.",
-    "Not stated",
-    "Not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Hyperspectral",
-     "definition": "Imaging that collects information across hundreds of narrow wavelength bands."
-    },
-    {
-     "term": "Biochemical traits",
-     "definition": "Chemical components of plants and soil, such as nitrogen and lignin."
-    },
-    {
-     "term": "Foundation models",
-     "definition": "Large-scale artificial intelligence models trained on broad data to perform many tasks."
-    },
-    {
-     "term": "Multispectral",
-     "definition": "Imaging that captures light in a few broad wavelength bands."
-    }
-   ],
-   "fit": "Connects via advanced remote sensing, spatial modelling, and machine learning methods useful for ecosystem service assessments."
-  },
-  "thesis": {
-   "why": "Provides advanced remote sensing and machine learning methods that can improve spatial modelling and land-cover assessments.",
-   "action": "Check the full paper for details on hybrid modeling frameworks and machine learning transferability.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How do these advanced AI and hyperspectral methods perform in data-scarce urban environments?",
-   "evidence": "The study evaluates methods across diverse ecosystems from field to global scale using sensors like EMIT, PRISMA, and EnMAP.",
-   "limit": "The abstract does not provide specific performance metrics for urban or semi-arid settings.",
-   "check": "Verify if the tested methods are applicable to fragmented urban land-covers and data-scarce regions."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-  "source": {
-   "url": "https://hdl.handle.net/2434/1279929",
-   "doi": null,
-   "venue": "Archivio Istituzionale della Ricerca (Universita Degli Studi Di Milano)",
-   "date": "2026-12-16",
-   "authors": [
-    "F.P. Fava",
-    "S.R. Pilu",
-    "R.I. Ceriani"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252609691",
-  "title": "Seasonal variability in groundwater quality and irrigation suitability in a peri-urban agricultural zone, East Cameroon: A two-campaign hydrochemical assessment",
-  "headline": "Nitrate pollution limits irrigation water in East Cameroon",
-  "bullets": [
-   "Tested water quality across rainy and dry seasons in Bertoua, Cameroon",
-   "Found widespread nitrate pollution exceeding severe restriction thresholds",
-   "Provides a baseline and transferable framework for tropical regions"
-  ],
-  "plain": {
-   "question": "Is shallow water safe for watering crops across different seasons in Bertoua, Cameroon?",
-   "method": "Tested 30 water sources in the rainy and dry seasons for chemistry and pollutants.",
-   "finding": "Water has low salt but high nitrate pollution in most sources during both seasons.",
-   "why": "Helps manage irrigation safely and protects farm water supplies in tropical areas."
-  },
-  "full": {
-   "explainer": "This paper looks at how safe shallow groundwater and surface water are for watering crops in Bertoua, a humid tropical area in eastern Cameroon. Because small farmers rely heavily on these water sources, researchers tested 30 water sites across both the rainy and dry seasons. They checked things like physical traits, mineral chemistry, salt levels, and trace elements to see if the water is good for farming. The results showed that the water is generally low in minerals and salt. However, the biggest problem is nitrate pollution. Most of the tested water sources had very high nitrate levels that crossed severe restriction limits, especially in the dry season. While other toxic elements stayed below warning levels, nitrogen pollution stands out as the main danger for farming. By studying these two seasons, the researchers created a clear baseline for managing irrigation water in this area, offering a helpful framework for similar tropical settings.",
-   "caveats": [
-    "Trace-element concentrations were only assessed in the dry season.",
-    "Not stated whether surface water was tested in both seasons equally.",
-    "Not stated what specific human activities caused the high nitrate levels."
-   ],
-   "jargon": [
-    {
-     "term": "Hydrochemical facies",
-     "definition": "Zones of groundwater that have distinct chemical compositions."
-    },
-    {
-     "term": "Sodium adsorption ratio",
-     "definition": "A measure of the amount of sodium in water compared to calcium and magnesium."
-    },
-    {
-     "term": "Trace-element analysis",
-     "definition": "Testing to find tiny amounts of specific chemical elements in the water."
-    },
-    {
-     "term": "Base-flow",
-     "definition": "not stated"
-    }
-   ],
-   "fit": "Connects to peri-urban agriculture and water quality challenges in Global South settings, offering a comparative baseline framework."
-  },
-  "thesis": {
-   "why": "It examines peri-urban agricultural water quality and seasonal variability in the Global South, offering a seasonal assessment framework.",
-   "action": "Check how the study handles spatial data integration and seasonal comparisons.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do seasonal shifts directly alter pollution levels in peri-urban agriculture?",
-   "evidence": "The study compares rainy and dry seasons and notes dry-season nitrate concentrations reaching 705.4 mg/L.",
-   "limit": "The abstract does not establish the exact causal sources of the high nitrate levels or long-term trends.",
-   "check": "Verify how sampling locations were distributed between surface water and groundwater sources."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.hydrch.2026.100070",
-   "doi": "https://doi.org/10.1016/j.hydrch.2026.100070",
-   "venue": "Hydrology research",
-   "date": "2026-12-16",
-   "authors": [
-    "Sharon Ntube Ngwese",
-    "Hassina Mouri",
-    "Richard Ayuk II Akoachere",
-    "Carla Candeias"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252462741",
-  "title": "Spatiotemporal Changes and Trade-Off/Synergy Relationships of Ecosystem Services in the Yellow River Basin from 2000 to 2022 Based on a Remote-Sensing-Driven Process Model",
-  "headline": "Greening lowers water balance in the Yellow River Basin",
-  "bullets": [
-   "Used a remote-sensing model to assess five services from 2000 to 2022.",
-   "Found plant growth rose while the water balance residual declined.",
-   "Shows restoration planning must weigh carbon gains against water costs."
-  ],
-  "plain": {
-   "question": "Does planting more greenery to help nature reduce the local water supply?",
-   "method": "We used satellite data and computer models to track five natural benefits from 2000 to 2022.",
-   "finding": "Plant growth and carbon storage increased, but the water balance went down over time.",
-   "why": "It proves that adding green areas can cost water, which planners must consider."
-  },
-  "full": {
-   "explainer": "Researchers studied the Yellow River Basin from 2000 to 2022 to see how continuous plant greening affected different natural benefits. They used a remote-sensing computer model combined with an erosion equation to measure five key functions across a grid: net primary productivity, carbon sequestration, water balance residual, soil conservation, and wind erosion prevention. In 2022, they calculated total amounts for each service across the basin. They found that plant growth and carbon storage increased significantly, and wind erosion prevention rose by 43 percent. However, the water balance residual declined over the same period, while the trend for soil conservation was not significant. Different regions provided different benefits; for example, the middle reaches provided most of the plant growth and soil conservation, while the headwater region supplied most of the water balance. The authors also tracked trade-offs and synergies between these benefits over time. Ultimately, the study shows that greening a water-limited basin reduces hydrological regulation, meaning that environmental planners must carefully balance carbon and erosion benefits against their water costs.",
-   "caveats": [
-    "The trend in soil conservation was not significant.",
-    "Not stated whether findings apply to urban settings or the Global South."
-   ],
-   "jargon": [
-    {
-     "term": "Water balance residual",
-     "definition": "The remaining water after accounting for precipitation, evaporation, and runoff."
-    },
-    {
-     "term": "Carbon sequestration",
-     "definition": "The process of capturing and storing carbon dioxide from the atmosphere."
-    },
-    {
-     "term": "Net primary productivity",
-     "definition": "The rate at which plants net store energy or biomass."
-    },
-    {
-     "term": "Trade-offs and synergies",
-     "definition": "Situations where one benefit increases while another drops, or where they increase together."
-    }
-   ],
-   "fit": "Demonstrates how environmental planning must balance competing ecosystem services like water yield and greening."
-  },
-  "thesis": {
-   "why": "It shows how to analyze trade-offs between water and greening, which is useful for studying ecosystem services in water-scarce regions.",
-   "action": "Check how they modeled the water balance residual to see if it applies to water yield studies.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Can trade-off models developed for a massive river basin be transferred to arid urban environments like Kabul?",
-   "evidence": "The paper studies the Yellow River Basin on a 5 km grid using regional models for wind erosion and plant productivity.",
-   "limit": "The abstract does not provide urban-scale data or methods for semi-arid cities and informal settlements.",
-   "check": "Verify if the models used can be scaled down to city or watershed levels relevant to Kabul."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.3390/land15122456",
-   "doi": "https://doi.org/10.3390/land15122456",
-   "venue": "Land",
-   "date": "2026-12-15",
-   "authors": [
-    "Tingting Zhong",
-    "Xinyu Wang",
-    "Bin Wang",
-    "Zhichao Xue",
-    "Xuehong Bai",
-    "Zhongen Niu"
-   ],
-   "n_authors": 6,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252464128",
-  "title": "Spatiotemporal Dynamics of Ecosystem Service Value and Its Driving Factors Under Land-Use Change in the Tailan River Basin, 1990–2020",
-  "headline": "Land-use change drops ecosystem value in Tailan basin",
-  "bullets": [
-   "Analyzed ecosystem service values from 1990 to 2020 using land data",
-   "Found cultivated land grew, total ecosystem value dropped by 12.6%",
-   "Highlights need to balance farming expansion with ecological conservation"
-  ],
-  "plain": {
-   "question": "How did changes in land use affect the value of nature's benefits in the Tailan River Basin from 1990 to 2020?",
-   "method": "The researchers used regional crop data, spatial statistics, and factor analysis models to track changes over seven years.",
-   "finding": "Farming land expanded while grasslands shrank, causing total nature value to drop by about 12.6 percent.",
-   "why": "This helps people see how expanding agriculture harms important nature benefits in dry river basins."
-  },
-  "full": {
-   "explainer": "This study looks at how changes in land use affected the value of nature benefits, called ecosystem services, in the Tailan River Basin between 1990 and 2020. The researchers used regional crop production data, spatial statistics, and environmental models to track these changes across seven different years. They found that while farming land grew, grasslands and forests shrank, leading to an overall 12.6 percent drop in total ecosystem service value. Although regulating services remained the most common type, provisioning services increased. The study also looked at spatial patterns, showing how areas with high and low values clustered together, and identified which environmental and human factors best explained these shifts over time. The results suggest that while farming expands, managers must also work hard to protect essential regulating services in dry, inland river basins.",
-   "caveats": [
-    "Alternative transitional valuation scenarios retained the negative direction of long-term ESV change.",
-    "Not stated whether findings apply outside arid inland river basins."
-   ],
-   "jargon": [
-    {
-     "term": "ecosystem service value",
-     "definition": "A monetary or equivalent estimation of the benefits people obtain from ecosystems."
-    },
-    {
-     "term": "spatial autocorrelation",
-     "definition": "The degree to which things are similar to other things nearby in space."
-    },
-    {
-     "term": "Geodetector",
-     "definition": "A statistical tool used to detect and find the drivers behind spatial differentiation."
-    }
-   ],
-   "fit": "Connects land-cover change, ecosystem service values, and environmental planning in dryland basins."
-  },
-  "thesis": {
-   "why": "It models ecosystem service values and drivers under land-use change, matching the broad methodological focus on spatial valuation and planning.",
-   "action": "Check how they calibrated their equivalent-factor approach using regional crop-production data.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How robust are the equivalent-factor valuation results given that they rely heavily on adjusted regional crop production data?",
-   "evidence": "The abstract mentions using a locally calibrated equivalent-factor approach incorporating regional crop-production data and an adjusted hydrological regulation coefficient.",
-   "limit": "The abstract does not provide details on how the economic or ecological conversion coefficients were validated against primary field data.",
-   "check": "Review the full paper to see how the equivalent-factor coefficients were calibrated for the local arid context."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.3390/su182412828",
-   "doi": "https://doi.org/10.3390/su182412828",
-   "venue": "Sustainability",
-   "date": "2026-12-15",
-   "authors": [
-    "Le Ma",
-    "Ying He",
-    "Yufan Ruan"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W4413920952",
-  "title": "Bat guano use as an ecosystem service: effectiveness in agriculture and trade-offs across social-ecological contexts in southern India",
-  "headline": "Bat guano use as an agricultural ecosystem service",
-  "bullets": [
-   "Examined bat guano use as an agricultural ecosystem service in southern India.",
-   "Not stated in the abstract.",
-   "Highlights trade-offs across social-ecological contexts in southern India."
-  ],
-  "plain": {
-   "question": "How does bat guano work as an ecosystem service in agriculture in southern India?",
-   "method": "Not stated in the provided abstract text.",
-   "finding": "It affects agriculture and involves trade-offs across social and ecological settings.",
-   "why": "It shows how animal waste provides benefits and creates trade-offs for farming communities."
-  },
-  "full": {
-   "explainer": "This paper looks at bat guano, which is bat waste, and how people use it as an ecosystem service to help with agriculture. Ecosystem services are the benefits that nature provides to people. The study investigates its effectiveness in farming and explores the trade-offs that happen across different social and ecological contexts in southern India. Because the abstract is very short, details about the exact methods, data collection, and specific results are not provided. However, the work points out that using natural resources like bat guano involves complex interactions between human societies and natural environments. Understanding these trade-offs helps researchers see how local communities rely on animal-derived services for farming and what challenges might arise from this use in specific regional settings.",
-   "caveats": [
-    "Methods are not stated in the abstract",
-    "Specific numerical findings are not stated in the abstract"
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem service",
-     "definition": "Benefits that humans freely obtain from the natural environment and properly functioning ecosystems."
-    },
-    {
-     "term": "Social-ecological contexts",
-     "definition": "The combined systems of human societies and nature interacting together."
-    }
-   ],
-   "fit": "It explores ecosystem services and trade-offs in the Global South, offering parallels for understanding human-nature benefits."
-  },
-  "thesis": {
-   "why": "It deals with ecosystem services and trade-offs in the Global South, though focused on rural agriculture rather than urban Kabul.",
-   "action": "Check if the trade-off assessment methods can be adapted to urban ecosystem service bundles.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How can rural agricultural bat guano use inform urban ecosystem service assessments?",
-   "evidence": "The abstract discusses ecosystem service effectiveness and trade-offs across social-ecological contexts in southern India.",
-   "limit": "The abstract does not provide specific spatial or quantitative details to transfer directly to urban land-cover models.",
-   "check": "Verify if the study uses frameworks or trade-off metrics that apply to spatial urban modeling."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.1016/j.ecoser.2026.101947",
-   "doi": "https://doi.org/10.1016/j.ecoser.2026.101947",
-   "venue": "Ecosystem Services",
-   "date": "2026-12-15",
-   "authors": [
-    "Kadambari Deshpande",
-    "Gajanan Hegde",
-    "Kaustubh Deshpande",
-    "Jagdish Krishnaswamy"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252446599",
-  "title": "Cool paint extends daily protection from indoor heat for women in informal settlements",
-  "headline": "Cool paint extends heat relief for women in Jodhpur",
-  "bullets": [
-   "Tested cool paint in 80 homes across four Indian informal settlements.",
-   "Found it delayed daytime heat and extended safe nighttime recovery.",
-   "Proves timing and daily routines matter more than just raw cooling."
-  ],
-  "plain": {
-   "question": "Does cool paint help keep poor homes safe from extreme heat?",
-   "method": "We tested reflective cool paint in 80 houses and tracked indoor heat.",
-   "finding": "It delayed daytime heat and gave extra hours of safe night and rest time.",
-   "why": "It shows that timing heat relief to match daily routines helps people."
-  },
-  "full": {
-   "explainer": "House upgrades for extreme heat are usually judged only by how much they lower temperatures. This study looks at when heat protection happens and who it helps. Researchers ran a trial using reflective cool paint on 80 homes in four informal settlements in Jodhpur, India. They monitored indoor conditions and found that while the paint only lowered the average indoor heat index by a small amount, it successfully delayed daytime heat and extended safe nighttime recovery. The timing of this relief matched up with when women take afternoon naps and get overnight sleep, providing extra minutes of vital recovery time. The findings suggest that measuring cooling alongside daily human routines can help create better and fairer heat adaptation strategies for informal settlements.",
-   "caveats": [
-    "Results vary across different home construction types.",
-    "Data relies on specific weather days during the study period."
-   ],
-   "jargon": [
-    {
-     "term": "Informal settlements",
-     "definition": "Densely populated urban areas with makeshift housing and poor basic services."
-    },
-    {
-     "term": "Heat index",
-     "definition": "A measure that combines air temperature and relative humidity to show how hot it feels."
-    },
-    {
-     "term": "Living laboratory",
-     "definition": "A research concept testing innovations directly in real-world, occupied environments."
-    }
-   ],
-   "fit": "Connects to informal settlements, heat mitigation, and equity in the Global South."
-  },
-  "thesis": {
-   "why": "It links micro-level heat adaptation to informal settlements and human benefit timing, expanding how we measure urban ecosystem services.",
-   "action": "Check how the study evaluates thermal comfort versus modeled cooling metrics.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does small temperature reduction truly translate to meaningful health protection?",
-   "evidence": "The abstract notes cool paint lowered mean indoor heat index by only 0.74 degrees C, yet extended safe relief periods.",
-   "limit": "We cannot establish direct long-term health outcomes for residents from this short-term indoor monitoring data alone.",
-   "check": "Verify how cumulative exposure thresholds were calculated and linked to human health."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.21203/rs.3.rs-11949434/v1",
-   "doi": "https://doi.org/10.21203/rs.3.rs-11949434/v1",
-   "venue": "Research Square",
-   "date": "2026-12-15",
-   "authors": [
-    "Ronita Bardhan",
-    "Haiwei Li",
-    "Maoran Sun",
-    "Kanchan Sen Sharma",
-    "Abhiyant Suresh Tiwari",
-    "Ritika Kapoor"
-   ],
-   "n_authors": 10,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252474929",
-  "title": "Integrated Geochemical, Spectral and Spatial-Statistical Assessment of Soil Contamination in an Arid Agricultural–Urban Landscape, Iraq",
-  "headline": "Soil contamination expands in an arid agricultural landscape",
-  "bullets": [
-   "Combined soil lab tests, satellite images, and GIS models for Mahmudiyah District.",
-   "Found cadmium poses the highest hazard, expanding significantly between winter and summer.",
-   "Provides a transferable method for soil pollution monitoring and land management."
-  ],
-  "plain": {
-   "question": "How can we map and measure soil pollution in a dry area where city and farm lands meet?",
-   "method": "Tested soil samples in a lab, used satellite pictures, and made maps in a computer program.",
-   "finding": "Cadmium pollution is a big problem and grew larger from winter to summer.",
-   "why": "Helps planners track environmental damage and protect land in arid regions."
-  },
-  "full": {
-   "explainer": "This paper looks at how heavy metals and farming chemicals pollute soils in a transitional area between farms and cities in Iraq. The researchers studied Mahmudiyah District, south-west of Baghdad. They took 53 soil samples from farm, factory, and housing zones, testing them in a lab for elements like cadmium, lead, and nickel, plus chemical residues. They matched these lab results with satellite images from Landsat-8 to track environmental indicators across winter and summer seasons, using a geographic information system to map the hazards. Their results show that cadmium is the most dangerous contaminant, with contaminated areas growing by over 38 square kilometers in certain soils between seasons due to dry climate conditions and weak leaching. They also found strong negative links between pollution and plant health, and tracked a major loss of water bodies alongside a huge increase in barren land over decades. The study argues that combining chemical tests, satellite data, and spatial statistics offers a strong way to monitor soil health in dry regions.",
-   "caveats": [
-    "Not stated whether the exact mechanisms of seasonal accumulation apply universally outside arid zones.",
-    "Not stated how other heavy metals besides the tested ones impact human health directly."
-   ],
-   "jargon": [
-    {
-     "term": "Atomic absorption spectrophotometry",
-     "definition": "A lab technique used to measure the concentration of specific chemical elements in a sample."
-    },
-    {
-     "term": "NDVI",
-     "definition": "A satellite-derived index that measures greenness to estimate plant health and vegetation vigour."
-    },
-    {
-     "term": "Leaching",
-     "definition": "The process where water washes soluble substances down through the soil."
-    },
-    {
-     "term": "Spatial statistics",
-     "definition": "Statistical methods that use the geographic or spatial coordinates of data points."
-    }
-   ],
-   "fit": "Connects via GIS, remote sensing, land-cover change, and environmental planning methods in arid Global South contexts."
-  },
-  "thesis": {
-   "why": "It demonstrates how to integrate remote sensing with spatial statistics for environmental planning in an arid setting, matching the student's methods.",
-   "action": "Check how they integrated Landsat-8 imagery with ground data in ArcGIS 10.3.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does the spatial correlation between soil contaminants and vegetation indices prove direct toxicity?",
-   "evidence": "The abstract notes strong negative relationships between contaminant load and vegetation vigour, like Cd regression coefficients against NDVI.",
-   "limit": "Correlation does not establish direct causation between specific contaminant levels and reduced plant health without controlling for drought.",
-   "check": "Verify if the authors controlled for confounding factors like water scarcity when linking heavy metals to reduced NDVI."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.71461/khgxbw73",
-   "doi": "https://doi.org/10.71461/khgxbw73",
-   "venue": "مجلة مدارات الحكمة للعلوم الانسانية",
-   "date": "2026-12-15",
-   "authors": [
-    "Noor Abdul-Zahra",
-    "Abeer Yahya Ahmed"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7221292950",
-  "title": "Environmental risk assessment of wild ungulates: a review of risks, impacts and management",
-  "headline": "Review of wild ungulate environmental risks and management",
-  "bullets": [
-   "Reviewed 345 scientific reviews using an environmental risk framework.",
-   "Found complex interactions among risk components and values at stake.",
-   "Proposes integrating the framework into adaptive wildlife management."
-  ],
-  "plain": {
-   "question": "How do wild animals like deer and similar hoofed species interact with humans and cause risks?",
-   "method": "The authors reviewed 345 past scientific review papers to study these risks.",
-   "finding": "Interactions are complex, involving vehicle crashes, diseases, and crop damage.",
-   "why": "This helps create balanced management plans for human and wildlife coexistence."
-  },
-  "full": {
-   "explainer": "Wild hoofed mammals live in many areas and help ecosystems, but they can also cause problems for humans, such as vehicle crashes, spreading diseases, and damaging crops. To understand these issues better, researchers looked at 345 previous review papers using a special environmental risk framework. This framework looks at these animals both as creatures facing dangers and as causes of risks, exposure, and vulnerability. The qualitative review shows that these risk parts interact in complex ways, and understanding what humans value is very important. Based on this, the authors suggest using this framework in wildlife management and environmental choices. This helps create balanced strategies that recognize both the good and bad sides of wild hoofed animals, supporting better conservation and peaceful coexistence.",
-   "caveats": [
-    "The review is qualitative based on 345 existing reviews.",
-    "Not stated: specific geographical locations or quantitative risk measurements."
-   ],
-   "jargon": [
-    {
-     "term": "Wild ungulates",
-     "definition": "Hoofed mammals living in the wild, such as deer."
-    },
-    {
-     "term": "Narrative umbrella review",
-     "definition": "A broad literature review that summarizes findings from many previous reviews."
-    },
-    {
-     "term": "Environmental risk framework",
-     "definition": "A structured way to evaluate hazards, exposure, and vulnerability in an environment."
-    }
-   ],
-   "fit": "Connects to human-nature interactions and environmental planning, though wild ungulates are not a core focus of the Kabul study context."
-  },
-  "thesis": {
-   "why": "The study touches on ecosystem benefits and human conflicts, but wild ungulates are outside the core focus of urban ecosystem services in Kabul.",
-   "action": "Check if the paper discusses urban wildlife or peri-urban conflicts relevant to cities.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does a review on wild ungulates inform urban ecosystem planning in semi-arid, conflict-affected cities like Kabul?",
-   "evidence": "The abstract discusses ecosystem roles and human conflicts like crop damage and vehicle collisions across diverse biomes.",
-   "limit": "The abstract does not provide urban-specific data, spatial modeling, or details relevant to the Global South urban context.",
-   "check": "Verify if any reviewed literature addresses urban wildlife management or ecosystem disservices in cities."
-  },
-  "relevance": 1,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1139/er-2026-0021",
-   "doi": "https://doi.org/10.1139/er-2026-0021",
-   "venue": "Environmental Reviews",
-   "date": "2026-12-15",
-   "authors": [
-    "Anders Mårell",
-    "Christophe Baltzinger",
-    "Nadège C. Bonnot",
-    "Vincent Bourret",
-    "Éric Guinard",
-    "Éric Rigolot"
-   ],
-   "n_authors": 8,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7252562701",
-  "title": "Evaluating urban springs ecosystem services in a Brazilian municipality",
-  "headline": "Evaluating urban spring ecosystem services in Brazil",
-  "bullets": [
-   "Identified ecosystem services of four urban springs in a Brazilian municipality.",
-   "Found supporting services prominent and cultural services less prevalent but with potential.",
-   "Shows how public participation and education help map ecosystem services for planning."
-  ],
-  "plain": {
-   "question": "What benefits do urban springs provide in a Brazilian city?",
-   "method": "Used mapping software, expert views, and local actor perspectives over time.",
-   "finding": "Supporting benefits are strongest, while cultural benefits are fewer but possible.",
-   "why": "Helps local people understand and protect important natural water sources."
-  },
-  "full": {
-   "explainer": "Managing cities often involves nature-based benefits, but small urban springs are frequently ignored. In Brazil, special protected areas exist to safeguard watercourses and springs. This study looks at four urban springs in the municipality of São José dos Campos to identify their benefits. The researchers used geographic software, historical changes over time, and input from local people and experts to determine actual benefits. The results show that supporting benefits stand out the most in these protected zones. Meanwhile, cultural benefits are less common right now, but they still have good potential. Both experts and local actors shared this view, showing that involving people is a great way to map natural benefits and acts as a sign of good environmental education. Ultimately, combining environmental education with public policies encourages citizens to acknowledge and protect ecosystems and the vital benefits they provide to the community.",
-   "caveats": [
-    "Results focus on four specific urban springs in one Brazilian municipality.",
-    "Cultural ecosystem services were found to be less prevalent but had potential.",
-    "Not stated whether quantitative modeling tools like InVEST were used."
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect contributions of ecosystems to human well-being."
-    },
-    {
-     "term": "Permanent preservation areas",
-     "definition": "Protected zones designated under Brazilian law to safeguard sensitive environments like watercourses."
-    }
-   ],
-   "fit": "It offers a Global South perspective on mapping urban spring ecosystem services through local participation and expert collaboration."
-  },
-  "thesis": {
-   "why": "It models how Global South cities evaluate urban water-related ecosystem services using participatory mapping and stakeholder perspectives.",
-   "action": "Check how the authors bridge local actor perceptions with actual mapped ecosystem service data.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How were potential ecosystem services systematically separated from actual service delivery?",
-   "evidence": "The abstract mentions determining actual ecosystem services and gathering local perspectives on potential services, but omits the exact criteria used.",
-   "limit": "The abstract does not state the specific methods used to measure or validate the temporal transformations of the ecosystem services.",
-   "check": "Review the full paper to see the exact methodology used for temporal analysis and mapping."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.6008/cbpc2318-3055.2026.001.0015",
-   "doi": "https://doi.org/10.6008/cbpc2318-3055.2026.001.0015",
-   "venue": "Engineering Sciences",
-   "date": "2026-12-15",
-   "authors": [
-    "Brunna Baliza",
-    "Fabiana Alves Fiore"
-   ],
-   "n_authors": 2,
    "open_access": true,
    "basis": "abstract"
   }
