@@ -2514,5 +2514,53 @@
    }
   ],
   "search": "forest management planning urban ecology"
+ },
+ {
+  "id": "26bc76a305",
+  "date": "2026-12-26",
+  "term": "Cellular automata land change modeling",
+  "area": "land-cover change modeling",
+  "kind": "method",
+  "definition": "Cellular automata land change modeling simulates future urban growth using grid cells that change states based on neighborhood rules.",
+  "plain": "Imagine a grid of map cells where each square can be built-up, bare land, or green space. The model looks at neighboring squares to decide how a cell changes over time. It helps us see how cities might expand into farms or hills.",
+  "example": "Simulating how informal hillside settlements in Kabul might spread outward into open land over the next twenty years.",
+  "connects": "It connects with land-cover change, spatial modeling, and future urban scenario planning for ecosystem services.",
+  "why_phd": "Vital for predicting future land-use patterns to assess how urban expansion impacts ecosystem service supply.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What is the basic unit of space in a cellular automata model?",
+    "a": "A grid cell."
+   },
+   {
+    "q": "What determines whether a grid cell changes its state in the model?",
+    "a": "Local neighborhood rules and transition potentials."
+   }
+  ],
+  "search": "cellular automata urban growth modeling"
+ },
+ {
+  "id": "825922d7b4",
+  "date": "2026-12-26",
+  "term": "coefficient of performance",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "The coefficient of performance is a ratio measuring the efficiency of cooling or heating systems.",
+  "plain": "It measures how well an air conditioner or heat pump turns electricity into cooling or heating. A higher number means it uses less energy to do the same job, which is important for keeping cities cool without wasting power.",
+  "example": "In a hot Global South city, an efficient air conditioner with a high coefficient uses less electricity while cooling a home.",
+  "connects": "It links urban cooling, energy use, and heat mitigation in buildings.",
+  "why_phd": "It helps calculate building energy use and indoor comfort during urban heat waves.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What does a higher coefficient of performance mean?",
+    "a": "Better energy efficiency in cooling or heating systems."
+   },
+   {
+    "q": "How does it relate to urban heat studies?",
+    "a": "It helps assess building energy use and indoor heat stress."
+   }
+  ],
+  "search": "coefficient of performance urban cooling"
  }
 ]

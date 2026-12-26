@@ -1,64 +1,64 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "lessons": [
   {
-   "id": "5cbc1e37d5",
-   "date": "2026-12-25",
-   "term": "Vulnerability assessment in social-ecological systems",
-   "area": "social-ecological systems framework",
+   "id": "26bc76a305",
+   "date": "2026-12-26",
+   "term": "Cellular automata land change modeling",
+   "area": "land-cover change modeling",
    "kind": "method",
-   "definition": "Vulnerability assessment evaluates how social-ecological systems are exposed, sensitive, and adaptable to environmental stresses.",
-   "plain": "It is a way to check how easily a city or community can be harmed by problems like heatwaves or floods. It looks at who is exposed to danger, how sensitive they are, and how well they can cope or adapt.",
-   "example": "In a dry city like Kabul, assessing vulnerability shows which informal hillside neighborhoods suffer most from extreme summer heat and lack of water access.",
-   "connects": "It connects to ecosystem service demand, environmental justice, and planning resilience.",
-   "why_phd": "It helps you prove how land-cover changes and settlement types unequally affect human well-being, strengthening your planning recommendations.",
+   "definition": "Cellular automata land change modeling simulates future urban growth using grid cells that change states based on neighborhood rules.",
+   "plain": "Imagine a grid of map cells where each square can be built-up, bare land, or green space. The model looks at neighboring squares to decide how a cell changes over time. It helps us see how cities might expand into farms or hills.",
+   "example": "Simulating how informal hillside settlements in Kabul might spread outward into open land over the next twenty years.",
+   "connects": "It connects with land-cover change, spatial modeling, and future urban scenario planning for ecosystem services.",
+   "why_phd": "Vital for predicting future land-use patterns to assess how urban expansion impacts ecosystem service supply.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What three main factors typically make up a vulnerability assessment in social-ecological systems?",
-     "a": "Exposure, sensitivity, and adaptive capacity."
+     "q": "What is the basic unit of space in a cellular automata model?",
+     "a": "A grid cell."
     },
     {
-     "q": "Why is this method important for studying informal settlements in Kabul?",
-     "a": "It pinpoints which vulnerable populations lack access to vital cooling and water benefits."
+     "q": "What determines whether a grid cell changes its state in the model?",
+     "a": "Local neighborhood rules and transition potentials."
     }
    ],
-   "search": "social ecological vulnerability assessment urban"
+   "search": "cellular automata urban growth modeling"
   },
   {
-   "id": "1f4d7b0364",
-   "date": "2026-12-25",
-   "term": "Orman amenajman planlaması",
+   "id": "825922d7b4",
+   "date": "2026-12-26",
+   "term": "coefficient of performance",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Orman amenajman planlaması is forest management planning that regulates timber yield and sustainable forest resource use.",
-   "plain": "It is a systematic plan for managing forests over time. It balances how much wood can be harvested while keeping the forest healthy. In environmental planning, it helps protect green spaces, improve nature, and manage natural resources sustainably.",
-   "example": "In a mountainous region, a forest management plan decides how many trees can be cut down near the city without causing soil erosion or mudslides during heavy rain.",
-   "connects": "It connects to green-blue infrastructure, habitat quality, and long-term environmental planning.",
-   "why_phd": "Crucial for understanding how formal forestry rules and management impact urban ecosystem services in data-scarce settings.",
+   "definition": "The coefficient of performance is a ratio measuring the efficiency of cooling or heating systems.",
+   "plain": "It measures how well an air conditioner or heat pump turns electricity into cooling or heating. A higher number means it uses less energy to do the same job, which is important for keeping cities cool without wasting power.",
+   "example": "In a hot Global South city, an efficient air conditioner with a high coefficient uses less electricity while cooling a home.",
+   "connects": "It links urban cooling, energy use, and heat mitigation in buildings.",
+   "why_phd": "It helps calculate building energy use and indoor comfort during urban heat waves.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is the main goal of forest management planning?",
-     "a": "To balance resource use and timber yield while keeping forests healthy and sustainable."
+     "q": "What does a higher coefficient of performance mean?",
+     "a": "Better energy efficiency in cooling or heating systems."
     },
     {
-     "q": "Why is it relevant to environmental planning?",
-     "a": "It helps protect natural habitats and manages ecosystem services like erosion control."
+     "q": "How does it relate to urban heat studies?",
+     "a": "It helps assess building energy use and indoor heat stress."
     }
    ],
-   "search": "forest management planning urban ecology"
+   "search": "coefficient of performance urban cooling"
   }
  ],
- "total_learned": 105,
+ "total_learned": 107,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Cellular automata land change modeling",
    "Remote sensing of land surface temperature",
    "InVEST annual water yield model parameters",
    "Landscape fragmentation metrics for biodiversity",
-   "Equity in urban nature distribution"
+   "Equity in urban nature distribution",
+   "Informal flatland settlement expansion patterns"
   ],
   "stages": [
    "Foundation: understand concepts",
