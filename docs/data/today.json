@@ -1,275 +1,141 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "summary": [
-  "Mapping ecosystem services and land changes in diverse regions.",
-  "Urban heat, dry soils, and climate hazard economic impacts.",
-  "Social aspects like gender gaps in transport and education AI."
+  "Studies explore landscape changes, urban afforestation priorities, and mapping guidelines for ecosystem services.",
+  "Research examines how city growth reduces nature value and carbon storage, and how infrastructure impacts health.",
+  "Papers investigate groundwater quality, soil chemistry improvements from compost, and digital tech in missions."
  ],
  "items": [
   {
-   "id": "W7254173961",
-   "title": "Identification et cartographie des services écosysté-miques des écosystèmes côtiers du secteur centre-ouest du littoral Béninois",
-   "headline": "Mapping ecosystem services in coastal Benin",
-   "bullets": [
-    "Mapped ecosystem service supply and demand using satellite data and expert matrix values.",
-    "Found human-altered zones have high demand and low supply, while natural areas show surplus.",
-    "Highlights the need for integrated management to balance human development and conservation."
-   ],
-   "plain": {
-    "question": "How are nature benefits distributed and used in coastal Benin?",
-    "method": "Used satellite images, community groups, and maps to analyze nature benefits.",
-    "finding": "Built-up areas need more benefits than they have, while natural areas have a surplus.",
-    "why": "Helps planners balance human needs and nature conservation."
-   },
-   "full": {
-    "explainer": "This paper looks at how nature provides benefits to people, known as ecosystem services, along the coast of Benin. The researchers wanted to understand where these benefits are supplied and where people demand them. To do this, they held group discussions with local communities to find out which benefits are most important to them, such as food, energy, and climate regulation. They combined this local knowledge with satellite maps of land cover and used expert scores to model where these services are located. Their spatial analysis showed clear imbalances: areas changed by humans, like farms and towns, have a high demand for benefits but a low supply. On the other hand, natural areas like mangroves have a surplus of regulatory benefits. They also found strong positive links between wildlife habitat and water or climate regulation, but trade-offs between supply services and traditional medicine. Ultimately, the study shows that planners need to balance human development with protecting nature.",
-    "caveats": [
-     "The study relies on expert-assigned values and local perceptions.",
-     "Spatial demand and supply imbalances are based on modeled data rather than direct measurements."
-    ],
-    "jargon": [
-     {
-      "term": "Services écosystémiques",
-      "definition": "The direct and indirect contributions of ecosystems to human well-being."
-     },
-     {
-      "term": "Modèle matriciel",
-      "definition": "A table-based method linking land cover types to specific ecosystem service values."
-     },
-     {
-      "term": "Indice d'importance relative",
-      "definition": "A metric used to evaluate the perceived importance of different ecosystem services."
-     },
-     {
-      "term": "Synergies et compromis",
-      "definition": "Situations where multiple services increase together, or where improving one reduces another."
-     }
-    ],
-    "fit": "Shows how to map ecosystem service supply and demand using satellite data and local input in the Global South, relevant to urban planning."
-   },
-   "thesis": {
-    "why": "It demonstrates practical methods for mapping ecosystem service supply, demand, and spatial mismatches using land-cover data, which aligns with the student's methodological goals.",
-    "action": "Check how the study integrated local focus groups with satellite data to model service supply and demand.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How reliable are expert-assigned values for mapping ecosystem service supply and demand across different landscapes?",
-    "evidence": "The study states that land-cover data were crossed with services to establish a matrix based on values attributed by experts.",
-    "limit": "The abstract does not establish the exact accuracy of the expert matrix values or the satellite classification.",
-    "check": "Verify how the expert matrix was validated and whether local field data confirmed the modeled supply and demand."
-   },
-   "relevance": 4,
-   "watch": "Cites your reference doi:10.1007/s13280-023-01841-4",
-   "source": {
-    "url": "https://doi.org/10.59384/rev.ecosyst.paysages.v6i2.296",
-    "doi": "https://doi.org/10.59384/rev.ecosyst.paysages.v6i2.296",
-    "venue": "Revue Ecosystèmes et Paysages",
-    "date": "2026-12-21",
-    "authors": [
-     "Djedjelaye Prudence Camille Agbo",
-     "Marius H. Yetein",
-     "Gbodja T. Gaétan",
-     "Agossou Brice Hugues Tente",
-     "Ibouraïma Yabi"
-    ],
-    "n_authors": 5,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254707191",
+   "id": "W7254718840",
    "title": "ML-Enhanced Adaptive Workflow of Image Analysis for Mapping Dynamic Landscapes",
-   "headline": "Machine learning maps landscape and urban changes",
+   "headline": "ML maps landscape changes in Eritrea",
    "bullets": [
-    "Tested four machine learning classifiers using Python and GRASS GIS for satellite images.",
-    "Found SVM superior for accuracy, revealing decreased bare land and urban growth in Eritrea.",
-    "Provides a transferable workflow for monitoring dynamic landscapes over time."
+    "Tested four machine learning classifiers using Python and GRASS GIS.",
+    "Found Support Vector Machine provides superior pattern recognition accuracy.",
+    "Mapped shifts like a 760 km² decrease in bare land from 2014 to 2024."
    ],
    "plain": {
-    "question": "How can we better map changes in landscapes using satellite pictures over time?",
-    "method": "Used computer programs and four machine learning rules to study satellite images from 2014 to 2024.",
-    "finding": "Support Vector Machine worked best, showing less bare land and more urban areas and plants over time.",
-    "why": "Helps track how human actions and climate change alter the environment."
+    "question": "How can we better track changes in the environment over time using satellite images?",
+    "method": "Tested four computer learning programs to classify satellite photos of Eritrea.",
+    "finding": "Support Vector Machine worked best, showing bare land shrank while plants grew.",
+    "why": "It helps us accurately track how human activity and climate change alter landscapes."
    },
    "full": {
-    "explainer": "This paper introduces a smart computer workflow to analyze satellite pictures and track how landscapes change over time. Keeping track of environmental shifts caused by climate change and human activity requires advanced tools because satellite data is so massive. The researchers combined Python programming tools with GRASS GIS software to test four different machine learning classification algorithms: Gaussian Naive Bayes, Decision Tree Classifier, Linear Discriminant Analysis, and Support Vector Machine. When they tested these on Landsat satellite data collected between 2014 and 2024 in Eritrea, the Support Vector Machine proved to be the best at recognizing patterns and giving accurate results. The analysis showed clear environmental changes in the region over the decade, such as a drop in bare land, growth in cities and farms, and an increase in certain types of vegetation.",
+    "explainer": "Satellite images help scientists track how climate change and human actions change the earth, but making sense of these massive datasets requires advanced computer tools. This study introduces an improved workflow that combines machine learning with geographic software. The researchers tested four different machine learning classifiers: Gaussian Naive Bayes, Decision Tree Classifier, Linear Discriminant Analysis, and Support Vector Machine. They found that the Support Vector Machine performed the best at recognizing patterns and accurately characterizing landscapes. When they applied this workflow to satellite data from Eritrea spanning 2014 to 2024, they uncovered major environmental shifts. Over the decade, bare land decreased significantly while herbaceous vegetation, urban areas, cultivated lands, and forests grew, even though shrublands generally declined. This approach offers a reliable way to monitor dynamic environmental changes over time.",
     "caveats": [
-     "The study focuses specifically on Eritrea's coastal and desert regions.",
-     "Not stated whether the workflow works identically in data-scarce or mountainous conflict settings like Kabul."
+     "Not stated whether the method works equally well in other regions like Kabul.",
+     "Not stated how field data was used to ground-truth the satellite classifications."
     ],
     "jargon": [
      {
-      "term": "Remote Sensing",
-      "definition": "Scanning the earth using satellites or high-flying aircraft to gather information."
+      "term": "Support Vector Machine",
+      "definition": "An algorithm that helps a computer sort data into categories by finding optimal boundaries."
      },
      {
-      "term": "Machine Learning Classifiers",
-      "definition": "Computer algorithms trained to categorize different types of land or features in images."
+      "term": "Time-series monitoring",
+      "definition": "Tracking changes in a specific area by analyzing satellite images taken at different times."
      },
      {
-      "term": "Time-Series Data",
-      "definition": "Data collected sequentially over regular intervals of time to track changes."
+      "term": "Remote sensing",
+      "definition": "Collecting data about the Earth's surface using satellites or aerial sensors."
      }
     ],
-    "fit": "It provides transferable methods in remote sensing and land-change analysis relevant to studying land cover in the Global South."
+    "fit": "It offers transferable remote sensing and land-cover mapping methods relevant to tracking environmental change and urban growth in data-scarce settings."
    },
    "thesis": {
-    "why": "It connects to the student's preparation in remote sensing, land-cover accuracy assessment, and tracking urban growth over time.",
-    "action": "Check how the Support Vector Machine classifier can be integrated into the student's GIS workflow.",
+    "why": "It demonstrates a machine learning workflow for land-cover change analysis, which can inform spatial modeling and land-change accuracy assessments in data-scarce cities.",
+    "action": "Check how the study handles accuracy assessment for land-cover classification.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How well does this machine learning workflow handle classification errors in complex or mountainous terrain?",
-    "evidence": "The abstract highlights testing four classifiers and notes superior pattern recognition by SVM in Eritrea's coastal and desert regions.",
-    "limit": "The abstract does not report overall accuracy percentages or address performance in data-scarce or mountainous environments.",
-    "check": "Verify the error matrix and validation metrics used to assess land-cover change accuracy in the full paper."
+    "question": "How reliable are the classification results without explicit error matrices or ground-truthing details?",
+    "evidence": "The abstract reports specific area changes like a 760 km² decrease in bare land using SVM, but provides no accuracy metrics or validation error rates.",
+    "limit": "We cannot establish the true classification accuracy or error rates from the abstract alone.",
+    "check": "Verify the accuracy assessment tables and confusion matrices in the full text."
    },
    "relevance": 4,
    "watch": "Cites your reference doi:10.1007/s13280-023-01841-4",
    "source": {
-    "url": "https://doi.org/10.53093/mephoj.1814725",
-    "doi": "https://doi.org/10.53093/mephoj.1814725",
-    "venue": "Mersin Photogrammetry Journal",
+    "url": "https://doi.org/10.5281/zenodo.25627894",
+    "doi": "https://doi.org/10.5281/zenodo.25627894",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
     "date": "2026-12-25",
     "authors": [
      "Polina Lemenkova"
     ],
     "n_authors": 1,
-    "open_access": false,
+    "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7254261790",
-   "title": "Grassland restoration delivers broader benefits in nature's contributions to people than management in drylands",
-   "headline": "Grassland restoration boosts dryland benefits",
+   "id": "W7254316265",
+   "title": "Mapping Priority Areas for Multifunctional Urban Afforestation: A Policy-Sensitive GIS Approach",
+   "headline": "Mapping urban afforestation priorities with GIS",
    "bullets": [
-    "Studied grassland restoration and management effects on dryland nature contributions",
-    "Found that restoration delivers broader benefits than management alone in drylands",
-    "Helps improve dryland environmental planning and ecosystem service outcomes"
+    "Created a GIS framework combining biophysical and social data to find tree-planting areas.",
+    "Found that changing policy weights shifts priority areas between cities and metropolitan belts.",
+    "Helps public strategies and spatial planning match social and ecological needs."
    ],
    "plain": {
-    "question": "Does restoring grasslands help drylands more than just managing them?",
-    "method": "Not stated in the abstract.",
-    "finding": "Yes, grassland restoration gives broader benefits to people.",
-    "why": "It guides better ways to restore dry and fragile ecosystems."
+    "question": "How can we best choose where to plant trees in cities?",
+    "method": "Built a computer map tool using different types of data and social needs.",
+    "finding": "Different policy goals change where tree planting is most needed.",
+    "why": "It helps leaders plan better tree planting to help both nature and people."
    },
    "full": {
-    "explainer": "This paper looks at dryland areas, which are dry regions like semi-arid lands. It studies how treating the land differently affects what nature provides to people, often called nature's contributions to people. The main finding is that restoring grasslands provides much wider and broader benefits compared to standard management approaches. For someone studying environmental planning, land cover, and ecosystem services, this work highlights the value of active restoration over simple management. Drylands are often fragile and face heavy pressures, making such insights useful for improving how we protect and restore natural areas. However, because the provided abstract is very short, many specific details about how the study was done are not mentioned.",
+    "explainer": "City tree planting is vital for fighting climate change and air pollution. However, past methods usually focus on environmental benefits like climate regulation while ignoring social benefits like cultural value. To fix this, researchers created a computer mapping framework. This tool combines natural data, spatial indicators, and qualitative information to find the best places for tree planting. When tested in Rome, the method used different scenarios based on various policy goals. The results showed that changing the focus alters the priority areas. If you focus on environmental regulation, high-priority spots increase in the outer metropolitan belt. If you focus on cultural benefits, high-priority areas increase inside cities themselves. These model-based results show where planting trees can best meet specific urban goals, guiding public strategies, spatial planning, and funding.",
     "caveats": [
-     "not stated"
+     "Results are model-based priorities, not actual measured impacts.",
+     "Applied specifically to the Metropolitan City of Rome.",
+     "Not stated whether this method works in data-scarce or conflict settings."
     ],
     "jargon": [
      {
-      "term": "nature's contributions to people",
-      "definition": "All the positive benefits that people get from nature."
+      "term": "urban afforestation",
+      "definition": "The establishment of new forests or planting of trees in urban areas."
      },
      {
-      "term": "drylands",
-      "definition": "Dry areas like semi-arid zones with low water availability."
+      "term": "ecosystem services",
+      "definition": "The benefits that people freely gain from a healthy natural environment."
+     },
+     {
+      "term": "GIS-based multi-criteria framework",
+      "definition": "A computer mapping system that combines multiple data types to help decision-making."
+     },
+     {
+      "term": "cultural ESs",
+      "definition": "Non-material benefits people get from ecosystems, like recreation or spiritual enrichment."
      }
     ],
-    "fit": "Informs dryland environmental planning and ecosystem service benefits, relevant to semi-arid settings."
+    "fit": "Demonstrates scenario comparison and spatial decision-support for environmental planning, aligning with the student's methodological goals."
    },
    "thesis": {
-    "why": "It connects to dryland ecosystem services and environmental planning, though it does not explicitly mention urban areas or Kabul.",
-    "action": "Check the full paper to see if dryland restoration lessons apply to semi-arid peri-urban areas.",
-    "relationship": "context"
+    "why": "The paper uses scenario comparison and spatial decision-support to link ecosystem services with policy, which connects to spatial modelling and environmental planning.",
+    "action": "Check how they integrated qualitative information into their GIS-based multi-criteria framework.",
+    "relationship": "method"
    },
    "critical": {
-    "question": "How do these dryland grassland findings translate to urban or peri-arid contexts like Kabul?",
-    "evidence": "The abstract focuses broadly on drylands without specifying urban settings, green-blue infrastructure, or cities.",
-    "limit": "We cannot establish the specific methods, metrics, or urban applicability from this abstract alone.",
-    "check": "Verify if the study sites or findings share any climatic or ecological similarities with semi-arid Kabul."
+    "question": "How were qualitative data and social demand operationalized inside the spatial framework?",
+    "evidence": "The abstract mentions integrating qualitative information and social demand into a GIS framework, but does not explain the exact conversion steps.",
+    "limit": "The abstract does not state the specific qualitative datasets used or how subjective social values were quantified.",
+    "check": "Review the full paper's methodology section to see how qualitative social data was transformed into spatial layers."
    },
-   "relevance": 2,
+   "relevance": 3,
    "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1016/j.jenvman.2026.131714",
-    "doi": "https://doi.org/10.1016/j.jenvman.2026.131714",
-    "venue": "Journal of Environmental Management",
+    "url": "https://doi.org/10.3390/land0004701884",
+    "doi": "https://doi.org/10.3390/land0004701884",
+    "venue": "Land",
     "date": "2026-12-24",
     "authors": [
-     "Jinyu Wang",
-     "Jingyi Ding",
-     "Wenwu Zhao",
-     "Yanxu Liu",
-     "Jiaxin Li",
-     "Weiling Niu"
-    ],
-    "n_authors": 10,
-    "open_access": false,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254488119",
-   "title": "Heat-Related Health Impacts and Economics in a Warming World: A Review of Evidence in the Global South",
-   "headline": "Heat and climate hazards create heavy economic and health costs",
-   "bullets": [
-    "Reviewed literature on health and economic burdens of heat in the Global South.",
-    "Found substantial economic burdens with large heterogeneity in methods and data.",
-    "Methodological recommendations aim to guide better adaptation and climate policy."
-   ],
-   "plain": {
-    "question": "What are the health and money costs of heat in developing regions?",
-    "method": "A search of scientific databases for studies on heat, health, and economic valuation.",
-    "finding": "Heat causes big economic and health losses, but methods vary widely between studies.",
-    "why": "Better methods help governments plan health systems and protect vulnerable groups."
-   },
-   "full": {
-    "explainer": "This paper reviews scientific studies published between 2015 and 2025 to understand the health and economic costs of heat-related exposures in the Global South. The authors searched multiple databases and identified seven studies that met their criteria. They mapped the literature across heat stress, wildfire air pollution, droughts, and health outcomes. They also looked at different ways researchers measure economic costs, such as healthcare expenses, lost productivity, and macroeconomic modeling. The review shows that heat and climate hazards cause substantial economic burdens based on past data and future projections. However, there is a lot of variation in the methods and data used, making it hard to compare countries directly. Furthermore, the authors found limited evidence for Africa, South Asia, and small island states. To fix these gaps, the review suggests harmonizing models, standardizing economic valuation, and clearly considering vulnerable populations. Ultimately, stronger assessments will help improve health systems, adaptation policies, and climate targeting in heat-exposed areas.",
-    "caveats": [
-     "Limited evidence was identified for Africa, South Asia, and small island states.",
-     "Subgroup-specific economic estimates remain limited.",
-     "Significant heterogeneity in methods and data complicates inter-country comparisons."
-    ],
-    "jargon": [
-     {
-      "term": "scoping review",
-      "definition": "A type of research that maps existing literature on a topic to identify gaps and synthesize evidence."
-     },
-     {
-      "term": "economic valuation",
-      "definition": "The process of assigning monetary values to non-monetary impacts like health losses or reduced productivity."
-     },
-     {
-      "term": "exposure-response modeling",
-      "definition": "Statistical methods used to predict how changes in environmental exposure affect health outcomes."
-     },
-     {
-      "term": "macroeconomic modeling",
-      "definition": "Using computer models to study the behavior of an entire economy under different scenarios."
-     }
-    ],
-    "fit": "Connects to Global South environmental planning, heat mitigation, and understanding the economic and health impacts of climate hazards."
-   },
-   "thesis": {
-    "why": "It examines heat-related health and economic burdens in the Global South, linking directly to urban cooling, heat mitigation, and human benefits in urban planning.",
-    "action": "Check how the review's valuation methods compare to spatial urban cooling models like InVEST.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How reliable are economic valuations of heat stress when underlying methods and data vary so heavily?",
-    "evidence": "The abstract explicitly states that the review reveals significant heterogeneity in methods and data, which complicates inter-country comparisons.",
-    "limit": "The abstract does not specify which exact monetary values or loss estimates were found across the seven studies.",
-    "check": "Examine the full paper to see which specific economic valuation methods were used by the seven included studies."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.3390/tph0004763457",
-    "doi": "https://doi.org/10.3390/tph0004763457",
-    "venue": "Trends in Public Health",
-    "date": "2026-12-25",
-    "authors": [
-     "Simone Georges El Khouri Miraglia",
-     "Daniela Debone",
-     "Mariana Matera Veras",
-     "Thandi Kapwata",
-     "Gabriela Marques Di Giulio",
-     "Luciana Schwandner Ferreira"
+     "Carolina Pozzi",
+     "Mattia M. Azzella",
+     "Stefano Magaudda",
+     "Gianmarco Barone",
+     "Lodovico Vannicelli Casoni",
+     "Anna Laura Palazzo"
     ],
     "n_authors": 7,
     "open_access": true,
@@ -277,132 +143,65 @@
    }
   },
   {
-   "id": "W7254201871",
-   "title": "Persistently Arid Urban Soils Amplify the Temperatures in a Mid‐latitude Megacity",
-   "headline": "Dry urban soils amplify city heat",
+   "id": "W7254679632",
+   "title": "HiQBioDiv Deliverable D4.1. A comprehensive report detailing methodologies along with guidelines for their implementation to assess and map regulating and cultural ecosystem services",
+   "headline": "New mapping guidelines for six ecosystem services in Latvia",
    "bullets": [
-    "Monitored evapotranspiration and soil moisture across 28 city and rural sites.",
-    "Found urban soils are persistently too dry to provide cooling from plant water.",
-    "Shows dry urban soils increase local air temperatures by about 1 degree Celsius."
+    "Created methods and guidelines to assess and map six ecosystem services across Latvia at 100m…",
+    "Found that integrating species habitat models and spatial conservation data creates a mapping…",
+    "Provides a baseline for future biodiversity conservation planning and land-use scenario assessments."
    ],
    "plain": {
-    "question": "Why are some cities hotter than others, and how do city soils affect this heat?",
-    "method": "Measured soil moisture and plant water loss at 28 different city and rural spots.",
-    "finding": "City soils stay too dry, stopping plants from cooling the air and raising temperatures.",
-    "why": "Understanding soil dryness helps us find ways to cool down hot cities."
+    "question": "How can we assess and map regulating and cultural ecosystem services across a country?",
+    "method": "The authors created a framework using habitat models, geographic data, and spatial conservation priorities.",
+    "finding": "They produced specific indicator rules and association matrices for six nature-related services.",
+    "why": "This helps countries plan land use and protect biodiversity using clear spatial maps."
    },
    "full": {
-    "explainer": "City parks and green spaces help cool down urban areas by releasing water into the air, a process called evapotranspiration. However, how dry soil limits this cooling is not fully understood. To find out, researchers studied 11 green spaces in a midlatitude megacity, tracking soil moisture and water release, while also monitoring soil across 28 sites. They discovered that when soil moisture drops below about 22 percent, plants stop cooling the air effectively. Crucially, the urban soils stayed persistently drier than rural soils, often sitting below this critical moisture threshold. This dryness caused about 1 degree Celsius of local air warming. The city soils were so dry partly because they lacked nighttime moisture recharge compared to rural areas. The authors suggest planting deep-rooted plants could help connect deep and shallow soils, restore moisture, and reduce city heat.",
+    "explainer": "This report details methods and guidelines for assessing and mapping six regulating and cultural ecosystem services across Latvia. The services include pollination, habitat maintenance, pest control, seed dispersal, passive observational interactions, and scientific investigation. To map these, the proposed framework combines species habitat suitability models, environmental and geographic variables, and spatial conservation priority results at a spatial resolution of 100 by 100 meters. The document offers service-specific indicator configurations and practical guidelines for spatial assessment. It also includes supplementary matrices showing associations between species, environmental variables, and ecosystem services. Developed as part of the HiQBioDiv project, these methodologies form a foundation for future ecosystem service mapping, biodiversity conservation planning, and land-use scenario assessments.",
     "caveats": [
-     "Study is based on specific observations from a single midlatitude megacity.",
-     "Not stated whether these results apply directly to semi-arid or conflict-affected cities like Kabul."
+     "The study focuses specifically on Latvia.",
+     "It only covers six specific regulating and cultural ecosystem services.",
+     "Not stated whether actual service delivery or only relative potential is measured."
     ],
     "jargon": [
      {
-      "term": "Evapotranspiration",
-      "definition": "The process by which water is transferred from the land to the atmosphere by soil evaporation and plants."
+      "term": "Ecosystem services",
+      "definition": "Benefits that humans freely gain from a healthy natural environment."
      },
      {
-      "term": "Hydraulic redistribution",
-      "definition": "The movement of water through plant roots from moist to dry soil areas, often at night."
+      "term": "Habitat suitability models",
+      "definition": "Tools that use environmental data to predict where species are likely to live."
      },
      {
-      "term": "Surface energy budget",
-      "definition": "The balance between incoming and outgoing energy at the Earth's surface."
+      "term": "Spatial resolution",
+      "definition": "The detail level of a map, represented here by 100 by 100 meter grid cells."
      }
     ],
-    "fit": "Connects to urban cooling and green infrastructure, showing how soil moisture limits ecosystem services in urban planning."
+    "fit": "Provides methodological insights into mapping regulating and cultural ecosystem services using spatial data and habitat models."
    },
    "thesis": {
-    "why": "It links urban soil moisture limits and evapotranspiration directly to urban cooling and heat mitigation services.",
-    "action": "Check if urban cooling models in InVEST account for soil moisture thresholds.",
-    "relationship": "supports"
+    "why": "Offers methodological ideas for spatial assessment and scenario planning, though it focuses on regional Latvia rather than urban Global South contexts.",
+    "action": "Check the report for indicator configuration techniques applicable to habitat quality mapping.",
+    "relationship": "method"
    },
    "critical": {
-    "question": "Does this urban soil moisture limit apply universally in semi-arid or data-scarce settings?",
-    "evidence": "The abstract demonstrates that urban soils stay below a 22 percent critical moisture threshold due to poor nighttime recharge, causing 1 degree Celsius of local warming in a megacity.",
-    "limit": "The abstract does not establish whether this threshold or mechanism holds true in naturally arid, semi-arid, or high-altitude cities.",
-    "check": "Verify how the study controlled for local climate differences versus purely urban structural effects."
+    "question": "How transferable are these European rural mapping methods to data-scarce urban areas in the Global South?",
+    "evidence": "The abstract presents a framework developed for Latvia using species habitat suitability models and ecogeographical variables at 100m resolution.",
+    "limit": "The abstract does not state how these methods perform in data-scarce, mountainous, or rapidly changing urban environments.",
+    "check": "Verify if the indicator configurations and matrices can be adapted for urban settings like Kabul."
    },
-   "relevance": 4,
-   "watch": null,
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1029/2026av002576",
-    "doi": "https://doi.org/10.1029/2026av002576",
-    "venue": "AGU Advances",
-    "date": "2026-12-23",
+    "url": "https://doi.org/10.5281/zenodo.25613425",
+    "doi": "https://doi.org/10.5281/zenodo.25613425",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2026-12-24",
     "authors": [
-     "Max Berkelhammer",
-     "Jangho Lee",
-     "Anna E. S. Vincent",
-     "Ryan C. Sullivan",
-     "Ahram Cho",
-     "Aaron I. Packman"
-    ],
-    "n_authors": 29,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254645382",
-   "title": "SPATIOTEMPORAL ASSESSMENT OF RAINFALL VARIABILITY, VEGETATION DYNAMICS, AND LAND SURFACE TEMPERATURE USING GIS AND REMOTE SENSING IN MUZAFFARGARH DISTRICT, PAKISTAN (2000–2025)",
-   "headline": "Rainfall, vegetation, and land temperature over time",
-   "bullets": [
-    "Used satellite and climate data to study rainfall, vegetation, and temperature.",
-    "Found variable rainfall and temperature changes, but correlations were not significant.",
-    "Highlights how satellite data helps monitor environment and water management."
-   ],
-   "plain": {
-    "question": "How do rainfall, plant life, and ground heat relate in a dry farming area over 25 years?",
-    "method": "Used satellite images and weather data to track plants, heat, and rain from 2000 to 2025.",
-    "finding": "Rain, plant growth, and ground heat changed over time, but their statistical links were weak.",
-    "why": "It helps regions monitor environmental changes to better manage water and farming."
-   },
-   "full": {
-    "explainer": "This paper looks at how climate changes affect plant life and ground temperature in a dry, agricultural part of Pakistan called Muzaffargarh District. The researchers studied the years 2000 to 2025 using computer mapping tools called Geographic Information Systems and satellite data. They looked at annual rainfall using a climate dataset, and measured plant health and land surface temperature using satellite images from six specific years. They evaluated how rain differed from a past reference period and checked for statistical connections between rain, plant health, and temperature. The results showed that rainfall varied a lot, going from very low to very high in different years. Plant health increased up to 2020 before dropping slightly by 2025. The highest average ground temperature was seen in 2010, while it dropped a bit by 2025. Although they checked how these factors relate to each other, none of the connections were statistically proven to be strong. Ultimately, the authors point out that combining satellite data with weather information is very useful for tracking environmental shifts and helping people make better decisions for farming and water resources in dry regions.",
-    "caveats": [
-     "Correlations between rainfall, NDVI, and LST were not statistically significant (p > 0.05).",
-     "Not stated"
-    ],
-    "jargon": [
-     {
-      "term": "Normalized Difference Vegetation Index (NDVI)",
-      "definition": "A satellite measure used to estimate the health and amount of plant life in an area."
-     },
-     {
-      "term": "Land Surface Temperature (LST)",
-      "definition": "A measure of how hot the actual surface of the ground is, estimated from space."
-     },
-     {
-      "term": "ERA5-Land",
-      "definition": "A global climate dataset used to provide information on weather factors like rainfall."
-     }
-    ],
-    "fit": "Connects to semi-arid environmental conditions and uses remote sensing to monitor land cover and temperature changes over time."
-   },
-   "thesis": {
-    "why": "It applies remote sensing to track environmental variables in a semi-arid setting, offering a parallel for monitoring land cover and climate factors.",
-    "action": "Check how the study handles spatial data accuracy and validate its use of satellite indexes.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Can we rely on correlations that are not statistically significant to guide environmental planning?",
-    "evidence": "The abstract explicitly states that the correlations between rainfall, NDVI, and LST were not statistically significant (p > 0.05).",
-    "limit": "The abstract does not establish causal relationships between the variables due to lack of statistical significance.",
-    "check": "Verify the exact p-values and sample sizes used for the Pearson correlation analysis in the full paper."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.84066/jsssv4i82026165",
-    "doi": "https://doi.org/10.84066/jsssv4i82026165",
-    "venue": "Journal for Social Science Studies",
-    "date": "2026-12-25",
-    "authors": [
-     "Basit Nadeem",
-     "Muhammad Kashif",
-     "Muhammad Dawood"
+     "Ivo Vinogradovs",
+     "Kristine Ketrina Putnina",
+     "Anita Zarina"
     ],
     "n_authors": 3,
     "open_access": true,
@@ -410,63 +209,199 @@
    }
   },
   {
-   "id": "W7254688976",
-   "title": "The gender gap through the lens of dignity − A case study in paratransit",
-   "headline": "Dignity framework reveals gender gaps in paratransit",
+   "id": "W7254429790",
+   "title": "Evaluation of ecosystem services and carbon sequestration: a study in Guwahati Metropolitan Area, North-East India",
+   "headline": "City growth lowers nature value and stored carbon",
    "bullets": [
-    "Used focus groups to study dignity in Nairobi's informal transport.",
-    "Found dignity is stratified and violated based on gender and status.",
-    "Shows dignity frameworks are essential for equitable mobility."
+    "Assessed ecosystem values and carbon storage in Guwahati from 1995 to 2025.",
+    "Built-up areas grew by 96.11 km2 while nature value and carbon storage dropped.",
+    "Highlights the need for wetland protection and vertical growth for sustainability."
    ],
    "plain": {
-    "question": "How do women experience informal public transport through the lens of dignity?",
-    "method": "The researchers held nine focus group discussions with 60 diverse transport actors in Nairobi.",
-    "finding": "Workers and women face severe violations of personal, social, and status dignity.",
-    "why": "This helps policy makers create fairer and more inclusive public transport systems."
+    "question": "How did city growth affect nature values and stored carbon over time?",
+    "method": "Used models and literature data to estimate ecosystem value and carbon storage from 1995 to 2025.",
+    "finding": "Cities expanded into farms and hills, causing drops in total nature value and stored carbon.",
+    "why": "It shows how urban expansion harms natural benefits, helping guide better city planning."
    },
    "full": {
-    "explainer": "This paper looks at paratransit, which is informal public transport, using a new dignity framework. Informal transport is very common in the Global South, but it often involves disrespect, especially toward women and workers. The researchers focused on Nairobi, Kenya, where privately owned vehicles called matatus dominate. By holding nine focus group discussions with 60 different transport actors, the study examined how dignity is produced, violated, and contested. The findings show that dignity has three parts. Systemic pressures force workers into moral compromises. Women workers face gendered insults that harm their reputations. Meanwhile, the high status of powerful actors like police is protected, while the rights of marginalized groups are ignored. These attacks interact to reinforce low-status dignity. The authors argue that using a dignity framework helps uncover hidden barriers to fair mobility. To fix these issues, policy recommendations suggest formalizing labor, enforcing gender-responsive training, and strengthening reporting mechanisms to make the transport system truly inclusive.",
+    "explainer": "This paper looks at the Guwahati Metropolitan Area, an important hub that includes valuable ecosystems like wetlands and forests. The researchers wanted to see how the area changed over a thirty-year period from 1995 to 2025. They evaluated changes in ecosystem service values, which measure the benefits people get from nature, and carbon storage and sequestration, which refers to how much carbon is held in the environment. Using model-based estimates derived from literature, they tracked how land was used. Their analysis revealed that built-up urban areas expanded significantly by taking over cropland and foothill vegetation. As a result of this urban growth, the total value of ecosystem services dropped noticeably, and total stored carbon also decreased. Based on these findings, the study highlights the importance of protecting wetlands, creating buffer zones around hilly vegetation, and encouraging vertical urban growth to protect natural resources and promote long-term sustainability.",
     "caveats": [
-     "Findings rely entirely on qualitative focus group discussions in Nairobi.",
-     "Not stated whether these exact findings apply to cities outside Nairobi."
+     "Estimates are model-based using literature coefficients, not direct field measurements.",
+     "Not stated"
     ],
     "jargon": [
      {
-      "term": "Paratransit",
-      "definition": "A form of informal public transport that operates outside official scheduled transit."
+      "term": "Ecosystem service valuation",
+      "definition": "Putting a monetary or relative value on the benefits humans get from nature."
      },
      {
-      "term": "Moral injury",
-      "definition": "Distress caused by acting in ways that violate one's moral or ethical code."
+      "term": "Carbon sequestration",
+      "definition": "The process of capturing and storing atmospheric carbon dioxide in vegetation and soils."
      },
      {
-      "term": "Status dignity",
-      "definition": "The social standing or rank that protects certain groups while marginalizing others."
+      "term": "Tg",
+      "definition": "Teragram, a unit of mass equal to one million metric tonnes."
      }
     ],
-    "fit": "Connects to Global South urban planning, social justice, and informal systems, though it focuses on transport rather than ecosystem services."
+    "fit": "It provides a clear Global South case study on how urban expansion replaces vegetation, impacting ecosystem values and carbon storage."
    },
    "thesis": {
-    "why": "It addresses social justice and informal urban systems in the Global South, which parallels informal settlements and environmental justice.",
-    "action": "Check if the paper discusses spatial access inequalities related to transport and informal settlements.",
+    "why": "It connects directly to tracking urban land-cover change and ecosystem service loss in a Global South city context, mirroring broader planning concerns.",
+    "action": "Check how the authors handled model-based coefficients for ecosystem service valuation.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How does qualitative data on transport dignity inform spatial environmental planning?",
-    "evidence": "The paper uses focus groups in Nairobi to examine social dignity and labor rights in informal transport systems.",
-    "limit": "The abstract does not connect dignity frameworks to spatial modeling, land-cover, or ecosystem services.",
-    "check": "Verify if the full paper links transport access to broader spatial justice or urban equity frameworks."
+    "question": "Are the monetary ecosystem service values and carbon estimates reliable without local calibration?",
+    "evidence": "The abstract explicitly states that ESV and CS are model-based estimates derived from literature-based coefficients.",
+    "limit": "The abstract does not state if the literature coefficients were adjusted or validated against local field data.",
+    "check": "Verify how the literature coefficients were chosen and whether any local baseline data was used."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1080/10106049.2026.2758977",
+    "doi": "https://doi.org/10.1080/10106049.2026.2758977",
+    "venue": "Geocarto International",
+    "date": "2026-12-25",
+    "authors": [
+     "Jhumpa Barman",
+     "Amrita Dwivedi",
+     "Prashant Kumar Srivastava"
+    ],
+    "n_authors": 3,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253981330",
+   "title": "Does Natura 2000 protection enhance forest ecosystem services? An ecoregional assessment in Spain",
+   "headline": "Protected areas boost carbon and biomass in mountains",
+   "bullets": [
+    "Compared forest services inside and outside protected areas across five ecoregions.",
+    "Found protected areas had higher carbon and biomass in mountains but varied elsewhere.",
+    "Shows conservation rules must account for local ecological settings and unprotected areas."
+   ],
+   "plain": {
+    "question": "Do protected forests provide better benefits than unprotected ones?",
+    "method": "Compared four forest benefits inside and outside protected areas across five different ecological zones in Spain.",
+    "finding": "Protected areas showed higher carbon and biomass only in mountain zones, while other benefits were higher outside.",
+    "why": "It shows that nature protection works differently depending on the local environment and surrounding lands."
+   },
+   "full": {
+    "explainer": "Forests are a key part of Europe's protected network, meaning we need to understand how well these areas supply nature's benefits to people. This study looked at whether protected forests in Spain actually provide more benefits than unprotected forests. The researchers examined four specific benefits: biomass, carbon storage, soil erosion protection, and recreational or aesthetic value. They compared protected sites and unprotected surroundings across five distinct ecological regions. Their analysis revealed that the success of protection depends heavily on the specific region and the type of benefit. For example, protected mountain forests had higher biomass and carbon stocks, but soil erosion protection was sometimes lower inside protected areas. Furthermore, hotspots for certain benefits often appeared outside protected boundaries. The findings highlight that conservation planning cannot use a one-size-fits-all approach. Instead, managers must consider regional differences, average service levels, and the important role played by nearby unprotected forests when making decisions.",
+    "caveats": [
+     "Study is limited to the Castile and León region in Spain",
+     "Only examines four specific forest ecosystem services",
+     "Not stated how long the areas have been protected"
+    ],
+    "jargon": [
+     {
+      "term": "Natura 2000 Network",
+      "definition": "An ecological network of protected areas across the European Union to safeguard rare species and habitats."
+     },
+     {
+      "term": "Ecoregion",
+      "definition": "A large area where ecosystems and environmental conditions are generally similar."
+     },
+     {
+      "term": "Ecosystem services",
+      "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
+     },
+     {
+      "term": "Linear mixed-effects models",
+      "definition": "A statistical method used to analyze data with both fixed and random groupings."
+     }
+    ],
+    "fit": "Connects via ecoregional comparisons, service hotspots, and evaluating protected versus unprotected areas for spatial environmental planning."
+   },
+   "thesis": {
+    "why": "It offers comparative methods for assessing protected versus unprotected areas and service hotspots, which relates to evaluating spatial designations.",
+    "action": "Check how they modeled soil erosion protection and handled ecoregional variability in their statistical models.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Does protected status actually cause higher carbon stock, or are protected areas just placed in dense mountain forests?",
+    "evidence": "The abstract states that linear mixed-effects models showed higher carbon stocks within protected areas in mountain ecoregions, but hotspot patterns differed.",
+    "limit": "The abstract does not prove a causal relationship between protection status and the observed service levels, as it is a spatial comparison.",
+    "check": "Verify if the study controls for baseline environmental differences like elevation or slope before attributing differences to protection."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.tfp.2026.101630",
+    "doi": "https://doi.org/10.1016/j.tfp.2026.101630",
+    "venue": "Trees, Forests and People",
+    "date": "2026-12-23",
+    "authors": [
+     "Paula García-Llamas",
+     "Guerra-Hernández Juan",
+     "Susete Marques",
+     "Acácio Vanda"
+    ],
+    "n_authors": 4,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7254774626",
+   "title": "Sustainable Urban Infrastructure, Environmental Justice, and Community Health: A Systematic Review",
+   "headline": "Infrastructure equity impacts health",
+   "bullets": [
+    "Reviewed literature across five themes connecting infrastructure to health.",
+    "Found technical investments only help health equity with community priorities.",
+    "Matters because infrastructure without safeguards can worsen inequalities."
+   ],
+   "plain": {
+    "question": "How do sustainable infrastructure investments affect community health and fairness?",
+    "method": "A systematic review of literature across multiple disciplines and five themes.",
+    "finding": "Infrastructure investments only improve health equity when joined with community priorities.",
+    "why": "To ensure that building cities does not unfairly harm or ignore vulnerable people."
+   },
+   "full": {
+    "explainer": "This paper looks at how urban infrastructure—such as water systems, energy, and green spaces—affects community health and fairness. Often, these resources are shared unequally, reflecting racial and economic gaps. The authors reviewed past studies spread across different fields like green planning, engineering, and public health. They organized their review into five main areas: green infrastructure, water systems, transportation, energy, and community policy. The review concludes that just building green or sustainable projects does not automatically fix health inequalities. In fact, if technical investments are made without listening to local community needs, clear screening, and consistent follow-through, they can actually make inequalities worse. To help fix this, the study suggests a new conceptual model linking infrastructure investments, community engagement, and health equity to guide future research and policies.",
+    "caveats": [
+     "The study focuses on the United States context.",
+     "The review spans scattered disciplinary silos with few overlapping elements."
+    ],
+    "jargon": [
+     {
+      "term": "Environmental justice",
+      "definition": "Fair treatment and meaningful involvement of all people regarding environmental policies."
+     },
+     {
+      "term": "Green infrastructure",
+      "definition": "Natural or semi-natural systems providing ecological and stormwater benefits in urban areas."
+     },
+     {
+      "term": "Systematic review",
+      "definition": "A structured method to find, appraise, and synthesize all research on a specific question."
+     }
+    ],
+    "fit": "Connects environmental justice and green space planning to urban infrastructure, though focused on the US rather than the Global South."
+   },
+   "thesis": {
+    "why": "It connects green infrastructure and environmental justice, matching the student's interest in ecosystem services, access, and environmental planning.",
+    "action": "Check if its conceptual model of community engagement applies to data-scarce or conflict settings.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Can findings from US infrastructure equity studies apply to semi-arid cities in the Global South?",
+    "evidence": "The abstract explicitly states that the infrastructure review focuses on the United States and its specific racial and economic inequities.",
+    "limit": "The abstract does not provide data or methods for how the proposed conceptual model was tested or validated.",
+    "check": "Verify if the full paper discusses transferability of its findings to different governance or international settings."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1016/j.tbs.2026.101485",
-    "doi": "https://doi.org/10.1016/j.tbs.2026.101485",
-    "venue": "Travel Behaviour and Society",
-    "date": "2026-12-25",
+    "url": "https://doi.org/10.56355/ijfrr.2026.7.2.0025",
+    "doi": "https://doi.org/10.56355/ijfrr.2026.7.2.0025",
+    "venue": "International Journal of Frontline Research and Reviews",
+    "date": "2026-12-26",
     "authors": [
-     "Wambũi Kariũki",
-     "Karel Martens"
+     "Aliu Abass",
+     "Nukporfe Samuel"
     ],
     "n_authors": 2,
     "open_access": true,
@@ -474,67 +409,205 @@
    }
   },
   {
-   "id": "W7254413868",
-   "title": "From Smart Madrasahs to Ethical AI Ecosystems: A Comparative Analysis of AI Transformation in Islamic Education in Indonesia and Bangladesh",
-   "headline": "AI transformation in Islamic education in Indonesia & Bangladesh",
+   "id": "W7254797756",
+   "title": "Evaluation of Heavy Metal Pollution Index and Metal Index of Peri-Urban Area’s Aquifers of Vadodara Region Gujarat",
+   "headline": "Groundwater heavy metals in peri-urban Vadodara tested",
    "bullets": [
-    "Compared AI transformation in Islamic education in Indonesia and Bangladesh.",
-    "Found decentralised innovation in Indonesia and centralised policy in Bangladesh.",
-    "Provides an Ethical AI Transformation Framework for Global South countries."
+    "Evaluated heavy metals in peri-urban Vadodara aquifers using literature and databases.",
+    "Found zinc, copper, and chromium dominated, but water was mostly safe to drink.",
+    "Highlights the need for monitoring and management due to specific contamination hotspots."
    ],
    "plain": {
-    "question": "How are Indonesia and Bangladesh changing Islamic education using artificial intelligence?",
-    "method": "They compared official documents and academic papers from both countries.",
-    "finding": "Indonesia uses a decentralized approach, while Bangladesh uses a centralized one.",
-    "why": "It helps schools use artificial intelligence fairly and ethically."
+    "question": "Is groundwater safe from heavy metals in growing areas of Vadodara?",
+    "method": "Used existing data from books, government files, and databases to check metal levels.",
+    "finding": "Found some metals like zinc, but overall the water is mostly pure and safe to drink.",
+    "why": "Helps spot polluted areas early so people can manage and protect drinking water."
    },
    "full": {
-    "explainer": "This paper looks at how artificial intelligence is changing Islamic education in Indonesia and Bangladesh. The researchers wanted to understand how both countries handle policy changes, school systems, teaching methods, and Islamic ethical rules. To study this, they used a mix of institutional theory, sociotechnical systems theory, and Islamic legal theory called maqāṣid al-sharīʿah. They reviewed academic papers, policies, and school documents from 2020 to May 2026. The results show two different styles: Indonesia takes a decentralized and innovation-driven approach, whereas Bangladesh follows a policy-based and centralized approach. Despite these differences, both countries share common problems like algorithmic bias, fake news, data privacy risks, and cheating. The study introduces a new Ethical AI Transformation Framework. This framework helps schools in the Global South adopt artificial intelligence responsibly by mixing technology with values like fairness, inclusion, data protection, and honesty.",
+    "explainer": "This study looks at groundwater, which is very important for homes, farming, and factories. Because cities and farms are growing fast, groundwater often gets polluted with heavy metals, especially in areas right outside cities called peri-urban zones. The researchers studied the concentration and spread of certain heavy metals in the aquifers around Vadodara, Gujarat. They used data from previous studies, government files, and environmental databases. They checked levels of iron, zinc, copper, cadmium, chromium, nickel, and lead against safe drinking water standards. They found that zinc, copper, and chromium were the most common contaminants, and their levels changed depending on the place and the season. To see if the water was safe to drink, they used specific measurement indexes. The results showed that one index stayed safely below the danger limit, and another index showed most water samples were very pure or only slightly affected. Overall, the water is safe to drink, but certain dirty spots mean people must keep watching and managing the water carefully.",
     "caveats": [
-     "Not stated",
+     "The study relied on secondary data from literature, documents, and databases.",
      "Not stated"
     ],
     "jargon": [
      {
-      "term": "maqāṣid al-sharīʿah",
-      "definition": "The higher objectives, purposes, and underlying values of Islamic law."
+      "term": "Aquifers",
+      "definition": "Underground layers of rock or soil that hold water."
      },
      {
-      "term": "sociotechnical systems theory",
-      "definition": "A theory looking at how people and technology interact within institutions."
+      "term": "Heavy Metal",
+      "definition": "Dense metallic elements that can be toxic to living things at high levels."
+     },
+     {
+      "term": "Peri-Urban",
+      "definition": "Areas located right outside the edges of cities."
+     },
+     {
+      "term": "HPI",
+      "definition": "An index used to measure overall heavy metal pollution in water."
      }
     ],
-    "fit": "This paper focuses on educational technology and ethics in the Global South, which has little direct overlap with urban ecosystem services."
+    "fit": "Connects to Global South peri-urban environmental planning, water quality, and pollution monitoring in growing cities."
    },
    "thesis": {
-    "why": "The student focuses on urban environmental planning, land-cover change, and ecosystem services, making this paper on educational AI largely off-topic.",
-    "action": "Check if the paper discusses any spatial data or urban planning policies related to technology infrastructure.",
-    "relationship": "unclear"
+    "why": "It shows how secondary data and specific indices can assess water quality in Global South peri-urban areas, relevant for environmental planning.",
+    "action": "Check how the study handled data uncertainty from secondary sources.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "How does comparing educational AI policies inform physical environmental planning?",
-    "evidence": "The abstract focuses entirely on institutional policies, pedagogical practices, and educational technology governance in Islamic schools.",
-    "limit": "The abstract does not contain any spatial analysis, environmental metrics, or urban planning data.",
-    "check": "Verify if the full paper contains any spatial policy integration that intersects with urban infrastructure."
+    "question": "How reliable is secondary data for assessing seasonal variations in groundwater contamination?",
+    "evidence": "The study states it incorporated secondary data from academic literature, governmental documents, and environmental databases.",
+    "limit": "The abstract does not explain the exact sampling methods or data collection quality of the secondary sources used.",
+    "check": "Verify the original sources of the secondary data to ensure they consistently captured seasonal variations."
    },
-   "relevance": 1,
+   "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://journal.walideminstitute.com/index.php/sujiem/article/view/717",
-    "doi": null,
-    "venue": "Solo Universal Journal of Islamic Education and Multiculturalism",
-    "date": "2026-12-23",
+    "url": "https://doi.org/10.25258/ijddt.16.79s.131",
+    "doi": "https://doi.org/10.25258/ijddt.16.79s.131",
+    "venue": "International Journal of Drug Delivery Technology",
+    "date": "2026-12-26",
     "authors": [
-     "Jobeda Khanom",
-     "Md Tarequl Islam",
-     "Mahmudulhassan",
-     "Nada Ewida"
+     "Vinay Premshankar Tiwari",
+     "Kamlesh Kumar Tiwari"
+    ],
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7254782793",
+   "title": "Comparative Analysis of Microbial Populations and Physicochemical Properties in Compost, Non-Compost, and Fertilized Soils of Gusau, Zamfara State",
+   "headline": "Compost improves soil chemistry and bacteria in dry areas",
+   "bullets": [
+    "Tested soil chemistry and bacteria in compost, fertilizer, and unamended soils in Gusau.",
+    "Compost soils had higher moisture, neutral pH, and much greater bacterial counts.",
+    "Organic compost helps maintain soil health and supports sustainable farming in dry lands."
+   ],
+   "plain": {
+    "question": "How do different soil treatments affect soil chemistry and bacteria in a dry region?",
+    "method": "The researchers collected soil samples from composted, fertilized, and unamended fields and tested them in a lab.",
+    "finding": "Compost created better moisture, neutral pH, and higher bacteria levels than chemical fertilizers or bare soil.",
+    "why": "It shows that organic waste works better than chemicals for keeping soil healthy in dry areas."
+   },
+   "full": {
+    "explainer": "In semi-arid places like Northern Nigeria, how we manage soil changes its health and chemistry. This study looked at how different treatments—compost, chemical fertilizers, and no treatment—affect soil properties and bacterial life in Gusau. The team gathered soil samples from each type of management and checked their chemistry, including pH and moisture, alongside counting the bacteria present. They found that composted soil stayed at a healthy neutral pH, held onto more moisture, and supported a much larger population of bacteria compared to the others. Chemical and untreated soils were more acidic and held less water. Furthermore, the kinds of bacteria changed depending on the treatment, with compost growing helpful bacteria like Lactobacillus, while untreated soil favored tougher, spore-forming types. Ultimately, the results suggest that using organic compost is better than chemical fertilizers for preventing acid buildup, keeping moisture in the ground, and supporting soil life in dry farming areas.",
+    "caveats": [
+     "The study only tested soils in Gusau, Zamfara State.",
+     "Specific crop yield effects were not stated in the abstract."
+    ],
+    "jargon": [
+     {
+      "term": "Physicochemical properties",
+      "definition": "The physical and chemical traits of a substance, such as pH, moisture, and temperature."
+     },
+     {
+      "term": "MANOVA",
+      "definition": "A statistical test used to evaluate differences across multiple variables at the same time."
+     },
+     {
+      "term": "CFU/g",
+      "definition": "Colony Forming Units per gram, a measure of viable bacteria in a sample."
+     }
+    ],
+    "fit": "Connects to peri-urban agriculture, soil management, and environmental conditions in semi-arid regions of the Global South."
+   },
+   "thesis": {
+    "why": "It provides context on soil management, moisture retention, and agricultural practices in a semi-arid Global South setting, aligning with local environmental planning needs.",
+    "action": "Check how soil moisture and organic matter data collection methods could inform local field assessments.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Does higher bacterial count and neutral pH directly translate to improved long-term ecosystem services or crop yields?",
+    "evidence": "The abstract highlights bacterial abundance and soil chemistry improvements from compost but does not report measured crop outputs or long-term ecological functions.",
+    "limit": "The abstract does not establish direct cause-and-effect links between these specific soil microbes and broader agricultural productivity.",
+    "check": "Verify if the full paper measures actual plant growth or long-term soil carbon storage alongside bacterial counts."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.11648/j.ajbio.20261406.15",
+    "doi": "https://doi.org/10.11648/j.ajbio.20261406.15",
+    "venue": "American Journal of BioScience",
+    "date": "2026-12-22",
+    "authors": [
+     "Nyandjou Carole",
+     "Umar A. Abubakar",
+     "Yasmin Abdullahi",
+     "Victor Ukwaja"
     ],
     "n_authors": 4,
     "open_access": true,
     "basis": "abstract"
    }
+  },
+  {
+   "id": "W7254798709",
+   "title": "An Apps, Algorithms, And The Great Commission: Digital Technology Transforming Christian Mission In The Global South",
+   "headline": "Digital tech transforms Global South Christian mission",
+   "bullets": [
+    "Analyzed digital tech's impact on Christian mission in the Global South using a qualitative…",
+    "Found the Global South actively produces grounded digital ministry rather than just receiving it.",
+    "Shows digital missions need theological grounding, cultural sensitivity, and local leadership."
+   ],
+   "plain": {
+    "question": "How does digital technology change Christian mission work in the Global South?",
+    "method": "The study reviews recent scholarship and regional case studies to look at digital ministry practices.",
+    "finding": "Global South regions are creative producers of digital ministry, not just passive receivers.",
+    "why": "It shows how local leadership and culture shape modern digital religious practices."
+   },
+   "full": {
+    "explainer": "This paper looks at how digital technology and social media are changing Christian mission work in the Global South, covering regions like Africa, Asia, Latin America, and Oceania. Instead of just accepting Western methods, the Global South is actively creating its own context-based digital ministry through apps, social media, and mobile tools. The study uses a mix of recent scholarship and regional examples to explore how people share faith online. It maps out local infrastructure, digital access, and favorite platforms, while also looking at the theology behind digital witness. Along with these new practices, the paper highlights important challenges. These include the digital divide (unequal access to technology), cultural imperialism, long-term sustainability, keeping things authentic, and the risks of surveillance. Ultimately, the author argues that successful digital missions must be rooted in local culture, use local leaders, pay attention to infrastructure, and always value real, face-to-face community.",
+    "caveats": [
+     "not stated",
+     "not stated"
+    ],
+    "jargon": [
+     {
+      "term": "Missiology",
+      "definition": "The scholarly study of Christian missions, their methods, and their history."
+     },
+     {
+      "term": "Cultural imperialism",
+      "definition": "The dominance of one culture over others, often through media and technology."
+     }
+    ],
+    "fit": "This paper on digital technology in the Global South shares a regional focus, but its theme of religious mission falls outside urban services."
+   },
+   "thesis": {
+    "why": "The student focuses on urban ecosystem services and planning in Kabul, whereas this paper examines digital religious missions in the Global South.",
+    "action": "Check if the paper discusses any spatial infrastructure patterns relevant to Global South cities.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do local infrastructure and digital divides actually shape technology use across different Global South settings?",
+    "evidence": "The abstract mentions mapping infrastructure, access patterns, and digital-literacy dynamics alongside challenges like digital divides.",
+    "limit": "The abstract does not provide specific empirical data or quantitative measurements for infrastructure access.",
+    "check": "Verify how the qualitative synthesis evaluates infrastructure constraints across different regions."
+   },
+   "relevance": 1,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.47457/a84yhv59",
+    "doi": "https://doi.org/10.47457/a84yhv59",
+    "venue": "Phronesis: Jurnal Teologi dan Misi",
+    "date": "2026-12-26",
+    "authors": [
+     "Richard Ondicho Otiso"
+    ],
+    "n_authors": 1,
+    "open_access": true,
+    "basis": "abstract"
+   }
   }
  ],
- "more": []
+ "more": [
+  {
+   "title": "Remote Sensing and GIS-Based Assessment of Desertification, Vegetation Changes and Land Degradation in Alwar…",
+   "url": "https://doi.org/10.84255/ijaer/02.04/291",
+   "venue": "INTERNATIONAL JOURNAL OF ACADEMIC EXCELLENCE AND RESEARCH",
+   "date": "2026-12-25"
+  }
+ ]
 }

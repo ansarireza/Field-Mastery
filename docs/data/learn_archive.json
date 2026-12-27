@@ -2562,5 +2562,53 @@
    }
   ],
   "search": "coefficient of performance urban cooling"
+ },
+ {
+  "id": "cbc05cfd8f",
+  "date": "2026-12-27",
+  "term": "Remote sensing of land surface temperature",
+  "area": "urban cooling and heat mitigation",
+  "kind": "method",
+  "definition": "Remote sensing of land surface temperature uses satellite sensors to measure thermal radiation emitted by the Earth's surface.",
+  "plain": "Satellites take thermal pictures of cities to measure how hot the ground is. This helps scientists see where concrete makes cities super hot and where trees and plants cool things down.",
+  "example": "Mapping how dense informal flatland settlements in Kabul have higher surface temperatures than nearby irrigated green spaces.",
+  "connects": "Links land-cover change and green-blue infrastructure to urban cooling and heat mitigation.",
+  "why_phd": "Critical for quantifying urban cooling services and designing heat mitigation strategies in data-scarce settings like Kabul.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What do thermal satellite sensors measure?",
+    "a": "Thermal radiation emitted by the Earth's land surface."
+   },
+   {
+    "q": "How does vegetation affect land surface temperature?",
+    "a": "It provides cooling benefits, lowering the surface temperature compared to built-up areas."
+   }
+  ],
+  "search": "remote sensing urban land surface temperature"
+ },
+ {
+  "id": "73d2792de8",
+  "date": "2026-12-27",
+  "term": "GLCM texture",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "GLCM texture is a spatial analysis method that measures how pixel grey levels repeat in an image to quantify surface patterns.",
+  "plain": "Imagine looking down at a city from above. Some areas have very smooth roofs, while others have rough, mixed textures from trees and buildings. GLCM texture mathematically measures these patterns so computers can tell different land cover types apart, even if they have similar colors.",
+  "example": "In a dense Kabul neighborhood, it helps separate rocky hillsides from crowded mud-brick or concrete informal settlements by their surface roughness.",
+  "connects": "It links remote sensing data with landscape configuration to help map how urban settlement morphology affects ecosystem services.",
+  "why_phd": "It helps you map complex urban forms in data-scarce settings like Kabul, improving land-cover classification for environmental planning.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What does GLCM texture measure in an image?",
+    "a": "It measures how pixel grey levels repeat to quantify surface patterns and roughness."
+   },
+   {
+    "q": "Why is GLCM useful for studying Kabul?",
+    "a": "It helps distinguish complex settlement patterns, like informal hillside homes, from other land covers."
+   }
+  ],
+  "search": "GLCM texture urban land cover"
  }
 ]
