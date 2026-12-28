@@ -380,6 +380,75 @@
   }
  },
  {
+  "id": "W7254805838",
+  "title": "Where heat is felt and by whom: A comparative study of the interactions between urban morphology and human vulnerability in Germany",
+  "headline": "Urban form and income shape heat stress in Germany",
+  "bullets": [
+   "Surveyed over 1,100 people in Berlin and Stuttgart to study heat perception.",
+   "Dense blocks and low vegetation increase heat; low income raises outdoor heat stress.",
+   "Helps plan fair climate adaptation by linking urban shape, vulnerability, and heat."
+  ],
+  "plain": {
+   "question": "How do city shapes and human vulnerability affect how people feel heat?",
+   "method": "Surveys in two German cities linked to maps of city structures and income data.",
+   "finding": "Dense buildings and low greenery increase heat, especially for lower-income groups.",
+   "why": "It helps cities plan better and fairer ways to adapt to climate change."
+  },
+  "full": {
+   "explainer": "This paper looks at how heat stress affects city residents. Climate change and heat are big problems for health. To understand this, researchers need to know what people actually feel and what causes it. However, how human vulnerability, perceived heat, and city shapes interact is still not well understood. The authors used a survey of over 1,100 households in Berlin and Stuttgart. They matched this survey data with maps and city structure types. They found that dense apartments and areas with few plants lead to higher perceived heat indoors and outdoors. They also found that lower-income households in Berlin reported higher outdoor heat stress in their neighborhoods. Interestingly, heat perception, vulnerability, and city layouts did not always follow the same spatial patterns. Older people also reported health issues like cognitive impairment and heart strain. These findings show that urban form and vulnerability mix in complex ways, which helps planners design better, fairer climate adaptation strategies.",
+   "caveats": [
+    "Study relies on subjective survey responses about heat perception.",
+    "Only examines two German cities, which may limit wider transferability.",
+    "Not stated: long-term health outcomes beyond reported symptoms."
+   ],
+   "jargon": [
+    {
+     "term": "Urban Morphology",
+     "definition": "The physical form, layout, and structure of a city, including buildings and streets."
+    },
+    {
+     "term": "Urban Structure Types",
+     "definition": "Categories used to group areas of a city with similar building styles and land use."
+    },
+    {
+     "term": "Human Vulnerability",
+     "definition": "Characteristics of people, such as low income or age, that make them more at risk to hazards."
+    }
+   ],
+   "fit": "Connects to urban cooling, heat mitigation, environmental justice, and linking physical urban features with human social factors."
+  },
+  "thesis": {
+   "why": "Connects urban cooling and heat mitigation with human vulnerability and environmental justice, matching core themes of urban ecosystem services and planning.",
+   "action": "Check how the authors link subjective survey data to spatial urban structure types.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How well do subjective survey reports of heat align with actual physical temperatures?",
+   "evidence": "The abstract relies on perceived indoor and outdoor heat from a household survey linked to urban structure types.",
+   "limit": "The abstract does not state whether actual physical temperature measurements were compared with survey responses.",
+   "check": "Verify if physical climate data were used alongside subjective survey answers in the regression models."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.uclim.2026.103283",
+   "doi": "https://doi.org/10.1016/j.uclim.2026.103283",
+   "venue": "Urban Climate",
+   "date": "2026-12-26",
+   "authors": [
+    "Marvin Ravan",
+    "Nimra Iqbal",
+    "Joern Birkmann",
+    "Denise Hertwig",
+    "Zina Mitraka",
+    "Nektarios Chrysoulakis"
+   ],
+   "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7254707191",
   "title": "ML-Enhanced Adaptive Workflow of Image Analysis for Mapping Dynamic Landscapes",
   "headline": "Machine learning maps landscape and urban changes",
@@ -768,6 +837,75 @@
     "Prashant Kumar Srivastava"
    ],
    "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254459429",
+  "title": "Climate specific suitability of advanced green roof typologies in india for enhancing urban environmental resilience",
+  "headline": "Climate frameworks for green roofs in India",
+  "bullets": [
+   "Mapped evidence from 104 studies to create a climate-typology suitability framework.",
+   "Found PV-green and succulent roofs have the broadest applicability across zones.",
+   "Provides a transferable framework for green infrastructure in diverse climates."
+  ],
+  "plain": {
+   "question": "Which green roof types work best in different climates in India?",
+   "method": "Reviewed past studies to build a scoring framework linking roof types to climate zones.",
+   "finding": "PV-green and succulent roofs work well in many places, while others need specific zones.",
+   "why": "Helps planners choose the right green roof type for local weather conditions."
+  },
+  "full": {
+   "explainer": "Green roofs help cities become more sustainable, but India has many different climates, making it hard to choose the right type. To solve this, researchers reviewed 104 studies published between 2010 and 2024 to build a new framework that matches seven green roof types and one vertical greening system to India's five climate zones. Most studies used climate comparisons rather than local data. The results showed that photovoltaic (solar) green roofs and succulent roofs work best across multiple regions. Succulent roofs scored very high in dry and semi-dry zones. Other systems, like aquaponic or moss roofs, are better suited for specific climates. Subtropical humid zones can support all eight systems, while mountain zones support fewer. The framework can be used in other regions, but the scores need local testing.",
+   "caveats": [
+    "Only 8% of studies provided India-specific empirical data.",
+    "Aquaponic and moss estimates rest on single pilots or analogue evidence.",
+    "Mountain zones were covered by only four studies."
+   ],
+   "jargon": [
+    {
+     "term": "PRISMA-ScR",
+     "definition": "Guidelines for reporting scoping reviews transparently."
+    },
+    {
+     "term": "Empirical data",
+     "definition": "Information gathered through direct observation or experiments."
+    },
+    {
+     "term": "Analogue evidence",
+     "definition": "Data borrowed from similar climate regions when local data is missing."
+    }
+   ],
+   "fit": "Connects to green infrastructure planning in semi-arid and diverse climates, offering a transferable framework for ecosystem service design."
+  },
+  "thesis": {
+   "why": "It demonstrates how to systematically match green infrastructure typologies to diverse regional climates using a scoring framework.",
+   "action": "Check how the study handles data-scarce settings and transfers frameworks across climatic zones.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How reliable are suitability scores built mostly on climate analogues rather than local data?",
+   "evidence": "Only 8% of the 104 studies provided India-specific empirical data, meaning estimates rely heavily on analogues.",
+   "limit": "The abstract does not establish actual performance metrics in local pilot tests for most zones.",
+   "check": "Verify how the authors validated scores derived from climate analogues instead of primary data."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.cacint.2026.100582",
+   "doi": "https://doi.org/10.1016/j.cacint.2026.100582",
+   "venue": "City and Environment Interactions",
+   "date": "2026-12-25",
+   "authors": [
+    "Mohan Muniyappa",
+    "Mithun Hanumesh",
+    "Vishnu Thyagaraj",
+    "Noel George",
+    "Usha Arcot",
+    "Suman Muniyappa"
+   ],
+   "n_authors": 6,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1711,6 +1849,74 @@
   }
  },
  {
+  "id": "W7254211661",
+  "title": "Evaluation of Flood Risk Management Practices in Ward 10 of Kanyama Compound, Lusaka District, Zambia: Towards Improved Strategies",
+  "headline": "Evaluating flood management in a Lusaka settlement",
+  "bullets": [
+   "Evaluated flood risk practices using mixed methods in Kanyama Compound.",
+   "Data came from 68 households, 5 key informants, and field observations.",
+   "Provides a baseline to improve future flood risk management strategies."
+  ],
+  "plain": {
+   "question": "How are flood risks managed in Ward 10 of Kanyama Compound in Lusaka?",
+   "method": "The study used a mix of surveys, key interviews, and field observations.",
+   "finding": "It gathered household data and key insights to evaluate current practices.",
+   "why": "This helps create better strategies to manage floods in the area."
+  },
+  "full": {
+   "explainer": "This paper looks at how flood risks are managed in Ward 10 of Kanyama Compound, located in the Lusaka District of Zambia, to help build better strategies for the future. To guide the research, the study used several major academic theories including General Systems Theory, Institutional Theory, and Resilience Theory, along with an Input-Process-Output model. The authors used a pragmatic convergent parallel mixed-methods design, meaning they gathered and combined both numbers and words. Data collection happened between January and March of 2026. The researchers gathered information from 68 households chosen through stratified cluster sampling, five key informants chosen for specific purposes, and added to this with field observations. For the analysis, they used basic descriptive statistics to summarize the quantitative data and inductive thematic analysis to find patterns in the qualitative text. Ultimately, the work aims to offer a clear evaluation of current flood practices to support improved planning and management strategies in the settlement.",
+   "caveats": [
+    "Sample size is limited to 68 households and five key informants in a specific ward.",
+    "Not stated whether findings apply outside of Kanyama Compound."
+   ],
+   "jargon": [
+    {
+     "term": "General Systems Theory",
+     "definition": "An interdisciplinary study of systems as a whole rather than in single parts."
+    },
+    {
+     "term": "Stratified cluster sampling",
+     "definition": "A sampling method dividing a population into subgroups before randomly choosing samples."
+    },
+    {
+     "term": "Inductive thematic analysis",
+     "definition": "A qualitative method for identifying patterns or themes within textual data."
+    }
+   ],
+   "fit": "Connects to Global South urban planning, informal settlements, and environmental risk management strategies."
+  },
+  "thesis": {
+   "why": "It offers insight into flood management in a Global South informal settlement context, which relates broadly to environmental planning and settlement vulnerability.",
+   "action": "Check the full paper for specific evaluation metrics and community-level flood strategies.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do household survey responses and key informant views directly measure the effectiveness of flood risk management practices?",
+   "evidence": "The abstract mentions data were collected from 68 households and five key informants, and analyzed via descriptive statistics and thematic analysis.",
+   "limit": "The abstract does not specify the actual performance metrics or outcomes of current flood risk management practices.",
+   "check": "Verify how the study links qualitative perceptions and descriptive household stats to actual flood risk reduction."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
+  "source": {
+   "url": "https://doi.org/10.38124/ijisrt/26dec1046",
+   "doi": "https://doi.org/10.38124/ijisrt/26dec1046",
+   "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+   "date": "2026-12-23",
+   "authors": [
+    "Kashokela Chibanje",
+    "Kalapula Shepande",
+    "Moyo Steven",
+    "Kasonde Mundende",
+    "Getrude Siachiyako",
+    "Mikala Sikaaze Bwalya"
+   ],
+   "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7253978013",
   "title": "Exploring the research landscape of forest policy and economics via a citation network",
   "headline": "Mapping the forest policy and economics research field",
@@ -2176,6 +2382,71 @@
     "Victor Ukwaja"
    ],
    "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7169650739",
+  "title": "A Conditional Framework for Financing Climate-Resilient Incremental Housing in Sub-Saharan African Cities",
+  "headline": "A New Framework for Climate-Resilient Incremental Housing",
+  "bullets": [
+   "Developed the CRIHF framework via a literature review on housing finance and adaptation.",
+   "Found that poorly managed finance can cause maladaptation by funding unsafe construction.",
+   "Matters for assessing whether housing finance reduces climate risk or worsens vulnerability."
+  ],
+  "plain": {
+   "question": "How does housing finance affect climate vulnerability in self-built homes?",
+   "method": "An integrative review of existing literature on self-building and housing finance.",
+   "finding": "Finance can help adaptation, or it can cause maladaptation if it funds unsafe building.",
+   "why": "It shows that finance needs proper conditions to truly reduce climate risks for households."
+  },
+  "full": {
+   "explainer": "In many Sub-Saharan African cities, people build their homes bit by bit over many years. This slow building often leaves homes exposed to climate hazards like floods and extreme heat. Giving people loans is often suggested as a way to fix this, but getting money does not automatically mean homes become safer. Sometimes, loans are used to build in dangerous spots or with poor materials, or the debts make families more vulnerable overall. To understand when loans actually help, this paper creates a new framework called Climate-Resilient Incremental Housing Finance. It uses a literature review to show how loans turn into land access, building materials, and security. The framework points out three institutional loops and six conditions that decide if a loan reduces risk or causes harm. It looks at whether outcomes actually enhance resilience, stay neutral, or worsen problems. Ultimately, it connects household finance to broader public infrastructure, land-use planning, and governance systems to see who really benefits from the investments.",
+   "caveats": [
+    "The study uses an integrative literature review rather than new empirical field data.",
+    "Specific local empirical validations of the framework are not stated in the abstract."
+   ],
+   "jargon": [
+    {
+     "term": "Incremental housing",
+     "definition": "Housing that is developed gradually through staged self-building by households over many years."
+    },
+    {
+     "term": "Maladaptation",
+     "definition": "Actions intended to reduce climate risk that instead unintentionally increase vulnerability."
+    },
+    {
+     "term": "Housing microfinance",
+     "definition": "Small-scale financial loans provided to households to help them build or improve their housing."
+    }
+   ],
+   "fit": "Connects to Global South urban planning, informal settlements, and understanding how finance and infrastructure influence vulnerability."
+  },
+  "thesis": {
+   "why": "It addresses informal housing and vulnerability, which parallels informal settlements in Kabul, though it focuses on housing finance rather than ecosystem services.",
+   "action": "Check how the framework treats physical environmental constraints versus financial mechanisms.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How can a framework based on a literature review be tested without empirical case studies?",
+   "evidence": "The abstract mentions drawing on an integrative review and specifying propositions for testing, but details of empirical testing are absent.",
+   "limit": "The abstract does not establish empirical proof that the framework works in specific cities.",
+   "check": "Verify what specific empirical data or case studies the authors use in the full paper to back up the framework."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
+  "source": {
+   "url": "https://doi.org/10.1016/j.habitatint.2026.104060",
+   "doi": "https://doi.org/10.1016/j.habitatint.2026.104060",
+   "venue": "Habitat International",
+   "date": "2026-12-22",
+   "authors": [
+    "Bismark Aha",
+    "Jonathan Zinzi Ayitey",
+    "Taiwo J. Adedeji"
+   ],
+   "n_authors": 3,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3174,6 +3445,65 @@
   }
  },
  {
+  "id": "W7253858712",
+  "title": "Rough neighbourhoods: concept and method for rethinking urban marginality beyond informality",
+  "headline": "New concept of rough neighbourhoods beyond informality",
+  "bullets": [
+   "Proposed a new concept and method to rethink urban marginality.",
+   "Found a way to analyze rough neighbourhoods beyond just informality.",
+   "It helps researchers understand urban marginality and rough areas."
+  ],
+  "plain": {
+   "question": "How can we better understand urban marginality beyond just looking at informality?",
+   "method": "The study created a new concept and method called rough neighbourhoods.",
+   "finding": "It offers a fresh way to study urban marginality and rough neighbourhoods.",
+   "why": "It gives a better tool to study poor or marginalized city areas."
+  },
+  "full": {
+   "explainer": "This paper looks at how we study urban marginality, which means poor or left-behind city areas. Often, researchers just look at whether a neighborhood is informal or not. This study introduces a new concept and method called 'rough neighbourhoods' to rethink urban marginality going beyond just informality. By offering this fresh way of thinking, it helps people who study cities look at marginalized areas in a different light. The abstract outlines this new concept and method, giving a framework for rethinking how cities treat and view these tough spaces. It does not look at specific environmental services or tools like water or cooling, but it helps us understand how city spaces are categorized and studied.",
+   "caveats": [
+    "not stated",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "urban marginality",
+     "definition": "The state of being pushed to the edge or being disadvantaged within a city."
+    },
+    {
+     "term": "informality",
+     "definition": "Urban areas or activities that operate outside official laws, plans, and regulations."
+    }
+   ],
+   "fit": "It connects by exploring urban marginality and neighborhood types, aiding our understanding of diverse urban settlements in the Global South."
+  },
+  "thesis": {
+   "why": "It helps the student understand urban marginality and different types of settlements, which relates to studying informal and formal areas in cities like Kabul.",
+   "action": "Check the full paper to see how the rough neighbourhoods concept applies to housing or settlement types.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How does the rough neighbourhoods concept apply to environmental planning or ecosystem services?",
+   "evidence": "The abstract focuses purely on rethinking urban marginality and does not mention environmental services, ecology, or planning.",
+   "limit": "We cannot establish whether this concept is useful for mapping ecosystem services or analyzing environmental data.",
+   "check": "Verify if the full paper links marginality categories to physical environmental conditions or resource access."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
+  "source": {
+   "url": "https://doi.org/10.1007/s10901-026-10402-6",
+   "doi": "https://doi.org/10.1007/s10901-026-10402-6",
+   "venue": "Journal of Housing and the Built Environment",
+   "date": "2026-12-21",
+   "authors": [
+    "Johannes Itai Bhanye"
+   ],
+   "n_authors": 1,
+   "open_access": false,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7253378402",
   "title": "Prioritizing Marginal Lands for Reforestation: A Multiscale Ecosystem Services and Suitability Framework for New York State",
   "headline": "Mapping Reforestation Priority Areas via Ecosystem Services",
@@ -3626,351 +3956,6 @@
     "Esteban Sánchez-Cordero"
    ],
    "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253604524",
-  "title": "Land‐use and land‐cover dynamics and their impact on ecosystem services value in the Coello River Watershed, Colombia",
-  "headline": "Land-cover changes and ecosystem service values in Colombia",
-  "bullets": [
-   "Analyzed land-cover changes and ecosystem service values in a Colombian watershed from 2000 to 2018.",
-   "Found total natural capital value increased by 2.03%, while habitat services dropped by 33.99%.",
-   "Highlights that a higher total value does not mean better ecological conditions for biodiversity."
-  ],
-  "plain": {
-   "question": "How did land changes affect the value of nature benefits in a Colombian watershed from 2000 to 2018?",
-   "method": "They tracked land cover changes using spatial maps and calculated nature's value using adapted monetary coefficients.",
-   "finding": "Total nature value rose slightly, but services related to animal and plant habitats dropped sharply by 34%.",
-   "why": "It shows that higher total money values for nature can hide serious losses in biodiversity protection."
-  },
-  "full": {
-   "explainer": "This paper looks at how changes in land use and land cover affected the value of ecosystem services in the Coello River Watershed in Colombia between 2000 and 2018. The researchers used spatial mapping techniques and a specific land cover framework. To estimate the value of these services, they applied a benefit-transfer method using established economic coefficients adapted for Colombia. Their results showed major shifts in the landscape, including decreases in forests and pastures, and increases in mixed agricultural areas and shrub vegetation. Interestingly, the total value of natural capital increased slightly to nearly 967.8 million US dollars per hectare per year by 2018. However, services providing habitat and refuge for wildlife fell significantly by about 34 percent. Forests and mixed agricultural areas were most sensitive to these shifts. The authors warn that an overall increase in monetary value can hide major losses in biodiversity-related services. Therefore, conservation efforts should focus on saving remaining forests and promoting nature-friendly farming practices.",
-   "caveats": [
-    "The study period covers only 2000 to 2018 in a specific Colombian watershed.",
-    "Ecosystem service values were estimated using the benefit-transfer method, not direct local measurements."
-   ],
-   "jargon": [
-    {
-     "term": "benefit-transfer method",
-     "definition": "A technique that estimates economic values of ecosystem services by using values from past studies elsewhere."
-    },
-    {
-     "term": "natural capital",
-     "definition": "The world's stocks of natural assets, which include geology, soil, air, water and all living things."
-    },
-    {
-     "term": "heterogeneous agricultural areas",
-     "definition": "Complex farming landscapes made of mixed crops, pastures, and natural vegetation remnants."
-    }
-   ],
-   "fit": "Provides a Global South case study on land-cover change, ecosystem service valuation, and the masked risks to biodiversity."
-  },
-  "thesis": {
-   "why": "It provides a Global South case study showing how aggregate monetary values for ecosystem services can mask serious localized losses in habitat quality.",
-   "action": "Check how the authors handled spatial valuation data and separated total monetary gains from biodiversity losses.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does an increase in total economic value reliably indicate successful environmental conservation?",
-   "evidence": "The abstract states that total natural capital value increased by 2.03% while habitat/refuge services declined markedly by 33.99%.",
-   "limit": "The abstract does not state the exact ecological mechanisms driving the severe 33.99% drop in habitat services.",
-   "check": "Review the full paper to see how the benefit-transfer coefficients were adapted and applied spatially."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1111/csp2.70496",
-   "doi": "https://doi.org/10.1111/csp2.70496",
-   "venue": "Conservation Science and Practice",
-   "date": "2026-12-19",
-   "authors": [
-    "Luis Adalberto Pérez Vásquez",
-    "Uriel Pérez-Gómez"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253350140",
-  "title": "Settlement expansion around Pteropus medius roosts in Bangladesh tracks the regional baseline: a matched-control analysis of land-cover change and Nipah virus spillover risk",
-  "headline": "Bat roost growth matches regional trends",
-  "bullets": [
-   "Compared land cover around bat roosts and control villages from 2017 to 2024 using maps.",
-   "Found that settlement grew near bat roosts, but no faster than around control villages.",
-   "Shows encroachment is a regional pattern, meaning we must focus on sap harvesting instead."
-  ],
-  "plain": {
-   "question": "Does city growth happen faster around bat homes that spread dangerous viruses?",
-   "method": "The team measured map changes around bat homes and compared them to normal villages.",
-   "finding": "Cities grew near bat homes, but at the exact same speed as everywhere else.",
-   "why": "This proves bat home areas are not uniquely overbuilt, so protection plans must change."
-  },
-  "full": {
-   "explainer": "Some people believe that human building growth around bat homes causes dangerous Nipah virus spread in Bangladesh, where bats contaminate raw date palm sap that people drink. To test this idea, researchers tracked land-cover changes from 2017 to 2024 around 14 bat roosts and compared them with 52 matched control villages. They used different global map products to check how much built-up areas, water, and trees changed over time. The results showed that while cities and buildings grew significantly around bat roosts, they grew at nearly the same speed around the control villages. The difference between them was basically zero. Furthermore, neighborhoods with more human disease cases did not have faster building growth than others. The authors conclude that human encroachment near bats is just part of a wider regional trend. Therefore, trying to stop virus spread by targeting rapidly changing bat colonies will not work. Instead, future efforts must focus on protecting the sap-harvesting interface where people and bats interact.",
-   "caveats": [
-    "Tree-cover trends disagreed in sign between 30-meter and 10-meter resolution products.",
-    "Short-water or vegetation controls showed mixed statistical results depending on adjustments."
-   ],
-   "jargon": [
-    {
-     "term": "Nipah virus spillover",
-     "definition": "The transmission of a virus from an animal reservoir, like fruit bats, to humans."
-    },
-    {
-     "term": "Matched-control analysis",
-     "definition": "A study design comparing treatment sites to similar control sites to isolate true effects."
-    },
-    {
-     "term": "Randomization inference",
-     "definition": "A statistical method to test hypotheses by randomly shuffling data within matched sets."
-    },
-    {
-     "term": "Covariance adjustment",
-     "definition": "A statistical technique used to control for confounding variables and improve accuracy."
-    }
-   ],
-   "fit": "Demonstrates matched-control methods for assessing land-cover change and human-nature interactions in a Global South setting."
-  },
-  "thesis": {
-   "why": "It models land-cover change and uses matched controls to separate local human impacts from regional trends, mirroring spatial analysis needs.",
-   "action": "Check how the authors selected matched villages and handled spatial scale issues.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does controlling for regional growth fully capture the localized risks of habitat disruption?",
-   "evidence": "The study found built-up cover increased similarly around roosts and control villages, concluding encroachment is regional rather than roost-specific.",
-   "limit": "The abstract does not state the exact micro-scale distance dynamics or how human behaviors vary at the local household level.",
-   "check": "Examine how the matched control villages were chosen to ensure they truly shared the exact drivers of settlement growth."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.64898/2026.12.15.774401",
-   "doi": "https://doi.org/10.64898/2026.12.15.774401",
-   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "date": "2026-12-19",
-   "authors": [
-    "Johnny A. Uelmen",
-    "Chloe Tobin-Dowland",
-    "Madison Griepentrog",
-    "Arianna Barbosa",
-    "Simrik Bhandari",
-    "Sazeda Akter"
-   ],
-   "n_authors": 17,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253012033",
-  "title": "Knowledge, Beliefs, Attitudes and Practices Related to Rats and Their Role on Leptospirosis Transmission in an Urban Informal Settlement in a Tropical Metropolis",
-  "headline": "Rat Risks and Leptospirosis in Urban Slums",
-  "bullets": [
-   "Surveyed residents in an urban informal settlement in Brazil about rats and disease.",
-   "Found that most respondents engaged in risky behaviors despite knowing the hazards.",
-   "Shows the need for both resident education and structural improvements by authorities."
-  ],
-  "plain": {
-   "question": "What do people in a poor urban area know and do about rats and leptospirosis?",
-   "method": "A quantitative study using surveys with 102 local residents in Salvador, Brazil.",
-   "finding": "Most people knew about rats and disease risks, but still did things that exposed them.",
-   "why": "It shows that knowing the risks is not enough to stop exposure without better infrastructure."
-  },
-  "full": {
-   "explainer": "This paper looks at leptospirosis, an important disease spread by animals, which often happens in poor urban areas where bad housing and infrastructure lead to rat infestations and floods. The authors did a quantitative study in an informal community in Salvador, Brazil, to learn what residents know, believe, and do regarding rats and the disease. They surveyed 102 people. The results showed that most respondents had practices that exposed them to rat infestations, even though they knew about the risks and identified the brown rat as the carrier. People had common misconceptions, such as believing rats only urinate once in a while. Also, 21.5 percent said they or a family member had been bitten by a rat, and an illegal poison called Chumbinho was commonly used despite known dangers. The authors conclude that educational programs are needed, but they must be paired with structural upgrades from public authorities to lower human-rodent contact.",
-   "caveats": [
-    "Sample size is limited to 102 respondents in one specific community.",
-    "Not stated whether other informal settlements outside Brazil share these exact beliefs."
-   ],
-   "jargon": [
-    {
-     "term": "Leptospirosis",
-     "definition": "A re-emerging disease spread by animals, linked to urban poverty and floods."
-    },
-    {
-     "term": "Zoonosis",
-     "definition": "A disease that can be transmitted from animals to humans."
-    },
-    {
-     "term": "Informal settlement",
-     "definition": "An urban area with precarious infrastructure and housing, associated with poverty."
-    },
-    {
-     "term": "Quantitative study",
-     "definition": "A research approach focused on gathering numerical data through surveys or metrics."
-    }
-   ],
-   "fit": "Connects to informal settlements, urban poverty, and environmental planning in the Global South."
-  },
-  "thesis": {
-   "why": "The study addresses informal settlements in the Global South, offering context on how precarious infrastructure affects human well-being and environmental health.",
-   "action": "Check how the paper links informal settlement living conditions to disease risks.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does this study on disease transmission relate to urban ecosystem services and planning?",
-   "evidence": "The abstract mentions that urban poverty, precarious infrastructure, and floods foster rodent infestations and disease risks in informal settlements.",
-   "limit": "The abstract does not measure environmental planning metrics, land-cover change, or ecosystem services directly.",
-   "check": "Verify if the full paper discusses specific infrastructure interventions or environmental planning strategies."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1111/zph.70117",
-   "doi": "https://doi.org/10.1111/zph.70117",
-   "venue": "Zoonoses and Public Health",
-   "date": "2026-12-19",
-   "authors": [
-    "Miraci Barbosa dos Santos",
-    "Patricia Rios Santos",
-    "Fábio Neves Souza",
-    "Fabiana Almerinda G. Palma",
-    "Everton Lima",
-    "Federico Costa"
-   ],
-   "n_authors": 7,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253878103",
-  "title": "Integrating Complementary Perspectives on Ecosystem Service–Human Well-Being Relationships to Inform Differentiated Management",
-  "headline": "Well-being rose while combined ecosystem services dipped",
-  "bullets": [
-   "Combined spatiotemporal, direct and indirect, and spatial analyses of ecosystem services and human…",
-   "Human well-being rose 170 percent while integrated ecosystem services fell slightly by 1.22 percent",
-   "Provides targeted management zones to balance ecological conservation with socioeconomic development"
-  ],
-  "plain": {
-   "question": "How do nature's benefits and human well-being connect over time and space?",
-   "method": "Studied changes in nature benefits and human well-being from 2005 to 2022 in a specific basin.",
-   "finding": "Human well-being greatly improved while integrated nature benefits dropped slightly.",
-   "why": "Helps leaders create better plans that protect nature while supporting people."
-  },
-  "full": {
-   "explainer": "Understanding how nature's benefits connect to human well-being helps balance conservation with economic development, but these links are often not studied together comprehensively. This paper looks at the Baiyangdian Basin from 2005 to 2022 to see how these factors change over time and space. The researchers found that while individual ecosystem services varied, human well-being improved dramatically by over 170 percent. In contrast, combined ecosystem services experienced a small decline of 1.22 percent. High scores for nature benefits were found mostly in mountain areas, while high well-being was concentrated in northern, eastern, and southern counties. The study also examined how different types of benefits directly or indirectly affect people. For example, provisioning services had a strong positive link to well-being, while cultural services showed no significant direct link. Based on how well-being and nature align across different zones, the authors suggest tailored management strategies, such as focusing on ecological enhancement where nature lags behind, to help regions balance ecological health with human development.",
-   "caveats": [
-    "Study area is the Baiyangdian Basin, so findings apply to similar regions",
-    "Not stated whether results apply directly to arid, conflict-affected, or informal urban areas"
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect contributions of ecosystems to human well-being."
-    },
-    {
-     "term": "Coupling coordination degree",
-     "definition": "A metric measuring how harmoniously two or more systems interact and develop together."
-    },
-    {
-     "term": "Provisioning services",
-     "definition": "Products obtained from ecosystems, such as food, fresh water, wood, and fiber."
-    }
-   ],
-   "fit": "Connects by combining ecosystem services and human well-being assessments, offering scenario and spatial planning insights for management."
-  },
-  "thesis": {
-   "why": "It shows how to link ecosystem services with human well-being across space and time, offering integrated analysis methods relevant for environmental planning.",
-   "action": "Check the paper's specific spatial methods and zoning techniques to see if they apply to your study area.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How were the complex direct and indirect pathways between ecosystem services and well-being measured and separated?",
-   "evidence": "The abstract states that regulating services had a positive direct association offset by a negative indirect association through provisioning services.",
-   "limit": "The abstract does not explain the exact statistical equations or causal models used to isolate direct versus indirect pathways.",
-   "check": "Verify the statistical modelling approach used to determine direct, indirect, and total associations in the full paper."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.3390/land15122505",
-   "doi": "https://doi.org/10.3390/land15122505",
-   "venue": "Land",
-   "date": "2026-12-19",
-   "authors": [
-    "Bo Nan",
-    "Qingxin Zhang",
-    "Xianjin Zhang",
-    "Na Yao",
-    "Runhong Xu",
-    "Bo Li"
-   ],
-   "n_authors": 6,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7225879973",
-  "title": "Rancang Bangun Dan Evaluasi Antarmuka WebGIS Kebakaran Lahan Biak 2026",
-  "headline": "Evaluating WebGIS for Biak Island Land Fires",
-  "bullets": [
-   "Developed and evaluated a bilingual WebGIS for 2026 Biak Island land fire data.",
-   "Found Version A scored 3.86 and Version B scored 3.71 out of 5 from 14 respondents.",
-   "Informs public spatial information dissemination and user-friendly interface design."
-  ],
-  "plain": {
-   "question": "How can we build and test a web map for land fires on Biak Island?",
-   "method": "Built two versions of a web map using various weather and satellite data, then tested them with a survey and speed tests.",
-   "finding": "Both versions performed well in speed tests, and users rated them similarly on a five-point scale.",
-   "why": "It helps share important fire data with the public and improve online map design."
-  },
-  "full": {
-   "explainer": "During the 2026 dry season, Biak Island faced land fires made worse by El Niño, but public spatial data was hard to find. This study looks at creating a web-based geographic information system, or WebGIS, to share spatial data about these fires. The researchers processed various datasets—such as rainfall, weather indexes, satellite hotspots, and burned-area indices—using Python and Google Earth Engine. They published two versions of a static site in English and Indonesian. To see how well they worked, they measured page load times and compared them against other dashboards, alongside a 14-person survey. The results showed that both versions made a moderate number of server requests compared to other platforms. Users gave Version A a score of 3.86 and Version B 3.71 out of five. The study recommends avoiding maps that cover phone navigation, matching the initial language to the user's browser, and making explanations simpler for everyday users.",
-   "caveats": [
-    "Survey sample size was small, involving only 14 respondents.",
-    "Not stated whether the tested interface differences significantly altered user data comprehension beyond general satisfaction scores."
-   ],
-   "jargon": [
-    {
-     "term": "WebGIS",
-     "definition": "A geographic information system that uses web technologies to share and view maps online."
-    },
-    {
-     "term": "CHIRPS",
-     "definition": "A rainfall dataset combining satellite imagery and ground station data."
-    },
-    {
-     "term": "NDVI",
-     "definition": "An index calculated from satellite imagery to measure green vegetation density."
-    },
-    {
-     "term": "Burned-area indices",
-     "definition": "Mathematical formulas applied to satellite images to detect areas affected by fire."
-    }
-   ],
-   "fit": "Demonstrates remote sensing data processing and spatial portal evaluation, relevant to spatial data dissemination."
-  },
-  "thesis": {
-   "why": "The paper uses remote sensing indices and spatial data processing tools, which parallel technical methods for spatial analysis, though it focuses on a fire web portal rather than ecosystem services.",
-   "action": "Check how they processed remote sensing data in Google Earth Engine for potential workflow ideas.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does user interface benchmarking for a fire map translate to improving ecological planning or service delivery in urban contexts?",
-   "evidence": "The abstract evaluates WebGIS interface loading times, feature matrices, and user survey scores for land fire data on Biak Island.",
-   "limit": "The abstract does not establish any link between the tested map interfaces and long-term environmental planning or ecosystem services.",
-   "check": "Verify if the full paper offers transferable code or lessons for spatial data portals that could apply to urban environmental planning."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1016/j.rse.2014.02.015",
-  "source": {
-   "url": "https://doi.org/10.58602/jaiti.v4i4.448",
-   "doi": "https://doi.org/10.58602/jaiti.v4i4.448",
-   "venue": "Journal of Artificial Intelligence and Technology Information (JAITI)",
-   "date": "2026-12-18",
-   "authors": [
-    "Daniel Sande Bona",
-    "Tindia Febriyati",
-    "Hence Sahusilawane"
-   ],
-   "n_authors": 3,
    "open_access": true,
    "basis": "abstract"
   }

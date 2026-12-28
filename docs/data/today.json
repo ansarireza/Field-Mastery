@@ -1,613 +1,341 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "summary": [
-  "Studies explore landscape changes, urban afforestation priorities, and mapping guidelines for ecosystem services.",
-  "Research examines how city growth reduces nature value and carbon storage, and how infrastructure impacts health.",
-  "Papers investigate groundwater quality, soil chemistry improvements from compost, and digital tech in missions."
+  "New frameworks for climate-resilient housing and green roofs in India.",
+  "Evaluating flood management, rough neighborhoods, and heat stress.",
+  "Poorly managed finance can cause maladaptation in construction."
  ],
  "items": [
   {
-   "id": "W7254718840",
-   "title": "ML-Enhanced Adaptive Workflow of Image Analysis for Mapping Dynamic Landscapes",
-   "headline": "ML maps landscape changes in Eritrea",
+   "id": "W7169650739",
+   "title": "A Conditional Framework for Financing Climate-Resilient Incremental Housing in Sub-Saharan African Cities",
+   "headline": "A New Framework for Climate-Resilient Incremental Housing",
    "bullets": [
-    "Tested four machine learning classifiers using Python and GRASS GIS.",
-    "Found Support Vector Machine provides superior pattern recognition accuracy.",
-    "Mapped shifts like a 760 km² decrease in bare land from 2014 to 2024."
+    "Developed the CRIHF framework via a literature review on housing finance and adaptation.",
+    "Found that poorly managed finance can cause maladaptation by funding unsafe construction.",
+    "Matters for assessing whether housing finance reduces climate risk or worsens vulnerability."
    ],
    "plain": {
-    "question": "How can we better track changes in the environment over time using satellite images?",
-    "method": "Tested four computer learning programs to classify satellite photos of Eritrea.",
-    "finding": "Support Vector Machine worked best, showing bare land shrank while plants grew.",
-    "why": "It helps us accurately track how human activity and climate change alter landscapes."
+    "question": "How does housing finance affect climate vulnerability in self-built homes?",
+    "method": "An integrative review of existing literature on self-building and housing finance.",
+    "finding": "Finance can help adaptation, or it can cause maladaptation if it funds unsafe building.",
+    "why": "It shows that finance needs proper conditions to truly reduce climate risks for households."
    },
    "full": {
-    "explainer": "Satellite images help scientists track how climate change and human actions change the earth, but making sense of these massive datasets requires advanced computer tools. This study introduces an improved workflow that combines machine learning with geographic software. The researchers tested four different machine learning classifiers: Gaussian Naive Bayes, Decision Tree Classifier, Linear Discriminant Analysis, and Support Vector Machine. They found that the Support Vector Machine performed the best at recognizing patterns and accurately characterizing landscapes. When they applied this workflow to satellite data from Eritrea spanning 2014 to 2024, they uncovered major environmental shifts. Over the decade, bare land decreased significantly while herbaceous vegetation, urban areas, cultivated lands, and forests grew, even though shrublands generally declined. This approach offers a reliable way to monitor dynamic environmental changes over time.",
+    "explainer": "In many Sub-Saharan African cities, people build their homes bit by bit over many years. This slow building often leaves homes exposed to climate hazards like floods and extreme heat. Giving people loans is often suggested as a way to fix this, but getting money does not automatically mean homes become safer. Sometimes, loans are used to build in dangerous spots or with poor materials, or the debts make families more vulnerable overall. To understand when loans actually help, this paper creates a new framework called Climate-Resilient Incremental Housing Finance. It uses a literature review to show how loans turn into land access, building materials, and security. The framework points out three institutional loops and six conditions that decide if a loan reduces risk or causes harm. It looks at whether outcomes actually enhance resilience, stay neutral, or worsen problems. Ultimately, it connects household finance to broader public infrastructure, land-use planning, and governance systems to see who really benefits from the investments.",
     "caveats": [
-     "Not stated whether the method works equally well in other regions like Kabul.",
-     "Not stated how field data was used to ground-truth the satellite classifications."
+     "The study uses an integrative literature review rather than new empirical field data.",
+     "Specific local empirical validations of the framework are not stated in the abstract."
     ],
     "jargon": [
      {
-      "term": "Support Vector Machine",
-      "definition": "An algorithm that helps a computer sort data into categories by finding optimal boundaries."
+      "term": "Incremental housing",
+      "definition": "Housing that is developed gradually through staged self-building by households over many years."
      },
      {
-      "term": "Time-series monitoring",
-      "definition": "Tracking changes in a specific area by analyzing satellite images taken at different times."
+      "term": "Maladaptation",
+      "definition": "Actions intended to reduce climate risk that instead unintentionally increase vulnerability."
      },
      {
-      "term": "Remote sensing",
-      "definition": "Collecting data about the Earth's surface using satellites or aerial sensors."
+      "term": "Housing microfinance",
+      "definition": "Small-scale financial loans provided to households to help them build or improve their housing."
      }
     ],
-    "fit": "It offers transferable remote sensing and land-cover mapping methods relevant to tracking environmental change and urban growth in data-scarce settings."
+    "fit": "Connects to Global South urban planning, informal settlements, and understanding how finance and infrastructure influence vulnerability."
    },
    "thesis": {
-    "why": "It demonstrates a machine learning workflow for land-cover change analysis, which can inform spatial modeling and land-change accuracy assessments in data-scarce cities.",
-    "action": "Check how the study handles accuracy assessment for land-cover classification.",
-    "relationship": "method"
+    "why": "It addresses informal housing and vulnerability, which parallels informal settlements in Kabul, though it focuses on housing finance rather than ecosystem services.",
+    "action": "Check how the framework treats physical environmental constraints versus financial mechanisms.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "How reliable are the classification results without explicit error matrices or ground-truthing details?",
-    "evidence": "The abstract reports specific area changes like a 760 km² decrease in bare land using SVM, but provides no accuracy metrics or validation error rates.",
-    "limit": "We cannot establish the true classification accuracy or error rates from the abstract alone.",
-    "check": "Verify the accuracy assessment tables and confusion matrices in the full text."
-   },
-   "relevance": 4,
-   "watch": "Cites your reference doi:10.1007/s13280-023-01841-4",
-   "source": {
-    "url": "https://doi.org/10.5281/zenodo.25627894",
-    "doi": "https://doi.org/10.5281/zenodo.25627894",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "date": "2026-12-25",
-    "authors": [
-     "Polina Lemenkova"
-    ],
-    "n_authors": 1,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254316265",
-   "title": "Mapping Priority Areas for Multifunctional Urban Afforestation: A Policy-Sensitive GIS Approach",
-   "headline": "Mapping urban afforestation priorities with GIS",
-   "bullets": [
-    "Created a GIS framework combining biophysical and social data to find tree-planting areas.",
-    "Found that changing policy weights shifts priority areas between cities and metropolitan belts.",
-    "Helps public strategies and spatial planning match social and ecological needs."
-   ],
-   "plain": {
-    "question": "How can we best choose where to plant trees in cities?",
-    "method": "Built a computer map tool using different types of data and social needs.",
-    "finding": "Different policy goals change where tree planting is most needed.",
-    "why": "It helps leaders plan better tree planting to help both nature and people."
-   },
-   "full": {
-    "explainer": "City tree planting is vital for fighting climate change and air pollution. However, past methods usually focus on environmental benefits like climate regulation while ignoring social benefits like cultural value. To fix this, researchers created a computer mapping framework. This tool combines natural data, spatial indicators, and qualitative information to find the best places for tree planting. When tested in Rome, the method used different scenarios based on various policy goals. The results showed that changing the focus alters the priority areas. If you focus on environmental regulation, high-priority spots increase in the outer metropolitan belt. If you focus on cultural benefits, high-priority areas increase inside cities themselves. These model-based results show where planting trees can best meet specific urban goals, guiding public strategies, spatial planning, and funding.",
-    "caveats": [
-     "Results are model-based priorities, not actual measured impacts.",
-     "Applied specifically to the Metropolitan City of Rome.",
-     "Not stated whether this method works in data-scarce or conflict settings."
-    ],
-    "jargon": [
-     {
-      "term": "urban afforestation",
-      "definition": "The establishment of new forests or planting of trees in urban areas."
-     },
-     {
-      "term": "ecosystem services",
-      "definition": "The benefits that people freely gain from a healthy natural environment."
-     },
-     {
-      "term": "GIS-based multi-criteria framework",
-      "definition": "A computer mapping system that combines multiple data types to help decision-making."
-     },
-     {
-      "term": "cultural ESs",
-      "definition": "Non-material benefits people get from ecosystems, like recreation or spiritual enrichment."
-     }
-    ],
-    "fit": "Demonstrates scenario comparison and spatial decision-support for environmental planning, aligning with the student's methodological goals."
-   },
-   "thesis": {
-    "why": "The paper uses scenario comparison and spatial decision-support to link ecosystem services with policy, which connects to spatial modelling and environmental planning.",
-    "action": "Check how they integrated qualitative information into their GIS-based multi-criteria framework.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How were qualitative data and social demand operationalized inside the spatial framework?",
-    "evidence": "The abstract mentions integrating qualitative information and social demand into a GIS framework, but does not explain the exact conversion steps.",
-    "limit": "The abstract does not state the specific qualitative datasets used or how subjective social values were quantified.",
-    "check": "Review the full paper's methodology section to see how qualitative social data was transformed into spatial layers."
+    "question": "How can a framework based on a literature review be tested without empirical case studies?",
+    "evidence": "The abstract mentions drawing on an integrative review and specifying propositions for testing, but details of empirical testing are absent.",
+    "limit": "The abstract does not establish empirical proof that the framework works in specific cities.",
+    "check": "Verify what specific empirical data or case studies the authors use in the full paper to back up the framework."
    },
    "relevance": 3,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
    "source": {
-    "url": "https://doi.org/10.3390/land0004701884",
-    "doi": "https://doi.org/10.3390/land0004701884",
-    "venue": "Land",
-    "date": "2026-12-24",
-    "authors": [
-     "Carolina Pozzi",
-     "Mattia M. Azzella",
-     "Stefano Magaudda",
-     "Gianmarco Barone",
-     "Lodovico Vannicelli Casoni",
-     "Anna Laura Palazzo"
-    ],
-    "n_authors": 7,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254679632",
-   "title": "HiQBioDiv Deliverable D4.1. A comprehensive report detailing methodologies along with guidelines for their implementation to assess and map regulating and cultural ecosystem services",
-   "headline": "New mapping guidelines for six ecosystem services in Latvia",
-   "bullets": [
-    "Created methods and guidelines to assess and map six ecosystem services across Latvia at 100m…",
-    "Found that integrating species habitat models and spatial conservation data creates a mapping…",
-    "Provides a baseline for future biodiversity conservation planning and land-use scenario assessments."
-   ],
-   "plain": {
-    "question": "How can we assess and map regulating and cultural ecosystem services across a country?",
-    "method": "The authors created a framework using habitat models, geographic data, and spatial conservation priorities.",
-    "finding": "They produced specific indicator rules and association matrices for six nature-related services.",
-    "why": "This helps countries plan land use and protect biodiversity using clear spatial maps."
-   },
-   "full": {
-    "explainer": "This report details methods and guidelines for assessing and mapping six regulating and cultural ecosystem services across Latvia. The services include pollination, habitat maintenance, pest control, seed dispersal, passive observational interactions, and scientific investigation. To map these, the proposed framework combines species habitat suitability models, environmental and geographic variables, and spatial conservation priority results at a spatial resolution of 100 by 100 meters. The document offers service-specific indicator configurations and practical guidelines for spatial assessment. It also includes supplementary matrices showing associations between species, environmental variables, and ecosystem services. Developed as part of the HiQBioDiv project, these methodologies form a foundation for future ecosystem service mapping, biodiversity conservation planning, and land-use scenario assessments.",
-    "caveats": [
-     "The study focuses specifically on Latvia.",
-     "It only covers six specific regulating and cultural ecosystem services.",
-     "Not stated whether actual service delivery or only relative potential is measured."
-    ],
-    "jargon": [
-     {
-      "term": "Ecosystem services",
-      "definition": "Benefits that humans freely gain from a healthy natural environment."
-     },
-     {
-      "term": "Habitat suitability models",
-      "definition": "Tools that use environmental data to predict where species are likely to live."
-     },
-     {
-      "term": "Spatial resolution",
-      "definition": "The detail level of a map, represented here by 100 by 100 meter grid cells."
-     }
-    ],
-    "fit": "Provides methodological insights into mapping regulating and cultural ecosystem services using spatial data and habitat models."
-   },
-   "thesis": {
-    "why": "Offers methodological ideas for spatial assessment and scenario planning, though it focuses on regional Latvia rather than urban Global South contexts.",
-    "action": "Check the report for indicator configuration techniques applicable to habitat quality mapping.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How transferable are these European rural mapping methods to data-scarce urban areas in the Global South?",
-    "evidence": "The abstract presents a framework developed for Latvia using species habitat suitability models and ecogeographical variables at 100m resolution.",
-    "limit": "The abstract does not state how these methods perform in data-scarce, mountainous, or rapidly changing urban environments.",
-    "check": "Verify if the indicator configurations and matrices can be adapted for urban settings like Kabul."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1126/science.aap8826",
-   "source": {
-    "url": "https://doi.org/10.5281/zenodo.25613425",
-    "doi": "https://doi.org/10.5281/zenodo.25613425",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "date": "2026-12-24",
-    "authors": [
-     "Ivo Vinogradovs",
-     "Kristine Ketrina Putnina",
-     "Anita Zarina"
-    ],
-    "n_authors": 3,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254429790",
-   "title": "Evaluation of ecosystem services and carbon sequestration: a study in Guwahati Metropolitan Area, North-East India",
-   "headline": "City growth lowers nature value and stored carbon",
-   "bullets": [
-    "Assessed ecosystem values and carbon storage in Guwahati from 1995 to 2025.",
-    "Built-up areas grew by 96.11 km2 while nature value and carbon storage dropped.",
-    "Highlights the need for wetland protection and vertical growth for sustainability."
-   ],
-   "plain": {
-    "question": "How did city growth affect nature values and stored carbon over time?",
-    "method": "Used models and literature data to estimate ecosystem value and carbon storage from 1995 to 2025.",
-    "finding": "Cities expanded into farms and hills, causing drops in total nature value and stored carbon.",
-    "why": "It shows how urban expansion harms natural benefits, helping guide better city planning."
-   },
-   "full": {
-    "explainer": "This paper looks at the Guwahati Metropolitan Area, an important hub that includes valuable ecosystems like wetlands and forests. The researchers wanted to see how the area changed over a thirty-year period from 1995 to 2025. They evaluated changes in ecosystem service values, which measure the benefits people get from nature, and carbon storage and sequestration, which refers to how much carbon is held in the environment. Using model-based estimates derived from literature, they tracked how land was used. Their analysis revealed that built-up urban areas expanded significantly by taking over cropland and foothill vegetation. As a result of this urban growth, the total value of ecosystem services dropped noticeably, and total stored carbon also decreased. Based on these findings, the study highlights the importance of protecting wetlands, creating buffer zones around hilly vegetation, and encouraging vertical urban growth to protect natural resources and promote long-term sustainability.",
-    "caveats": [
-     "Estimates are model-based using literature coefficients, not direct field measurements.",
-     "Not stated"
-    ],
-    "jargon": [
-     {
-      "term": "Ecosystem service valuation",
-      "definition": "Putting a monetary or relative value on the benefits humans get from nature."
-     },
-     {
-      "term": "Carbon sequestration",
-      "definition": "The process of capturing and storing atmospheric carbon dioxide in vegetation and soils."
-     },
-     {
-      "term": "Tg",
-      "definition": "Teragram, a unit of mass equal to one million metric tonnes."
-     }
-    ],
-    "fit": "It provides a clear Global South case study on how urban expansion replaces vegetation, impacting ecosystem values and carbon storage."
-   },
-   "thesis": {
-    "why": "It connects directly to tracking urban land-cover change and ecosystem service loss in a Global South city context, mirroring broader planning concerns.",
-    "action": "Check how the authors handled model-based coefficients for ecosystem service valuation.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Are the monetary ecosystem service values and carbon estimates reliable without local calibration?",
-    "evidence": "The abstract explicitly states that ESV and CS are model-based estimates derived from literature-based coefficients.",
-    "limit": "The abstract does not state if the literature coefficients were adjusted or validated against local field data.",
-    "check": "Verify how the literature coefficients were chosen and whether any local baseline data was used."
-   },
-   "relevance": 4,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1080/10106049.2026.2758977",
-    "doi": "https://doi.org/10.1080/10106049.2026.2758977",
-    "venue": "Geocarto International",
-    "date": "2026-12-25",
-    "authors": [
-     "Jhumpa Barman",
-     "Amrita Dwivedi",
-     "Prashant Kumar Srivastava"
-    ],
-    "n_authors": 3,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7253981330",
-   "title": "Does Natura 2000 protection enhance forest ecosystem services? An ecoregional assessment in Spain",
-   "headline": "Protected areas boost carbon and biomass in mountains",
-   "bullets": [
-    "Compared forest services inside and outside protected areas across five ecoregions.",
-    "Found protected areas had higher carbon and biomass in mountains but varied elsewhere.",
-    "Shows conservation rules must account for local ecological settings and unprotected areas."
-   ],
-   "plain": {
-    "question": "Do protected forests provide better benefits than unprotected ones?",
-    "method": "Compared four forest benefits inside and outside protected areas across five different ecological zones in Spain.",
-    "finding": "Protected areas showed higher carbon and biomass only in mountain zones, while other benefits were higher outside.",
-    "why": "It shows that nature protection works differently depending on the local environment and surrounding lands."
-   },
-   "full": {
-    "explainer": "Forests are a key part of Europe's protected network, meaning we need to understand how well these areas supply nature's benefits to people. This study looked at whether protected forests in Spain actually provide more benefits than unprotected forests. The researchers examined four specific benefits: biomass, carbon storage, soil erosion protection, and recreational or aesthetic value. They compared protected sites and unprotected surroundings across five distinct ecological regions. Their analysis revealed that the success of protection depends heavily on the specific region and the type of benefit. For example, protected mountain forests had higher biomass and carbon stocks, but soil erosion protection was sometimes lower inside protected areas. Furthermore, hotspots for certain benefits often appeared outside protected boundaries. The findings highlight that conservation planning cannot use a one-size-fits-all approach. Instead, managers must consider regional differences, average service levels, and the important role played by nearby unprotected forests when making decisions.",
-    "caveats": [
-     "Study is limited to the Castile and León region in Spain",
-     "Only examines four specific forest ecosystem services",
-     "Not stated how long the areas have been protected"
-    ],
-    "jargon": [
-     {
-      "term": "Natura 2000 Network",
-      "definition": "An ecological network of protected areas across the European Union to safeguard rare species and habitats."
-     },
-     {
-      "term": "Ecoregion",
-      "definition": "A large area where ecosystems and environmental conditions are generally similar."
-     },
-     {
-      "term": "Ecosystem services",
-      "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
-     },
-     {
-      "term": "Linear mixed-effects models",
-      "definition": "A statistical method used to analyze data with both fixed and random groupings."
-     }
-    ],
-    "fit": "Connects via ecoregional comparisons, service hotspots, and evaluating protected versus unprotected areas for spatial environmental planning."
-   },
-   "thesis": {
-    "why": "It offers comparative methods for assessing protected versus unprotected areas and service hotspots, which relates to evaluating spatial designations.",
-    "action": "Check how they modeled soil erosion protection and handled ecoregional variability in their statistical models.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "Does protected status actually cause higher carbon stock, or are protected areas just placed in dense mountain forests?",
-    "evidence": "The abstract states that linear mixed-effects models showed higher carbon stocks within protected areas in mountain ecoregions, but hotspot patterns differed.",
-    "limit": "The abstract does not prove a causal relationship between protection status and the observed service levels, as it is a spatial comparison.",
-    "check": "Verify if the study controls for baseline environmental differences like elevation or slope before attributing differences to protection."
-   },
-   "relevance": 3,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.1016/j.tfp.2026.101630",
-    "doi": "https://doi.org/10.1016/j.tfp.2026.101630",
-    "venue": "Trees, Forests and People",
-    "date": "2026-12-23",
-    "authors": [
-     "Paula García-Llamas",
-     "Guerra-Hernández Juan",
-     "Susete Marques",
-     "Acácio Vanda"
-    ],
-    "n_authors": 4,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254774626",
-   "title": "Sustainable Urban Infrastructure, Environmental Justice, and Community Health: A Systematic Review",
-   "headline": "Infrastructure equity impacts health",
-   "bullets": [
-    "Reviewed literature across five themes connecting infrastructure to health.",
-    "Found technical investments only help health equity with community priorities.",
-    "Matters because infrastructure without safeguards can worsen inequalities."
-   ],
-   "plain": {
-    "question": "How do sustainable infrastructure investments affect community health and fairness?",
-    "method": "A systematic review of literature across multiple disciplines and five themes.",
-    "finding": "Infrastructure investments only improve health equity when joined with community priorities.",
-    "why": "To ensure that building cities does not unfairly harm or ignore vulnerable people."
-   },
-   "full": {
-    "explainer": "This paper looks at how urban infrastructure—such as water systems, energy, and green spaces—affects community health and fairness. Often, these resources are shared unequally, reflecting racial and economic gaps. The authors reviewed past studies spread across different fields like green planning, engineering, and public health. They organized their review into five main areas: green infrastructure, water systems, transportation, energy, and community policy. The review concludes that just building green or sustainable projects does not automatically fix health inequalities. In fact, if technical investments are made without listening to local community needs, clear screening, and consistent follow-through, they can actually make inequalities worse. To help fix this, the study suggests a new conceptual model linking infrastructure investments, community engagement, and health equity to guide future research and policies.",
-    "caveats": [
-     "The study focuses on the United States context.",
-     "The review spans scattered disciplinary silos with few overlapping elements."
-    ],
-    "jargon": [
-     {
-      "term": "Environmental justice",
-      "definition": "Fair treatment and meaningful involvement of all people regarding environmental policies."
-     },
-     {
-      "term": "Green infrastructure",
-      "definition": "Natural or semi-natural systems providing ecological and stormwater benefits in urban areas."
-     },
-     {
-      "term": "Systematic review",
-      "definition": "A structured method to find, appraise, and synthesize all research on a specific question."
-     }
-    ],
-    "fit": "Connects environmental justice and green space planning to urban infrastructure, though focused on the US rather than the Global South."
-   },
-   "thesis": {
-    "why": "It connects green infrastructure and environmental justice, matching the student's interest in ecosystem services, access, and environmental planning.",
-    "action": "Check if its conceptual model of community engagement applies to data-scarce or conflict settings.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Can findings from US infrastructure equity studies apply to semi-arid cities in the Global South?",
-    "evidence": "The abstract explicitly states that the infrastructure review focuses on the United States and its specific racial and economic inequities.",
-    "limit": "The abstract does not provide data or methods for how the proposed conceptual model was tested or validated.",
-    "check": "Verify if the full paper discusses transferability of its findings to different governance or international settings."
-   },
-   "relevance": 2,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.56355/ijfrr.2026.7.2.0025",
-    "doi": "https://doi.org/10.56355/ijfrr.2026.7.2.0025",
-    "venue": "International Journal of Frontline Research and Reviews",
-    "date": "2026-12-26",
-    "authors": [
-     "Aliu Abass",
-     "Nukporfe Samuel"
-    ],
-    "n_authors": 2,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254797756",
-   "title": "Evaluation of Heavy Metal Pollution Index and Metal Index of Peri-Urban Area’s Aquifers of Vadodara Region Gujarat",
-   "headline": "Groundwater heavy metals in peri-urban Vadodara tested",
-   "bullets": [
-    "Evaluated heavy metals in peri-urban Vadodara aquifers using literature and databases.",
-    "Found zinc, copper, and chromium dominated, but water was mostly safe to drink.",
-    "Highlights the need for monitoring and management due to specific contamination hotspots."
-   ],
-   "plain": {
-    "question": "Is groundwater safe from heavy metals in growing areas of Vadodara?",
-    "method": "Used existing data from books, government files, and databases to check metal levels.",
-    "finding": "Found some metals like zinc, but overall the water is mostly pure and safe to drink.",
-    "why": "Helps spot polluted areas early so people can manage and protect drinking water."
-   },
-   "full": {
-    "explainer": "This study looks at groundwater, which is very important for homes, farming, and factories. Because cities and farms are growing fast, groundwater often gets polluted with heavy metals, especially in areas right outside cities called peri-urban zones. The researchers studied the concentration and spread of certain heavy metals in the aquifers around Vadodara, Gujarat. They used data from previous studies, government files, and environmental databases. They checked levels of iron, zinc, copper, cadmium, chromium, nickel, and lead against safe drinking water standards. They found that zinc, copper, and chromium were the most common contaminants, and their levels changed depending on the place and the season. To see if the water was safe to drink, they used specific measurement indexes. The results showed that one index stayed safely below the danger limit, and another index showed most water samples were very pure or only slightly affected. Overall, the water is safe to drink, but certain dirty spots mean people must keep watching and managing the water carefully.",
-    "caveats": [
-     "The study relied on secondary data from literature, documents, and databases.",
-     "Not stated"
-    ],
-    "jargon": [
-     {
-      "term": "Aquifers",
-      "definition": "Underground layers of rock or soil that hold water."
-     },
-     {
-      "term": "Heavy Metal",
-      "definition": "Dense metallic elements that can be toxic to living things at high levels."
-     },
-     {
-      "term": "Peri-Urban",
-      "definition": "Areas located right outside the edges of cities."
-     },
-     {
-      "term": "HPI",
-      "definition": "An index used to measure overall heavy metal pollution in water."
-     }
-    ],
-    "fit": "Connects to Global South peri-urban environmental planning, water quality, and pollution monitoring in growing cities."
-   },
-   "thesis": {
-    "why": "It shows how secondary data and specific indices can assess water quality in Global South peri-urban areas, relevant for environmental planning.",
-    "action": "Check how the study handled data uncertainty from secondary sources.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "How reliable is secondary data for assessing seasonal variations in groundwater contamination?",
-    "evidence": "The study states it incorporated secondary data from academic literature, governmental documents, and environmental databases.",
-    "limit": "The abstract does not explain the exact sampling methods or data collection quality of the secondary sources used.",
-    "check": "Verify the original sources of the secondary data to ensure they consistently captured seasonal variations."
-   },
-   "relevance": 2,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.25258/ijddt.16.79s.131",
-    "doi": "https://doi.org/10.25258/ijddt.16.79s.131",
-    "venue": "International Journal of Drug Delivery Technology",
-    "date": "2026-12-26",
-    "authors": [
-     "Vinay Premshankar Tiwari",
-     "Kamlesh Kumar Tiwari"
-    ],
-    "n_authors": 2,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254782793",
-   "title": "Comparative Analysis of Microbial Populations and Physicochemical Properties in Compost, Non-Compost, and Fertilized Soils of Gusau, Zamfara State",
-   "headline": "Compost improves soil chemistry and bacteria in dry areas",
-   "bullets": [
-    "Tested soil chemistry and bacteria in compost, fertilizer, and unamended soils in Gusau.",
-    "Compost soils had higher moisture, neutral pH, and much greater bacterial counts.",
-    "Organic compost helps maintain soil health and supports sustainable farming in dry lands."
-   ],
-   "plain": {
-    "question": "How do different soil treatments affect soil chemistry and bacteria in a dry region?",
-    "method": "The researchers collected soil samples from composted, fertilized, and unamended fields and tested them in a lab.",
-    "finding": "Compost created better moisture, neutral pH, and higher bacteria levels than chemical fertilizers or bare soil.",
-    "why": "It shows that organic waste works better than chemicals for keeping soil healthy in dry areas."
-   },
-   "full": {
-    "explainer": "In semi-arid places like Northern Nigeria, how we manage soil changes its health and chemistry. This study looked at how different treatments—compost, chemical fertilizers, and no treatment—affect soil properties and bacterial life in Gusau. The team gathered soil samples from each type of management and checked their chemistry, including pH and moisture, alongside counting the bacteria present. They found that composted soil stayed at a healthy neutral pH, held onto more moisture, and supported a much larger population of bacteria compared to the others. Chemical and untreated soils were more acidic and held less water. Furthermore, the kinds of bacteria changed depending on the treatment, with compost growing helpful bacteria like Lactobacillus, while untreated soil favored tougher, spore-forming types. Ultimately, the results suggest that using organic compost is better than chemical fertilizers for preventing acid buildup, keeping moisture in the ground, and supporting soil life in dry farming areas.",
-    "caveats": [
-     "The study only tested soils in Gusau, Zamfara State.",
-     "Specific crop yield effects were not stated in the abstract."
-    ],
-    "jargon": [
-     {
-      "term": "Physicochemical properties",
-      "definition": "The physical and chemical traits of a substance, such as pH, moisture, and temperature."
-     },
-     {
-      "term": "MANOVA",
-      "definition": "A statistical test used to evaluate differences across multiple variables at the same time."
-     },
-     {
-      "term": "CFU/g",
-      "definition": "Colony Forming Units per gram, a measure of viable bacteria in a sample."
-     }
-    ],
-    "fit": "Connects to peri-urban agriculture, soil management, and environmental conditions in semi-arid regions of the Global South."
-   },
-   "thesis": {
-    "why": "It provides context on soil management, moisture retention, and agricultural practices in a semi-arid Global South setting, aligning with local environmental planning needs.",
-    "action": "Check how soil moisture and organic matter data collection methods could inform local field assessments.",
-    "relationship": "context"
-   },
-   "critical": {
-    "question": "Does higher bacterial count and neutral pH directly translate to improved long-term ecosystem services or crop yields?",
-    "evidence": "The abstract highlights bacterial abundance and soil chemistry improvements from compost but does not report measured crop outputs or long-term ecological functions.",
-    "limit": "The abstract does not establish direct cause-and-effect links between these specific soil microbes and broader agricultural productivity.",
-    "check": "Verify if the full paper measures actual plant growth or long-term soil carbon storage alongside bacterial counts."
-   },
-   "relevance": 2,
-   "watch": null,
-   "source": {
-    "url": "https://doi.org/10.11648/j.ajbio.20261406.15",
-    "doi": "https://doi.org/10.11648/j.ajbio.20261406.15",
-    "venue": "American Journal of BioScience",
+    "url": "https://doi.org/10.1016/j.habitatint.2026.104060",
+    "doi": "https://doi.org/10.1016/j.habitatint.2026.104060",
+    "venue": "Habitat International",
     "date": "2026-12-22",
     "authors": [
-     "Nyandjou Carole",
-     "Umar A. Abubakar",
-     "Yasmin Abdullahi",
-     "Victor Ukwaja"
+     "Bismark Aha",
+     "Jonathan Zinzi Ayitey",
+     "Taiwo J. Adedeji"
     ],
-    "n_authors": 4,
+    "n_authors": 3,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7254798709",
-   "title": "An Apps, Algorithms, And The Great Commission: Digital Technology Transforming Christian Mission In The Global South",
-   "headline": "Digital tech transforms Global South Christian mission",
+   "id": "W7254211661",
+   "title": "Evaluation of Flood Risk Management Practices in Ward 10 of Kanyama Compound, Lusaka District, Zambia: Towards Improved Strategies",
+   "headline": "Evaluating flood management in a Lusaka settlement",
    "bullets": [
-    "Analyzed digital tech's impact on Christian mission in the Global South using a qualitative…",
-    "Found the Global South actively produces grounded digital ministry rather than just receiving it.",
-    "Shows digital missions need theological grounding, cultural sensitivity, and local leadership."
+    "Evaluated flood risk practices using mixed methods in Kanyama Compound.",
+    "Data came from 68 households, 5 key informants, and field observations.",
+    "Provides a baseline to improve future flood risk management strategies."
    ],
    "plain": {
-    "question": "How does digital technology change Christian mission work in the Global South?",
-    "method": "The study reviews recent scholarship and regional case studies to look at digital ministry practices.",
-    "finding": "Global South regions are creative producers of digital ministry, not just passive receivers.",
-    "why": "It shows how local leadership and culture shape modern digital religious practices."
+    "question": "How are flood risks managed in Ward 10 of Kanyama Compound in Lusaka?",
+    "method": "The study used a mix of surveys, key interviews, and field observations.",
+    "finding": "It gathered household data and key insights to evaluate current practices.",
+    "why": "This helps create better strategies to manage floods in the area."
    },
    "full": {
-    "explainer": "This paper looks at how digital technology and social media are changing Christian mission work in the Global South, covering regions like Africa, Asia, Latin America, and Oceania. Instead of just accepting Western methods, the Global South is actively creating its own context-based digital ministry through apps, social media, and mobile tools. The study uses a mix of recent scholarship and regional examples to explore how people share faith online. It maps out local infrastructure, digital access, and favorite platforms, while also looking at the theology behind digital witness. Along with these new practices, the paper highlights important challenges. These include the digital divide (unequal access to technology), cultural imperialism, long-term sustainability, keeping things authentic, and the risks of surveillance. Ultimately, the author argues that successful digital missions must be rooted in local culture, use local leaders, pay attention to infrastructure, and always value real, face-to-face community.",
+    "explainer": "This paper looks at how flood risks are managed in Ward 10 of Kanyama Compound, located in the Lusaka District of Zambia, to help build better strategies for the future. To guide the research, the study used several major academic theories including General Systems Theory, Institutional Theory, and Resilience Theory, along with an Input-Process-Output model. The authors used a pragmatic convergent parallel mixed-methods design, meaning they gathered and combined both numbers and words. Data collection happened between January and March of 2026. The researchers gathered information from 68 households chosen through stratified cluster sampling, five key informants chosen for specific purposes, and added to this with field observations. For the analysis, they used basic descriptive statistics to summarize the quantitative data and inductive thematic analysis to find patterns in the qualitative text. Ultimately, the work aims to offer a clear evaluation of current flood practices to support improved planning and management strategies in the settlement.",
+    "caveats": [
+     "Sample size is limited to 68 households and five key informants in a specific ward.",
+     "Not stated whether findings apply outside of Kanyama Compound."
+    ],
+    "jargon": [
+     {
+      "term": "General Systems Theory",
+      "definition": "An interdisciplinary study of systems as a whole rather than in single parts."
+     },
+     {
+      "term": "Stratified cluster sampling",
+      "definition": "A sampling method dividing a population into subgroups before randomly choosing samples."
+     },
+     {
+      "term": "Inductive thematic analysis",
+      "definition": "A qualitative method for identifying patterns or themes within textual data."
+     }
+    ],
+    "fit": "Connects to Global South urban planning, informal settlements, and environmental risk management strategies."
+   },
+   "thesis": {
+    "why": "It offers insight into flood management in a Global South informal settlement context, which relates broadly to environmental planning and settlement vulnerability.",
+    "action": "Check the full paper for specific evaluation metrics and community-level flood strategies.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do household survey responses and key informant views directly measure the effectiveness of flood risk management practices?",
+    "evidence": "The abstract mentions data were collected from 68 households and five key informants, and analyzed via descriptive statistics and thematic analysis.",
+    "limit": "The abstract does not specify the actual performance metrics or outcomes of current flood risk management practices.",
+    "check": "Verify how the study links qualitative perceptions and descriptive household stats to actual flood risk reduction."
+   },
+   "relevance": 3,
+   "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
+   "source": {
+    "url": "https://doi.org/10.38124/ijisrt/26dec1046",
+    "doi": "https://doi.org/10.38124/ijisrt/26dec1046",
+    "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+    "date": "2026-12-23",
+    "authors": [
+     "Kashokela Chibanje",
+     "Kalapula Shepande",
+     "Moyo Steven",
+     "Kasonde Mundende",
+     "Getrude Siachiyako",
+     "Mikala Sikaaze Bwalya"
+    ],
+    "n_authors": 6,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7253858712",
+   "title": "Rough neighbourhoods: concept and method for rethinking urban marginality beyond informality",
+   "headline": "New concept of rough neighbourhoods beyond informality",
+   "bullets": [
+    "Proposed a new concept and method to rethink urban marginality.",
+    "Found a way to analyze rough neighbourhoods beyond just informality.",
+    "It helps researchers understand urban marginality and rough areas."
+   ],
+   "plain": {
+    "question": "How can we better understand urban marginality beyond just looking at informality?",
+    "method": "The study created a new concept and method called rough neighbourhoods.",
+    "finding": "It offers a fresh way to study urban marginality and rough neighbourhoods.",
+    "why": "It gives a better tool to study poor or marginalized city areas."
+   },
+   "full": {
+    "explainer": "This paper looks at how we study urban marginality, which means poor or left-behind city areas. Often, researchers just look at whether a neighborhood is informal or not. This study introduces a new concept and method called 'rough neighbourhoods' to rethink urban marginality going beyond just informality. By offering this fresh way of thinking, it helps people who study cities look at marginalized areas in a different light. The abstract outlines this new concept and method, giving a framework for rethinking how cities treat and view these tough spaces. It does not look at specific environmental services or tools like water or cooling, but it helps us understand how city spaces are categorized and studied.",
     "caveats": [
      "not stated",
      "not stated"
     ],
     "jargon": [
      {
-      "term": "Missiology",
-      "definition": "The scholarly study of Christian missions, their methods, and their history."
+      "term": "urban marginality",
+      "definition": "The state of being pushed to the edge or being disadvantaged within a city."
      },
      {
-      "term": "Cultural imperialism",
-      "definition": "The dominance of one culture over others, often through media and technology."
+      "term": "informality",
+      "definition": "Urban areas or activities that operate outside official laws, plans, and regulations."
      }
     ],
-    "fit": "This paper on digital technology in the Global South shares a regional focus, but its theme of religious mission falls outside urban services."
+    "fit": "It connects by exploring urban marginality and neighborhood types, aiding our understanding of diverse urban settlements in the Global South."
    },
    "thesis": {
-    "why": "The student focuses on urban ecosystem services and planning in Kabul, whereas this paper examines digital religious missions in the Global South.",
-    "action": "Check if the paper discusses any spatial infrastructure patterns relevant to Global South cities.",
+    "why": "It helps the student understand urban marginality and different types of settlements, which relates to studying informal and formal areas in cities like Kabul.",
+    "action": "Check the full paper to see how the rough neighbourhoods concept applies to housing or settlement types.",
     "relationship": "context"
    },
    "critical": {
-    "question": "How do local infrastructure and digital divides actually shape technology use across different Global South settings?",
-    "evidence": "The abstract mentions mapping infrastructure, access patterns, and digital-literacy dynamics alongside challenges like digital divides.",
-    "limit": "The abstract does not provide specific empirical data or quantitative measurements for infrastructure access.",
-    "check": "Verify how the qualitative synthesis evaluates infrastructure constraints across different regions."
+    "question": "How does the rough neighbourhoods concept apply to environmental planning or ecosystem services?",
+    "evidence": "The abstract focuses purely on rethinking urban marginality and does not mention environmental services, ecology, or planning.",
+    "limit": "We cannot establish whether this concept is useful for mapping ecosystem services or analyzing environmental data.",
+    "check": "Verify if the full paper links marginality categories to physical environmental conditions or resource access."
    },
-   "relevance": 1,
-   "watch": null,
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
    "source": {
-    "url": "https://doi.org/10.47457/a84yhv59",
-    "doi": "https://doi.org/10.47457/a84yhv59",
-    "venue": "Phronesis: Jurnal Teologi dan Misi",
-    "date": "2026-12-26",
+    "url": "https://doi.org/10.1007/s10901-026-10402-6",
+    "doi": "https://doi.org/10.1007/s10901-026-10402-6",
+    "venue": "Journal of Housing and the Built Environment",
+    "date": "2026-12-21",
     "authors": [
-     "Richard Ondicho Otiso"
+     "Johannes Itai Bhanye"
     ],
     "n_authors": 1,
+    "open_access": false,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7254805838",
+   "title": "Where heat is felt and by whom: A comparative study of the interactions between urban morphology and human vulnerability in Germany",
+   "headline": "Urban form and income shape heat stress in Germany",
+   "bullets": [
+    "Surveyed over 1,100 people in Berlin and Stuttgart to study heat perception.",
+    "Dense blocks and low vegetation increase heat; low income raises outdoor heat stress.",
+    "Helps plan fair climate adaptation by linking urban shape, vulnerability, and heat."
+   ],
+   "plain": {
+    "question": "How do city shapes and human vulnerability affect how people feel heat?",
+    "method": "Surveys in two German cities linked to maps of city structures and income data.",
+    "finding": "Dense buildings and low greenery increase heat, especially for lower-income groups.",
+    "why": "It helps cities plan better and fairer ways to adapt to climate change."
+   },
+   "full": {
+    "explainer": "This paper looks at how heat stress affects city residents. Climate change and heat are big problems for health. To understand this, researchers need to know what people actually feel and what causes it. However, how human vulnerability, perceived heat, and city shapes interact is still not well understood. The authors used a survey of over 1,100 households in Berlin and Stuttgart. They matched this survey data with maps and city structure types. They found that dense apartments and areas with few plants lead to higher perceived heat indoors and outdoors. They also found that lower-income households in Berlin reported higher outdoor heat stress in their neighborhoods. Interestingly, heat perception, vulnerability, and city layouts did not always follow the same spatial patterns. Older people also reported health issues like cognitive impairment and heart strain. These findings show that urban form and vulnerability mix in complex ways, which helps planners design better, fairer climate adaptation strategies.",
+    "caveats": [
+     "Study relies on subjective survey responses about heat perception.",
+     "Only examines two German cities, which may limit wider transferability.",
+     "Not stated: long-term health outcomes beyond reported symptoms."
+    ],
+    "jargon": [
+     {
+      "term": "Urban Morphology",
+      "definition": "The physical form, layout, and structure of a city, including buildings and streets."
+     },
+     {
+      "term": "Urban Structure Types",
+      "definition": "Categories used to group areas of a city with similar building styles and land use."
+     },
+     {
+      "term": "Human Vulnerability",
+      "definition": "Characteristics of people, such as low income or age, that make them more at risk to hazards."
+     }
+    ],
+    "fit": "Connects to urban cooling, heat mitigation, environmental justice, and linking physical urban features with human social factors."
+   },
+   "thesis": {
+    "why": "Connects urban cooling and heat mitigation with human vulnerability and environmental justice, matching core themes of urban ecosystem services and planning.",
+    "action": "Check how the authors link subjective survey data to spatial urban structure types.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How well do subjective survey reports of heat align with actual physical temperatures?",
+    "evidence": "The abstract relies on perceived indoor and outdoor heat from a household survey linked to urban structure types.",
+    "limit": "The abstract does not state whether actual physical temperature measurements were compared with survey responses.",
+    "check": "Verify if physical climate data were used alongside subjective survey answers in the regression models."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.uclim.2026.103283",
+    "doi": "https://doi.org/10.1016/j.uclim.2026.103283",
+    "venue": "Urban Climate",
+    "date": "2026-12-26",
+    "authors": [
+     "Marvin Ravan",
+     "Nimra Iqbal",
+     "Joern Birkmann",
+     "Denise Hertwig",
+     "Zina Mitraka",
+     "Nektarios Chrysoulakis"
+    ],
+    "n_authors": 6,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7254459429",
+   "title": "Climate specific suitability of advanced green roof typologies in india for enhancing urban environmental resilience",
+   "headline": "Climate frameworks for green roofs in India",
+   "bullets": [
+    "Mapped evidence from 104 studies to create a climate-typology suitability framework.",
+    "Found PV-green and succulent roofs have the broadest applicability across zones.",
+    "Provides a transferable framework for green infrastructure in diverse climates."
+   ],
+   "plain": {
+    "question": "Which green roof types work best in different climates in India?",
+    "method": "Reviewed past studies to build a scoring framework linking roof types to climate zones.",
+    "finding": "PV-green and succulent roofs work well in many places, while others need specific zones.",
+    "why": "Helps planners choose the right green roof type for local weather conditions."
+   },
+   "full": {
+    "explainer": "Green roofs help cities become more sustainable, but India has many different climates, making it hard to choose the right type. To solve this, researchers reviewed 104 studies published between 2010 and 2024 to build a new framework that matches seven green roof types and one vertical greening system to India's five climate zones. Most studies used climate comparisons rather than local data. The results showed that photovoltaic (solar) green roofs and succulent roofs work best across multiple regions. Succulent roofs scored very high in dry and semi-dry zones. Other systems, like aquaponic or moss roofs, are better suited for specific climates. Subtropical humid zones can support all eight systems, while mountain zones support fewer. The framework can be used in other regions, but the scores need local testing.",
+    "caveats": [
+     "Only 8% of studies provided India-specific empirical data.",
+     "Aquaponic and moss estimates rest on single pilots or analogue evidence.",
+     "Mountain zones were covered by only four studies."
+    ],
+    "jargon": [
+     {
+      "term": "PRISMA-ScR",
+      "definition": "Guidelines for reporting scoping reviews transparently."
+     },
+     {
+      "term": "Empirical data",
+      "definition": "Information gathered through direct observation or experiments."
+     },
+     {
+      "term": "Analogue evidence",
+      "definition": "Data borrowed from similar climate regions when local data is missing."
+     }
+    ],
+    "fit": "Connects to green infrastructure planning in semi-arid and diverse climates, offering a transferable framework for ecosystem service design."
+   },
+   "thesis": {
+    "why": "It demonstrates how to systematically match green infrastructure typologies to diverse regional climates using a scoring framework.",
+    "action": "Check how the study handles data-scarce settings and transfers frameworks across climatic zones.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How reliable are suitability scores built mostly on climate analogues rather than local data?",
+    "evidence": "Only 8% of the 104 studies provided India-specific empirical data, meaning estimates rely heavily on analogues.",
+    "limit": "The abstract does not establish actual performance metrics in local pilot tests for most zones.",
+    "check": "Verify how the authors validated scores derived from climate analogues instead of primary data."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.1016/j.cacint.2026.100582",
+    "doi": "https://doi.org/10.1016/j.cacint.2026.100582",
+    "venue": "City and Environment Interactions",
+    "date": "2026-12-25",
+    "authors": [
+     "Mohan Muniyappa",
+     "Mithun Hanumesh",
+     "Vishnu Thyagaraj",
+     "Noel George",
+     "Usha Arcot",
+     "Suman Muniyappa"
+    ],
+    "n_authors": 6,
     "open_access": true,
     "basis": "abstract"
    }
   }
  ],
- "more": [
-  {
-   "title": "Remote Sensing and GIS-Based Assessment of Desertification, Vegetation Changes and Land Degradation in Alwar…",
-   "url": "https://doi.org/10.84255/ijaer/02.04/291",
-   "venue": "INTERNATIONAL JOURNAL OF ACADEMIC EXCELLENCE AND RESEARCH",
-   "date": "2026-12-25"
-  }
- ]
+ "more": []
 }

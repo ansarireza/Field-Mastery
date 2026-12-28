@@ -1,64 +1,64 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "lessons": [
   {
-   "id": "cbc05cfd8f",
-   "date": "2026-12-27",
-   "term": "Remote sensing of land surface temperature",
-   "area": "urban cooling and heat mitigation",
+   "id": "fa12140958",
+   "date": "2026-12-28",
+   "term": "InVEST annual water yield model parameters",
+   "area": "stormwater runoff retention",
    "kind": "method",
-   "definition": "Remote sensing of land surface temperature uses satellite sensors to measure thermal radiation emitted by the Earth's surface.",
-   "plain": "Satellites take thermal pictures of cities to measure how hot the ground is. This helps scientists see where concrete makes cities super hot and where trees and plants cool things down.",
-   "example": "Mapping how dense informal flatland settlements in Kabul have higher surface temperatures than nearby irrigated green spaces.",
-   "connects": "Links land-cover change and green-blue infrastructure to urban cooling and heat mitigation.",
-   "why_phd": "Critical for quantifying urban cooling services and designing heat mitigation strategies in data-scarce settings like Kabul.",
+   "definition": "The InVEST annual water yield model estimates how changes in land use affect water availability using precipitation and plant data.",
+   "plain": "It is a computer tool that calculates how much water flows off the land or stays in the soil. By looking at rainfall, plant types, and soil properties, researchers can see how building cities changes the local water cycle.",
+   "example": "In a semi-arid city like Kabul, modeling water yield helps planners see how replacing natural soil with roofs affects runoff.",
+   "connects": "It connects land-cover change to hydrological ecosystem services and stormwater management.",
+   "why_phd": "Vital for assessing how informal settlements and urban growth impact water resources in data-scarce settings like Kabul.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What do thermal satellite sensors measure?",
-     "a": "Thermal radiation emitted by the Earth's land surface."
+     "q": "What does the InVEST annual water yield model calculate?",
+     "a": "It estimates how changes in land use affect water availability, runoff, and retention."
     },
     {
-     "q": "How does vegetation affect land surface temperature?",
-     "a": "It provides cooling benefits, lowering the surface temperature compared to built-up areas."
+     "q": "Why is this model useful for Kabul?",
+     "a": "It helps assess how urban growth and land-cover change impact water resources in a semi-arid, data-scarce setting."
     }
    ],
-   "search": "remote sensing urban land surface temperature"
+   "search": "InVEST annual water yield model"
   },
   {
-   "id": "73d2792de8",
-   "date": "2026-12-27",
-   "term": "GLCM texture",
+   "id": "5be866aeef",
+   "date": "2026-12-28",
+   "term": "logistic regression",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "GLCM texture is a spatial analysis method that measures how pixel grey levels repeat in an image to quantify surface patterns.",
-   "plain": "Imagine looking down at a city from above. Some areas have very smooth roofs, while others have rough, mixed textures from trees and buildings. GLCM texture mathematically measures these patterns so computers can tell different land cover types apart, even if they have similar colors.",
-   "example": "In a dense Kabul neighborhood, it helps separate rocky hillsides from crowded mud-brick or concrete informal settlements by their surface roughness.",
-   "connects": "It links remote sensing data with landscape configuration to help map how urban settlement morphology affects ecosystem services.",
-   "why_phd": "It helps you map complex urban forms in data-scarce settings like Kabul, improving land-cover classification for environmental planning.",
+   "definition": "Logistic regression is a statistical method used to predict the probability of a binary outcome based on one or more variables.",
+   "plain": "Imagine you want to know if an area will change from open land to built-up settlement. Logistic regression helps calculate the chance of this happening by looking at factors like slope, distance to roads, or housing status. It is like regular regression, but the answer is a yes-or-no probability.",
+   "example": "Predicting whether informal hillside settlements in Kabul will expand into green spaces based on steepness and road access.",
+   "connects": "It connects to spatial modeling and land-cover change analysis for mapping urban growth patterns.",
+   "why_phd": "Vital for spatial modeling and testing how settlement types relate to environmental changes in data-scarce cities.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does GLCM texture measure in an image?",
-     "a": "It measures how pixel grey levels repeat to quantify surface patterns and roughness."
+     "q": "What type of outcome does logistic regression predict?",
+     "a": "A binary or yes-or-no probability outcome."
     },
     {
-     "q": "Why is GLCM useful for studying Kabul?",
-     "a": "It helps distinguish complex settlement patterns, like informal hillside homes, from other land covers."
+     "q": "Why is it useful for land-cover change studies?",
+     "a": "It helps model the likelihood of urban expansion based on geographic factors."
     }
    ],
-   "search": "GLCM texture urban land cover"
+   "search": "logistic regression urban growth modeling"
   }
  ],
- "total_learned": 109,
+ "total_learned": 111,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "InVEST annual water yield model parameters",
    "Landscape fragmentation metrics for biodiversity",
    "Equity in urban nature distribution",
    "Informal flatland settlement expansion patterns",
-   "Peri-urban agriculture multifunctionality"
+   "Peri-urban agriculture multifunctionality",
+   "Procedural justice in urban environmental governance"
   ],
   "stages": [
    "Foundation: understand concepts",

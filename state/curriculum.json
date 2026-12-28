@@ -1,11 +1,6 @@
 {
  "queue": [
   {
-   "term": "InVEST annual water yield model parameters",
-   "area": "stormwater runoff retention",
-   "kind": "method"
-  },
-  {
    "term": "Landscape fragmentation metrics for biodiversity",
    "area": "habitat quality assessment",
    "kind": "concept"
@@ -240,6 +235,8 @@
   "Cellular automata land change modeling",
   "coefficient of performance",
   "Remote sensing of land surface temperature",
-  "GLCM texture"
+  "GLCM texture",
+  "InVEST annual water yield model parameters",
+  "logistic regression"
  ]
 }

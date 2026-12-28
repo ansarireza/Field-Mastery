@@ -2610,5 +2610,53 @@
    }
   ],
   "search": "GLCM texture urban land cover"
+ },
+ {
+  "id": "fa12140958",
+  "date": "2026-12-28",
+  "term": "InVEST annual water yield model parameters",
+  "area": "stormwater runoff retention",
+  "kind": "method",
+  "definition": "The InVEST annual water yield model estimates how changes in land use affect water availability using precipitation and plant data.",
+  "plain": "It is a computer tool that calculates how much water flows off the land or stays in the soil. By looking at rainfall, plant types, and soil properties, researchers can see how building cities changes the local water cycle.",
+  "example": "In a semi-arid city like Kabul, modeling water yield helps planners see how replacing natural soil with roofs affects runoff.",
+  "connects": "It connects land-cover change to hydrological ecosystem services and stormwater management.",
+  "why_phd": "Vital for assessing how informal settlements and urban growth impact water resources in data-scarce settings like Kabul.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What does the InVEST annual water yield model calculate?",
+    "a": "It estimates how changes in land use affect water availability, runoff, and retention."
+   },
+   {
+    "q": "Why is this model useful for Kabul?",
+    "a": "It helps assess how urban growth and land-cover change impact water resources in a semi-arid, data-scarce setting."
+   }
+  ],
+  "search": "InVEST annual water yield model"
+ },
+ {
+  "id": "5be866aeef",
+  "date": "2026-12-28",
+  "term": "logistic regression",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "Logistic regression is a statistical method used to predict the probability of a binary outcome based on one or more variables.",
+  "plain": "Imagine you want to know if an area will change from open land to built-up settlement. Logistic regression helps calculate the chance of this happening by looking at factors like slope, distance to roads, or housing status. It is like regular regression, but the answer is a yes-or-no probability.",
+  "example": "Predicting whether informal hillside settlements in Kabul will expand into green spaces based on steepness and road access.",
+  "connects": "It connects to spatial modeling and land-cover change analysis for mapping urban growth patterns.",
+  "why_phd": "Vital for spatial modeling and testing how settlement types relate to environmental changes in data-scarce cities.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What type of outcome does logistic regression predict?",
+    "a": "A binary or yes-or-no probability outcome."
+   },
+   {
+    "q": "Why is it useful for land-cover change studies?",
+    "a": "It helps model the likelihood of urban expansion based on geographic factors."
+   }
+  ],
+  "search": "logistic regression urban growth modeling"
  }
 ]
