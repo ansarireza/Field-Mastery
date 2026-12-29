@@ -189,6 +189,285 @@
   }
  },
  {
+  "id": "W7254911822",
+  "title": "Spatial multifunctionality of urban ecosystem services in a rapidly expanding West African city (Kpalimé): integrating fuzzy entropy weighting and InVEST modeling",
+  "headline": "Urbanization reduces ecosystem services in Kpalimé, Togo",
+  "bullets": [
+   "Combined remote sensing, fuzzy entropy weighting, and InVEST carbon model.",
+   "Found a clear center-periphery gradient with high services in forests.",
+   "Provides a spatial basis for prioritizing conservation and green infrastructure."
+  ],
+  "plain": {
+   "question": "How does rapid city growth affect nature benefits in a West African city?",
+   "method": "Used satellite images and computer models to map nine different nature benefits.",
+   "finding": "Nature benefits are high at the edges in forests, but very low in the city center.",
+   "why": "This helps city planners decide where to protect nature and plant green spaces."
+  },
+  "full": {
+   "explainer": "This paper looks at how fast city growth in secondary West African cities changes the benefits that nature provides to people, like carbon storage and other ecological services. Looking at Kpalimé, Togo, the researchers used satellite pictures, field data, and computer tools like the InVEST model to map nine different ecosystem services, combining them into a single score. Their results show a clear pattern: the city center has very low levels of these benefits, while the outer edges, especially forests and natural areas, have the highest values. The authors tested their maps with statistical checks to make sure they were reliable. They also put a money value on carbon storage and found strong connections between different benefits, showing how important urban green spaces are. Ultimately, this work offers useful information for local leaders to plan conservation and restoration in West Africa.",
+   "caveats": [
+    "Not stated",
+    "Not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem services",
+     "definition": "The benefits that people get from nature, like clean water and carbon storage."
+    },
+    {
+     "term": "InVEST model",
+     "definition": "A computer tool used to map and value the benefits nature provides to people."
+    },
+    {
+     "term": "Fuzzy entropy weighting",
+     "definition": "A mathematical method used to combine different types of data with assigned weights."
+    },
+    {
+     "term": "Multifunctionality index",
+     "definition": "A combined score measuring how many different ecological benefits an area provides."
+    }
+   ],
+   "fit": "Demonstrates spatial modeling of urban ecosystem services and center-periphery gradients relevant to Global South planning contexts."
+  },
+  "thesis": {
+   "why": "It shows how to map ecosystem service gradients and multifunctionality in a Global South city, offering a methodological comparison for Kabul.",
+   "action": "Check how they integrated fuzzy entropy weighting with spatial modeling.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does the center-periphery gradient in Kpalimé apply to semi-arid, mountainous cities like Kabul?",
+   "evidence": "The study finds a center-periphery gradient with high service values in peripheral forests and semi-natural areas of a West African city.",
+   "limit": "The abstract does not show whether these spatial patterns hold in dry, mountainous, or conflict-affected settings.",
+   "check": "Verify if the methods account for biophysical differences relevant to semi-arid environments."
+  },
+  "relevance": 4,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.59194/mjee26282133o",
+   "doi": "https://doi.org/10.59194/mjee26282133o",
+   "venue": "Macedonian Journal of Ecology and Environment",
+   "date": "2026-12-28",
+   "authors": [
+    "Akim Oladokoun",
+    "Folega Fousseni",
+    "Madjouma KANDA",
+    "Badiane Bilouktime",
+    "Kpérkouma Wala",
+    "Batawila Komlan"
+   ],
+   "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254881882",
+  "title": "Spatiotemporal evolution and transition in dominant constraints of ecological security using an improved risk–health–service framework: Evidence from Guangdong Province, China",
+  "headline": "Ecological security improved overall but subsystems shifted",
+  "bullets": [
+   "Used an improved risk-health-service framework to assess security from 2003 to 2023.",
+   "Found overall security rose by 13.69 percent, but subsystems changed asynchronously.",
+   "Reveals how composite indices mask internal shifts, informing better management."
+  ],
+  "plain": {
+   "question": "How can we better track environmental safety over time without missing hidden changes?",
+   "method": "We tested a new framework combining risk, health, and services at a 1-km resolution from 2003 to 2023.",
+   "finding": "Overall safety went up, but ecological health worsened while risks dropped and services rose.",
+   "why": "It shows that simple summary scores hide hidden subsystem problems that need targeted planning."
+  },
+  "full": {
+   "explainer": "This paper looks at long-term ecological security in Guangdong Province, China, from 2003 to 2023. The authors argue that looking only at a single, overall composite score can hide important details about how different parts of the environment are changing at different rates. To fix this, they created an improved risk-health-service framework at a 1-kilometer resolution. Their tests showed that while the overall ecological security index rose by about 14 percent over the twenty years, the underlying pieces behaved very differently. Ecological risks dropped significantly and ecosystem services increased, but ecosystem health slightly declined. Furthermore, the main factor holding back different areas shifted over time from environmental risks to health issues. The study demonstrates that using a framework to check subsystem coordination and dominant constraints reveals internal changes that a simple composite score hides, which helps guide stage- and context-specific environmental management.",
+   "caveats": [
+    "Exact shares and largest-class shifts depend on classification and tie-breaking rules.",
+    "Small post-2013 net changes varied in sign by formula.",
+    "Not stated for other regions beyond Guangdong Province."
+   ],
+   "jargon": [
+    {
+     "term": "Risk-health-service framework",
+     "definition": "A structured way to evaluate the environment using risk, health, and service components."
+    },
+    {
+     "term": "Coupling coordination degree",
+     "definition": "A metric measuring how well different subsystems work together in harmony."
+    },
+    {
+     "term": "Shapley decomposition",
+     "definition": "A mathematical method used to attribute overall change to individual contributing factors."
+    },
+    {
+     "term": "Remote sensing ecological index",
+     "definition": "An index derived from satellite data using optical, thermal, and land-cover inputs."
+    }
+   ],
+   "fit": "Provides a framework and spatial method for tracking ecosystem services, risk, and health, relevant to evaluating urban environmental planning."
+  },
+  "thesis": {
+   "why": "It models composite indices versus subsystem dynamics, offering a method to handle complex spatial indicators and trade-offs in urban and regional planning.",
+   "action": "Check how they handle weighting schemes and spatial resolution to see if similar approaches fit your study area.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Does this framework apply to data-scarce or conflict-affected urban settings like Kabul?",
+   "evidence": "The study relies on detailed 1-km resolution spatial data over a 20-year period in Guangdong Province, China.",
+   "limit": "The abstract does not show how the framework performs in data-scarce, mountainous, or rapidly changing informal urban areas.",
+   "check": "Verify if the method's input data requirements are realistic for data-scarce regions."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.1016/j.ecolind.2026.116107",
+   "doi": "https://doi.org/10.1016/j.ecolind.2026.116107",
+   "venue": "Ecological Indicators",
+   "date": "2026-12-28",
+   "authors": [
+    "戴元峰",
+    "Huixia Li",
+    "Hongyi Zhou",
+    "Hanmei Dang",
+    "Huihui Wang",
+    "Jiaru Luo"
+   ],
+   "n_authors": 7,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254892212",
+  "title": "Payments for Ecosystem Services in Carbon Farming: Pathways for Carbon Dioxide Removal, Ecosystem Services, and Sustainable Livelihoods",
+  "headline": "Payments for ecosystem services in carbon farming reviewed",
+  "bullets": [
+   "Reviewed payment arrangements for carbon farming and conservation programs.",
+   "Found reduced land-cover loss in Mexico and higher crop yields in Tanzania.",
+   "Shows carbon benefits need baselines and livelihoods depend on net gains."
+  ],
+  "plain": {
+   "question": "How do payments to landholders affect carbon, nature, and livelihoods?",
+   "method": "A narrative review of past studies on payment programs.",
+   "finding": "Programs reduced land loss in Mexico and helped crop yields in Tanzania.",
+   "why": "helps us see if paying people protects nature and helps farmers."
+  },
+  "full": {
+   "explainer": "This paper looks at how paying landholders money can help protect nature, fight climate change, and improve livelihoods. The authors review different payment programs. For example, in Mexico, payments for protecting forests helped reduce expected land loss by up to 51 percent, though the drop in poverty was very small. In Tanzania, paying people to protect watersheds led to better crop yields and new jobs. However, the studies often did not measure the actual soil carbon stored. The paper explains that to truly know if a program helps the climate, researchers need a clear baseline, must check how long carbon stays stored, and must account for other greenhouse gases like methane. For farmers, whether these programs help their livelihoods depends on what money they have left after paying the costs to join and follow the rules.",
+   "caveats": [
+    "Soil carbon changes were not quantified in the discussed Mexico and Tanzania evaluations.",
+    "The abstract does not provide primary data collection, as it is a narrative review."
+   ],
+   "jargon": [
+    {
+     "term": "Payments for ecosystem services (PES)",
+     "definition": "Compensating landholders for providing ecosystem services or doing agreed management practices."
+    },
+    {
+     "term": "Carbon farming",
+     "definition": "Farming practices intended to store carbon in soils or plants to help lower carbon dioxide."
+    },
+    {
+     "term": "Baseline",
+     "definition": "A starting reference point used to compare conditions and measure future changes."
+    }
+   ],
+   "fit": "Connects to assessing environmental programs, livelihood outcomes, and land-cover change evaluation methods in the Global South."
+  },
+  "thesis": {
+   "why": "It shows how environmental incentives affect land-cover and human livelihoods, offering context for evaluating ecosystem service programs in the Global South.",
+   "action": "Check how the review defines baselines and handles net livelihood benefits after adoption costs.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Are the reported livelihood and land-cover benefits directly caused by the payments or other factors?",
+   "evidence": "The abstract cites reductions in land-cover loss in Mexico and employment in Tanzania but notes carbon storage was not quantified.",
+   "limit": "We cannot establish whether these programs would work in urban, semi-arid, or conflict-affected contexts like Kabul.",
+   "check": "Verify how the full paper accounts for confounding variables when assessing poverty and land-cover changes."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.56093/aaz.v65i4.175559",
+   "doi": "https://doi.org/10.56093/aaz.v65i4.175559",
+   "venue": "Annals of Arid Zone",
+   "date": "2026-12-28",
+   "authors": [
+    "Arif Yumkhaibam",
+    "Sahid MM",
+    "Govindaraj Kamalam Dinesh",
+    "Nath Karthika",
+    "Parvathy Suresh",
+    "Punabati Heisnam"
+   ],
+   "n_authors": 13,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254844358",
+  "title": "Modeling approaches for sustainable groundwater management in arid and semi-arid regions: lessons for policy and decision-making in Iran",
+  "headline": "Review of groundwater models in arid regions",
+  "bullets": [
+   "Reviewed 58 studies on groundwater models in arid and semi-arid regions.",
+   "Found numerical models scored highest and proposed a new hybrid SD-DPSIR framework.",
+   "Aids sustainable groundwater management under data and institutional limits."
+  ],
+  "plain": {
+   "question": "How can we better model and manage underground water in dry areas?",
+   "method": "The authors reviewed 58 past studies on different water modeling methods.",
+   "finding": "Numerical models scored best for quality, and a new hybrid framework was proposed.",
+   "why": "It helps water managers protect scarce underground water supplies."
+  },
+  "full": {
+   "explainer": "Underground water in dry and semi-arid places is under heavy pressure from heavy pumping, intensive farming, and climate change. To understand how to manage these resources better, this paper looks at a systematic review of 58 previous studies published between 2000 and 2024. The researchers used specific guidelines to analyze four main types of modeling approaches: numerical models, system dynamics, machine learning, and conceptual frameworks. They found that numerical models received the highest quality scores on average, while conceptual frameworks scored the lowest. Based on what they learned, the authors propose a new combined framework that links system dynamics with a cause-and-effect structure known as DPSIR, tailored to fit areas with limited data and strict rules like Iran. However, this new framework has not yet been tested with real-world data or numbers.",
+   "caveats": [
+    "English-language restriction and exclusion of gray literature.",
+    "Study heterogeneity precluded a formal meta-analysis.",
+    "The newly proposed framework has not been quantitatively operationalized or validated."
+   ],
+   "jargon": [
+    {
+     "term": "System Dynamics",
+     "definition": "A modeling approach used to understand how elements in a complex system change over time."
+    },
+    {
+     "term": "Meta-analysis",
+     "definition": "A statistical method that combines the results of multiple scientific studies."
+    },
+    {
+     "term": "DPSIR",
+     "definition": "A framework mapping causal chains across Drivers, Pressures, States, Impacts, and Responses."
+    }
+   ],
+   "fit": "Offers scenario comparison, spatial modelling, and water management insights relevant to semi-arid, data-scarce settings."
+  },
+  "thesis": {
+   "why": "It addresses semi-arid water management and scenario modeling, which relates to water yield and environmental planning challenges.",
+   "action": "Check if the hybrid framework offers transferable lessons for data-scarce urban water yields.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can a purely conceptual framework that lacks quantitative testing genuinely improve water planning?",
+   "evidence": "The authors state that the proposed hybrid SD-DPSIR framework has not yet been quantitatively operationalized or empirically validated.",
+   "limit": "We cannot know from the abstract if the proposed framework works in practice or improves decision-making.",
+   "check": "Verify how the paper connects groundwater modeling lessons to broader environmental planning policy."
+  },
+  "relevance": 3,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.cacint.2026.100577",
+   "doi": "https://doi.org/10.1016/j.cacint.2026.100577",
+   "venue": "City and Environment Interactions",
+   "date": "2026-12-27",
+   "authors": [
+    "Samira Afshari",
+    "Karim Naderi Mahdei",
+    "Yaser Mohammadi"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7254774626",
   "title": "Sustainable Urban Infrastructure, Environmental Justice, and Community Health: A Systematic Review",
   "headline": "Infrastructure equity impacts health",
@@ -906,6 +1185,73 @@
     "Suman Muniyappa"
    ],
    "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254298411",
+  "title": "Assessment and vulnerability mapping of forest aridity in Somogy county, southwest Hungary",
+  "headline": "Forest aridity and drought vulnerability mapped in Hungary",
+  "bullets": [
+   "Combined meteorological, field, soil, and topographic data with GIS for drought vulnerability",
+   "Found vulnerability maps work best as exploratory tools rather than validated predictions",
+   "Helps evaluate environmental planning methods and spatial vulnerability models"
+  ],
+  "plain": {
+   "question": "How can we measure drought vulnerability in forests using different data types?",
+   "method": "Used maps, weather records, soil tests, and computer models in Hungarian forests.",
+   "finding": "Soil moisture dropped sharply in some areas, and standard vulnerability maps varied greatly.",
+   "why": "Helps us understand how forests suffer from drought and how to map risks safely."
+  },
+  "full": {
+   "explainer": "Forests in Central Europe are facing more drought stress, but standard weather indexes may not fully capture soil moisture. This study looks at the aridity and drought vulnerability of forests in Somogy County, Hungary, from 2002 to 2024. Researchers combined weather, field, soil, and topographic data using Geographic Information Systems. They applied indexes like the Forest Aridity Index and measured soil moisture and tension in specific forest stands. Results showed severe drought conditions in certain soils based on hours below specific moisture thresholds. They also used six environmental indicators and an Analytical Hierarchy Process to map forest vulnerability. When comparing different vulnerability formulas, they found big differences in spatial distributions. Using thousands of forest compartments, they tested whether these vulnerability indexes improved predictions over a simple model based only on tree species and stand age. They found that integrated vulnerability formulas did not consistently improve predictions. Therefore, the authors suggest using the resulting maps only as exploratory regional screening tools rather than proven predictions of forest drought response.",
+   "caveats": [
+    "Vulnerability formulations did not consistently improve predictive performance over the species-and-age reference model",
+    "Maps are proposed as exploratory regional screening tools rather than validated predictions"
+   ],
+   "jargon": [
+    {
+     "term": "Matric potential",
+     "definition": "A measure of how tightly water is held by soil particles, important for knowing if plants can drink."
+    },
+    {
+     "term": "Analytical Hierarchy Process",
+     "definition": "A structured technique for organizing and analyzing complex decisions using math and psychology."
+    },
+    {
+     "term": "Ordinal regression",
+     "definition": "A statistical analysis method used for predicting ranked or ordered categorical outcomes."
+    }
+   ],
+   "fit": "Demonstrates spatial modeling, index formulation, and validation challenges relevant to spatial planning and ecosystem services."
+  },
+  "thesis": {
+   "why": "Shows the challenges of validating spatial vulnerability models and using maps as screening tools rather than proven predictions.",
+   "action": "Check how they handled spatial cross-validation and standardized vulnerability formulations.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Why did the integrated vulnerability formulas fail to outperform a simple species-and-age reference model?",
+   "evidence": "The abstract states that vulnerability indices were evaluated using 7,373 forest compartments and neither formulation consistently improved predictive performance over the reference model.",
+   "limit": "The abstract does not state the exact mechanics or variable weightings causing the poor predictive improvement.",
+   "check": "Verify how the analytical hierarchy process weights were applied and why spatial cross-validation lowered predictive gains."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.soisec.2026.100264",
+   "doi": "https://doi.org/10.1016/j.soisec.2026.100264",
+   "venue": "Soil Security",
+   "date": "2026-12-25",
+   "authors": [
+    "Nelson Ugwonoh",
+    "Parisa Maleknia",
+    "Zana Fattah Ali",
+    "István Geresdi",
+    "Szabolcs Czigány"
+   ],
+   "n_authors": 5,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1912,6 +2258,74 @@
     "Mikala Sikaaze Bwalya"
    ],
    "n_authors": 6,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254343213",
+  "title": "From Local Knowledge to Historical Records: An Integrated Assessment of Ecosystem Services and Pressures in the Ribnica Gorge, Serbia",
+  "headline": "Local views and history reveal ecosystem services",
+  "bullets": [
+   "Combined interviews, publications, and archival documents using the Ecosystem Services Toolkit.",
+   "Found that local interviews covered all 28 service types, while historical records showed…",
+   "Helps improve management of a protected area by increasing local community participation."
+  ],
+  "plain": {
+   "question": "How do local knowledge and historical records show ecosystem services and pressures in a gorge?",
+   "method": "The researchers used interviews with 31 residents, 42 past publications, and 81 old documents.",
+   "finding": "Interviews covered all 28 service types, while old records focused mostly on food provision.",
+   "why": "This helps people manage protected areas better by listening to the local community."
+  },
+  "full": {
+   "explainer": "This study looks at how nature benefits people, which are called ecosystem services, in a rural gorge in Serbia. The researchers wanted to see how different sources of information match up when studying these benefits and environmental pressures. They gathered information from three main places: interviews with 31 local residents done in 2024, 42 scientific publications, and 81 historical documents. To sort this information, they used a system called the Ecosystem Services Toolkit. When they looked at the results, they found that the local residents talked about all 28 types of services, with food being the most common topic. In contrast, historical documents mostly talked about food provision from 1883 to 1955, while newer publications focused more on education and knowledge systems from 1971 to 2023. The residents also reported that benefits like food, climate regulation, and fresh water have decreased over time. The authors suggest that these findings can help improve the management of protected areas by involving the local community more.",
+   "caveats": [
+    "Not stated whether findings apply outside this specific gorge.",
+    "Not stated how citizen scientists' exact participation was measured."
+   ],
+   "jargon": [
+    {
+     "term": "Ecosystem services",
+     "definition": "The benefits that people freely get from the natural environment and healthy ecosystems."
+    },
+    {
+     "term": "Ecosystem Services Toolkit",
+     "definition": "A classification system used to organize and categorize different types of ecosystem services."
+    },
+    {
+     "term": "Citizen scientists",
+     "definition": "Members of the general public who help scientists collect data and do research."
+    }
+   ],
+   "fit": "Shows how local knowledge and historical records can assess ecosystem services, supporting participatory planning methods."
+  },
+  "thesis": {
+   "why": "It shows methods for integrating local knowledge and historical records to assess ecosystem service changes and pressures, relevant for community-based environmental planning.",
+   "action": "Check how the study codes qualitative interview data into standard ecosystem service categories.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How reliable are resident recollections of past ecosystem services compared to physical measurements?",
+   "evidence": "The study relies heavily on interviews where residents reported decreases in food and climate regulation.",
+   "limit": "The abstract does not establish physical measurements or ecological data to back up the residents' reported decreases.",
+   "check": "Verify if the full paper links local perceptions to actual ecological or environmental data."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.3390/ecologies0004751169",
+   "doi": "https://doi.org/10.3390/ecologies0004751169",
+   "venue": "Ecologies",
+   "date": "2026-12-23",
+   "authors": [
+    "Jelica Obradović Novaković",
+    "Aleksandar Đukić",
+    "Bogdan Jovanovic",
+    "Milica Miletić",
+    "Smiljana Janković",
+    "A. Radović"
+   ],
+   "n_authors": 7,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3564,398 +3978,6 @@
     "Eric Vaz"
    ],
    "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253821791",
-  "title": "Scale Effects of Ecosystem Service Trade-Offs and Synergies in the Ji-Shaped Bend of the Yellow River",
-  "headline": "Scale and trade-offs of ecosystem services in China",
-  "bullets": [
-   "Used InVEST and statistics to map services across three spatial scales.",
-   "Found water yield synergies with food production, carbon, and soil.",
-   "Shows how spatial scale changes the measured trade-offs and inequality."
-  ],
-  "plain": {
-   "question": "How do nature's benefits trade off and change at different map sizes?",
-   "method": "Used computer models and data grids to measure nature benefits at three scales.",
-   "finding": "Water yield matched well with food and carbon, but habitat clashed with food.",
-   "why": "Helps planners see how scale affects environmental management choices."
-  },
-  "full": {
-   "explainer": "This paper looks at how different nature benefits, like water production, habitat quality, carbon storage, soil conservation, food production, and wind protection, relate to each other in a fragile region of China called the Ji-shaped Bend of the Yellow River. The researchers used computer models and data maps across five years from 2001 to 2020. They tested these relationships at three different map sizes: 5-kilometer grids, 10-kilometer grids, and whole counties. They found that water yield consistently worked well together with food, carbon, and soil conservation. However, habitat quality often clashed with food production and carbon storage. They also discovered that the size of the grid used to study these areas changes the results; for example, looking at things at a county level shows different trade-offs than looking at smaller grid cells. Finally, they found that differences within regions caused most of the inequality across the services.",
-   "caveats": [
-    "Not stated whether findings apply outside this specific study region.",
-    "Not stated how local-level policy interventions alter these trade-offs."
-   ],
-   "jargon": [
-    {
-     "term": "InVEST",
-     "definition": "A software suite used to map and value the goods and services from nature."
-    },
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect contributions of ecosystems to human well-being."
-    },
-    {
-     "term": "Trade-offs",
-     "definition": "Situations where the increase in one ecosystem service results in the decrease of another."
-    },
-    {
-     "term": "Global Lee's L",
-     "definition": "A spatial statistical measure used to examine pairwise associations across areas."
-    }
-   ],
-   "fit": "Demonstrates scale effects and trade-off analysis using InVEST, relevant to spatial modeling and ecosystem service bundles."
-  },
-  "thesis": {
-   "why": "It models ecosystem services and tests scale effects using InVEST, helping the student understand spatial statistics, bundles, and trade-offs.",
-   "action": "Check how the authors handle spatial scale changes in their InVEST model outputs.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does changing the spatial grid scale fundamentally alter the ecological reality or just the statistical artifact?",
-   "evidence": "The abstract reports that four habitat quality pairs had higher shares of significant local trade-offs at grid scales than at the county scale, and windbreak pairs differed between 5 km and 10 km.",
-   "limit": "The abstract does not establish whether the observed trade-offs reflect actual ecological processes or are driven by modifiable areal unit problems in spatial statistics.",
-   "check": "Verify how spatial resolution choices alter the reliability of InVEST model outputs in the full text."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.3390/ijgi15120578",
-   "doi": "https://doi.org/10.3390/ijgi15120578",
-   "venue": "ISPRS International Journal of Geo-Information",
-   "date": "2026-12-20",
-   "authors": [
-    "Wenlong Yu",
-    "Chuang Wang",
-    "Donghui Shi",
-    "Zhenyang Li",
-    "Xiangyang Cao"
-   ],
-   "n_authors": 5,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253428305",
-  "title": "Peri-urban livestock farming and land use governance in a South African secondary city’s municipal commonages",
-  "headline": "Livestock farming relies on informal governance rules",
-  "bullets": [
-   "Used interviews, document review, and field observations in a South African city.",
-   "Found commonages are managed via municipal discretion rather than formal planning.",
-   "Recognising peri-urban livestock is vital for inclusive urban governance."
-  ],
-  "plain": {
-   "question": "How is livestock farming on public municipal land governed in practice in a South African city?",
-   "method": "The study used interviews with farmers and officials, document checks, and field observations.",
-   "finding": "Land is managed through official complaints and flexible rules rather than clear planning laws.",
-   "why": "It shows farming is key for food and income, so rules must adapt to support urban farmers."
-  },
-  "full": {
-   "explainer": "This paper looks at how peri-urban livestock farming—raising animals on the edges of cities—is managed in Kimberley, a secondary city in South Africa. Animals provide critical food, income, and cultural value, acting as a safety net against unemployment. However, the land they graze on, called municipal commonages, is governed through fragmented and contradictory rules. By interviewing livestock farmers and municipal officials, reviewing policies, and observing the area, the researchers found that official planning instruments are rarely used. Instead, governance happens through municipal discretion, responses to complaints, and the adaptive practices of the farmers themselves. Because of insecure land rights, limited grazing space, and theft, farmers take on major risks and create their own collective rules. The authors call this \"experiential governance.\" They argue that farming on city edges is a normal part of urban life, not just a leftover rural habit. To improve planning, cities need to secure land rights and align different rules.",
-   "caveats": [
-    "Study is based on a single qualitative case study in Kimberley, South Africa.",
-    "Findings rely on interviews with 25 farmers and 4 municipal officials."
-   ],
-   "jargon": [
-    {
-     "term": "Municipal commonages",
-     "definition": "Public land owned by a local municipality used historically or practically for communal grazing."
-    },
-    {
-     "term": "Experiential governance",
-     "definition": "A mode of regulation where rules are learned and adapted from observed enforcement and practice."
-    },
-    {
-     "term": "Peri-urban",
-     "definition": "The transition zone where urban and rural land uses mix and interact at the edge of a city."
-    }
-   ],
-   "fit": "Connects to Global South urban contexts, informal land uses, and how governance shapes environmental practices in secondary cities."
-  },
-  "thesis": {
-   "why": "It illustrates how informal practices and institutional gaps shape land use in the Global South, offering a comparative perspective on peripheral urban areas.",
-   "action": "Check how the paper links informal land arrangements to wider municipal planning frameworks.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How can qualitative findings from a single city commonage inform broader planning models in other Global South contexts?",
-   "evidence": "The study relies on a single case study of Kimberley with 25 farmers and 4 officials, focusing on experiential governance.",
-   "limit": "It is not possible to establish whether these specific informal governance patterns apply broadly to other types of Global South cities.",
-   "check": "Verify how the qualitative themes were coded and validated across the 29 total interviews."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.21203/rs.3.rs-11650860/v1",
-   "doi": "https://doi.org/10.21203/rs.3.rs-11650860/v1",
-   "venue": "Research Square",
-   "date": "2026-12-20",
-   "authors": [
-    "Thendo Mafame",
-    "Manqhai Kraai",
-    "Pula Dlamini",
-    "Innocent Mugudamani"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253055552",
-  "title": "Urban commons across heterogeneous settlement landscapes: A scoping review of governance and SDG 11 pathways",
-  "headline": "Urban commons durability depends on rules, not formal ownership",
-  "bullets": [
-   "Reviewed 48 studies on urban commons across settlement landscapes since 2021",
-   "Durability relies on access rules, social relations, and protection from enclosure",
-   "Offers a framework for Global South cities with plural tenure and mixed governance"
-  ],
-  "plain": {
-   "question": "How are urban shared resources formed, governed, and linked to sustainable city goals across different settlement types?",
-   "method": "A review of 48 research studies published from 2021 onward, found through a database search and selected using specific criteria.",
-   "finding": "Shared resources survive better through clear access rules and social ties rather than formal ownership. Mixed rule systems have pros and cons.",
-   "why": "It helps us understand shared spaces in cities with varied housing, unequal infrastructure, and different types of land ownership."
-  },
-  "full": {
-   "explainer": "This paper looks at urban commons, which are shared spaces or resources in cities. Researchers noticed that past studies on this topic were scattered and hard to compare. To fix this, they performed a scoping review, searching a large database and filtering it down to 48 recent studies published from 2021 onward. They analyzed four main things: the types of shared spaces, everyday practices of sharing, how these spaces are governed, and how they connect to three specific Sustainable Development Goal 11 targets (participatory planning, public and green spaces, and urban resilience). The results show that a shared resource lasts longer when it has clear access rules, good social relations, proper maintenance, and protection from being taken over privately. Mixing different governance styles can help stabilize these spaces, but it can also cause administrative problems or unfair inclusion. This work provides a useful framework for cities in the Global South that deal with mixed land ownership and varied informal rules.",
-   "caveats": [
-    "Evidence is drawn only from 48 selected studies published from 2021 onward.",
-    "Not stated whether findings apply equally to all types of Global South cities."
-   ],
-   "jargon": [
-    {
-     "term": "urban commons",
-     "definition": "Shared resources or spaces in cities managed collectively by communities."
-    },
-    {
-     "term": "scoping review",
-     "definition": "A research method that maps existing literature on a broad topic to synthesize main findings."
-    },
-    {
-     "term": "hybrid governance",
-     "definition": "A system where multiple different groups, such as governments and communities, share control."
-    },
-    {
-     "term": "enclosure",
-     "definition": "The process of taking over shared public spaces or resources for private use."
-    }
-   ],
-   "fit": "Connects governance, tenure, and public spaces to urban planning challenges in regions with mixed formal-informal settings."
-  },
-  "thesis": {
-   "why": "It connects institutional governance and settlement contexts to public green spaces, aligning with the study of urban ecosystem services and planning.",
-   "action": "Check how the review defines public and green space access in relation to urban ecosystem benefits.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How can governance frameworks from diverse global studies be applied meaningfully to data-scarce and conflict-affected settings like Kabul?",
-   "evidence": "The abstract proposes a comparative framework for Global South cities with plural tenure and infrastructural inequality, but does not test it in conflict zones.",
-   "limit": "The abstract does not show primary empirical data from fragile, semi-arid, or mountainous cities like Kabul.",
-   "check": "Verify if any of the 48 reviewed papers cover cities with conflict-affected or mountainous settlement landscapes."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.cities.2026.108030",
-   "doi": "https://doi.org/10.1016/j.cities.2026.108030",
-   "venue": "Cities",
-   "date": "2026-12-19",
-   "authors": [
-    "Ahmad Nizar Hilmi",
-    "Tauran",
-    "Muhammad Farid Ma’ruf",
-    "M. Noer Falaq Al Amin",
-    "Lili Nur Indah Sari"
-   ],
-   "n_authors": 5,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253057307",
-  "title": "Design as cognitive translation: A methodological framework for interorganizational innovation ecosystem design",
-  "headline": "Design as cognitive translation in innovation ecosystems",
-  "bullets": [
-   "Evaluated a design method across 13 co-design cases in Brazil.",
-   "Found cognitive translation is core for aligning diverse actors.",
-   "Helps manage institutional complexity in Global South settings."
-  ],
-  "plain": {
-   "question": "How can designers help different groups work together in innovation projects?",
-   "method": "Used Research through Design across multiple co-design cases in a Brazilian university ecosystem.",
-   "finding": "Cognitive translation helps different groups understand each other by reframing ideas and making them clear.",
-   "why": "It shows a clear way to manage complex group projects when people have different goals and backgrounds."
-  },
-  "full": {
-   "explainer": "This paper looks at how to design innovation ecosystems when people from different organizations, backgrounds, and rules try to work together. It introduces a core idea called cognitive translation. This is the process designers use to help different groups understand each other when their ways of thinking and values do not match. The study uses three main mechanisms: epistemic reframing, progressive materialization, and directed asymmetric specification. Using a Research through Design approach, the authors tested a new method across 13 co-design initiatives inside a Brazilian public university ecosystem. This ecosystem represents a Global South context that is often underrepresented in design research. The findings show that the hardest parts of ecosystem innovation are translational. By making cognitive translation visible and structured across strategic, tactical, and operational levels, the new method helps teams navigate resource differences and diverse disciplinary backgrounds. Ultimately, the paper repositions design as a way to organize and orchestrate innovation ecosystems.",
-   "caveats": [
-    "The study focuses on a Brazilian public university ecosystem, so results may vary in other contexts.",
-    "Not stated whether the method applies directly to urban ecosystem services or environmental planning."
-   ],
-   "jargon": [
-    {
-     "term": "Cognitive translation",
-     "definition": "The mechanism designers use to build mutual understanding between actors with different frameworks."
-    },
-    {
-     "term": "Innovation ecosystem",
-     "definition": "A network of organizations and individuals that co-create value and innovation together."
-    },
-    {
-     "term": "Research through Design",
-     "definition": "An approach where design practice is used as a primary method of inquiry and knowledge production."
-    },
-    {
-     "term": "Epistemic reframing",
-     "definition": "Changing the underlying ways of knowing or conceptualizing a problem to align different actors."
-    }
-   ],
-   "fit": "It relates to Global South institutional settings, but focuses on organizational innovation ecosystems rather than urban ecosystem services."
-  },
-  "thesis": {
-   "why": "It offers a Global South organizational framework, but does not examine urban ecosystem services, land-cover change, or environmental planning in Kabul.",
-   "action": "Check if translational methods can apply to multi-stakeholder environmental planning in Kabul.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do methods designed for an organizational innovation ecosystem translate to urban environmental planning?",
-   "evidence": "The abstract tests its design framework across co-design cases in a Brazilian public university ecosystem rather than urban environments.",
-   "limit": "The abstract does not provide evidence that cognitive translation methods improve environmental outcomes or spatial planning.",
-   "check": "Verify if the study's institutional coordination techniques can address resource asymmetries in data-scarce cities."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.destud.2026.101450",
-   "doi": "https://doi.org/10.1016/j.destud.2026.101450",
-   "venue": "Design Studies",
-   "date": "2026-12-19",
-   "authors": [
-    "Maria Alice Camargo Gonzales",
-    "André Leme Fleury"
-   ],
-   "n_authors": 2,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253020474",
-  "title": "Factors affecting the genetic diversity of wild boar (Sus scrofa) in Asia: A Review",
-  "headline": "Wild boar genetic diversity review",
-  "bullets": [
-   "Not stated in the provided abstract.",
-   "Not stated in the provided abstract.",
-   "Not stated in the provided abstract."
-  ],
-  "plain": {
-   "question": "What affects the genetic variety of wild boars in Asia?",
-   "method": "Not stated in the provided abstract.",
-   "finding": "Not stated in the provided abstract.",
-   "why": "Not stated in the provided abstract."
-  },
-  "full": {
-   "explainer": "The provided text only contains a title, a journal name, and a publication date. There is no abstract text available to explain. Therefore, it is impossible to provide a summary of the background, methods, results, or conclusions of this paper. Every detail regarding what the authors did, what they discovered, and why it matters is currently missing from the provided material. As a research assistant, I can only report what is explicitly written in the prompt, and since the abstract is blank, no further details can be shared.",
-   "caveats": [
-    "The abstract is entirely missing from the provided text.",
-    "No study methods, results, or findings are stated."
-   ],
-   "jargon": [],
-   "fit": "This paper focuses on wild boar genetics in Asia, which lacks a direct connection to urban ecosystem services and planning in Kabul."
-  },
-  "thesis": {
-   "why": "The paper studies wild boar genetics, which does not address urban ecosystem services, land-cover change, or environmental planning in Kabul.",
-   "action": "Check if the full text covers urban wildlife or habitat connectivity.",
-   "relationship": "unclear"
-  },
-  "critical": {
-   "question": "How does a study on wild boar genetics relate to urban ecosystem services or environmental planning?",
-   "evidence": "The title refers to factors affecting the genetic diversity of wild boar in Asia, but no abstract text is provided.",
-   "limit": "Nothing about urban areas, ecosystem services, planning, or Kabul can be established from the abstract.",
-   "check": "Verify whether the paper includes any spatial modeling, habitat quality assessments, or urban wildlife elements."
-  },
-  "relevance": 1,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.5281/zenodo.25415749",
-   "doi": "https://doi.org/10.5281/zenodo.25415749",
-   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-19",
-   "authors": [
-    "Nurul 'Ain Binti Abu Bakar Sherlina Norris"
-   ],
-   "n_authors": 1,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253022736",
-  "title": "Seasonal and intra-diurnal outdoor thermal performance provided by extensive green roofs under Mediterranean semi-arid conditions: Implications for urban Nature-based Solutions",
-  "headline": "Green roofs cool city air most in spring and summer",
-  "bullets": [
-   "Tested green roofs versus normal roofs over ten months in southern Spain.",
-   "Found positive cooling effects in all seasons, highest in summer.",
-   "Supports using green roofs as passive cooling tools in dry climates."
-  ],
-  "plain": {
-   "question": "How well do green roofs cool the air right above them across different seasons in a dry climate?",
-   "method": "Measured air temperatures every ten minutes for about ten months above green roofs and normal roofs at a test site.",
-   "finding": "Green roofs kept the air above them cooler all year, with the strongest cooling happening in spring and summer.",
-   "why": "This shows green roofs can help lower urban heat, though the cooling changes depending on the season."
-  },
-  "full": {
-   "explainer": "Urban areas often get very hot, and green roofs are planted rooftops used to help cool cities down. However, scientists still need more data on how well they cool the air right above them throughout different times of the year, especially in dry climates like the Mediterranean. To answer this, researchers tested extensive green roofs alongside normal, conventional roofs at an experimental facility in southern Spain. They tracked air temperatures every ten minutes for about ten months, covering all four seasons. They found that the air above green roofs was cooler in every season, but the cooling power changed significantly over the year. The clearest and strongest cooling happened during spring and summer, especially from late morning through the afternoon. Summer had the highest cooling effect overall. In contrast, autumn and winter showed much weaker and more variable results, including some warmer temperatures on normal roofs during autumn days. Ultimately, the study proves that green roofs offer reliable, moderate air-cooling benefits, making them a useful tool for passive cooling in semi-arid cities.",
-   "caveats": [
-    "Tested only in a semi-arid Mediterranean setting in southern Spain.",
-    "Looked at extensive green roofs compared to conventional roofs."
-   ],
-   "jargon": [
-    {
-     "term": "Nature-based Solutions",
-     "definition": "Actions that use natural features to address environmental challenges like urban heat."
-    },
-    {
-     "term": "Intra-diurnal",
-     "definition": "Changes or patterns that happen within the course of a single day."
-    },
-    {
-     "term": "Extensive green roofs",
-     "definition": "Rooftops covered with shallow, low-maintenance vegetation."
-    }
-   ],
-   "fit": "Connects to urban cooling, heat mitigation, and green-blue infrastructure in semi-arid settings."
-  },
-  "thesis": {
-   "why": "It provides empirical data on urban cooling and heat mitigation using green infrastructure in a semi-arid climate, aiding comparative studies for Kabul.",
-   "action": "Check how the study measures air cooling to inform your own urban cooling and thermal performance methods.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does local air cooling above a roof significantly lower city-wide temperatures?",
-   "evidence": "The study measures near-surface air temperature at 30 cm above specific roof surfaces, not overall neighborhood temperatures.",
-   "limit": "You cannot establish broader urban microclimate impacts or city-wide heat mitigation from this single-facility roof data.",
-   "check": "Verify how the researchers scaled their local temperature findings to broader urban environments."
-  },
-  "relevance": 4,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.uclim.2026.103271",
-   "doi": "https://doi.org/10.1016/j.uclim.2026.103271",
-   "venue": "Urban Climate",
-   "date": "2026-12-19",
-   "authors": [
-    "Francisco Sánchez-Cordero",
-    "Leonardo Nanía",
-    "David Hidalgo García",
-    "Esteban Sánchez-Cordero"
-   ],
-   "n_authors": 4,
    "open_access": true,
    "basis": "abstract"
   }
