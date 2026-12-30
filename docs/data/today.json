@@ -1,149 +1,73 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "summary": [
-  "Today's papers explore ecosystem services, urbanization, and land-cover change across various regions.",
-  "Topics include ecological security, groundwater models, carbon farming, and forest drought vulnerability."
+  "Native tree restoration potential was assessed using local knowledge.",
+  "Urban growth raised maximum surface temperatures in a semi-arid city.",
+  "Climate change worsens South Africa's urban water crisis with drought."
  ],
  "items": [
   {
-   "id": "W7254911822",
-   "title": "Spatial multifunctionality of urban ecosystem services in a rapidly expanding West African city (Kpalimé): integrating fuzzy entropy weighting and InVEST modeling",
-   "headline": "Urbanization reduces ecosystem services in Kpalimé, Togo",
+   "id": "W7254170749",
+   "title": "Assessment of native species potential for forest landscape restoration through local ecological knowledge in the Irodo watershed, DIANA region – Madagascar",
+   "headline": "Native tree restoration potential assessed via local knowledge",
    "bullets": [
-    "Combined remote sensing, fuzzy entropy weighting, and InVEST carbon model.",
-    "Found a clear center-periphery gradient with high services in forests.",
-    "Provides a spatial basis for prioritizing conservation and green infrastructure."
+    "Used local knowledge to identify and assess native tree species for restoration.",
+    "Found seven native species with high restoration potential based on six attributes.",
+    "Bridges local and scientific knowledge to improve long-term restoration success."
    ],
    "plain": {
-    "question": "How does rapid city growth affect nature benefits in a West African city?",
-    "method": "Used satellite images and computer models to map nine different nature benefits.",
-    "finding": "Nature benefits are high at the edges in forests, but very low in the city center.",
-    "why": "This helps city planners decide where to protect nature and plant green spaces."
+    "question": "Can local people's knowledge help choose the best native trees to restore damaged land?",
+    "method": "Researchers talked with local communities to list trees, their uses, and traits.",
+    "finding": "They found seven tree types with very high potential to restore the landscape.",
+    "why": "Using local knowledge helps make restoration projects work better and last longer."
    },
    "full": {
-    "explainer": "This paper looks at how fast city growth in secondary West African cities changes the benefits that nature provides to people, like carbon storage and other ecological services. Looking at Kpalimé, Togo, the researchers used satellite pictures, field data, and computer tools like the InVEST model to map nine different ecosystem services, combining them into a single score. Their results show a clear pattern: the city center has very low levels of these benefits, while the outer edges, especially forests and natural areas, have the highest values. The authors tested their maps with statistical checks to make sure they were reliable. They also put a money value on carbon storage and found strong connections between different benefits, showing how important urban green spaces are. Ultimately, this work offers useful information for local leaders to plan conservation and restoration in West Africa.",
+    "explainer": "Global efforts are trying to restore damaged landscapes to bring back nature and help people. In Madagascar, a country facing severe land damage and poverty, many restoration projects use non-native trees and ignore local people, which makes the projects less successful. This study wanted to see how local ecological knowledge can help choose the right native trees for restoration. The researchers talked to local communities and identified 94 species, documenting the benefits they provide. Together with the community, they picked 25 highly valued trees and tested them using six traits, like how fast they grow, how well they handle stress, and how much income they provide. The results showed that seven species have high restoration potential, fourteen have moderate potential, and four rank lower. Five of these species are already used in current projects, while the others are good candidates for future testing. This shows that combining local and scientific knowledge is a great way to make restoration successful.",
     "caveats": [
-     "Not stated",
-     "Not stated"
+     "Not stated whether the long-term ecological survival of the seven high-potential species was measured in the field.",
+     "Not stated how quantitative scientific growth measurements compared against the local knowledge assessments."
     ],
     "jargon": [
      {
-      "term": "Ecosystem services",
-      "definition": "The benefits that people get from nature, like clean water and carbon storage."
+      "term": "Forest Landscape Restoration (FLR)",
+      "definition": "A process that aims to restore ecological functions while improving human well-being."
      },
      {
-      "term": "InVEST model",
-      "definition": "A computer tool used to map and value the benefits nature provides to people."
+      "term": "Local Ecological Knowledge (LEK)",
+      "definition": "The knowledge and insights held by local communities about their surrounding environment."
      },
      {
-      "term": "Fuzzy entropy weighting",
-      "definition": "A mathematical method used to combine different types of data with assigned weights."
-     },
-     {
-      "term": "Multifunctionality index",
-      "definition": "A combined score measuring how many different ecological benefits an area provides."
+      "term": "Multi-Criteria Analysis (MCA)",
+      "definition": "A decision-making tool used to evaluate options based on multiple different attributes."
      }
     ],
-    "fit": "Demonstrates spatial modeling of urban ecosystem services and center-periphery gradients relevant to Global South planning contexts."
+    "fit": "Connects to environmental planning and community priorities by showing how local knowledge guides restoration and landscape planning."
    },
    "thesis": {
-    "why": "It shows how to map ecosystem service gradients and multifunctionality in a Global South city, offering a methodological comparison for Kabul.",
-    "action": "Check how they integrated fuzzy entropy weighting with spatial modeling.",
+    "why": "It shows how community values and local knowledge can be integrated into landscape planning, which is relevant for studying social-ecological systems and human benefits.",
+    "action": "Check how the study integrated qualitative community values with multi-criteria scoring.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Does the center-periphery gradient in Kpalimé apply to semi-arid, mountainous cities like Kabul?",
-    "evidence": "The study finds a center-periphery gradient with high service values in peripheral forests and semi-natural areas of a West African city.",
-    "limit": "The abstract does not show whether these spatial patterns hold in dry, mountainous, or conflict-affected settings.",
-    "check": "Verify if the methods account for biophysical differences relevant to semi-arid environments."
-   },
-   "relevance": 4,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-   "source": {
-    "url": "https://doi.org/10.59194/mjee26282133o",
-    "doi": "https://doi.org/10.59194/mjee26282133o",
-    "venue": "Macedonian Journal of Ecology and Environment",
-    "date": "2026-12-28",
-    "authors": [
-     "Akim Oladokoun",
-     "Folega Fousseni",
-     "Madjouma KANDA",
-     "Badiane Bilouktime",
-     "Kpérkouma Wala",
-     "Batawila Komlan"
-    ],
-    "n_authors": 6,
-    "open_access": true,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7254881882",
-   "title": "Spatiotemporal evolution and transition in dominant constraints of ecological security using an improved risk–health–service framework: Evidence from Guangdong Province, China",
-   "headline": "Ecological security improved overall but subsystems shifted",
-   "bullets": [
-    "Used an improved risk-health-service framework to assess security from 2003 to 2023.",
-    "Found overall security rose by 13.69 percent, but subsystems changed asynchronously.",
-    "Reveals how composite indices mask internal shifts, informing better management."
-   ],
-   "plain": {
-    "question": "How can we better track environmental safety over time without missing hidden changes?",
-    "method": "We tested a new framework combining risk, health, and services at a 1-km resolution from 2003 to 2023.",
-    "finding": "Overall safety went up, but ecological health worsened while risks dropped and services rose.",
-    "why": "It shows that simple summary scores hide hidden subsystem problems that need targeted planning."
-   },
-   "full": {
-    "explainer": "This paper looks at long-term ecological security in Guangdong Province, China, from 2003 to 2023. The authors argue that looking only at a single, overall composite score can hide important details about how different parts of the environment are changing at different rates. To fix this, they created an improved risk-health-service framework at a 1-kilometer resolution. Their tests showed that while the overall ecological security index rose by about 14 percent over the twenty years, the underlying pieces behaved very differently. Ecological risks dropped significantly and ecosystem services increased, but ecosystem health slightly declined. Furthermore, the main factor holding back different areas shifted over time from environmental risks to health issues. The study demonstrates that using a framework to check subsystem coordination and dominant constraints reveals internal changes that a simple composite score hides, which helps guide stage- and context-specific environmental management.",
-    "caveats": [
-     "Exact shares and largest-class shifts depend on classification and tie-breaking rules.",
-     "Small post-2013 net changes varied in sign by formula.",
-     "Not stated for other regions beyond Guangdong Province."
-    ],
-    "jargon": [
-     {
-      "term": "Risk-health-service framework",
-      "definition": "A structured way to evaluate the environment using risk, health, and service components."
-     },
-     {
-      "term": "Coupling coordination degree",
-      "definition": "A metric measuring how well different subsystems work together in harmony."
-     },
-     {
-      "term": "Shapley decomposition",
-      "definition": "A mathematical method used to attribute overall change to individual contributing factors."
-     },
-     {
-      "term": "Remote sensing ecological index",
-      "definition": "An index derived from satellite data using optical, thermal, and land-cover inputs."
-     }
-    ],
-    "fit": "Provides a framework and spatial method for tracking ecosystem services, risk, and health, relevant to evaluating urban environmental planning."
-   },
-   "thesis": {
-    "why": "It models composite indices versus subsystem dynamics, offering a method to handle complex spatial indicators and trade-offs in urban and regional planning.",
-    "action": "Check how they handle weighting schemes and spatial resolution to see if similar approaches fit your study area.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "Does this framework apply to data-scarce or conflict-affected urban settings like Kabul?",
-    "evidence": "The study relies on detailed 1-km resolution spatial data over a 20-year period in Guangdong Province, China.",
-    "limit": "The abstract does not show how the framework performs in data-scarce, mountainous, or rapidly changing informal urban areas.",
-    "check": "Verify if the method's input data requirements are realistic for data-scarce regions."
+    "question": "How were the subjective community valuations validated against objective ecological outcomes?",
+    "evidence": "The abstract states that 25 species were jointly selected and assessed through a Multi-Criteria Analysis based on attributes like growth rate and stress tolerance.",
+    "limit": "The abstract does not establish whether the species with high restoration potential actually survived and improved ecological functions over time.",
+    "check": "Verify how growth rate and stress tolerance attributes were measured for the species."
    },
    "relevance": 3,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1016/j.ecolind.2026.116107",
-    "doi": "https://doi.org/10.1016/j.ecolind.2026.116107",
-    "venue": "Ecological Indicators",
-    "date": "2026-12-28",
+    "url": "https://doi.org/10.1016/j.tfp.2026.101631",
+    "doi": "https://doi.org/10.1016/j.tfp.2026.101631",
+    "venue": "Trees, Forests and People",
+    "date": "2026-12-24",
     "authors": [
-     "戴元峰",
-     "Huixia Li",
-     "Hongyi Zhou",
-     "Hanmei Dang",
-     "Huihui Wang",
-     "Jiaru Luo"
+     "Valentina Montaño-Hernández",
+     "Kossi Hounkpati",
+     "Hamy Raharinaivo",
+     "Harifidy Rakoto Ratsimba",
+     "Stefan Sieber",
+     "Carsten Schusser"
     ],
     "n_authors": 7,
     "open_access": true,
@@ -151,133 +75,266 @@
    }
   },
   {
-   "id": "W7254343213",
-   "title": "From Local Knowledge to Historical Records: An Integrated Assessment of Ecosystem Services and Pressures in the Ribnica Gorge, Serbia",
-   "headline": "Local views and history reveal ecosystem services",
+   "id": "W7166576737",
+   "title": "Essential Forest Mitigation Indicators to support management decisions for climate-resilient forest ecosystems",
+   "headline": "21 Essential Forest Mitigation Indicators selected for Europe",
    "bullets": [
-    "Combined interviews, publications, and archival documents using the Ecosystem Services Toolkit.",
-    "Found that local interviews covered all 28 service types, while historical records showed…",
-    "Helps improve management of a protected area by increasing local community participation."
+    "Co-selected 21 indicators from 130 using expert screening and surveys.",
+    "Found carbon stored, wood removals, and stand density act as central links.",
+    "Aids decision-making and trade-off analysis in climate-smart management."
    ],
    "plain": {
-    "question": "How do local knowledge and historical records show ecosystem services and pressures in a gorge?",
-    "method": "The researchers used interviews with 31 residents, 42 past publications, and 81 old documents.",
-    "finding": "Interviews covered all 28 service types, while old records focused mostly on food provision.",
-    "why": "This helps people manage protected areas better by listening to the local community."
+    "question": "How can we pick the best forest indicators to help managers make climate-smart decisions?",
+    "method": "Experts screened 130 indicators down to 21, creating standard fact sheets and open-source software tools.",
+    "finding": "Carbon storage, wood removal, and tree density are key links connecting production and climate rules.",
+    "why": "It helps leaders choose management options and track climate goals using clear, shared data."
    },
    "full": {
-    "explainer": "This study looks at how nature benefits people, which are called ecosystem services, in a rural gorge in Serbia. The researchers wanted to see how different sources of information match up when studying these benefits and environmental pressures. They gathered information from three main places: interviews with 31 local residents done in 2024, 42 scientific publications, and 81 historical documents. To sort this information, they used a system called the Ecosystem Services Toolkit. When they looked at the results, they found that the local residents talked about all 28 types of services, with food being the most common topic. In contrast, historical documents mostly talked about food provision from 1883 to 1955, while newer publications focused more on education and knowledge systems from 1971 to 2023. The residents also reported that benefits like food, climate regulation, and fresh water have decreased over time. The authors suggest that these findings can help improve the management of protected areas by involving the local community more.",
+    "explainer": "Managing forests to fight climate change requires good information, but having too many different measures can confuse decision-makers. To solve this, researchers working on a European project created a focused set of 21 Essential Forest Mitigation Indicators. They started with 130 possible measures and used expert reviews and surveys to narrow them down based on how well they show climate mitigation, respond to forest management, and use available data. The final 21 indicators cover not just carbon storage, but also forest health, climate adaptability, biodiversity structures, and regional climate regulation like soil moisture. The team linked these indicators using pan-European datasets, satellite data, and computer models. A network analysis revealed that carbon stored, wood removals, and stand density are the most important central points linking different forest functions together. These indicators are put into a decision support system so managers can weigh different options and trade-offs, helping improve environmental planning and policy reporting across scales.",
     "caveats": [
-     "Not stated whether findings apply outside this specific gorge.",
-     "Not stated how citizen scientists' exact participation was measured."
+     "The study focuses specifically on Europe and European data sources.",
+     "Not stated whether these indicators work directly for urban settings or semi-arid environments like Kabul."
     ],
     "jargon": [
      {
-      "term": "Ecosystem services",
-      "definition": "The benefits that people freely get from the natural environment and healthy ecosystems."
+      "term": "Essential Forest Mitigation Indicators",
+      "definition": "A prioritized set of metrics used to monitor and manage forests for climate change mitigation."
      },
      {
-      "term": "Ecosystem Services Toolkit",
-      "definition": "A classification system used to organize and categorize different types of ecosystem services."
+      "term": "Ecosystem Services",
+      "definition": "The benefits that people freely gain from healthy natural environments and ecosystems."
      },
      {
-      "term": "Citizen scientists",
-      "definition": "Members of the general public who help scientists collect data and do research."
+      "term": "Decision Support System",
+      "definition": "A computer-based software tool that helps decision-makers choose between management alternatives."
      }
     ],
-    "fit": "Shows how local knowledge and historical records can assess ecosystem services, supporting participatory planning methods."
+    "fit": "Demonstrates how to streamline indicator selection, standardize metrics, and build decision support systems for environmental planning."
    },
    "thesis": {
-    "why": "It shows methods for integrating local knowledge and historical records to assess ecosystem service changes and pressures, relevant for community-based environmental planning.",
-    "action": "Check how the study codes qualitative interview data into standard ecosystem service categories.",
+    "why": "It provides a framework for selecting and standardizing indicators and balancing trade-offs, which relates to handling multiple ecosystem services in planning.",
+    "action": "Check how they handled indicator weighting and trade-off analysis for potential use in spatial planning scenarios.",
     "relationship": "method"
    },
    "critical": {
-    "question": "How reliable are resident recollections of past ecosystem services compared to physical measurements?",
-    "evidence": "The study relies heavily on interviews where residents reported decreases in food and climate regulation.",
-    "limit": "The abstract does not establish physical measurements or ecological data to back up the residents' reported decreases.",
-    "check": "Verify if the full paper links local perceptions to actual ecological or environmental data."
+    "question": "Can European forest indicator systems be transferred to data-scarce, semi-arid, or urban contexts in the Global South?",
+    "evidence": "The study builds a pan-European data backbone using advanced satellite products and regional models for European forests.",
+    "limit": "The abstract does not show how these indicators or methods perform in data-scarce, mountainous, or urban environments.",
+    "check": "Verify if the data requirements and methods rely on infrastructure unavailable in the Global South."
    },
    "relevance": 2,
    "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
    "source": {
-    "url": "https://doi.org/10.3390/ecologies0004751169",
-    "doi": "https://doi.org/10.3390/ecologies0004751169",
-    "venue": "Ecologies",
-    "date": "2026-12-23",
+    "url": "https://doi.org/10.1016/j.indic.2026.101695",
+    "doi": "https://doi.org/10.1016/j.indic.2026.101695",
+    "venue": "Environmental and Sustainability Indicators",
+    "date": "2026-12-25",
     "authors": [
-     "Jelica Obradović Novaković",
-     "Aleksandar Đukić",
-     "Bogdan Jovanovic",
-     "Milica Miletić",
-     "Smiljana Janković",
-     "A. Radović"
+     "Stefanie Linser",
+     "Vlad-Alexandru Amihăesei",
+     "Jasdeep Singh Anand",
+     "Eglė Baltranaitė",
+     "Rocío Barrio Guilló",
+     "Alessio Collalti"
     ],
-    "n_authors": 7,
+    "n_authors": 29,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7254844358",
-   "title": "Modeling approaches for sustainable groundwater management in arid and semi-arid regions: lessons for policy and decision-making in Iran",
-   "headline": "Review of groundwater models in arid regions",
+   "id": "W7254865686",
+   "title": "Methodological framework for community-based forest enterprises in the Amazonian andiroba value chain",
+   "headline": "Method framework for Amazon forest enterprises",
    "bullets": [
-    "Reviewed 58 studies on groundwater models in arid and semi-arid regions.",
-    "Found numerical models scored highest and proposed a new hybrid SD-DPSIR framework.",
-    "Aids sustainable groundwater management under data and institutional limits."
+    "Reviewed literature and designed a case study protocol for the andiroba value chain.",
+    "Found a research gap for tropical non-timber products compared to temperate timber.",
+    "Guides fieldwork, fair tax policy, and cooperative strengthening."
    ],
    "plain": {
-    "question": "How can we better model and manage underground water in dry areas?",
-    "method": "The authors reviewed 58 past studies on different water modeling methods.",
-    "finding": "Numerical models scored best for quality, and a new hybrid framework was proposed.",
-    "why": "It helps water managers protect scarce underground water supplies."
+    "question": "How do organizational capacities and rules shape local value capture in the Amazonian andiroba value chain?",
+    "method": "Used a scoping literature review followed by a qualitative multiple-case study protocol in specific regions.",
+    "finding": "Only one complete protocol existed for temperate timber, showing a clear gap for tropical non-timber products.",
+    "why": "It helps guide future fieldwork, fair tax policies, and the strengthening of cooperatives."
    },
    "full": {
-    "explainer": "Underground water in dry and semi-arid places is under heavy pressure from heavy pumping, intensive farming, and climate change. To understand how to manage these resources better, this paper looks at a systematic review of 58 previous studies published between 2000 and 2024. The researchers used specific guidelines to analyze four main types of modeling approaches: numerical models, system dynamics, machine learning, and conceptual frameworks. They found that numerical models received the highest quality scores on average, while conceptual frameworks scored the lowest. Based on what they learned, the authors propose a new combined framework that links system dynamics with a cause-and-effect structure known as DPSIR, tailored to fit areas with limited data and strict rules like Iran. However, this new framework has not yet been tested with real-world data or numbers.",
+    "explainer": "This study creates a new method framework to see how organizational skills, upgrading mechanisms, and government rules affect local value capture for Community-Based Forest Enterprises in the Amazonian andiroba value chain. The researchers built their model using ideas like natural-resource-based views, common-pool resource governance, collective action, and bioeconomy perspectives. To do this, they carried out a scoping literature review across major databases and set up a qualitative multiple-case study protocol covering several locations, using Manaus as an urban market and governance node. They used careful sampling, data triangulation, and double-validated coding to ensure quality. Out of many initial records, very few full texts evaluated successfully, and they found only one complete protocol focusing on industrial timber in temperate forests. This proved there is a distinct research gap for tropical non-timber products. Ultimately, this framework helps guide future fieldwork, supports fair tax policies, and strengthens cooperatives while avoiding common biases.",
     "caveats": [
-     "English-language restriction and exclusion of gray literature.",
-     "Study heterogeneity precluded a formal meta-analysis.",
-     "The newly proposed framework has not been quantitatively operationalized or validated."
+     "Only one complete protocol emerged from the literature review targeting temperate forests.",
+     "Not stated whether final field results or causal impacts on local livelihoods were measured."
     ],
     "jargon": [
      {
-      "term": "System Dynamics",
-      "definition": "A modeling approach used to understand how elements in a complex system change over time."
+      "term": "Value chain",
+      "definition": "The full range of activities needed to bring a product from conception to its end use."
      },
      {
-      "term": "Meta-analysis",
-      "definition": "A statistical method that combines the results of multiple scientific studies."
+      "term": "Scoping review",
+      "definition": "A type of literature review that maps out existing research activity on a specific topic."
      },
      {
-      "term": "DPSIR",
-      "definition": "A framework mapping causal chains across Drivers, Pressures, States, Impacts, and Responses."
+      "term": "Triangulation",
+      "definition": "Using multiple methods or data sources to check and strengthen research findings."
+     },
+     {
+      "term": "Bioeconomy",
+      "definition": "An economy centered on the sustainable production and conversion of biological resources."
      }
     ],
-    "fit": "Offers scenario comparison, spatial modelling, and water management insights relevant to semi-arid, data-scarce settings."
+    "fit": "Connects via value chains, resource governance, and qualitative multi-case methods, though its focus is Amazonian forests, not Kabul urban systems."
    },
    "thesis": {
-    "why": "It addresses semi-arid water management and scenario modeling, which relates to water yield and environmental planning challenges.",
-    "action": "Check if the hybrid framework offers transferable lessons for data-scarce urban water yields.",
+    "why": "It offers methodological parallels in resource governance and qualitative protocols, but deals with rural Amazonian forestry rather than urban ecosystem services in Kabul.",
+    "action": "Check if their scoping review or coding validation methods can inspire your own literature mapping or data quality checks.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Can a framework built for rural Amazonian forest enterprises genuinely inform urban environmental planning in semi-arid Kabul?",
+    "evidence": "The abstract focuses entirely on Amazonian andiroba value chains, community-based forest enterprises, and tropical non-timber forest products.",
+    "limit": "The abstract does not show how this forestry framework transfers to urban ecosystem services, formal/informal settlements, or arid environments.",
+    "check": "Verify if the paper discusses the transferability of its governance framework to non-forestry or urban settings before adopting its methods."
+   },
+   "relevance": 2,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
+   "source": {
+    "url": "https://doi.org/10.54899/iij.v20i4.3215",
+    "doi": "https://doi.org/10.54899/iij.v20i4.3215",
+    "venue": "Interpersona An International Journal on Personal Relationships",
+    "date": "2026-12-23",
+    "authors": [
+     "Mydiane Monteiro e Silva",
+     "Sandro Breval Santiago",
+     "Karina Medeiros Pirangy de Souza",
+     "Alexandre Pirangy De Souza"
+    ],
+    "n_authors": 4,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7254873811",
+   "title": "Urban Growth Land Surface Temperature and Thermal Comfort Dynamics in a Semi-Arid African City Using Evidence from Greater Francistown Botswana",
+   "headline": "Urban growth raises temperatures in a semi-arid city",
+   "bullets": [
+    "Used satellite data from 2014-2023 to track land use, temperatures, and thermal comfort.",
+    "Found built-up areas doubled and vegetation dropped, raising maximum surface temperatures.",
+    "Shows unmitigated urban expansion degrades local thermal environments in dry cities."
+   ],
+   "plain": {
+    "question": "How does fast city growth change land cover and surface temperatures in a dry African city?",
+    "method": "The researchers used satellite images from 2014 to 2023 to map changes in buildings, plants, and heat.",
+    "finding": "More buildings and fewer plants led to higher surface temperatures and more heat stress.",
+    "why": "This helps cities plan better green spaces to fight rising heat in dry climates."
+   },
+   "full": {
+    "explainer": "This study looks at how fast city growth changes land surfaces and temperatures in Greater Francistown, Botswana, a dry African city. Between 2014 and 2023, the authors used satellite images to track shifts in land cover and heat. They found that built-up areas grew rapidly from about 28 percent to 59 percent, while plant cover dropped from 45 percent to about 33 percent. During this time, maximum surface temperatures rose, with the highest heat concentrated in areas with many buildings and bare land. Statistical checks showed that areas with more plants had lower temperatures, while high-temperature stress matched dense urban zones. Although over half the city kept comfortable conditions, unchecked urban spread clearly worsened local heat. The paper suggests that satellite tracking can help guide climate-smart planning and green infrastructure in similar dry secondary cities.",
+    "caveats": [
+     "The study focuses on Greater Francistown, Botswana, so results may vary in other regions.",
+     "It relies on satellite thermal data and indices rather than direct on-the-ground human comfort surveys.",
+     "Not stated whether informal settlements or hillside morphologies were specifically analyzed."
+    ],
+    "jargon": [
+     {
+      "term": "Land Surface Temperature",
+      "definition": "The radiative skin temperature of the ground measured by satellite sensors."
+     },
+     {
+      "term": "Normalized Difference Vegetation Index",
+      "definition": "A satellite-based indicator used to measure the density of green vegetation on the land."
+     },
+     {
+      "term": "Urban Thermal Field Variance Index",
+      "definition": "An index used to evaluate and grade urban thermal ecological quality and heat stress."
+     },
+     {
+      "term": "Random Forest classification",
+      "definition": "A computer-based machine learning method used to classify satellite images into land types."
+     }
+    ],
+    "fit": "Connects to urban cooling and heat mitigation, land-cover change, and environmental planning in semi-arid Global South cities."
+   },
+   "thesis": {
+    "why": "It models urban cooling and heat mitigation using remote sensing in a semi-arid Global South city, directly matching the student's methodological and contextual interests.",
+    "action": "Check how the authors mapped thermal comfort and validated their land-cover change accuracy.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Can a purely conceptual framework that lacks quantitative testing genuinely improve water planning?",
-    "evidence": "The authors state that the proposed hybrid SD-DPSIR framework has not yet been quantitatively operationalized or empirically validated.",
-    "limit": "We cannot know from the abstract if the proposed framework works in practice or improves decision-making.",
-    "check": "Verify how the paper connects groundwater modeling lessons to broader environmental planning policy."
+    "question": "Does surface temperature fully capture actual human thermal comfort and outdoor heat stress?",
+    "evidence": "The abstract measures Land Surface Temperature and the Urban Thermal Field Variance Index to infer thermal comfort and stress.",
+    "limit": "The abstract does not establish direct links between surface temperatures and actual human physiological thermal comfort or microclimate exposure.",
+    "check": "Verify if ground-based weather data or human comfort indices were used to validate the satellite thermal findings."
    },
-   "relevance": 3,
+   "relevance": 5,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1016/j.cacint.2026.100577",
-    "doi": "https://doi.org/10.1016/j.cacint.2026.100577",
-    "venue": "City and Environment Interactions",
-    "date": "2026-12-27",
+    "url": "https://doi.org/10.21203/rs.3.rs-11911533/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-11911533/v1",
+    "venue": "Research Square",
+    "date": "2026-12-28",
     "authors": [
-     "Samira Afshari",
-     "Karim Naderi Mahdei",
-     "Yaser Mohammadi"
+     "Bongayi Kudoma"
+    ],
+    "n_authors": 1,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7254902039",
+   "title": "Climate change impacts on urban water security in South Africa: a structured review",
+   "headline": "Climate change worsens South Africa's urban water crisis",
+   "bullets": [
+    "Reviewed 46 publications from 2010 to 2026 on South African urban water security",
+    "Found drought and flooding are key crises, identifying five major research gaps",
+    "Proposes a new conceptual framework combining nature-based solutions and smart tech"
+   ],
+   "plain": {
+    "question": "How does climate change affect urban water security in South Africa?",
+    "method": "A structured literature review examining 46 selected publications.",
+    "finding": "Climate change worsens water shortages through severe droughts and floods.",
+    "why": "It shows cities need integrated solutions to manage water risks safely."
+   },
+   "full": {
+    "explainer": "This paper looks at how climate change is changing water availability in dry regions, focusing closely on South Africa. The authors used a structured method, following specific guidelines, to review 46 publications released between 2010 and 2026. This group of studies included 19 core studies on South African cities, 22 supporting water-climate studies, and 5 wider regional or global papers. The review highlights that drought and flooding are the main climate crises facing cities. It also points out five major gaps in current research: a lack of long-term data, fragmented and reactive planning, weak modelling integration, poor infrastructure and governance, and unclear paths for new technologies. To fix these issues, the study stresses the need for joined-up, interdisciplinary solutions. It introduces a new framework that brings together climate-resilient infrastructure, smart technology, water-sensitive urban design, nature-based solutions, and digital climate tools to help cities adapt.",
+    "caveats": [
+     "Based only on a literature review of 46 existing publications, not new primary data collection.",
+     "Not stated whether findings apply directly outside South Africa's specific regional context."
+    ],
+    "jargon": [
+     {
+      "term": "PRISMA-informed",
+      "definition": "Following a standard set of steps for transparently reporting a literature review."
+     },
+     {
+      "term": "Hydrological variability",
+      "definition": "Changes or fluctuations in water movement, supply, and availability over time."
+     }
+    ],
+    "fit": "Connects by exploring climate impacts on urban water security, governance gaps, and nature-based solutions in a Global South arid context."
+   },
+   "thesis": {
+    "why": "It explores water security, governance, and nature-based solutions in a semi-arid Global South setting, providing contextual insights for comparative urban analysis.",
+    "action": "Check how the review structures its governance and infrastructure findings to compare with your own study areas.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do the reviewed papers distinguish between actual water delivery failures and modeling uncertainties?",
+    "evidence": "The abstract mentions modelling studies and infrastructure inefficiencies but does not detail how individual papers separate model errors from real supply problems.",
+    "limit": "The abstract does not provide empirical data or specific methodological details used in the 46 reviewed papers.",
+    "check": "Verify how the study assesses the quality and methods of the 19 core South African urban water security papers."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.63212/ijds26042102",
+    "doi": "https://doi.org/10.63212/ijds26042102",
+    "venue": "International Journal of Development and Sustainability",
+    "date": "2026-12-28",
+    "authors": [
+     "Abiola Oyetunde Oyerinde",
+     "Jacques Snyman",
+     "Mpho Muloiwa"
     ],
     "n_authors": 3,
     "open_access": true,
@@ -285,147 +342,207 @@
    }
   },
   {
-   "id": "W7254892212",
-   "title": "Payments for Ecosystem Services in Carbon Farming: Pathways for Carbon Dioxide Removal, Ecosystem Services, and Sustainable Livelihoods",
-   "headline": "Payments for ecosystem services in carbon farming reviewed",
+   "id": "W7214007760",
+   "title": "Examining the flow of cultural ecosystem services in Asia: insights from China’s meta-coupled relationships",
+   "headline": "Mapping cultural ecosystem service flows across Asia",
    "bullets": [
-    "Reviewed payment arrangements for carbon farming and conservation programs.",
-    "Found reduced land-cover loss in Mexico and higher crop yields in Tanzania.",
-    "Shows carbon benefits need baselines and livelihoods depend on net gains."
+    "Used MaxEnt, breakpoint models, and POI data to study cultural ecosystem service flows.",
+    "Found distinct spatial patterns and drivers for cultural service flows at three scales.",
+    "Highlights how multi-scale cultural exchanges impact regional environmental sustainability."
    ],
    "plain": {
-    "question": "How do payments to landholders affect carbon, nature, and livelihoods?",
-    "method": "A narrative review of past studies on payment programs.",
-    "finding": "Programs reduced land loss in Mexico and helped crop yields in Tanzania.",
-    "why": "helps us see if paying people protects nature and helps farmers."
+    "question": "How do non-material benefits from nature move across different geographic scales?",
+    "method": "The authors used computer models and big data points to track cultural benefits.",
+    "finding": "Flows of cultural benefits vary greatly depending on whether you look locally, regionally, or globally.",
+    "why": "This helps leaders make better policies for regional environmental sustainability."
    },
    "full": {
-    "explainer": "This paper looks at how paying landholders money can help protect nature, fight climate change, and improve livelihoods. The authors review different payment programs. For example, in Mexico, payments for protecting forests helped reduce expected land loss by up to 51 percent, though the drop in poverty was very small. In Tanzania, paying people to protect watersheds led to better crop yields and new jobs. However, the studies often did not measure the actual soil carbon stored. The paper explains that to truly know if a program helps the climate, researchers need a clear baseline, must check how long carbon stays stored, and must account for other greenhouse gases like methane. For farmers, whether these programs help their livelihoods depends on what money they have left after paying the costs to join and follow the rules.",
+    "explainer": "As the world becomes more connected through trade and city growth, the non-material benefits people get from nature—such as beauty, recreation, and education—are also moving across different areas. This study looks at how these cultural benefits flow across three different geographic levels: inside China, between China and nearby countries, and between China and far-away countries. Using hundreds of thousands of data points and environmental factors like population density, the researchers mapped these flows. They found that different types of cultural benefits cluster in different places depending on the scale. For instance, aesthetic benefits concentrate in certain parts of China domestically, while long-distance flows reach places like West Asia and Eastern Europe. These patterns show how cultural ties and economic cooperation shape our connection to the environment. The findings suggest that leaders must consider these wide-ranging interactions when making environmental policies.",
     "caveats": [
-     "Soil carbon changes were not quantified in the discussed Mexico and Tanzania evaluations.",
-     "The abstract does not provide primary data collection, as it is a narrative review."
+     "The study relies on points of interest data and models without direct behavioral observations.",
+     "Specific causal mechanisms between environmental factors and cultural flows are not stated beyond driving weights."
     ],
     "jargon": [
      {
-      "term": "Payments for ecosystem services (PES)",
-      "definition": "Compensating landholders for providing ecosystem services or doing agreed management practices."
+      "term": "cultural ecosystem services",
+      "definition": "Non-material benefits people obtain from ecosystems, such as recreation, aesthetic inspiration, and spiritual enrichment."
      },
      {
-      "term": "Carbon farming",
-      "definition": "Farming practices intended to store carbon in soils or plants to help lower carbon dioxide."
+      "term": "meta-coupled relationships",
+      "definition": "Interactions and connections between human and natural systems that happen across different places and scales."
      },
      {
-      "term": "Baseline",
-      "definition": "A starting reference point used to compare conditions and measure future changes."
+      "term": "MaxEnt model",
+      "definition": "A computer method used for modeling species or attribute distributions based on maximum entropy."
      }
     ],
-    "fit": "Connects to assessing environmental programs, livelihood outcomes, and land-cover change evaluation methods in the Global South."
+    "fit": "Connects to multi-scale ecosystem service flows, spatial modeling, and regional environmental planning, though focused on Asia rather than cities."
    },
    "thesis": {
-    "why": "It shows how environmental incentives affect land-cover and human livelihoods, offering context for evaluating ecosystem service programs in the Global South.",
-    "action": "Check how the review defines baselines and handles net livelihood benefits after adoption costs.",
+    "why": "It models ecosystem service flows across multiple scales, which relates broadly to spatial service delivery, but lacks urban or Kabul context.",
+    "action": "Check how they mapped service flows to see if their spatial scaling methods apply to urban studies.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Are the reported livelihood and land-cover benefits directly caused by the payments or other factors?",
-    "evidence": "The abstract cites reductions in land-cover loss in Mexico and employment in Tanzania but notes carbon storage was not quantified.",
-    "limit": "We cannot establish whether these programs would work in urban, semi-arid, or conflict-affected contexts like Kabul.",
-    "check": "Verify how the full paper accounts for confounding variables when assessing poverty and land-cover changes."
+    "question": "Can global-scale models of cultural service flows inform local urban planning in data-scarce settings?",
+    "evidence": "The study analyzes cultural ecosystem service flows across domestic, neighboring, and distant scales using points of interest and environmental factors.",
+    "limit": "The abstract does not show how macro-scale cultural flows apply to micro-scale urban environments or conflict-affected cities.",
+    "check": "Verify if the multi-scale framework can be scaled down to city levels or if it only works for macro-regions."
    },
-   "relevance": 3,
+   "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.56093/aaz.v65i4.175559",
-    "doi": "https://doi.org/10.56093/aaz.v65i4.175559",
-    "venue": "Annals of Arid Zone",
-    "date": "2026-12-28",
+    "url": "https://doi.org/10.1057/s41599-026-09109-4",
+    "doi": "https://doi.org/10.1057/s41599-026-09109-4",
+    "venue": "Humanities and Social Sciences Communications",
+    "date": "2026-12-30",
     "authors": [
-     "Arif Yumkhaibam",
-     "Sahid MM",
-     "Govindaraj Kamalam Dinesh",
-     "Nath Karthika",
-     "Parvathy Suresh",
-     "Punabati Heisnam"
+     "Chang You",
+     "Wenshu Liu",
+     "Luo Guo",
+     "Chen‐Chieh Feng"
     ],
-    "n_authors": 13,
+    "n_authors": 4,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7254298411",
-   "title": "Assessment and vulnerability mapping of forest aridity in Somogy county, southwest Hungary",
-   "headline": "Forest aridity and drought vulnerability mapped in Hungary",
+   "id": "W7254890335",
+   "title": "Radical Urbanism/Architecture Imagination via Radical Sociological Imagination",
+   "headline": "Radical imaginations shape urban spaces against capitalism.",
    "bullets": [
-    "Combined meteorological, field, soil, and topographic data with GIS for drought vulnerability",
-    "Found vulnerability maps work best as exploratory tools rather than validated predictions",
-    "Helps evaluate environmental planning methods and spatial vulnerability models"
+    "Used a hybrid method with maps, data, and literature across twenty cities.",
+    "Found that urban actors resist state violence and global capital through solidarity.",
+    "Shows urban planning must integrate radical sociological imagination for democracy."
    ],
    "plain": {
-    "question": "How can we measure drought vulnerability in forests using different data types?",
-    "method": "Used maps, weather records, soil tests, and computer models in Hungarian forests.",
-    "finding": "Soil moisture dropped sharply in some areas, and standard vulnerability maps varied greatly.",
-    "why": "Helps us understand how forests suffer from drought and how to map risks safely."
+    "question": "How do marginalized people and social movements reshape urban spaces under pressure?",
+    "method": "Studied literature, visual maps of twenty cities, images, and statistics.",
+    "finding": "Urban spaces reflect social tensions, state violence, and resistance by communities.",
+    "why": "It shows urban planning needs democratic engagement and attention to race and history."
    },
    "full": {
-    "explainer": "Forests in Central Europe are facing more drought stress, but standard weather indexes may not fully capture soil moisture. This study looks at the aridity and drought vulnerability of forests in Somogy County, Hungary, from 2002 to 2024. Researchers combined weather, field, soil, and topographic data using Geographic Information Systems. They applied indexes like the Forest Aridity Index and measured soil moisture and tension in specific forest stands. Results showed severe drought conditions in certain soils based on hours below specific moisture thresholds. They also used six environmental indicators and an Analytical Hierarchy Process to map forest vulnerability. When comparing different vulnerability formulas, they found big differences in spatial distributions. Using thousands of forest compartments, they tested whether these vulnerability indexes improved predictions over a simple model based only on tree species and stand age. They found that integrated vulnerability formulas did not consistently improve predictions. Therefore, the authors suggest using the resulting maps only as exploratory regional screening tools rather than proven predictions of forest drought response.",
+    "explainer": "This paper looks at how urbanists, artists, community members, and migrants contest and reshape their spatial realities when faced with globalization and state violence. To study this, the author combines radical urbanism and architecture imagination with a radical sociological imagination, challenging dominant capitalist structures in cities. The research uses a mix of methods, including library sources, conceptual and geographic maps from twenty selected cities, urban images, and statistical data. It looks at how social movements influence spaces and how stakeholders interact with power, keeping in mind racial, gender, and historical contexts. The discussion reveals that urban landscapes reflect social tensions and historical struggles rather than just economic frameworks. For example, Lisbon shows a contrast between gentrification and community solidarity. The study concludes that true urban transformation requires combining these radical imaginations with democratic engagement in planning, though the abstract cuts off before finishing its final thought.",
     "caveats": [
-     "Vulnerability formulations did not consistently improve predictive performance over the species-and-age reference model",
-     "Maps are proposed as exploratory regional screening tools rather than validated predictions"
+     "The abstract cuts off mid-sentence at the very end.",
+     "Not stated how the twenty cities were specifically chosen."
     ],
     "jargon": [
      {
-      "term": "Matric potential",
-      "definition": "A measure of how tightly water is held by soil particles, important for knowing if plants can drink."
+      "term": "Radical Urbanism",
+      "definition": "An approach to shaping cities that challenges dominant capitalist structures and power."
      },
      {
-      "term": "Analytical Hierarchy Process",
-      "definition": "A structured technique for organizing and analyzing complex decisions using math and psychology."
+      "term": "Slow Violence",
+      "definition": "Violence that occurs gradually and out of sight, such as infrastructure neglect."
      },
      {
-      "term": "Ordinal regression",
-      "definition": "A statistical analysis method used for predicting ranked or ordered categorical outcomes."
+      "term": "Gentrificaton",
+      "definition": "The process where wealthier people move into a poorer area, altering the character."
      }
     ],
-    "fit": "Demonstrates spatial modeling, index formulation, and validation challenges relevant to spatial planning and ecosystem services."
+    "fit": "It provides broader social, political, and historical context on urban environments, power structures, and community resistance in cities."
    },
    "thesis": {
-    "why": "Shows the challenges of validating spatial vulnerability models and using maps as screening tools rather than proven predictions.",
-    "action": "Check how they handled spatial cross-validation and standardized vulnerability formulations.",
-    "relationship": "method"
+    "why": "It helps connect physical urban land-cover changes to underlying social tensions, state violence, and community resistance in diverse urban contexts.",
+    "action": "Check if the paper discusses environmental planning or green spaces alongside social movements.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "Why did the integrated vulnerability formulas fail to outperform a simple species-and-age reference model?",
-    "evidence": "The abstract states that vulnerability indices were evaluated using 7,373 forest compartments and neither formulation consistently improved predictive performance over the reference model.",
-    "limit": "The abstract does not state the exact mechanics or variable weightings causing the poor predictive improvement.",
-    "check": "Verify how the analytical hierarchy process weights were applied and why spatial cross-validation lowered predictive gains."
+    "question": "How do social resistance and historical power structures specifically alter physical urban forms and ecosystems?",
+    "evidence": "The abstract states that the urban landscape reflects social tensions and struggles, and highlights community resistance against developments.",
+    "limit": "The abstract does not provide measurable data or specific causal links between social movements and environmental outcomes.",
+    "check": "Verify whether the twenty selected cities include any semi-arid, data-scarce, or Global South settings relevant to Kabul."
    },
    "relevance": 2,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.1016/j.soisec.2026.100264",
-    "doi": "https://doi.org/10.1016/j.soisec.2026.100264",
-    "venue": "Soil Security",
-    "date": "2026-12-25",
+    "url": "https://doi.org/10.48619/uxuc.v8i2.a1564",
+    "doi": "https://doi.org/10.48619/uxuc.v8i2.a1564",
+    "venue": "UXUC - User Experience and Urban Creativity",
+    "date": "2026-12-27",
     "authors": [
-     "Nelson Ugwonoh",
-     "Parisa Maleknia",
-     "Zana Fattah Ali",
-     "István Geresdi",
-     "Szabolcs Czigány"
+     "Pedro Andrade"
     ],
-    "n_authors": 5,
+    "n_authors": 1,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7254872834",
+   "title": "Hydroclimatic Conditions and Vegetation Dynamics across China’s Seven Hydroclimatic Zones: Accounting for Highway Disturbance",
+   "headline": "Climate and highways shape plant health across China",
+   "bullets": [
+    "Used satellite and weather data to study plants across seven zones",
+    "Found climate had a bigger positive link to plants than highways did",
+    "Shows regional differences matter for ecological planning and management"
+   ],
+   "plain": {
+    "question": "How do weather and nearby roads affect plant growth across different regions of China?",
+    "method": "Researchers used satellite data and weather records from 2014 to 2024 to study plant health.",
+    "finding": "Weather conditions affect plants more strongly than highways, but the impacts vary by region.",
+    "why": "This helps experts understand how different environments respond to human and climate pressures."
+   },
+   "full": {
+    "explainer": "This paper looks at how plant health, measured by satellite data, relates to weather and highway disturbances across China and its seven different hydroclimatic zones between 2014 and 2024. The authors combined temperature, rainfall, and evaporation into a climate index, and measured highway disturbance using special vector datasets. They used statistical models to separate how much of the plant patterns were driven by climate, how much by roads, and what remained as residual trends. Nationally, climate had a much stronger positive link to plant health than highways. However, the effects of both climate and roads changed drastically depending on the specific hydroclimatic zone. For example, highway impacts were positive in some dry zones but negative in others. The authors note that while these findings help us understand regional plant dynamics, the short eleven-year data record means we cannot use this work to prove long-term climate change trends or predict future plant paths.",
+    "caveats": [
+     "Estimates from 11 annual observations remain exploratory",
+     "Pooled associations and short record do not establish long-term climate-change attribution",
+     "Cannot establish future vegetation trajectories"
+    ],
+    "jargon": [
+     {
+      "term": "NDVI",
+      "definition": "Normalized difference vegetation index, a satellite measure used to estimate plant health or greenness."
+     },
+     {
+      "term": "Hydroclimatic zones",
+      "definition": "Regions grouped by similar water availability and energy or temperature conditions."
+     },
+     {
+      "term": "Hurst exponent",
+      "definition": "A statistical measure used to evaluate the long-term memory or persistence of time-series data."
+     },
+     {
+      "term": "Sen's slope",
+      "definition": "A statistical method used to calculate the linear rate of change over time."
+     }
+    ],
+    "fit": "Demonstrates regional vegetation analysis, environmental disturbance indexing, and spatial modeling relevant to broad ecological planning."
+   },
+   "thesis": {
+    "why": "It shows how to model human infrastructure and climate impacts on vegetation, matching spatial statistical modeling interests.",
+    "action": "Check how they scaled the highway disturbance index across pixels.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Can short-term statistical associations between highways and vegetation really capture true ecological disturbance?",
+    "evidence": "The abstract relies on 11 annual observations and additive ordinary least squares models to derive highway-related components.",
+    "limit": "The study cannot establish long-term climate-change attribution or future trajectories from this short window.",
+    "check": "Verify whether the statistical models adequately controlled for confounding regional variables beyond climate and roads."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.21203/rs.3.rs-11662856/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-11662856/v1",
+    "venue": "Research Square",
+    "date": "2026-12-28",
+    "authors": [
+     "Zeran Song",
+     "Jing Zhao",
+     "Shegang Shao",
+     "Qiulei Ji",
+     "Zhenwei Li",
+     "Zhaoming Wang"
+    ],
+    "n_authors": 8,
     "open_access": true,
     "basis": "abstract"
    }
   }
  ],
- "more": [
-  {
-   "title": "Ecosystem Services and Climate Pressures in A Semi-Arid Environment: Perceptions of the Populations of the…",
-   "url": "https://doi.org/10.51584/ijrias.2026.11120124",
-   "venue": "International Journal of Research and Innovation in Applied Science",
-   "date": "2026-12-28"
-  }
- ]
+ "more": []
 }

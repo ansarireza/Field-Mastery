@@ -189,6 +189,72 @@
   }
  },
  {
+  "id": "W7214007760",
+  "title": "Examining the flow of cultural ecosystem services in Asia: insights from China’s meta-coupled relationships",
+  "headline": "Mapping cultural ecosystem service flows across Asia",
+  "bullets": [
+   "Used MaxEnt, breakpoint models, and POI data to study cultural ecosystem service flows.",
+   "Found distinct spatial patterns and drivers for cultural service flows at three scales.",
+   "Highlights how multi-scale cultural exchanges impact regional environmental sustainability."
+  ],
+  "plain": {
+   "question": "How do non-material benefits from nature move across different geographic scales?",
+   "method": "The authors used computer models and big data points to track cultural benefits.",
+   "finding": "Flows of cultural benefits vary greatly depending on whether you look locally, regionally, or globally.",
+   "why": "This helps leaders make better policies for regional environmental sustainability."
+  },
+  "full": {
+   "explainer": "As the world becomes more connected through trade and city growth, the non-material benefits people get from nature—such as beauty, recreation, and education—are also moving across different areas. This study looks at how these cultural benefits flow across three different geographic levels: inside China, between China and nearby countries, and between China and far-away countries. Using hundreds of thousands of data points and environmental factors like population density, the researchers mapped these flows. They found that different types of cultural benefits cluster in different places depending on the scale. For instance, aesthetic benefits concentrate in certain parts of China domestically, while long-distance flows reach places like West Asia and Eastern Europe. These patterns show how cultural ties and economic cooperation shape our connection to the environment. The findings suggest that leaders must consider these wide-ranging interactions when making environmental policies.",
+   "caveats": [
+    "The study relies on points of interest data and models without direct behavioral observations.",
+    "Specific causal mechanisms between environmental factors and cultural flows are not stated beyond driving weights."
+   ],
+   "jargon": [
+    {
+     "term": "cultural ecosystem services",
+     "definition": "Non-material benefits people obtain from ecosystems, such as recreation, aesthetic inspiration, and spiritual enrichment."
+    },
+    {
+     "term": "meta-coupled relationships",
+     "definition": "Interactions and connections between human and natural systems that happen across different places and scales."
+    },
+    {
+     "term": "MaxEnt model",
+     "definition": "A computer method used for modeling species or attribute distributions based on maximum entropy."
+    }
+   ],
+   "fit": "Connects to multi-scale ecosystem service flows, spatial modeling, and regional environmental planning, though focused on Asia rather than cities."
+  },
+  "thesis": {
+   "why": "It models ecosystem service flows across multiple scales, which relates broadly to spatial service delivery, but lacks urban or Kabul context.",
+   "action": "Check how they mapped service flows to see if their spatial scaling methods apply to urban studies.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can global-scale models of cultural service flows inform local urban planning in data-scarce settings?",
+   "evidence": "The study analyzes cultural ecosystem service flows across domestic, neighboring, and distant scales using points of interest and environmental factors.",
+   "limit": "The abstract does not show how macro-scale cultural flows apply to micro-scale urban environments or conflict-affected cities.",
+   "check": "Verify if the multi-scale framework can be scaled down to city levels or if it only works for macro-regions."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1057/s41599-026-09109-4",
+   "doi": "https://doi.org/10.1057/s41599-026-09109-4",
+   "venue": "Humanities and Social Sciences Communications",
+   "date": "2026-12-30",
+   "authors": [
+    "Chang You",
+    "Wenshu Liu",
+    "Luo Guo",
+    "Chen‐Chieh Feng"
+   ],
+   "n_authors": 4,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7254911822",
   "title": "Spatial multifunctionality of urban ecosystem services in a rapidly expanding West African city (Kpalimé): integrating fuzzy entropy weighting and InVEST modeling",
   "headline": "Urbanization reduces ecosystem services in Kpalimé, Togo",
@@ -402,6 +468,208 @@
   }
  },
  {
+  "id": "W7254873811",
+  "title": "Urban Growth Land Surface Temperature and Thermal Comfort Dynamics in a Semi-Arid African City Using Evidence from Greater Francistown Botswana",
+  "headline": "Urban growth raises temperatures in a semi-arid city",
+  "bullets": [
+   "Used satellite data from 2014-2023 to track land use, temperatures, and thermal comfort.",
+   "Found built-up areas doubled and vegetation dropped, raising maximum surface temperatures.",
+   "Shows unmitigated urban expansion degrades local thermal environments in dry cities."
+  ],
+  "plain": {
+   "question": "How does fast city growth change land cover and surface temperatures in a dry African city?",
+   "method": "The researchers used satellite images from 2014 to 2023 to map changes in buildings, plants, and heat.",
+   "finding": "More buildings and fewer plants led to higher surface temperatures and more heat stress.",
+   "why": "This helps cities plan better green spaces to fight rising heat in dry climates."
+  },
+  "full": {
+   "explainer": "This study looks at how fast city growth changes land surfaces and temperatures in Greater Francistown, Botswana, a dry African city. Between 2014 and 2023, the authors used satellite images to track shifts in land cover and heat. They found that built-up areas grew rapidly from about 28 percent to 59 percent, while plant cover dropped from 45 percent to about 33 percent. During this time, maximum surface temperatures rose, with the highest heat concentrated in areas with many buildings and bare land. Statistical checks showed that areas with more plants had lower temperatures, while high-temperature stress matched dense urban zones. Although over half the city kept comfortable conditions, unchecked urban spread clearly worsened local heat. The paper suggests that satellite tracking can help guide climate-smart planning and green infrastructure in similar dry secondary cities.",
+   "caveats": [
+    "The study focuses on Greater Francistown, Botswana, so results may vary in other regions.",
+    "It relies on satellite thermal data and indices rather than direct on-the-ground human comfort surveys.",
+    "Not stated whether informal settlements or hillside morphologies were specifically analyzed."
+   ],
+   "jargon": [
+    {
+     "term": "Land Surface Temperature",
+     "definition": "The radiative skin temperature of the ground measured by satellite sensors."
+    },
+    {
+     "term": "Normalized Difference Vegetation Index",
+     "definition": "A satellite-based indicator used to measure the density of green vegetation on the land."
+    },
+    {
+     "term": "Urban Thermal Field Variance Index",
+     "definition": "An index used to evaluate and grade urban thermal ecological quality and heat stress."
+    },
+    {
+     "term": "Random Forest classification",
+     "definition": "A computer-based machine learning method used to classify satellite images into land types."
+    }
+   ],
+   "fit": "Connects to urban cooling and heat mitigation, land-cover change, and environmental planning in semi-arid Global South cities."
+  },
+  "thesis": {
+   "why": "It models urban cooling and heat mitigation using remote sensing in a semi-arid Global South city, directly matching the student's methodological and contextual interests.",
+   "action": "Check how the authors mapped thermal comfort and validated their land-cover change accuracy.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does surface temperature fully capture actual human thermal comfort and outdoor heat stress?",
+   "evidence": "The abstract measures Land Surface Temperature and the Urban Thermal Field Variance Index to infer thermal comfort and stress.",
+   "limit": "The abstract does not establish direct links between surface temperatures and actual human physiological thermal comfort or microclimate exposure.",
+   "check": "Verify if ground-based weather data or human comfort indices were used to validate the satellite thermal findings."
+  },
+  "relevance": 5,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.21203/rs.3.rs-11911533/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11911533/v1",
+   "venue": "Research Square",
+   "date": "2026-12-28",
+   "authors": [
+    "Bongayi Kudoma"
+   ],
+   "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254902039",
+  "title": "Climate change impacts on urban water security in South Africa: a structured review",
+  "headline": "Climate change worsens South Africa's urban water crisis",
+  "bullets": [
+   "Reviewed 46 publications from 2010 to 2026 on South African urban water security",
+   "Found drought and flooding are key crises, identifying five major research gaps",
+   "Proposes a new conceptual framework combining nature-based solutions and smart tech"
+  ],
+  "plain": {
+   "question": "How does climate change affect urban water security in South Africa?",
+   "method": "A structured literature review examining 46 selected publications.",
+   "finding": "Climate change worsens water shortages through severe droughts and floods.",
+   "why": "It shows cities need integrated solutions to manage water risks safely."
+  },
+  "full": {
+   "explainer": "This paper looks at how climate change is changing water availability in dry regions, focusing closely on South Africa. The authors used a structured method, following specific guidelines, to review 46 publications released between 2010 and 2026. This group of studies included 19 core studies on South African cities, 22 supporting water-climate studies, and 5 wider regional or global papers. The review highlights that drought and flooding are the main climate crises facing cities. It also points out five major gaps in current research: a lack of long-term data, fragmented and reactive planning, weak modelling integration, poor infrastructure and governance, and unclear paths for new technologies. To fix these issues, the study stresses the need for joined-up, interdisciplinary solutions. It introduces a new framework that brings together climate-resilient infrastructure, smart technology, water-sensitive urban design, nature-based solutions, and digital climate tools to help cities adapt.",
+   "caveats": [
+    "Based only on a literature review of 46 existing publications, not new primary data collection.",
+    "Not stated whether findings apply directly outside South Africa's specific regional context."
+   ],
+   "jargon": [
+    {
+     "term": "PRISMA-informed",
+     "definition": "Following a standard set of steps for transparently reporting a literature review."
+    },
+    {
+     "term": "Hydrological variability",
+     "definition": "Changes or fluctuations in water movement, supply, and availability over time."
+    }
+   ],
+   "fit": "Connects by exploring climate impacts on urban water security, governance gaps, and nature-based solutions in a Global South arid context."
+  },
+  "thesis": {
+   "why": "It explores water security, governance, and nature-based solutions in a semi-arid Global South setting, providing contextual insights for comparative urban analysis.",
+   "action": "Check how the review structures its governance and infrastructure findings to compare with your own study areas.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do the reviewed papers distinguish between actual water delivery failures and modeling uncertainties?",
+   "evidence": "The abstract mentions modelling studies and infrastructure inefficiencies but does not detail how individual papers separate model errors from real supply problems.",
+   "limit": "The abstract does not provide empirical data or specific methodological details used in the 46 reviewed papers.",
+   "check": "Verify how the study assesses the quality and methods of the 19 core South African urban water security papers."
+  },
+  "relevance": 4,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.63212/ijds26042102",
+   "doi": "https://doi.org/10.63212/ijds26042102",
+   "venue": "International Journal of Development and Sustainability",
+   "date": "2026-12-28",
+   "authors": [
+    "Abiola Oyetunde Oyerinde",
+    "Jacques Snyman",
+    "Mpho Muloiwa"
+   ],
+   "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254872834",
+  "title": "Hydroclimatic Conditions and Vegetation Dynamics across China’s Seven Hydroclimatic Zones: Accounting for Highway Disturbance",
+  "headline": "Climate and highways shape plant health across China",
+  "bullets": [
+   "Used satellite and weather data to study plants across seven zones",
+   "Found climate had a bigger positive link to plants than highways did",
+   "Shows regional differences matter for ecological planning and management"
+  ],
+  "plain": {
+   "question": "How do weather and nearby roads affect plant growth across different regions of China?",
+   "method": "Researchers used satellite data and weather records from 2014 to 2024 to study plant health.",
+   "finding": "Weather conditions affect plants more strongly than highways, but the impacts vary by region.",
+   "why": "This helps experts understand how different environments respond to human and climate pressures."
+  },
+  "full": {
+   "explainer": "This paper looks at how plant health, measured by satellite data, relates to weather and highway disturbances across China and its seven different hydroclimatic zones between 2014 and 2024. The authors combined temperature, rainfall, and evaporation into a climate index, and measured highway disturbance using special vector datasets. They used statistical models to separate how much of the plant patterns were driven by climate, how much by roads, and what remained as residual trends. Nationally, climate had a much stronger positive link to plant health than highways. However, the effects of both climate and roads changed drastically depending on the specific hydroclimatic zone. For example, highway impacts were positive in some dry zones but negative in others. The authors note that while these findings help us understand regional plant dynamics, the short eleven-year data record means we cannot use this work to prove long-term climate change trends or predict future plant paths.",
+   "caveats": [
+    "Estimates from 11 annual observations remain exploratory",
+    "Pooled associations and short record do not establish long-term climate-change attribution",
+    "Cannot establish future vegetation trajectories"
+   ],
+   "jargon": [
+    {
+     "term": "NDVI",
+     "definition": "Normalized difference vegetation index, a satellite measure used to estimate plant health or greenness."
+    },
+    {
+     "term": "Hydroclimatic zones",
+     "definition": "Regions grouped by similar water availability and energy or temperature conditions."
+    },
+    {
+     "term": "Hurst exponent",
+     "definition": "A statistical measure used to evaluate the long-term memory or persistence of time-series data."
+    },
+    {
+     "term": "Sen's slope",
+     "definition": "A statistical method used to calculate the linear rate of change over time."
+    }
+   ],
+   "fit": "Demonstrates regional vegetation analysis, environmental disturbance indexing, and spatial modeling relevant to broad ecological planning."
+  },
+  "thesis": {
+   "why": "It shows how to model human infrastructure and climate impacts on vegetation, matching spatial statistical modeling interests.",
+   "action": "Check how they scaled the highway disturbance index across pixels.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can short-term statistical associations between highways and vegetation really capture true ecological disturbance?",
+   "evidence": "The abstract relies on 11 annual observations and additive ordinary least squares models to derive highway-related components.",
+   "limit": "The study cannot establish long-term climate-change attribution or future trajectories from this short window.",
+   "check": "Verify whether the statistical models adequately controlled for confounding regional variables beyond climate and roads."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.21203/rs.3.rs-11662856/v1",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11662856/v1",
+   "venue": "Research Square",
+   "date": "2026-12-28",
+   "authors": [
+    "Zeran Song",
+    "Jing Zhao",
+    "Shegang Shao",
+    "Qiulei Ji",
+    "Zhenwei Li",
+    "Zhaoming Wang"
+   ],
+   "n_authors": 8,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7254844358",
   "title": "Modeling approaches for sustainable groundwater management in arid and semi-arid regions: lessons for policy and decision-making in Iran",
   "headline": "Review of groundwater models in arid regions",
@@ -463,6 +731,69 @@
     "Yaser Mohammadi"
    ],
    "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254890335",
+  "title": "Radical Urbanism/Architecture Imagination via Radical Sociological Imagination",
+  "headline": "Radical imaginations shape urban spaces against capitalism.",
+  "bullets": [
+   "Used a hybrid method with maps, data, and literature across twenty cities.",
+   "Found that urban actors resist state violence and global capital through solidarity.",
+   "Shows urban planning must integrate radical sociological imagination for democracy."
+  ],
+  "plain": {
+   "question": "How do marginalized people and social movements reshape urban spaces under pressure?",
+   "method": "Studied literature, visual maps of twenty cities, images, and statistics.",
+   "finding": "Urban spaces reflect social tensions, state violence, and resistance by communities.",
+   "why": "It shows urban planning needs democratic engagement and attention to race and history."
+  },
+  "full": {
+   "explainer": "This paper looks at how urbanists, artists, community members, and migrants contest and reshape their spatial realities when faced with globalization and state violence. To study this, the author combines radical urbanism and architecture imagination with a radical sociological imagination, challenging dominant capitalist structures in cities. The research uses a mix of methods, including library sources, conceptual and geographic maps from twenty selected cities, urban images, and statistical data. It looks at how social movements influence spaces and how stakeholders interact with power, keeping in mind racial, gender, and historical contexts. The discussion reveals that urban landscapes reflect social tensions and historical struggles rather than just economic frameworks. For example, Lisbon shows a contrast between gentrification and community solidarity. The study concludes that true urban transformation requires combining these radical imaginations with democratic engagement in planning, though the abstract cuts off before finishing its final thought.",
+   "caveats": [
+    "The abstract cuts off mid-sentence at the very end.",
+    "Not stated how the twenty cities were specifically chosen."
+   ],
+   "jargon": [
+    {
+     "term": "Radical Urbanism",
+     "definition": "An approach to shaping cities that challenges dominant capitalist structures and power."
+    },
+    {
+     "term": "Slow Violence",
+     "definition": "Violence that occurs gradually and out of sight, such as infrastructure neglect."
+    },
+    {
+     "term": "Gentrificaton",
+     "definition": "The process where wealthier people move into a poorer area, altering the character."
+    }
+   ],
+   "fit": "It provides broader social, political, and historical context on urban environments, power structures, and community resistance in cities."
+  },
+  "thesis": {
+   "why": "It helps connect physical urban land-cover changes to underlying social tensions, state violence, and community resistance in diverse urban contexts.",
+   "action": "Check if the paper discusses environmental planning or green spaces alongside social movements.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do social resistance and historical power structures specifically alter physical urban forms and ecosystems?",
+   "evidence": "The abstract states that the urban landscape reflects social tensions and struggles, and highlights community resistance against developments.",
+   "limit": "The abstract does not provide measurable data or specific causal links between social movements and environmental outcomes.",
+   "check": "Verify whether the twenty selected cities include any semi-arid, data-scarce, or Global South settings relevant to Kabul."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.48619/uxuc.v8i2.a1564",
+   "doi": "https://doi.org/10.48619/uxuc.v8i2.a1564",
+   "venue": "UXUC - User Experience and Urban Creativity",
+   "date": "2026-12-27",
+   "authors": [
+    "Pedro Andrade"
+   ],
+   "n_authors": 1,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1257,6 +1588,74 @@
   }
  },
  {
+  "id": "W7166576737",
+  "title": "Essential Forest Mitigation Indicators to support management decisions for climate-resilient forest ecosystems",
+  "headline": "21 Essential Forest Mitigation Indicators selected for Europe",
+  "bullets": [
+   "Co-selected 21 indicators from 130 using expert screening and surveys.",
+   "Found carbon stored, wood removals, and stand density act as central links.",
+   "Aids decision-making and trade-off analysis in climate-smart management."
+  ],
+  "plain": {
+   "question": "How can we pick the best forest indicators to help managers make climate-smart decisions?",
+   "method": "Experts screened 130 indicators down to 21, creating standard fact sheets and open-source software tools.",
+   "finding": "Carbon storage, wood removal, and tree density are key links connecting production and climate rules.",
+   "why": "It helps leaders choose management options and track climate goals using clear, shared data."
+  },
+  "full": {
+   "explainer": "Managing forests to fight climate change requires good information, but having too many different measures can confuse decision-makers. To solve this, researchers working on a European project created a focused set of 21 Essential Forest Mitigation Indicators. They started with 130 possible measures and used expert reviews and surveys to narrow them down based on how well they show climate mitigation, respond to forest management, and use available data. The final 21 indicators cover not just carbon storage, but also forest health, climate adaptability, biodiversity structures, and regional climate regulation like soil moisture. The team linked these indicators using pan-European datasets, satellite data, and computer models. A network analysis revealed that carbon stored, wood removals, and stand density are the most important central points linking different forest functions together. These indicators are put into a decision support system so managers can weigh different options and trade-offs, helping improve environmental planning and policy reporting across scales.",
+   "caveats": [
+    "The study focuses specifically on Europe and European data sources.",
+    "Not stated whether these indicators work directly for urban settings or semi-arid environments like Kabul."
+   ],
+   "jargon": [
+    {
+     "term": "Essential Forest Mitigation Indicators",
+     "definition": "A prioritized set of metrics used to monitor and manage forests for climate change mitigation."
+    },
+    {
+     "term": "Ecosystem Services",
+     "definition": "The benefits that people freely gain from healthy natural environments and ecosystems."
+    },
+    {
+     "term": "Decision Support System",
+     "definition": "A computer-based software tool that helps decision-makers choose between management alternatives."
+    }
+   ],
+   "fit": "Demonstrates how to streamline indicator selection, standardize metrics, and build decision support systems for environmental planning."
+  },
+  "thesis": {
+   "why": "It provides a framework for selecting and standardizing indicators and balancing trade-offs, which relates to handling multiple ecosystem services in planning.",
+   "action": "Check how they handled indicator weighting and trade-off analysis for potential use in spatial planning scenarios.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can European forest indicator systems be transferred to data-scarce, semi-arid, or urban contexts in the Global South?",
+   "evidence": "The study builds a pan-European data backbone using advanced satellite products and regional models for European forests.",
+   "limit": "The abstract does not show how these indicators or methods perform in data-scarce, mountainous, or urban environments.",
+   "check": "Verify if the data requirements and methods rely on infrastructure unavailable in the Global South."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+  "source": {
+   "url": "https://doi.org/10.1016/j.indic.2026.101695",
+   "doi": "https://doi.org/10.1016/j.indic.2026.101695",
+   "venue": "Environmental and Sustainability Indicators",
+   "date": "2026-12-25",
+   "authors": [
+    "Stefanie Linser",
+    "Vlad-Alexandru Amihăesei",
+    "Jasdeep Singh Anand",
+    "Eglė Baltranaitė",
+    "Rocío Barrio Guilló",
+    "Alessio Collalti"
+   ],
+   "n_authors": 29,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7254262876",
   "title": "Beyond mine boundaries: Linking mining-associated ecological influence and ecosystem service responses to scenario-based restoration management",
   "headline": "Mining impacts and restoration scenarios studied",
@@ -1648,6 +2047,74 @@
     "Anita Zarina"
    ],
    "n_authors": 3,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254170749",
+  "title": "Assessment of native species potential for forest landscape restoration through local ecological knowledge in the Irodo watershed, DIANA region – Madagascar",
+  "headline": "Native tree restoration potential assessed via local knowledge",
+  "bullets": [
+   "Used local knowledge to identify and assess native tree species for restoration.",
+   "Found seven native species with high restoration potential based on six attributes.",
+   "Bridges local and scientific knowledge to improve long-term restoration success."
+  ],
+  "plain": {
+   "question": "Can local people's knowledge help choose the best native trees to restore damaged land?",
+   "method": "Researchers talked with local communities to list trees, their uses, and traits.",
+   "finding": "They found seven tree types with very high potential to restore the landscape.",
+   "why": "Using local knowledge helps make restoration projects work better and last longer."
+  },
+  "full": {
+   "explainer": "Global efforts are trying to restore damaged landscapes to bring back nature and help people. In Madagascar, a country facing severe land damage and poverty, many restoration projects use non-native trees and ignore local people, which makes the projects less successful. This study wanted to see how local ecological knowledge can help choose the right native trees for restoration. The researchers talked to local communities and identified 94 species, documenting the benefits they provide. Together with the community, they picked 25 highly valued trees and tested them using six traits, like how fast they grow, how well they handle stress, and how much income they provide. The results showed that seven species have high restoration potential, fourteen have moderate potential, and four rank lower. Five of these species are already used in current projects, while the others are good candidates for future testing. This shows that combining local and scientific knowledge is a great way to make restoration successful.",
+   "caveats": [
+    "Not stated whether the long-term ecological survival of the seven high-potential species was measured in the field.",
+    "Not stated how quantitative scientific growth measurements compared against the local knowledge assessments."
+   ],
+   "jargon": [
+    {
+     "term": "Forest Landscape Restoration (FLR)",
+     "definition": "A process that aims to restore ecological functions while improving human well-being."
+    },
+    {
+     "term": "Local Ecological Knowledge (LEK)",
+     "definition": "The knowledge and insights held by local communities about their surrounding environment."
+    },
+    {
+     "term": "Multi-Criteria Analysis (MCA)",
+     "definition": "A decision-making tool used to evaluate options based on multiple different attributes."
+    }
+   ],
+   "fit": "Connects to environmental planning and community priorities by showing how local knowledge guides restoration and landscape planning."
+  },
+  "thesis": {
+   "why": "It shows how community values and local knowledge can be integrated into landscape planning, which is relevant for studying social-ecological systems and human benefits.",
+   "action": "Check how the study integrated qualitative community values with multi-criteria scoring.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How were the subjective community valuations validated against objective ecological outcomes?",
+   "evidence": "The abstract states that 25 species were jointly selected and assessed through a Multi-Criteria Analysis based on attributes like growth rate and stress tolerance.",
+   "limit": "The abstract does not establish whether the species with high restoration potential actually survived and improved ecological functions over time.",
+   "check": "Verify how growth rate and stress tolerance attributes were measured for the species."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.1016/j.tfp.2026.101631",
+   "doi": "https://doi.org/10.1016/j.tfp.2026.101631",
+   "venue": "Trees, Forests and People",
+   "date": "2026-12-24",
+   "authors": [
+    "Valentina Montaño-Hernández",
+    "Kossi Hounkpati",
+    "Hamy Raharinaivo",
+    "Harifidy Rakoto Ratsimba",
+    "Stefan Sieber",
+    "Carsten Schusser"
+   ],
+   "n_authors": 7,
    "open_access": true,
    "basis": "abstract"
   }
@@ -2326,6 +2793,76 @@
     "A. Radović"
    ],
    "n_authors": 7,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7254865686",
+  "title": "Methodological framework for community-based forest enterprises in the Amazonian andiroba value chain",
+  "headline": "Method framework for Amazon forest enterprises",
+  "bullets": [
+   "Reviewed literature and designed a case study protocol for the andiroba value chain.",
+   "Found a research gap for tropical non-timber products compared to temperate timber.",
+   "Guides fieldwork, fair tax policy, and cooperative strengthening."
+  ],
+  "plain": {
+   "question": "How do organizational capacities and rules shape local value capture in the Amazonian andiroba value chain?",
+   "method": "Used a scoping literature review followed by a qualitative multiple-case study protocol in specific regions.",
+   "finding": "Only one complete protocol existed for temperate timber, showing a clear gap for tropical non-timber products.",
+   "why": "It helps guide future fieldwork, fair tax policies, and the strengthening of cooperatives."
+  },
+  "full": {
+   "explainer": "This study creates a new method framework to see how organizational skills, upgrading mechanisms, and government rules affect local value capture for Community-Based Forest Enterprises in the Amazonian andiroba value chain. The researchers built their model using ideas like natural-resource-based views, common-pool resource governance, collective action, and bioeconomy perspectives. To do this, they carried out a scoping literature review across major databases and set up a qualitative multiple-case study protocol covering several locations, using Manaus as an urban market and governance node. They used careful sampling, data triangulation, and double-validated coding to ensure quality. Out of many initial records, very few full texts evaluated successfully, and they found only one complete protocol focusing on industrial timber in temperate forests. This proved there is a distinct research gap for tropical non-timber products. Ultimately, this framework helps guide future fieldwork, supports fair tax policies, and strengthens cooperatives while avoiding common biases.",
+   "caveats": [
+    "Only one complete protocol emerged from the literature review targeting temperate forests.",
+    "Not stated whether final field results or causal impacts on local livelihoods were measured."
+   ],
+   "jargon": [
+    {
+     "term": "Value chain",
+     "definition": "The full range of activities needed to bring a product from conception to its end use."
+    },
+    {
+     "term": "Scoping review",
+     "definition": "A type of literature review that maps out existing research activity on a specific topic."
+    },
+    {
+     "term": "Triangulation",
+     "definition": "Using multiple methods or data sources to check and strengthen research findings."
+    },
+    {
+     "term": "Bioeconomy",
+     "definition": "An economy centered on the sustainable production and conversion of biological resources."
+    }
+   ],
+   "fit": "Connects via value chains, resource governance, and qualitative multi-case methods, though its focus is Amazonian forests, not Kabul urban systems."
+  },
+  "thesis": {
+   "why": "It offers methodological parallels in resource governance and qualitative protocols, but deals with rural Amazonian forestry rather than urban ecosystem services in Kabul.",
+   "action": "Check if their scoping review or coding validation methods can inspire your own literature mapping or data quality checks.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Can a framework built for rural Amazonian forest enterprises genuinely inform urban environmental planning in semi-arid Kabul?",
+   "evidence": "The abstract focuses entirely on Amazonian andiroba value chains, community-based forest enterprises, and tropical non-timber forest products.",
+   "limit": "The abstract does not show how this forestry framework transfers to urban ecosystem services, formal/informal settlements, or arid environments.",
+   "check": "Verify if the paper discusses the transferability of its governance framework to non-forestry or urban settings before adopting its methods."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1126/science.aap8826",
+  "source": {
+   "url": "https://doi.org/10.54899/iij.v20i4.3215",
+   "doi": "https://doi.org/10.54899/iij.v20i4.3215",
+   "venue": "Interpersona An International Journal on Personal Relationships",
+   "date": "2026-12-23",
+   "authors": [
+    "Mydiane Monteiro e Silva",
+    "Sandro Breval Santiago",
+    "Karina Medeiros Pirangy de Souza",
+    "Alexandre Pirangy De Souza"
+   ],
+   "n_authors": 4,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3452,532 +3989,6 @@
     "Resham Bahadur Bist"
    ],
    "n_authors": 1,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253922882",
-  "title": "Participation to Performance: A Reliability-First Framework for Waste Governance in Informal Settlements, Gauteng, South Africa",
-  "headline": "Waste Governance in Gauteng Informal Settlements",
-  "bullets": [
-   "Surveyed 303 households and analyzed waste in two informal settlements.",
-   "Found organic waste made up over 54 percent of the total waste generated.",
-   "Highlights how poor infrastructure causes illegal dumping and dissatisfaction."
-  ],
-  "plain": {
-   "question": "How is solid waste managed in informal settlements in Gauteng, South Africa?",
-   "method": "Used household surveys, waste sorting, interviews, and field observations.",
-   "finding": "Over half of the waste is organic, and most residents are unhappy with cleanliness.",
-   "why": "It shows that bad infrastructure and local governments cause waste problems."
-  },
-  "full": {
-   "explainer": "This study looks at how solid waste is managed in two informal settlements in Gauteng, South Africa: Kya Sands and Mooiplaas. Often, people blame household habits for waste issues, but this paper checks the real institutional and spatial problems instead. The researchers used a mixed-method approach, completing 303 household surveys, checking waste types from 20 households over 29 days, interviewing eight stakeholders, and observing the field. They found that organic waste made up about 54.8% of waste in Kya Sands and 55.8% in Mooiplaas. Recyclable materials were around 14 to 15 percent, and non-recoverable materials made up about 30 percent. The average daily waste generation was about 0.30 kg per household, which totals thousands of tonnes per year for each settlement. Residents reported issues with waste bin placement, bad accessibility, and illegal dumping. Most people were unhappy with local cleanliness, but a large majority said they would support waste-reduction education programs.",
-   "caveats": [
-    "The abstract does not state the full details of the 9 percent education statistic due to text cutoff.",
-    "Not stated whether findings apply outside of Gauteng Province."
-   ],
-   "jargon": [
-    {
-     "term": "Informal settlements",
-     "definition": "Residential areas where housing has been built without official land rights or planning approval."
-    },
-    {
-     "term": "Municipal solid waste",
-     "definition": "Day-to-day items discarded by the public, managed by local government authorities."
-    },
-    {
-     "term": "Waste characterization",
-     "definition": "The process of identifying and sorting the different material types making up a waste stream."
-    }
-   ],
-   "fit": "Provides context on waste governance, infrastructure limits, and informal settlements in the Global South, relevant for urban planning."
-  },
-  "thesis": {
-   "why": "Provides empirical insights into informal settlements and environmental governance in the Global South, which connects broadly to urban planning challenges.",
-   "action": "Check how the study evaluates spatial governance factors alongside household behaviors.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do institutional and spatial factors directly cause environmental degradation in informal settlements?",
-   "evidence": "The abstract mentions that discussions usually focus on household behavior while institutional and spatial contexts should be considered, and notes issues with waste placement and illegal dumping.",
-   "limit": "The abstract does not establish a proven causal link between specific institutional failures and the exact scale of environmental damage.",
-   "check": "Verify how the full paper measures the link between institutional capacity and waste management outcomes."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.3390/urbansci10120750",
-   "doi": "https://doi.org/10.3390/urbansci10120750",
-   "venue": "Urban Science",
-   "date": "2026-12-21",
-   "authors": [
-    "Ethinah Sibanda",
-    "Oisaemi Uduagele Izevbekhai",
-    "Joshua N. Edokpayi"
-   ],
-   "n_authors": 3,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253856807",
-  "title": "Object-based multi-feature remote sensing for vegetation classification and spatial pattern mapping in the Horqin Sandy Land, northern China",
-  "headline": "Object-based mapping beats pixel methods in dry land",
-  "bullets": [
-   "Used object-based mapping with multi-features in sandy land",
-   "Achieved higher accuracy than pixel-based CART methods",
-   "Improves fine-scale monitoring in complex arid landscapes"
-  ],
-  "plain": {
-   "question": "How to map plants better in sandy, dry areas where standard methods fail?",
-   "method": "Used high-resolution images and grouped pixels into objects with extra features.",
-   "finding": "The new object-based method was more accurate than the traditional pixel method.",
-   "why": "It helps monitor vegetation more clearly in complex dry and sandy landscapes."
-  },
-  "full": {
-   "explainer": "Traditional mapping methods often mix up pixels and make mistakes in complex sandy areas because of bare sand and tricky terrain. To fix this, researchers tested a new approach in a semi-arid region in northern China called the Horqin Sandy Land. Instead of looking at single pixels, they grouped pixels into meaningful objects. They added extra details like color, texture, and special vegetation indices to help tell different plant communities apart. When they compared this new multi-feature method to a standard pixel-based method called CART, the new method worked much better. It reached a higher overall accuracy and a better Kappa score. The results also showed that plant patterns changed clearly across different land shapes. This proves that combining multiple dimensions of data helps map vegetation more accurately, which is very useful for monitoring delicate dry and semi-arid environments closely.",
-   "caveats": [
-    "Tested only in the Horqin Sandy Land in northern China",
-    "Not stated if this method works in urban environments",
-    "Not stated how it performs in data-scarce conflict settings"
-   ],
-   "jargon": [
-    {
-     "term": "Object-based classification",
-     "definition": "A mapping approach that groups pixels into objects before classifying them."
-    },
-    {
-     "term": "GLCM texture",
-     "definition": "A mathematical method used to measure patterns and spatial textures in images."
-    },
-    {
-     "term": "Pixel-based CART",
-     "definition": "A standard classification tree method that evaluates individual image pixels separately."
-    }
-   ],
-   "fit": "Demonstrates remote sensing methods and spatial pattern mapping relevant to semi-arid, complex landscapes, though not specifically urban."
-  },
-  "thesis": {
-   "why": "Provides a transferable remote sensing and classification method for handling complex, sparse vegetation in semi-arid environments.",
-   "action": "Check how they handled image segmentation parameters and feature selection.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does this object-based classification method transfer effectively to urban or built-up environments?",
-   "evidence": "The abstract explicitly tests the method in a rural, semi-arid desertified region (Horqin Sandy Land) using optical imagery and natural vegetation.",
-   "limit": "The abstract does not mention urban land-cover, buildings, informal settlements, or ecosystem services.",
-   "check": "Verify if the feature selection process can adapt to heterogeneous urban land-cover types."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1080/10106049.2026.2776734",
-   "doi": "https://doi.org/10.1080/10106049.2026.2776734",
-   "venue": "Geocarto International",
-   "date": "2026-12-21",
-   "authors": [
-    "Guanli Wang",
-    "Tingxi Liu",
-    "Wu Yajuan",
-    "Tong Xin",
-    "Dongfang Li",
-    "Zhang Yiran"
-   ],
-   "n_authors": 8,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253920909",
-  "title": "Livability in the peri-urban areas of a postsocialist Romanian city: the case of Timișoara",
-  "headline": "Growth brings a quality-of-life paradox in Timișoara",
-  "bullets": [
-   "Surveyed peri-urban residents to map socioeconomic and territorial disparities.",
-   "Found improved functional livability alongside stronger perceptions of disorder.",
-   "Informs sustainable metropolitan planning strategies and decisions."
-  ],
-  "plain": {
-   "question": "How does livability look in the growing outer areas of Timișoara?",
-   "method": "Used a survey given to local residents to map living conditions and gaps.",
-   "finding": "Better services exist, but traffic and chaotic growth cause complaints.",
-   "why": "It helps cities plan better for sustainable regional growth."
-  },
-  "full": {
-   "explainer": "Recent studies point to a lack of research on livability in areas outside cities, known as peri-urban areas. Livability means how well built and natural environments match human needs. This study looks at Timișoara, a postsocialist city in Romania, to see how people in these outer areas live. The researchers used a detailed survey to document and map differences between the outer areas and the city itself. Their findings show a 'quality-of-life paradox.' This means that while fast-growing outer areas got better services, shops, recreation, and infrastructure, they also suffered from worse traffic jams, crowded schools and transport, poor alternative travel options, and a general feeling of chaotic development. These results give a helpful base for making better decisions and plans for sustainable metropolitan growth.",
-   "caveats": [
-    "The study focuses on a postsocialist European city, which may differ from other regions.",
-    "Not stated whether environmental ecosystem services were directly measured alongside human surveys."
-   ],
-   "jargon": [
-    {
-     "term": "Livability",
-     "definition": "The current state of a location regarding human needs and expectations at a given time."
-    },
-    {
-     "term": "Peri-urban areas",
-     "definition": "Zones immediately surrounding the boundaries of a city or urban area."
-    },
-    {
-     "term": "Quality-of-life paradox",
-     "definition": "The coexistence of improved functional services and stronger perceptions of social disorder."
-    }
-   ],
-   "fit": "It connects by showing how rapid residential growth and changing settlement morphology impact human benefits and spatial planning."
-  },
-  "thesis": {
-   "why": "It connects to settlement morphology, human benefits, and planning strategies, providing a survey-based view of how growth affects human satisfaction.",
-   "action": "Check how the paper links subjective resident perceptions of disorder to physical land-cover changes.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does improved functional livability actually reduce environmental quality?",
-   "evidence": "The abstract mentions better services alongside increased traffic congestion and perceptions of chaotic development.",
-   "limit": "The abstract does not provide ecological data or measure physical environmental changes directly.",
-   "check": "Verify if the full paper links survey responses to actual spatial land-cover data or metrics."
-  },
-  "relevance": 2,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1057/s41599-026-10122-w",
-   "doi": "https://doi.org/10.1057/s41599-026-10122-w",
-   "venue": "Humanities and Social Sciences Communications",
-   "date": "2026-12-21",
-   "authors": [
-    "Alexandru Drăgan",
-    "David Chasciar",
-    "Remus Creţan",
-    "Marius Lupsa Matichescu"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253920306",
-  "title": "Sensitivity of the endangered tree species Rhododendron protistum var. giganteum to climate change over the past 200 years",
-  "headline": "Tree sensitivity to climate change over past 200 years",
-  "bullets": [
-   "Analyzed an endangered tree species over the past 200 years",
-   "Not stated in the abstract",
-   "Helps understand climate impacts on endangered species"
-  ],
-  "plain": {
-   "question": "How sensitive is the endangered tree species to climate change over time?",
-   "method": "Not stated",
-   "finding": "Not stated",
-   "why": "It helps us see how climate change affects rare trees over long periods."
-  },
-  "full": {
-   "explainer": "This study looks at the endangered tree species Rhododendron protistum var. giganteum and its sensitivity to climate change over the past 200 years. Climate change is a major global concern, and understanding how vulnerable plant species respond to historical climate shifts provides important insights into their survival and long-term ecological trends. Although the abstract does not detail the exact methods used or the specific findings discovered, the research focuses on dendrochronology, which generally involves studying tree rings to reconstruct past climates and tree growth patterns. Such historical perspectives are valuable for conservation efforts, helping scientists evaluate how rare trees endure environmental shifts over centuries. This knowledge can guide future ecological planning and plant protection strategies in a changing world.",
-   "caveats": [
-    "not stated",
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "Dendrochronologia",
-     "definition": "A scientific journal focused on tree-ring analysis and related research."
-    },
-    {
-     "term": "Endangered tree species",
-     "definition": "A type of tree at serious risk of extinction."
-    }
-   ],
-   "fit": "Not stated"
-  },
-  "thesis": {
-   "why": "The abstract lacks details on urban ecosystem services, land-cover change, or the Global South, making its direct connection unclear.",
-   "action": "Check the full text to see if any spatial or climate analysis methods apply.",
-   "relationship": "unclear"
-  },
-  "critical": {
-   "question": "How does a study on tree species sensitivity over 200 years inform urban planning or ecosystem services?",
-   "evidence": "The abstract focuses entirely on an endangered tree species and climate change over two centuries without mentioning urban areas.",
-   "limit": "It is impossible to establish any connection to urban land-cover change, ecosystem services, or Kabul from this text.",
-   "check": "Verify if the full paper discusses regional climate data or methods that can be adapted for spatial modeling."
-  },
-  "relevance": 1,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1016/j.dendro.2026.126654",
-   "doi": "https://doi.org/10.1016/j.dendro.2026.126654",
-   "venue": "Dendrochronologia",
-   "date": "2026-12-21",
-   "authors": [
-    "Zhuoya Zhang",
-    "Yuhui Hou",
-    "Yi He",
-    "Hailong Ge",
-    "Wanxiong Zhang",
-    "Jingjing Wang"
-   ],
-   "n_authors": 11,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253817365",
-  "title": "Spatiotemporal analysis of urban expansion and its impacts on land-use/land-cover and ecosystem service values",
-  "headline": "Urban expansion destroys ecosystems and reduces value",
-  "bullets": [
-   "Used machine learning and satellite data to track land cover and ecosystem values in Ethiopia.",
-   "Found built-up areas grew 136 percent while total ecosystem service values dropped significantly.",
-   "Provides a transferable framework to support urban planning and wetland conservation."
-  ],
-  "plain": {
-   "question": "How does city growth affect nature and its value to humans?",
-   "method": "Used satellite pictures and computer tools to map changes and calculate nature's economic value over time.",
-   "finding": "Cities grew a lot while the total value of nature dropped from 30.13 million dollars down to 25.33 million dollars.",
-   "why": "It shows how expanding cities hurt natural habitats, which helps leaders plan better land use."
-  },
-  "full": {
-   "explainer": "This study looks at how fast city growth changes the land and harms nature's benefits. The researchers focused on Bahir Dar City in Ethiopia from 2015 to 2025. They used computer programs and satellite pictures to map land changes. To figure out the changing value of nature, they used a valuation method with adjusted numbers. The results show that built-up areas grew rapidly, increasing by over 136 percent across the decade. At the same time, the total value of ecosystem services dropped from 30.13 million dollars in 2015 to 25.33 million dollars by 2025. Landscape measures also showed that the land became more broken up into smaller pieces, which hurts natural habitats and ecotourism. The authors suggest that combining satellite data and machine learning can help cities plan better, protect wetlands, and manage land use sustainably.",
-   "caveats": [
-    "Value changes are estimated using a transfer method with adjusted coefficients, not direct economic measurements.",
-    "Not stated whether these economic values reflect actual monetary flows or theoretical benefits."
-   ],
-   "jargon": [
-    {
-     "term": "Benefit Value Transfer",
-     "definition": "A method that applies values estimated in other studies to calculate ecosystem values for a new study area."
-    },
-    {
-     "term": "Patch Density",
-     "definition": "A landscape metric measuring the number of habitat patches in a given area to show landscape fragmentation."
-    },
-    {
-     "term": "Sentinel-1 SAR and Sentinel-2 MSI",
-     "definition": "Types of satellites used to capture radar and optical images of the Earth's surface over time."
-    }
-   ],
-   "fit": "Provides a Global South case study on urban expansion, land-cover change, and ecosystem service values using advanced satellite data."
-  },
-  "thesis": {
-   "why": "It models urban expansion and land-cover changes in a Global South city, offering a transferable framework for assessing ecosystem service values.",
-   "action": "Check how they adjusted the ecosystem service coefficients for the benefit value transfer method.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How reliable are the monetary values derived from benefit value transfer in this specific region?",
-   "evidence": "The study estimated ecosystem service values using the Benefit Value Transfer method with adjusted ecosystem service coefficients.",
-   "limit": "The abstract does not explain how local economic realities or plural values were integrated into the transferred coefficients.",
-   "check": "Verify the exact sources used for the benefit value transfer coefficients and how adjustments were made for local conditions."
-  },
-  "relevance": 5,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.indic.2026.101692",
-   "doi": "https://doi.org/10.1016/j.indic.2026.101692",
-   "venue": "Environmental and Sustainability Indicators",
-   "date": "2026-12-21",
-   "authors": [
-    "Aschalew Alelign Kassa",
-    "Francis Moyo",
-    "Issakwisa Bernard Ngondya",
-    "Mwema Felix Mwema",
-    "Getachew Bayable"
-   ],
-   "n_authors": 5,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7254173961",
-  "title": "Identification et cartographie des services écosysté-miques des écosystèmes côtiers du secteur centre-ouest du littoral Béninois",
-  "headline": "Mapping ecosystem services in coastal Benin",
-  "bullets": [
-   "Mapped ecosystem service supply and demand using satellite data and expert matrix values.",
-   "Found human-altered zones have high demand and low supply, while natural areas show surplus.",
-   "Highlights the need for integrated management to balance human development and conservation."
-  ],
-  "plain": {
-   "question": "How are nature benefits distributed and used in coastal Benin?",
-   "method": "Used satellite images, community groups, and maps to analyze nature benefits.",
-   "finding": "Built-up areas need more benefits than they have, while natural areas have a surplus.",
-   "why": "Helps planners balance human needs and nature conservation."
-  },
-  "full": {
-   "explainer": "This paper looks at how nature provides benefits to people, known as ecosystem services, along the coast of Benin. The researchers wanted to understand where these benefits are supplied and where people demand them. To do this, they held group discussions with local communities to find out which benefits are most important to them, such as food, energy, and climate regulation. They combined this local knowledge with satellite maps of land cover and used expert scores to model where these services are located. Their spatial analysis showed clear imbalances: areas changed by humans, like farms and towns, have a high demand for benefits but a low supply. On the other hand, natural areas like mangroves have a surplus of regulatory benefits. They also found strong positive links between wildlife habitat and water or climate regulation, but trade-offs between supply services and traditional medicine. Ultimately, the study shows that planners need to balance human development with protecting nature.",
-   "caveats": [
-    "The study relies on expert-assigned values and local perceptions.",
-    "Spatial demand and supply imbalances are based on modeled data rather than direct measurements."
-   ],
-   "jargon": [
-    {
-     "term": "Services écosystémiques",
-     "definition": "The direct and indirect contributions of ecosystems to human well-being."
-    },
-    {
-     "term": "Modèle matriciel",
-     "definition": "A table-based method linking land cover types to specific ecosystem service values."
-    },
-    {
-     "term": "Indice d'importance relative",
-     "definition": "A metric used to evaluate the perceived importance of different ecosystem services."
-    },
-    {
-     "term": "Synergies et compromis",
-     "definition": "Situations where multiple services increase together, or where improving one reduces another."
-    }
-   ],
-   "fit": "Shows how to map ecosystem service supply and demand using satellite data and local input in the Global South, relevant to urban planning."
-  },
-  "thesis": {
-   "why": "It demonstrates practical methods for mapping ecosystem service supply, demand, and spatial mismatches using land-cover data, which aligns with the student's methodological goals.",
-   "action": "Check how the study integrated local focus groups with satellite data to model service supply and demand.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How reliable are expert-assigned values for mapping ecosystem service supply and demand across different landscapes?",
-   "evidence": "The study states that land-cover data were crossed with services to establish a matrix based on values attributed by experts.",
-   "limit": "The abstract does not establish the exact accuracy of the expert matrix values or the satellite classification.",
-   "check": "Verify how the expert matrix was validated and whether local field data confirmed the modeled supply and demand."
-  },
-  "relevance": 4,
-  "watch": "Cites your reference doi:10.1007/s13280-023-01841-4",
-  "source": {
-   "url": "https://doi.org/10.59384/rev.ecosyst.paysages.v6i2.296",
-   "doi": "https://doi.org/10.59384/rev.ecosyst.paysages.v6i2.296",
-   "venue": "Revue Ecosystèmes et Paysages",
-   "date": "2026-12-21",
-   "authors": [
-    "Djedjelaye Prudence Camille Agbo",
-    "Marius H. Yetein",
-    "Gbodja T. Gaétan",
-    "Agossou Brice Hugues Tente",
-    "Ibouraïma Yabi"
-   ],
-   "n_authors": 5,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253858712",
-  "title": "Rough neighbourhoods: concept and method for rethinking urban marginality beyond informality",
-  "headline": "New concept of rough neighbourhoods beyond informality",
-  "bullets": [
-   "Proposed a new concept and method to rethink urban marginality.",
-   "Found a way to analyze rough neighbourhoods beyond just informality.",
-   "It helps researchers understand urban marginality and rough areas."
-  ],
-  "plain": {
-   "question": "How can we better understand urban marginality beyond just looking at informality?",
-   "method": "The study created a new concept and method called rough neighbourhoods.",
-   "finding": "It offers a fresh way to study urban marginality and rough neighbourhoods.",
-   "why": "It gives a better tool to study poor or marginalized city areas."
-  },
-  "full": {
-   "explainer": "This paper looks at how we study urban marginality, which means poor or left-behind city areas. Often, researchers just look at whether a neighborhood is informal or not. This study introduces a new concept and method called 'rough neighbourhoods' to rethink urban marginality going beyond just informality. By offering this fresh way of thinking, it helps people who study cities look at marginalized areas in a different light. The abstract outlines this new concept and method, giving a framework for rethinking how cities treat and view these tough spaces. It does not look at specific environmental services or tools like water or cooling, but it helps us understand how city spaces are categorized and studied.",
-   "caveats": [
-    "not stated",
-    "not stated"
-   ],
-   "jargon": [
-    {
-     "term": "urban marginality",
-     "definition": "The state of being pushed to the edge or being disadvantaged within a city."
-    },
-    {
-     "term": "informality",
-     "definition": "Urban areas or activities that operate outside official laws, plans, and regulations."
-    }
-   ],
-   "fit": "It connects by exploring urban marginality and neighborhood types, aiding our understanding of diverse urban settlements in the Global South."
-  },
-  "thesis": {
-   "why": "It helps the student understand urban marginality and different types of settlements, which relates to studying informal and formal areas in cities like Kabul.",
-   "action": "Check the full paper to see how the rough neighbourhoods concept applies to housing or settlement types.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How does the rough neighbourhoods concept apply to environmental planning or ecosystem services?",
-   "evidence": "The abstract focuses purely on rethinking urban marginality and does not mention environmental services, ecology, or planning.",
-   "limit": "We cannot establish whether this concept is useful for mapping ecosystem services or analyzing environmental data.",
-   "check": "Verify if the full paper links marginality categories to physical environmental conditions or resource access."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
-  "source": {
-   "url": "https://doi.org/10.1007/s10901-026-10402-6",
-   "doi": "https://doi.org/10.1007/s10901-026-10402-6",
-   "venue": "Journal of Housing and the Built Environment",
-   "date": "2026-12-21",
-   "authors": [
-    "Johannes Itai Bhanye"
-   ],
-   "n_authors": 1,
-   "open_access": false,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253378402",
-  "title": "Prioritizing Marginal Lands for Reforestation: A Multiscale Ecosystem Services and Suitability Framework for New York State",
-  "headline": "Mapping Reforestation Priority Areas via Ecosystem Services",
-  "bullets": [
-   "Combined 10 ecosystem service indicators into a multi-metric restoration index.",
-   "Found significant spatial clustering of service potential hot and cold spots.",
-   "Guides land prioritization for state reforestation and climate laws."
-  ],
-  "plain": {
-   "question": "How can we figure out the best places to replant forests on unused land?",
-   "method": "They reviewed 140 studies, picked ten benefits, and combined them into maps using statistics.",
-   "finding": "They found specific areas where replanting forests could provide the most benefits together.",
-   "why": "It helps governments choose the best spots for planting trees to fight climate change."
-  },
-  "full": {
-   "explainer": "Researchers in New York State wanted to figure out the best places to plant new forests on unused or marginal lands to help meet climate goals. To do this, they first looked at 140 past studies to find ten important ways nature helps people, called ecosystem services. They combined these benefits into two different mathematical models to score the land. Next, they mapped these scores across the state using a 1-kilometer grid. By running spatial statistics, specifically a test called Getis-Ord, they were able to find statistically significant clusters of high and low restoration potential across sub-watersheds and towns. They pointed out specific shrublands and regions with the highest potential. However, they noted that their spatial correlations only show where high scores happen to sit near each other; the study cannot prove that replanting trees will actually cause multiple benefits to happen on the exact same patch of land. Ultimately, this work is meant to help put New York's climate laws into action.",
-   "caveats": [
-    "Correlations show spatial co-occurrence, not that reforestation causes multiple services on the same tract.",
-    "The study focuses strictly on New York State."
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The many useful benefits that healthy natural environments provide to people."
-    },
-    {
-     "term": "Getis-Ord statistics",
-     "definition": "Spatial math tools used to find clusters of high values (hot spots) or low values (cold spots)."
-    },
-    {
-     "term": "PRISMA framework",
-     "definition": "A structured set of rules used to guide systematic reviews and literature searches."
-    }
-   ],
-   "fit": "Provides a transferable spatial framework and hotspot analysis method for prioritizing marginal lands based on multiple ecosystem services."
-  },
-  "thesis": {
-   "why": "It offers a clear spatial framework for mapping and prioritizing ecosystem service potential on marginal lands, which relates to landscape configuration methods.",
-   "action": "Check how they combined ten indicators into composite surfaces.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does correlation prove that reforestation actually delivers multiple stacked benefits?",
-   "evidence": "The text explicitly notes that Spearman's correlations only describe spatial co-occurrence and do not establish whether reforestation increases multiple services.",
-   "limit": "You cannot establish causal effects of land-cover change from spatial co-occurrence alone.",
-   "check": "Verify how they weighted and combined different indicators into the final composite index."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.3390/su182413055",
-   "doi": "https://doi.org/10.3390/su182413055",
-   "venue": "Sustainability",
-   "date": "2026-12-20",
-   "authors": [
-    "Edward J. Zellar",
-    "Richard Ross Shaker",
-    "Eric Vaz"
-   ],
-   "n_authors": 3,
    "open_access": true,
    "basis": "abstract"
   }
