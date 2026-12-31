@@ -1,64 +1,64 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "lessons": [
   {
-   "id": "44a8d102c1",
-   "date": "2026-12-30",
-   "term": "Equity in urban nature distribution",
-   "area": "urban nature access",
-   "kind": "concept",
-   "definition": "Equity in urban nature distribution means that all people, regardless of wealth or status, have fair access to green spaces.",
-   "plain": "Equity means everyone gets a fair share of nature, like parks and trees. In many cities, rich neighborhoods have lush parks while poor areas have none. Researchers check if green spaces are spread fairly across all parts of the city.",
-   "example": "In a Global South city, wealthy districts often have irrigated parks, while informal hillside settlements lack trees and shade.",
-   "connects": "It connects service demand, environmental justice, and how physical supply differs from actual human benefits.",
-   "why_phd": "Vital for defending why mapping green spaces must also consider who actually benefits from them in unequal cities.",
+   "id": "7d6134e40c",
+   "date": "2026-12-31",
+   "term": "Informal flatland settlement expansion patterns",
+   "area": "informal settlement dynamics",
+   "kind": "classic_idea",
+   "definition": "Informal flatland settlement expansion patterns refer to the unplanned and rapid growth of housing on level terrain.",
+   "plain": "In many growing cities, poor or working-class families build homes on flat land without official permits or planning. This unplanned growth changes the landscape quickly, replacing natural land with roofs and pavement. It affects how water flows and how hot the area gets.",
+   "example": "In Kabul, flat desert and agricultural lands are rapidly covered by unplanned mud-brick and concrete homes.",
+   "connects": "It connects to how land-cover change alters ecosystem services like stormwater retention and urban cooling.",
+   "why_phd": "Crucial for Kabul research to separate modeled potential service supply from actual human benefits in unplanned flat zones.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is the difference between green space supply and actual access?",
-     "a": "Supply is where nature exists; access measures if people can actually reach and use it."
+     "q": "What defines informal flatland expansion?",
+     "a": "Unplanned housing growth on level terrain built without official permits."
     },
     {
-     "q": "Why is equity important in urban nature studies?",
-     "a": "It ensures environmental benefits like cooling are shared fairly, not just by the wealthy."
+     "q": "How does this growth impact the environment?",
+     "a": "It replaces natural ground with hard surfaces, altering water runoff and local heat."
     }
    ],
-   "search": "equity urban nature access Global South"
+   "search": "informal flatland settlement expansion"
   },
   {
-   "id": "76998dcbdc",
-   "date": "2026-12-30",
-   "term": "economic valuation",
+   "id": "7e63a373f3",
+   "date": "2026-12-31",
+   "term": "Support Vector Machine",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Economic valuation is the process of assigning monetary values to ecosystem services to show their worth in decision-making.",
-   "plain": "Economic valuation puts a price tag on nature's benefits, like cooling cities or cleaning water. Because these benefits usually have no market price, this tool helps city planners see their financial worth compared to concrete buildings.",
-   "example": "Valuing the cooling benefits of urban trees in a crowded Global South city to justify keeping parks instead of building more housing.",
-   "connects": "Links ecosystem service supply to urban planning decisions and funding by showing financial benefits.",
-   "why_phd": "Vital for defending why green-blue infrastructure deserves budgets in data-scarce cities like Kabul.",
+   "definition": "A supervised machine learning algorithm used for classification and regression tasks in remote sensing and land-cover mapping.",
+   "plain": "Support Vector Machine is a computer tool that learns from training examples to sort satellite pixels into different land types, like built-up areas or green spaces, by finding the best dividing line between them.",
+   "example": "Mapping urban expansion and green spaces in Kabul by classifying satellite images into built-up land, bare soil, and vegetation.",
+   "connects": "It connects remote sensing data to land-cover change analysis and ecosystem service assessments.",
+   "why_phd": "Vital for accurately tracking urban growth and land-cover change in data-scarce settings like Kabul using satellite imagery.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "Why do ecosystem services need economic valuation?",
-     "a": "Because they lack market prices, valuation helps planners see their financial worth."
+     "q": "What is the primary use of Support Vector Machine in this research context?",
+     "a": "Classifying satellite imagery to map land-cover changes and urban growth."
     },
     {
-     "q": "What is a key challenge in valuation for cities like Kabul?",
-     "a": "Data scarcity and capturing plural values beyond just money."
+     "q": "Why is it useful for cities like Kabul?",
+     "a": "It helps process remote sensing data to track land cover in data-scarce environments."
     }
    ],
-   "search": "economic valuation urban ecosystem services"
+   "search": "Support Vector Machine land cover classification"
   }
  ],
- "total_learned": 115,
+ "total_learned": 117,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Informal flatland settlement expansion patterns",
    "Peri-urban agriculture multifunctionality",
    "Procedural justice in urban environmental governance",
    "Ecosystem service bundles in urban landscapes",
-   "Panarchy and cross-scale urban resilience"
+   "Panarchy and cross-scale urban resilience",
+   "Land-change model validation and error matrices"
   ],
   "stages": [
    "Foundation: understand concepts",

@@ -2754,5 +2754,53 @@
    }
   ],
   "search": "economic valuation urban ecosystem services"
+ },
+ {
+  "id": "7d6134e40c",
+  "date": "2026-12-31",
+  "term": "Informal flatland settlement expansion patterns",
+  "area": "informal settlement dynamics",
+  "kind": "classic_idea",
+  "definition": "Informal flatland settlement expansion patterns refer to the unplanned and rapid growth of housing on level terrain.",
+  "plain": "In many growing cities, poor or working-class families build homes on flat land without official permits or planning. This unplanned growth changes the landscape quickly, replacing natural land with roofs and pavement. It affects how water flows and how hot the area gets.",
+  "example": "In Kabul, flat desert and agricultural lands are rapidly covered by unplanned mud-brick and concrete homes.",
+  "connects": "It connects to how land-cover change alters ecosystem services like stormwater retention and urban cooling.",
+  "why_phd": "Crucial for Kabul research to separate modeled potential service supply from actual human benefits in unplanned flat zones.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What defines informal flatland expansion?",
+    "a": "Unplanned housing growth on level terrain built without official permits."
+   },
+   {
+    "q": "How does this growth impact the environment?",
+    "a": "It replaces natural ground with hard surfaces, altering water runoff and local heat."
+   }
+  ],
+  "search": "informal flatland settlement expansion"
+ },
+ {
+  "id": "7e63a373f3",
+  "date": "2026-12-31",
+  "term": "Support Vector Machine",
+  "area": "From today's papers",
+  "kind": "concept",
+  "definition": "A supervised machine learning algorithm used for classification and regression tasks in remote sensing and land-cover mapping.",
+  "plain": "Support Vector Machine is a computer tool that learns from training examples to sort satellite pixels into different land types, like built-up areas or green spaces, by finding the best dividing line between them.",
+  "example": "Mapping urban expansion and green spaces in Kabul by classifying satellite images into built-up land, bare soil, and vegetation.",
+  "connects": "It connects remote sensing data to land-cover change analysis and ecosystem service assessments.",
+  "why_phd": "Vital for accurately tracking urban growth and land-cover change in data-scarce settings like Kabul using satellite imagery.",
+  "basis": "AI teaching explanation; verify using the linked source search",
+  "quiz": [
+   {
+    "q": "What is the primary use of Support Vector Machine in this research context?",
+    "a": "Classifying satellite imagery to map land-cover changes and urban growth."
+   },
+   {
+    "q": "Why is it useful for cities like Kabul?",
+    "a": "It helps process remote sensing data to track land cover in data-scarce environments."
+   }
+  ],
+  "search": "Support Vector Machine land cover classification"
  }
 ]
