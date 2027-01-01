@@ -1,64 +1,64 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "lessons": [
   {
-   "id": "7d6134e40c",
-   "date": "2026-12-31",
-   "term": "Informal flatland settlement expansion patterns",
-   "area": "informal settlement dynamics",
-   "kind": "classic_idea",
-   "definition": "Informal flatland settlement expansion patterns refer to the unplanned and rapid growth of housing on level terrain.",
-   "plain": "In many growing cities, poor or working-class families build homes on flat land without official permits or planning. This unplanned growth changes the landscape quickly, replacing natural land with roofs and pavement. It affects how water flows and how hot the area gets.",
-   "example": "In Kabul, flat desert and agricultural lands are rapidly covered by unplanned mud-brick and concrete homes.",
-   "connects": "It connects to how land-cover change alters ecosystem services like stormwater retention and urban cooling.",
-   "why_phd": "Crucial for Kabul research to separate modeled potential service supply from actual human benefits in unplanned flat zones.",
+   "id": "c805d4b0d9",
+   "date": "2027-01-01",
+   "term": "Peri-urban agriculture multifunctionality",
+   "area": "green-blue infrastructure planning",
+   "kind": "concept",
+   "definition": "Peri-urban agriculture multifunctionality means farming near cities provides many ecological and social benefits at once.",
+   "plain": "Farms at the edges of cities do more than just grow food. They also help cool the air, catch stormwater, and provide homes for animals. In places like Kabul, these green spaces act as vital natural infrastructure while facing pressure from city growth.",
+   "example": "In Kabul, peri-urban farms produce crops while simultaneously soaking up runoff and lowering local temperatures.",
+   "connects": "It links green-blue infrastructure with ecosystem service supply and urban growth patterns.",
+   "why_phd": "Essential for proving how farming patches deliver multiple ecological benefits amid rapid informal urban expansion.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What defines informal flatland expansion?",
-     "a": "Unplanned housing growth on level terrain built without official permits."
+     "q": "What does multifunctionality mean for peri-urban agriculture?",
+     "a": "It provides multiple ecological and social benefits simultaneously alongside food production."
     },
     {
-     "q": "How does this growth impact the environment?",
-     "a": "It replaces natural ground with hard surfaces, altering water runoff and local heat."
+     "q": "Why is this concept important for cities like Kabul?",
+     "a": "It helps manage heat and stormwater while farms face pressures from urban expansion."
     }
    ],
-   "search": "informal flatland settlement expansion"
+   "search": "peri urban agriculture multifunctionality Global South"
   },
   {
-   "id": "7e63a373f3",
-   "date": "2026-12-31",
-   "term": "Support Vector Machine",
+   "id": "07e973d13c",
+   "date": "2027-01-01",
+   "term": "Incremental housing",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "A supervised machine learning algorithm used for classification and regression tasks in remote sensing and land-cover mapping.",
-   "plain": "Support Vector Machine is a computer tool that learns from training examples to sort satellite pixels into different land types, like built-up areas or green spaces, by finding the best dividing line between them.",
-   "example": "Mapping urban expansion and green spaces in Kabul by classifying satellite images into built-up land, bare soil, and vegetation.",
-   "connects": "It connects remote sensing data to land-cover change analysis and ecosystem service assessments.",
-   "why_phd": "Vital for accurately tracking urban growth and land-cover change in data-scarce settings like Kabul using satellite imagery.",
+   "definition": "Incremental housing is a process where homes are built and expanded bit by bit over time by residents.",
+   "plain": "Instead of buying a finished house all at once, poor families in growing cities build a small shelter first, then add rooms and fix the roof as they get more money. This is very common in informal settlements.",
+   "example": "In Kabul, a family might first build a single mud-brick room on a hillside, and over the years add concrete columns and more floors as they save money.",
+   "connects": "It shapes settlement morphology and land-cover change, altering how nature provides benefits like cooling and stormwater control.",
+   "why_phd": "You must separate modeled natural potential from actual service use, as these evolving homes change local environmental quality.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is the primary use of Support Vector Machine in this research context?",
-     "a": "Classifying satellite imagery to map land-cover changes and urban growth."
+     "q": "What is incremental housing?",
+     "a": "Houses built and expanded gradually over time by residents as they get more resources."
     },
     {
-     "q": "Why is it useful for cities like Kabul?",
-     "a": "It helps process remote sensing data to track land cover in data-scarce environments."
+     "q": "Why does incremental housing matter for environmental planning?",
+     "a": "It changes land cover and settlement patterns over time, affecting ecosystem services."
     }
    ],
-   "search": "Support Vector Machine land cover classification"
+   "search": "incremental housing urban environment"
   }
  ],
- "total_learned": 117,
+ "total_learned": 119,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Peri-urban agriculture multifunctionality",
    "Procedural justice in urban environmental governance",
    "Ecosystem service bundles in urban landscapes",
    "Panarchy and cross-scale urban resilience",
-   "Land-change model validation and error matrices"
+   "Land-change model validation and error matrices",
+   "Vegetation indices for urban cooling estimation"
   ],
   "stages": [
    "Foundation: understand concepts",

@@ -1,132 +1,143 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "summary": [
-  "New frameworks for forest and ecosystem management focusing on relaxation, clean air, and water retention.",
-  "Studies on mountain forests, regulating-service product in China, and local food economic values.",
-  "Proposed AI governance shifts in Africa and the Global South involving domestic capacity."
+  "Economic growth cut ecological value by half as production space grew and ecological space dropped.",
+  "Kabul residents noticed severe green space loss linked to increased heat, dust, and poor quality."
  ],
  "items": [
   {
-   "id": "W7221147689",
-   "title": "Translating forest ecosystem-service interactions into management action: a pathway-based framework illustrated in Czechia and Slovakia",
-   "headline": "A new framework for forest ecosystem management",
+   "id": "W7255221268",
+   "title": "Optimisasi Pemanfaatan Kawasan Ekonomi Khusus Matabe Kabupaten Mamuju",
+   "headline": "Economic growth cuts ecological value by half",
    "bullets": [
-    "Created a six-step workflow linking four pathways to management outputs.",
-    "Showed survey preferences for relaxation, clean air, and water retention.",
-    "Connects ecosystem service bundles and trade-offs directly to decisions."
+    "Analyzed spatial plans using PLES, ESV, and IPCC carbon storage methods",
+    "Found production space grew 107% while ecological space and ESV dropped 58%",
+    "Proposes zoning strategies to balance economic and ecological systems"
    ],
    "plain": {
-    "question": "How do we turn forest ecosystem service ideas into real management actions?",
-    "method": "The authors made a conceptual framework and illustrated it with data from Czechia and Slovakia.",
-    "finding": "They built a six-step workflow and a service alignment map to guide decisions.",
-    "why": "It helps managers translate nature's benefits into practical rules and monitoring."
+    "question": "How does spatial planning change land use, ecosystem value, and carbon storage in a special economic zone?",
+    "method": "Used spatial data, land classification, and established formulas to estimate ecosystem value and carbon storage.",
+    "finding": "Production space doubled while ecological space, ecosystem value, and carbon storage all dropped by about half.",
+    "why": "It shows economic expansion causes major ecological losses, proving the need for better zoning strategies."
    },
    "full": {
-    "explainer": "Forest planning often struggles to turn complex ideas about nature's benefits into actual management choices. This paper creates a practical pathway-based framework to bridge that gap. The authors introduce a six-step workflow that connects problem solving with information selection, management rules, scenario testing, implementation, communication, and monitoring. They also adapt an organizational model to map the gap between societal needs, management plans, service delivery, and public experience. The framework is illustrated using examples from Czechia and Slovakia. In a Czech survey, people most frequently selected relaxation and mental well-being, clean air and microclimate, and water retention as important forest benefits, with many supporting state compensation for forest owners. In a Slovak scenario, biodiversity and recreation potentials improved over different parts of the area. These illustrations show how the workflow works at native scales without pooling the data.",
+    "explainer": "This paper looks at how spatial planning affects land use, the value of nature, and carbon storage in the Matabe Special Economic Zone. The researchers used a spatial approach to study social and ecological systems. They classified land maps into production, living, and ecological spaces. To find the value of nature, they used a well-known economic valuation method. For carbon storage, they used standard climate panel coefficients. The results show a big change: production areas grew by more than double, while ecological spaces shrank by over half. This caused a steep drop in ecosystem value and carbon storage. The authors describe this as an imbalance where economic growth hurts ecology, failing to reach an optimal trade-off where no one loses. To fix this, they suggest a zoning plan with protected, transitional, and production zones to restore balance. This helps leaders plan sustainable development that respects nature's value.",
     "caveats": [
-     "The Czech and Slovak materials are neither pooled nor treated as a comparative or validation dataset.",
-     "Not stated whether the framework is directly applicable to urban or Global South environments."
+     "Data relies on planning documents and land-use maps",
+     "Ecosystem service values use the Costanza approach",
+     "Carbon storage relies on IPCC coefficients"
     ],
     "jargon": [
      {
-      "term": "Ecosystem-service bundles",
-      "definition": "Sets of multiple benefits from nature that repeatedly appear together across landscapes."
+      "term": "PLES",
+      "definition": "Production-Living-Ecological Space, a framework for classifying land use types."
      },
      {
-      "term": "SERVQUAL",
-      "definition": "A conceptual model based on organizational gap logic used to evaluate service quality."
+      "term": "ESV",
+      "definition": "Ecosystem Service Value, the monetary worth of benefits provided by nature."
+     },
+     {
+      "term": "IPCC coefficients",
+      "definition": "Standardized factors used to estimate carbon storage based on land types."
+     },
+     {
+      "term": "Non-Pareto optimal",
+      "definition": "A state where one resource cannot improve without making another worse off."
      }
     ],
-    "fit": "Offers workflow steps for turning ecosystem service data into management actions, useful for environmental planning."
+    "fit": "Connects to land-cover change, ecosystem service values, trade-offs, and environmental planning in the Global South."
    },
    "thesis": {
-    "why": "It offers a structural workflow for translating ecosystem service interactions into management actions, which relates broadly to environmental planning.",
-    "action": "Check if the pathway framework can be adapted from forests to urban green-blue infrastructure.",
-    "relationship": "method"
+    "why": "It connects land-cover change and trade-offs between economic expansion and ecological services using spatial planning scenarios in a Global South setting.",
+    "action": "Check how they handled trade-off analysis and spatial zoning strategies.",
+    "relationship": "context"
    },
    "critical": {
-    "question": "Can a framework built and illustrated for European forests be applied to data-scarce urban systems in the Global South?",
-    "evidence": "The paper illustrates its workflow using forest contexts in Czechia and Slovakia, which differ vastly from semi-arid or conflict-affected urban settings.",
-    "limit": "The abstract does not test or establish the framework's transferability to urban areas, informal settlements, or the Global South.",
-    "check": "Verify whether the authors discuss scaling or adapting their pathways to non-forest or urban environments."
+    "question": "How were the trade-offs quantified spatially across different land categories?",
+    "evidence": "The abstract mentions evaluative-diagnostic and trade-off analysis based on PLES classifications, but gives no detail on the exact math or spatial overlap used.",
+    "limit": "The abstract does not state the precise spatial distribution of the losses or the exact trade-off algorithms applied.",
+    "check": "Verify the exact trade-off analysis methods and spatial overlay techniques used in the full text."
    },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1016/j.gloenvcha.2017.08.004",
+   "relevance": 4,
+   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
    "source": {
-    "url": "https://doi.org/10.1186/s12302-026-01544-z",
-    "doi": "https://doi.org/10.1186/s12302-026-01544-z",
-    "venue": "Environmental Sciences Europe",
+    "url": "https://doi.org/10.35965/ursj.v9i1.9036",
+    "doi": "https://doi.org/10.35965/ursj.v9i1.9036",
+    "venue": "Urban and Regional Studies Journal",
     "date": "2026-12-30",
     "authors": [
-     "Marcel Riedl",
-     "Martin Němec",
-     "Zuzana Sarvašová",
-     "Vilém Jarský",
-     "Maroš Sedliak"
+     "Andi Iryawan Ruskin",
+     "Haeruddin Saleh",
+     "Rudi Latief"
     ],
-    "n_authors": 5,
+    "n_authors": 3,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7255097801",
-   "title": "Status and Functionality of Forest Ecosystems in a Mountain Watershed: Evidence from the Central Balkan Biosphere Reserve",
-   "headline": "Managing mountain forests for water and timber",
+   "id": "W7254863492",
+   "title": "AN UPDATED ACCOUNT OF THE ANGIOSPERMS IN RUPNAGAR DISTRICT, PUNJAB, INDIA",
+   "headline": "Documented 669 flowering plant species in Punjab, India",
    "bullets": [
-    "Examined forest management, climate, discharge, and soils in a Bulgarian mountain watershed.",
-    "Found rising temperatures, dropping rainfall, and thick forest floors under strict protection.",
-    "Recommends an irregular shelterwood system to balance water protection and timber production."
+    "Surveyed flowering plants in the Rupnagar District of Punjab, India.",
+    "Found 669 angiosperm species across various agricultural and forest habitats.",
+    "Provides a baseline plant database to help plan local conservation actions."
    ],
    "plain": {
-    "question": "How do different forest management styles affect nature benefits in a mountain watershed?",
-    "method": "We checked forest records, weather data, river flow, and soil types in a protected area in Bulgaria.",
-    "finding": "Temperatures went up, rainfall went down, and protected areas had thicker forest floors.",
-    "why": "It helps managers choose logging styles that protect water supplies while still providing wood."
+    "question": "What flowering plants grow in the Rupnagar District of Punjab, India?",
+    "method": "Conducted comprehensive field surveys across different local habitats.",
+    "finding": "Found 669 different flowering plant species, mostly herbs and dicots.",
+    "why": "This helps people understand regional plant variety and plan conservation."
    },
    "full": {
-    "explainer": "This study looks at mountain forests in the Central Balkan Biosphere Reserve in Bulgaria. Mountain forests provide many benefits like clean water, wood, recreation, and biodiversity, but these benefits often compete with each other. The researchers looked at forest inventory records, weather records, river water flow, and soil profiles from areas with active logging, stopped logging, and strict nature protection. They found that over the decades, the average yearly temperature rose while yearly rainfall decreased. Soils in the strictly protected areas had the thickest forest floor layers and lowest nitrogen levels, but the authors note that without formal statistical testing, these soil differences cannot be proven to be caused by management alone. Water is the most important benefit for local people, while logging focuses on valuable beech trees. The current logging method causes felling gaps and roads to merge. To fix this, the authors suggest switching to a new logging system with a longer recovery period to protect water while still producing wood.",
+    "explainer": "A new study looked at plant diversity in the Rupnagar District of Punjab, India, which has varied habitats like farms and forests in the foothills. Researchers wanted to document the different flowering plants, called angiosperms, growing in this area. Through detailed surveys, they compiled a list of 669 angiosperm species from 104 families. Most of these plants were dicots and herbaceous species, while families like Fabaceae and Asteraceae had the most species. The list includes wild, cultivated, and ornamental plants, adding new species to past reports. The authors also checked the conservation status of these plants using IUCN categories, finding that most are not evaluated or are of least concern, though a few are vulnerable, endangered, or near threatened. Ultimately, the study shows the area has rich plant diversity and suggests that leaders should plan and carry out conservation strategies to protect these plants.",
     "caveats": [
-     "Differences in soil properties between management types lacked statistical testing, so management cause cannot be proven.",
-     "Precipitation data showed a drop between periods, but the direct link to management practices is not stated."
+     "Most species (416) were not evaluated under IUCN Red List categories.",
+     "Not stated",
+     "Not stated"
     ],
     "jargon": [
      {
-      "term": "Biosphere Reserve",
-      "definition": "A protected area meant for learning sustainable ways to balance nature conservation and use."
+      "term": "Angiosperms",
+      "definition": "Flowering plants that produce seeds enclosed within a fruit."
      },
      {
-      "term": "Group shelterwood system",
-      "definition": "A forestry practice where mature trees are removed in groups to encourage natural tree regrowth."
+      "term": "Dicots",
+      "definition": "A group of flowering plants with two seed leaves inside the seed."
      },
      {
-      "term": "Forest floor",
-      "definition": "The top layer of decomposing leaves, twigs, and organic matter on top of the soil."
+      "term": "Monocots",
+      "definition": "A group of flowering plants with a single seed leaf inside the seed."
+     },
+     {
+      "term": "IUCN Red List",
+      "definition": "A global system that classifies the extinction risk of plant and animal species."
      }
     ],
-    "fit": "Shows how managing mountain water and forestry services can be balanced, relevant to watershed-scale annual water yield studies."
+    "fit": "Provides baseline data on regional plant diversity and conservation needs relevant to broader habitat and environmental planning studies."
    },
    "thesis": {
-    "why": "It evaluates watershed-scale water yield and management trade-offs, aligning with methods for analyzing ecosystem service supply.",
-    "action": "Check how they measured annual water yield and apply similar watershed-scale logic.",
+    "why": "It documents local plant diversity and conservation statuses, offering baseline ecological data relevant to broader environmental planning and habitat studies.",
+    "action": "Check the full paper to see how specific land-cover types relate to plant species distribution.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Can you truly claim management caused the soil differences without statistical testing?",
-    "evidence": "The abstract explicitly states that without statistical testing, the differences in soil floor thickness and nitrogen content cannot be attributed to management alone.",
-    "limit": "We cannot establish a proven causal link between specific forest management practices and the observed soil characteristics from this text.",
-    "check": "Verify if the full paper includes statistical tests for the soil profile data or if the claim remains speculative."
+    "question": "How do different land-cover types directly influence the distribution of these plant species?",
+    "evidence": "The abstract mentions habitats ranging from agricultural to forest ecosystems and notes the presence of wild, cultivated, and ornamental species.",
+    "limit": "The abstract does not give spatial details on how specific land-cover changes affect individual species counts.",
+    "check": "Verify how the surveys mapped plant species across the different agricultural and forest habitats."
    },
    "relevance": 2,
-   "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.5281/zenodo.25741215",
-    "doi": "https://doi.org/10.5281/zenodo.25741215",
-    "venue": "International Journal of Horticulture and Agriculture Research",
+    "url": "https://doi.org/10.3329/bjpt.v33i2.96352",
+    "doi": "https://doi.org/10.3329/bjpt.v33i2.96352",
+    "venue": "Bangladesh Journal of Plant Taxonomy",
     "date": "2026-12-28",
     "authors": [
-     "Калин Карамфилов",
-     "Slavcho Savev"
+     "Anita Kumari",
+     "Malkiat Chand Sidhu"
     ],
     "n_authors": 2,
     "open_access": true,
@@ -134,195 +145,443 @@
    }
   },
   {
-   "id": "W7255256176",
-   "title": "Service composition and cross-scale associations of regulating-service gross ecosystem product in coastal Fujian, China",
-   "headline": "Regulating-service gross ecosystem product studied in China",
+   "id": "W7255389963",
+   "title": "Biodiversidad, pueblos andinos y patrimonio cultural del Perú",
+   "headline": "Peruvian biodiversity and Andean cultural heritage",
    "bullets": [
-    "Examined service composition and cross-scale associations of regulating-service GEP in Fujian",
-    "Analyzed the makeup and cross-scale links of regulating-service gross ecosystem product in China",
-    "Helps understand ecological benefits across scales to inform better environmental planning"
+    "Reviewed scientific, historical, and institutional documents to analyze Peru's heritage.",
+    "Found that Andean communities help maintain agrobiodiversity and pass down knowledge.",
+    "Shows that conserving biocultural heritage requires protecting genetic resources."
    ],
    "plain": {
-    "question": "How do regulating ecosystem services compose and relate across scales in coastal Fujian, China?",
-    "method": "The study analyzed service composition and cross-scale associations of regulating-service gross ecosystem product.",
-    "finding": "It looked at how regulating ecosystem services are made up and how they connect across different scales.",
-    "why": "This helps us understand ecosystem benefits across scales to guide better environmental management."
+    "question": "How do nature and Andean culture connect in Peru?",
+    "method": "A review of past studies, historical books, and official papers.",
+    "finding": "Andean people help keep plant diversity alive through farming and culture.",
+    "why": "We must protect both nature and local community knowledge together."
    },
    "full": {
-    "explainer": "This study looks at coastal Fujian in China to understand what makes up regulating-service gross ecosystem product and how these services relate to each other across different scales. Gross ecosystem product, or GEP, is a way to measure the total economic value of ecosystem goods and services. By studying the composition of these regulating services and how they connect across scales, the researchers provide insights into how nature benefits people over large areas. For a researcher studying urban ecosystem services and land-cover change, looking at how ecosystem services are measured and connected across scales offers useful comparative perspectives, even though this specific paper focuses on a coastal region in China rather than an arid or conflict-affected city like Kabul.",
+    "explainer": "This paper looks at how Peru's rich nature is closely tied to the history and traditions of Andean people. The author used a method called a narrative review, which means looking at and comparing many existing scientific studies, old books, and official documents to see how they fit together. The review highlights how geography, climate, and evolution shape Peru's natural variety. It also points out why it is important to tell the difference between places where plants were first grown and places where they have a lot of variety today. A key takeaway is that Andean communities have played a major role in keeping agricultural diversity safe and passing down old knowledge through farming and native languages. In the end, the author suggests that protecting this shared natural and cultural heritage needs teamwork, protecting plant genes, and listening to local communities.",
     "caveats": [
-     "not stated",
+     "The study relies entirely on a review of existing literature rather than new field data.",
      "not stated"
     ],
     "jargon": [
      {
-      "term": "gross ecosystem product",
-      "definition": "A monetary measure of the total economic value of final ecosystem goods and services."
+      "term": "agrobiodiversity",
+      "definition": "The variety and variability of animals, plants, and microorganisms used for agriculture."
      },
      {
-      "term": "regulating-service",
-      "definition": "Ecological benefits like climate regulation, flood control, and water purification."
-     },
-     {
-      "term": "cross-scale",
-      "definition": "Examining processes or patterns operating across different spatial or organizational levels."
+      "term": "biocultural heritage",
+      "definition": "The link between biological diversity and cultural diversity, including traditional knowledge."
      }
     ],
-    "fit": "Provides comparative perspective on ecosystem service composition and cross-scale analysis for environmental planning."
+    "fit": "Connects to environmental planning and local communities in the Global South, though it focuses on Peru rather than urban areas or Kabul."
    },
    "thesis": {
-    "why": "It offers insight into scaling ecosystem services, which relates broadly to spatial modelling and service bundles in urban environmental planning.",
-    "action": "Check if their cross-scale methods can be adapted for data-scarce urban regions.",
-    "relationship": "method"
-   },
-   "critical": {
-    "question": "How do cross-scale associations in coastal China translate to semi-arid, data-scarce settings like Kabul?",
-    "evidence": "The abstract focuses entirely on coastal Fujian, China, without mentioning transferability to arid or conflict-affected cities.",
-    "limit": "We cannot establish whether these cross-scale methods work in dry, mountainous, or rapidly urbanizing contexts.",
-    "check": "Review the full paper to see the specific spatial statistics and scales used."
-   },
-   "relevance": 2,
-   "watch": "Cites your reference doi:10.1073/pnas.0907284107",
-   "source": {
-    "url": "https://doi.org/10.1016/j.jenvman.2026.131623",
-    "doi": "https://doi.org/10.1016/j.jenvman.2026.131623",
-    "venue": "Journal of Environmental Management",
-    "date": "2026-12-30",
-    "authors": [
-     "Xiangyonghong Yang",
-     "Xiaodong Liu",
-     "Chencheng Zheng",
-     "Ling Lin",
-     "Pan Huang",
-     "Ansheng Huang"
-    ],
-    "n_authors": 13,
-    "open_access": false,
-    "basis": "abstract"
-   }
-  },
-  {
-   "id": "W7255196204",
-   "title": "Valuing ecosystem services in local food studies",
-   "headline": "Most local food studies ignore nature's economic value",
-   "bullets": [
-    "Reviewed 249 local food papers to see if they valued nature and natural capital.",
-    "Only 16.5% of studies valued nature, focusing mostly on food as a service.",
-    "Connecting local food to ecosystem services can strengthen sustainability science."
-   ],
-   "plain": {
-    "question": "How often do local food studies measure and value the nature behind the food?",
-    "method": "The researchers reviewed 249 existing studies on local food to check for nature valuation.",
-    "finding": "Only 16.5 percent of the studies actually included any valuation of nature.",
-    "why": "Local food is often seen as a social idea, so its deep connection to nature is missed."
-   },
-   "full": {
-    "explainer": "To understand how local food connects to sustainability, researchers conducted a scoping review of 249 papers focused on local food. They wanted to see if these studies include the valuation of nature or operationalize natural capital. Their analysis revealed that only 16.5 percent of the papers actually included nature's valuation in their work. When valuation did happen, researchers relied more on nature-based and statement-based methods rather than tracking actual human behaviors, and combined methods were rare. Out of 52 identified indicators, the vast majority measured food purely as a provisioning service, while cultural benefits were rarely included. The authors conclude that although food comes directly from ecosystems, its link to nature is largely underexplored because local food is typically treated as a social concept. By bringing in ecosystem services science, researchers can better value nature within food systems and create stronger evidence for positive environmental changes.",
-    "caveats": [
-     "Only covers papers identified through their scoping review of local food studies.",
-     "Not stated how specific geographic regions or the Global South were individually represented."
-    ],
-    "jargon": [
-     {
-      "term": "ecosystem services",
-      "definition": "The benefits that humans freely gain from a healthy natural environment."
-     },
-     {
-      "term": "natural capital",
-      "definition": "The world's stocks of natural assets, including geology, soil, air, water and all living things."
-     },
-     {
-      "term": "provisioning ecosystem service",
-      "definition": "Products obtained directly from ecosystems, such as food, fresh water, wood and medicine."
-     }
-    ],
-    "fit": "Connects by exploring how human-nature links like food are measured, relevant to peri-urban agriculture and ecosystem service frameworks."
-   },
-   "thesis": {
-    "why": "Shows how provisioning services like food are treated in literature, helping evaluate how agricultural land-cover links to human benefits in your study area.",
-    "action": "Check if peri-urban agriculture studies in your review similarly overlook broader ecosystem service values.",
+    "why": "It touches on community knowledge and cultural heritage, but lacks urban ecosystem services, land-cover change, or a focus on Kabul.",
+    "action": "Check if the paper discusses any lessons on community participation applicable to urban planning.",
     "relationship": "context"
    },
    "critical": {
-    "question": "Does failing to value nature in food studies mean the underlying ecosystem functions are absent?",
-    "evidence": "The abstract states that only 16.5% of studies included nature's valuation, concluding nature is rarely noticed and valued in local food research.",
-    "limit": "The abstract does not show whether the unvalued food systems actually lack ecological health or if it is just a reporting gap.",
-    "check": "Verify whether the review distinguishes between a lack of ecological data versus a lack of formal economic valuation."
+    "question": "How can a literature review of cultural heritage inform practical environmental planning?",
+    "evidence": "The abstract concludes that conservation requires community participation and protecting genetic resources, but details on how to apply this are broad.",
+    "limit": "The abstract does not establish specific planning tools or spatial methods for applying these insights.",
+    "check": "Verify if the full text provides actionable frameworks that can transfer to urban environmental planning."
    },
-   "relevance": 3,
-   "watch": null,
+   "relevance": 1,
+   "watch": "Cites your reference doi:10.1126/science.aap8826",
    "source": {
-    "url": "https://doi.org/10.1016/j.ecolind.2026.116095",
-    "doi": "https://doi.org/10.1016/j.ecolind.2026.116095",
-    "venue": "Ecological Indicators",
-    "date": "2026-12-30",
+    "url": "https://doi.org/10.31381/yuyaykusun.v17i2.9595",
+    "doi": "https://doi.org/10.31381/yuyaykusun.v17i2.9595",
+    "venue": "Yuyaykusun",
+    "date": "2026-12-31",
     "authors": [
-     "Marta Derek",
-     "Sylwia Kulczyk",
-     "Luis Inostroza",
-     "Ada Górna",
-     "Alina Gerlée"
+     "Carola Escobar-Gabilondo"
     ],
-    "n_authors": 5,
+    "n_authors": 1,
     "open_access": true,
     "basis": "abstract"
    }
   },
   {
-   "id": "W7255049369",
-   "title": "From Imported Intelligence to Managed Interdependence: The 2026 Artificial Intelligence Narrative for Africa and the Global South and the Ethical Architecture for 2027 and Beyond",
-   "headline": "AI governance shift in Africa and the Global South",
+   "id": "W7255223421",
+   "title": "Topographic Bias in Surface Urban Heat Island Estimates: Elevation-Matched Dynamics in Bogor Regency, Indonesia, 2000–2025",
+   "headline": "Topographic Bias in Surface Urban Heat Island Estimates",
    "bullets": [
-    "Synthesized the 2026 shift in AI governance across Africa and the Global South.",
-    "Proposed domestic capacity building, financing models, and ethical frameworks.",
-    "Aims to transition from imported software to epistemic sovereignty and trust."
+    "Used Landsat and Google Earth Engine to study Bogor Regency, Indonesia from 2000 to 2025.",
+    "Found that uncontrolled heat estimates were biased by 2.6 to 2.9 degrees Celsius.",
+    "Shows elevation matching is vital for accurate heat assessments in mountainous regions."
    ],
    "plain": {
-    "question": "How should Africa and the Global South govern artificial intelligence instead of importing it?",
-    "method": "The paper synthesizes shifts in governance, financing, and technical adaptation strategies.",
-    "finding": "It proposes local capacity building, specialized funding, and ethical frameworks.",
-    "why": "To ensure local control, fairness, and safety in future artificial intelligence systems."
+    "question": "Does land height cause errors when measuring city heat in bumpy areas?",
+    "method": "We checked satellite heat data in Indonesia by comparing areas with matching elevations.",
+    "finding": "Ignoring land height makes city heat look 2.6 to 2.9 degrees hotter than it really is.",
+    "why": "We must match elevations to measure urban heat correctly in mountainous places."
    },
    "full": {
-    "explainer": "This paper looks at how artificial intelligence governance changed in 2026 across Africa and the Global South. Instead of simply buying and using software made elsewhere, regions are moving toward building their own local capacity and taking charge of their own knowledge. To make this happen, the paper explains that short-term donor funding needs to be replaced with stronger financial models, local compute hubs, and academic networks. It also suggests technical fixes like better tokenization to make AI work well with local scripts, alongside open data licenses. To keep the public safe from new technical risks, trust needs to be legally enforced. Finally, the paper argues that human-ethical rules must move away from standard Western models and instead use relational philosophies from around the world, such as Ubuntu and Sumak Kawsay, combined with strict public procurement rules and a right to refuse unsafe technology.",
+    "explainer": "When measuring how much hotter cities are compared to rural areas, a problem happens in bumpy or mountainous places if the rural comparison spots are higher up than the city. This study looked at Bogor Regency in Indonesia, a peri-urban area ranging from very low to very high elevations, using satellite images from 2000 to 2025. The researchers tested city heat estimates without elevation control, with thresholds, and by carefully matching elevations in 20-meter bands. They found that standard, uncontrolled heat estimates were too high by 2.6 to 2.9 degrees Celsius. Once they matched elevations, the true heat increase was revealed: the heat island effect grew from 5.2 degrees in 2000 to around 6.6 or 6.8 degrees in later years. Hot spots and severe heat areas also expanded significantly over time. The study recommends that anyone measuring urban heat in mountainous or data-scarce peri-urban regions must control for elevation to avoid major errors.",
     "caveats": [
-     "not stated",
-     "not stated",
-     "not stated"
+     "Geographically weighted regression improved in-sample fit but not out-of-sample prediction.",
+     "Not stated whether other non-topographic environmental variables caused residual errors."
     ],
     "jargon": [
      {
-      "term": "Epistemic sovereignty",
-      "definition": "The right and ability of a group to create and control their own knowledge."
+      "term": "Surface Urban Heat Island (SUHI)",
+      "definition": "A measure of how much warmer the ground surface of a city is compared to surrounding rural areas."
      },
      {
-      "term": "Tokenization",
-      "definition": "Breaking text down into smaller pieces so an artificial intelligence can process it."
+      "term": "Geographically Weighted Regression (GWR)",
+      "definition": "A statistical method that allows relationships between variables to vary across geographic space."
      }
     ],
-    "fit": "Not connected to urban ecosystem services or environmental planning, focusing instead on AI governance."
+    "fit": "Informs urban cooling and heat mitigation methods in mountainous, data-scarce settings like Kabul by correcting topographic bias in heat data."
    },
    "thesis": {
-    "why": "The abstract does not mention urban ecosystems, land-cover change, or environmental planning in Kabul.",
-    "action": "Check if the full paper discusses environmental applications of AI.",
+    "why": "Provides a crucial methodological correction for urban cooling and heat mitigation studies in mountainous and topographically complex cities like Kabul.",
+    "action": "Check how the paper handles spatial autocorrelation and boundary effects in its geographically weighted regression models.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Does local wind flow or cloud cover create microclimate differences that elevation matching misses?",
+    "evidence": "The abstract relies purely on Landsat-derived temperature, vegetation, built-up, and elevation indices to explain thermal patterns via regression.",
+    "limit": "The abstract cannot establish the physical atmospheric mechanisms driving the localized heat transfer beyond statistical correlations.",
+    "check": "Verify whether local atmospheric circulation or wind patterns were controlled for alongside elevation."
+   },
+   "relevance": 5,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.69606/geography.v4i4.662",
+    "doi": "https://doi.org/10.69606/geography.v4i4.662",
+    "venue": "Journal of Geographical Sciences and Education",
+    "date": "2026-12-30",
+    "authors": [
+     "Sulthan Rafi Abyan Hidayat",
+     "Diah Ayu NurFadilah"
+    ],
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7255370772",
+   "title": "Urban Green Space Decline and Residents’ Perceptions of Environmental Change in Kabul City: A Survey-Based Study",
+   "headline": "Kabul residents notice severe green space loss",
+   "bullets": [
+    "Surveyed 204 residents in Kabul about green space decline using a structured questionnaire.",
+    "Found most residents noticed less greenery, linking it to heat, dust, and poor quality.",
+    "Highlights strong public support for urban greening policies and better planning."
+   ],
+   "plain": {
+    "question": "How do people in Kabul view the loss of city plants and trees?",
+    "method": "A survey of 204 local residents using a structured questionnaire.",
+    "finding": "People notice a big drop in greenery and link it to more heat and dust.",
+    "why": "It shows public backing for planting more trees and fixing city planning."
+   },
+   "full": {
+    "explainer": "In fast-growing cities, plants and green spaces help the environment and human well-being. Over the last few decades, Kabul City has grown quickly while losing much of its green space. This study looked at how local residents perceive this decline and its effects on the environment. Researchers asked 204 people across different districts using a structured questionnaire, analyzing the answers with statistical software. Most respondents agreed that Kabul used to be much greener and that plants have decreased over time. They blamed this loss on rapid population growth, unplanned housing, and weak city management. Furthermore, the participants connected the missing greenery to worse environmental problems like higher temperatures and more dust. The results also show that the public strongly supports new greening projects, better environmental education, and improved urban planning. In short, residents view the loss of green areas as a major problem and want stronger policies to protect and restore nature in the city.",
+    "caveats": [
+     "The study relies on residents' personal perceptions rather than physical measurements of green space.",
+     "The sample size is limited to 204 respondents.",
+     "Not stated whether specific districts had different levels of green space loss."
+    ],
+    "jargon": [
+     {
+      "term": "urban green spaces",
+      "definition": " vegetated areas within a city like parks, trees, and gardens that support well-being."
+     },
+     {
+      "term": "inferential statistical methods",
+      "definition": " math tools used to draw conclusions from survey data beyond just summarizing it."
+     }
+    ],
+    "fit": "It directly links to Kabul case studies, resident perceptions of ecosystem services, and urban environmental planning challenges."
+   },
+   "thesis": {
+    "why": "It connects to your focus on Kabul by examining human perceptions of urban ecosystem service decline, supporting social-ecological understanding.",
+    "action": "Check how the survey questions link perceived green space loss to actual mapped land-cover change.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "Can resident perceptions alone reliably establish the actual rate of urban green space decline?",
+    "evidence": "The study relies entirely on beliefs reported by 204 residents through a survey without combining them with physical remote sensing data.",
+    "limit": "It cannot prove the exact physical percentage of green cover lost over time or measure actual temperature changes.",
+    "check": "Verify if the full paper compares survey answers with historical satellite maps or spatial datasets."
+   },
+   "relevance": 4,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.62810/jnsr.v4i3.544",
+    "doi": "https://doi.org/10.62810/jnsr.v4i3.544",
+    "venue": "Journal of Natural Science Review",
+    "date": "2026-12-31",
+    "authors": [
+     "Nikmohamad Sadi",
+     "Masood Sayeed"
+    ],
+    "n_authors": 2,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7255426534",
+   "title": "ANALYSING THE EFFECTS OF FOREST ECOSYSTEM SERVICES AND POTENTIAL LIVELIHOOD CHALLENGES OF THE BAKARWAL COMMUNITY: A CASE STUDY OF KISHTWAR NATIONAL PARK, JAMMU AND KASHMIR, INDIA",
+   "headline": "Pastures shift to higher altitudes in Kishtwar Park",
+   "bullets": [
+    "Conducted field investigations and used secondary sources from 2021 to 2024.",
+    "Found that pasturelands and ecosystem services have shifted to higher altitudes.",
+    "Helps understand how climate change and human activities affect indigenous groups."
+   ],
+   "plain": {
+    "question": "What are the effects of forest ecosystem services and livelihood challenges for the Bakarwal community?",
+    "method": "Field investigations from 2021 to 2024 and secondary sources at Kishtwar National Park.",
+    "finding": "Pasturelands and ecosystem services have shifted to higher altitudes due to climate change and human actions.",
+    "why": "It shows how environmental and human pressures impact indigenous communities and their livelihoods."
+   },
+   "full": {
+    "explainer": "This study looks at the forest ecosystem services and livelihood challenges faced by the Bakarwal nomadic community in the Kishtwar National Park of Jammu and Kashmir, India. Based on field investigations and secondary sources from 2021 to 2024, the research reveals that pasturelands and ecosystem services have shifted away from low-lying areas to higher altitudes. This shift is driven by climate change—such as rising temperatures, unseasonal snow, and rainfall—along with human disturbances like the conversion of pastures to agricultural land, construction, population growth, and infrastructure development. The community also deals with rising human-wildlife conflicts, natural hazards, a wool crisis, disease spread, and climate change while raising livestock. The paper highlights the need for government intervention to address these livelihood challenges within the park.",
+    "caveats": [
+     "Based on field investigations from 2021-24 and secondary sources.",
+     "Geographic scope is limited to Kishtwar National Park in India.",
+     "Not stated for other regions or communities."
+    ],
+    "jargon": [
+     {
+      "term": "Ecosystem services",
+      "definition": "The direct and indirect benefits that humans obtain from ecosystems."
+     },
+     {
+      "term": "Geoparks",
+      "definition": "Unified geographical areas managing sites of geological significance with protection and development."
+     },
+     {
+      "term": "Anthropogenic disturbances",
+      "definition": "Environmental changes caused or influenced by human activity."
+     }
+    ],
+    "fit": "Provides a Global South case study on ecosystem services, land-cover changes, and community livelihood challenges in a fragile setting."
+   },
+   "thesis": {
+    "why": "It connects to the Global South context and environmental planning by examining how land-cover changes and human pressures affect ecosystem services and local livelihoods.",
+    "action": "Check the full text for specific methods used to track the spatial shift of pasturelands.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How were the spatial shifts of pasturelands measured and validated across the study period?",
+    "evidence": "The abstract states that pasturelands have shifted to higher altitudes due to climate change and human disturbances, but lacks methodological details.",
+    "limit": "It cannot be established from the abstract what specific remote sensing or mapping techniques were used to measure the altitude shift.",
+    "check": "Verify the exact field methods and data sources used to document the shift in pasturelands."
+   },
+   "relevance": 3,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.30892/gtg.694spl55-2009",
+    "doi": "https://doi.org/10.30892/gtg.694spl55-2009",
+    "venue": "GeoJournal of Tourism and Geosites",
+    "date": "2026-12-31",
+    "authors": [
+     "Shahid Jamal",
+     "Soma Sengupta",
+     "Khusro Moin",
+     "Karuna SHREE",
+     "Anjan SEN",
+     "Pankaj Chandan"
+    ],
+    "n_authors": 6,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7255248360",
+   "title": "Sustainable Convergence in the Global South (2026–2050)",
+   "headline": "Global South clean convergence without high carbon path",
+   "bullets": [
+    "Analyzed data from major global organizations on sustainable development across the Global South.",
+    "Found clean energy reached cost parity and digital tools can boost productivity significantly.",
+    "Provides a strategy for lower-income economies to grow sustainably without fossil paths."
+   ],
+   "plain": {
+    "question": "Can developing regions grow rich and green at the same time between 2026 and 2050?",
+    "method": "Studied data from large global groups like the World Bank, IMF, and UN.",
+    "finding": "Yes, clean energy is now cheap and new digital tools can help close productivity gaps.",
+    "why": "It shows a way for poor countries to improve living standards without heavy pollution."
+   },
+   "full": {
+    "explainer": "This report looks at whether emerging economies in regions like South Asia, Sub-Saharan Africa, and Latin America can grow their economies and improve living standards between 2026 and 2050 without copying the heavy carbon pollution of past industrialization. By studying data from major international organizations, the study defines a path called Sustainable and Clean Convergence. It focuses on five main areas: clean energy, digital infrastructure, frugal artificial intelligence, green industrialization, and better development finance. The main findings show that solar and wind energy have become as cheap as fossil fuels in many markets, though yearly investments must still rise greatly. Furthermore, digital tools and affordable artificial intelligence can help close productivity gaps with wealthier countries, and green industries could create millions of jobs. The paper suggests a timeline with clear policy steps for building foundations, scaling up, and reaching mature clean growth over the next few decades.",
+    "caveats": [
+     "Not stated whether specific local cities like Kabul can directly apply all national-level financial mechanisms.",
+     "Not stated how local ecological functions interact with the proposed industrialization pathways."
+    ],
+    "jargon": [
+     {
+      "term": "WACC",
+      "definition": "Weighted Average Cost of Capital; the average rate a business pays to finance its assets."
+     },
+     {
+      "term": "Total factor productivity",
+      "definition": "A measure of how efficiently labor and capital are used together in production."
+     },
+     {
+      "term": "Blended finance",
+      "definition": "Using development finance to attract private capital toward sustainable projects."
+     }
+    ],
+    "fit": "Provides broad Global South macro-context on sustainable development and finance, connecting to regional environmental planning frameworks."
+   },
+   "thesis": {
+    "why": "It offers macro-level economic and energy context for the Global South, though it lacks specific urban ecosystem service or local Kabul details.",
+    "action": "Check if the full report discusses urban green infrastructure or local municipal finance mechanisms.",
+    "relationship": "context"
+   },
+   "critical": {
+    "question": "How do macro-level financial strategies translate to local urban planning and ecosystem management in data-scarce settings?",
+    "evidence": "The abstract emphasizes national-level economic dimensions like WACC compression, clean energy financing, and digital infrastructure across broad regions.",
+    "limit": "The abstract does not establish how these macro-economic trends affect local urban land-cover change, ecosystem services, or city-level planning.",
+    "check": "Verify if the full paper provides specific guidance on funding urban green-blue infrastructure or municipal environmental projects."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.5281/zenodo.25774318",
+    "doi": "https://doi.org/10.5281/zenodo.25774318",
+    "venue": "RePEc: Research Papers in Economics",
+    "date": "2026-12-29",
+    "authors": [
+     "Hunter Hughes"
+    ],
+    "n_authors": 1,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7255405660",
+   "title": "Environmental Stress and Plant Disease in Arid Central Asian Agriculture: A Multi-Scale Analysis Using Remote Sensing Indices and Lightweight Convolutional Neural Network Classification",
+   "headline": "Field conditions cause plant disease model accuracy drop",
+   "bullets": [
+    "Tested a mobile plant disease classifier on laboratory and field image datasets.",
+    "Field accuracy collapsed by 60 points, but fine-tuning recovered it to 73.53%.",
+    "Model confidence correlated with satellite-measured vegetation health and heat."
+   ],
+   "plain": {
+    "question": "Does AI plant disease detection built in a lab work well in real farming fields with stress?",
+    "method": "Trained an AI model on lab photos, tested it on real field photos, and compared it with satellite data.",
+    "finding": "Lab models lose a lot of accuracy in the field, but quick tuning helps, and model certainty tracks plant health.",
+    "why": "It shows how environmental stress and real-world conditions affect computer vision models in agriculture."
+   },
+   "full": {
+    "explainer": "A study looked at how well artificial intelligence models designed for smartphones can detect plant diseases in real farming fields. Often, models trained on clean lab photos lose accuracy outdoors because of differences called domain shift. The researchers trained a small neural network called MobileNetV2 using lab images and tested it directly on field photographs. They found that lab accuracy was high at 93.2 percent, but zero-shot field accuracy dropped heavily to 34.6 percent. However, a small amount of fine-tuning on field images brought accuracy back up to 73.53 percent. They also compressed the model using techniques like quantization and pruning, finding it cost slightly more accuracy points in the field. Finally, by testing the model on GPS-tagged photos from Shymkent, they compared the model confidence scores with satellite data. They found the model was more confident in healthier and cooler places, showing a clear statistical correlation with vegetation indices and surface temperature, though this reflects certainty rather than proven cause and effect.",
+    "caveats": [
+     "Wide confidence intervals mean the compression accuracy cost pattern is only suggestive.",
+     "Lack of experimental control means correlations do not demonstrate a causal link.",
+     "There is an absence of measurements for other influencing factors like image quality."
+    ],
+    "jargon": [
+     {
+      "term": "Convolutional neural networks",
+      "definition": "Computer algorithms inspired by the human brain that are very good at processing images."
+     },
+     {
+      "term": "Domain shift",
+      "definition": "When an AI model trained on one type of data loses accuracy when tested on a different type."
+     },
+     {
+      "term": "Quantization",
+      "definition": "A model compression method that reduces the precision of numbers to save memory."
+     },
+     {
+      "term": "NDVI",
+      "definition": "A satellite-based index used to measure greenness and vegetation health."
+     }
+    ],
+    "fit": "Connects via remote sensing indices, spatial correlation of satellite data, and evaluating model performance under environmental stress."
+   },
+   "thesis": {
+    "why": "Shows how satellite environmental variables like land surface temperature and vegetation indices correlate with model outputs in arid settings.",
+    "action": "Check how satellite-derived indices are spatially matched with point data.",
+    "relationship": "method"
+   },
+   "critical": {
+    "question": "Does higher model confidence mean the model is actually more accurate in cooler, healthier areas?",
+    "evidence": "The abstract explicitly states that the correlation with NDVI, SAVI, and temperature indicates regions of higher certainty rather than increased accuracy.",
+    "limit": "It cannot be established whether the model makes fewer errors in healthier locations, only that it assigns higher probabilities.",
+    "check": "Verify if accuracy was tested separately across different environmental stress levels or if only confidence was reported."
+   },
+   "relevance": 2,
+   "watch": null,
+   "source": {
+    "url": "https://doi.org/10.65161/recqcwt2rw52b6zcq",
+    "doi": "https://doi.org/10.65161/recqcwt2rw52b6zcq",
+    "venue": "Oxford Journal of Student Scholarship",
+    "date": "2026-12-31",
+    "authors": [
+     "Sanim Sarsenbek"
+    ],
+    "n_authors": 1,
+    "open_access": true,
+    "basis": "abstract"
+   }
+  },
+  {
+   "id": "W7255258696",
+   "title": "FROM THE CHILD WHO OBSERVED IN SILENCE TO THE SCIENTIST WHO BUILDS WITHOUT PERMISSION: Academic Manifesto for Intellectual Sovereignty, Open Science, and the Epistemology of Practice from the Global South",
+   "headline": "An Academic Manifesto for the Global South",
+   "bullets": [
+    "Published an epistemological manifesto on intellectual sovereignty and open science.",
+    "Not stated in the provided abstract text.",
+    "Challenges closed academic circuits and promotes open-access scientific literature."
+   ],
+   "plain": {
+    "question": "Can a child's early life observations form the base for strict science?",
+    "method": "The author wrote an academic manifesto and methodological treatise.",
+    "finding": "Not stated in the provided text snippet.",
+    "why": "It fights for open science and independence in the Global South."
+   },
+   "full": {
+    "explainer": "This paper is presented as an epistemological manifesto, methodological treatise, and scientific governance document. It belongs to the open science ecosystem and comes from the Global South. The text reflects on whether the patient gaze of a child on a Caribbean street can hold the foundations of a rigorous scientific methodology, and questions closed academic circuits that label experienced individuals as novices. It covers specialized fields such as the epistemology of the Global South, philosophy of science, sociology of knowledge, applied anthropology, and cognitive justice. It is registered under various international classifications including philosophy, social sciences, and cultural studies. However, because the available text cuts off early in its presentation, specific empirical results, data collection methods, or urban analyses are not provided in the abstract excerpt.",
+    "caveats": [
+     "The abstract text cuts off before detailing empirical methods or results.",
+     "Specific findings are not stated in the provided excerpt."
+    ],
+    "jargon": [
+     {
+      "term": "Epistemological Manifesto",
+      "definition": "A public declaration about the nature, origin, and limits of knowledge."
+     },
+     {
+      "term": "Open Science",
+      "definition": "A movement to make scientific research and data accessible to everyone."
+     },
+     {
+      "term": "Cognitive Justice",
+      "definition": "The recognition of the coexistence of different ways of knowing."
+     }
+    ],
+    "fit": "Connects via Global South perspectives, though it lacks direct focus on urban ecosystem services, land cover, or Kabul."
+   },
+   "thesis": {
+    "why": "It offers philosophical context on the Global South, though it lacks urban ecosystem or spatial modeling content.",
+    "action": "Check if later sections address spatial planning or if it is purely philosophical.",
     "relationship": "unclear"
    },
    "critical": {
-    "question": "Does this paper offer any methods related to urban environmental planning or ecosystem services?",
-    "evidence": "The abstract focuses entirely on artificial intelligence governance, financing, and ethics in the Global South.",
-    "limit": "It cannot be established from the abstract whether spatial modeling or environmental planning is addressed.",
-    "check": "Verify if the full text contains any discussion of geographic information systems or urban ecology."
+    "question": "Does this manifesto provide any transferable spatial methods for urban ecosystem research?",
+    "evidence": "The abstract defines the work as a philosophical and epistemological manifesto rather than a technical study.",
+    "limit": "We cannot establish whether it contains empirical data or modeling tools from the truncated abstract.",
+    "check": "Review the full text to see if any concrete planning frameworks or case studies are included."
    },
    "relevance": 1,
    "watch": null,
    "source": {
-    "url": "https://doi.org/10.5281/zenodo.25746524",
-    "doi": "https://doi.org/10.5281/zenodo.25746524",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "date": "2026-12-29",
+    "url": "https://doi.org/10.17613/zhrhj-rt751",
+    "doi": "https://doi.org/10.17613/zhrhj-rt751",
+    "venue": "Knowledge Commons Works (Michigan State University)",
+    "date": "2026-12-30",
     "authors": [
-     "Syed Muntasir Mamun",
-     "Obi Umegbolu"
+     "Dieudelin Robert",
+     "Editorial Committee (IIAEC) International Institutional Academic"
     ],
     "n_authors": 2,
     "open_access": true,
@@ -330,5 +589,36 @@
    }
   }
  ],
- "more": []
+ "more": [
+  {
+   "title": "From National Policy to Municipal Practice Gaps: Urban Form, Solid Waste Management, and Selective…",
+   "url": "https://doi.org/10.3390/urbansci0004669940",
+   "venue": "Urban Science",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "DIGITAL PAYMENT ADOPTION IN FRAGILE MARKETS: A RISK–USABILITY–NETWORK FRAMEWORK",
+   "url": "https://doi.org/10.37335/ijek.v14i2.426",
+   "venue": "International Journal of Entrepreneurial Knowledge",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "\"Not a Clueless Wonder\": Nomadism as a Natural and Dynamic Livelihood in Arid and Semi-Arid Regions",
+   "url": "https://doi.org/10.13169/dhaxalreeb.22.3.0051",
+   "venue": "Dhaxalreeb",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Tillandsia landbeckii in the Atacama Desert as model system for our understanding of life at the dry limit…",
+   "url": "https://doi.org/10.1016/j.jaridenv.2026.105819",
+   "venue": "Journal of Arid Environments",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Reproductive Dynamics of Woody Plants in the Gurugram Aravalli Landscape",
+   "url": "https://doi.org/10.3329/bjpt.v33i2.96367",
+   "venue": "Bangladesh Journal of Plant Taxonomy",
+   "date": "2026-12-28"
+  }
+ ]
 }
