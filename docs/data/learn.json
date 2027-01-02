@@ -1,64 +1,64 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "lessons": [
   {
-   "id": "c805d4b0d9",
-   "date": "2027-01-01",
-   "term": "Peri-urban agriculture multifunctionality",
-   "area": "green-blue infrastructure planning",
+   "id": "85e324f56b",
+   "date": "2027-01-02",
+   "term": "Procedural justice in urban environmental governance",
+   "area": "environmental justice and governance",
    "kind": "concept",
-   "definition": "Peri-urban agriculture multifunctionality means farming near cities provides many ecological and social benefits at once.",
-   "plain": "Farms at the edges of cities do more than just grow food. They also help cool the air, catch stormwater, and provide homes for animals. In places like Kabul, these green spaces act as vital natural infrastructure while facing pressure from city growth.",
-   "example": "In Kabul, peri-urban farms produce crops while simultaneously soaking up runoff and lowering local temperatures.",
-   "connects": "It links green-blue infrastructure with ecosystem service supply and urban growth patterns.",
-   "why_phd": "Essential for proving how farming patches deliver multiple ecological benefits amid rapid informal urban expansion.",
+   "definition": "Procedural justice ensures fair, meaningful participation of all groups in environmental decisions.",
+   "plain": "Procedural justice means that everyone gets a fair and real say in how environmental plans are made, especially communities that are usually ignored. It looks at who sits at the table and whose voices actually matter when cities design parks or manage resources.",
+   "example": "In a Global South city, inviting informal hillside residents to shape local green space projects rather than just imposing top-down plans.",
+   "connects": "It links environmental planning with social equity, showing how fair rules shape unequal access to urban nature.",
+   "why_phd": "Vital for defending how your governance models account for marginalized groups in data-scarce settings like Kabul.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What does multifunctionality mean for peri-urban agriculture?",
-     "a": "It provides multiple ecological and social benefits simultaneously alongside food production."
+     "q": "What is procedural justice focused on?",
+     "a": "Fair and meaningful participation in environmental decision-making processes."
     },
     {
-     "q": "Why is this concept important for cities like Kabul?",
-     "a": "It helps manage heat and stormwater while farms face pressures from urban expansion."
+     "q": "Why is it important in the Global South?",
+     "a": "It ensures informal or marginalized settlements have a voice in urban planning."
     }
    ],
-   "search": "peri urban agriculture multifunctionality Global South"
+   "search": "procedural justice urban environmental governance"
   },
   {
-   "id": "07e973d13c",
-   "date": "2027-01-01",
-   "term": "Incremental housing",
+   "id": "37a5d4487f",
+   "date": "2027-01-02",
+   "term": "Coupling coordination degree",
    "area": "From today's papers",
    "kind": "concept",
-   "definition": "Incremental housing is a process where homes are built and expanded bit by bit over time by residents.",
-   "plain": "Instead of buying a finished house all at once, poor families in growing cities build a small shelter first, then add rooms and fix the roof as they get more money. This is very common in informal settlements.",
-   "example": "In Kabul, a family might first build a single mud-brick room on a hillside, and over the years add concrete columns and more floors as they save money.",
-   "connects": "It shapes settlement morphology and land-cover change, altering how nature provides benefits like cooling and stormwater control.",
-   "why_phd": "You must separate modeled natural potential from actual service use, as these evolving homes change local environmental quality.",
+   "definition": "A mathematical tool to measure how well and harmoniously different systems, like urban growth and ecology, develop together.",
+   "plain": "Imagine looking at how a city grows while protecting its nature. This tool checks if the social-economic development and the environment are moving forward in a balanced way, or if one is harming the other. It helps planners see if growth is sustainable.",
+   "example": "In a growing Global South city, it measures if new housing areas and green spaces are expanding together harmoniously or if concrete is destroying nature.",
+   "connects": "It links landscape configuration, ecosystem services, and environmental planning by evaluating trade-offs.",
+   "why_phd": "Crucial for quantitative spatial modelling and scenario comparisons to support sustainable urban planning in data-scarce settings.",
    "basis": "AI teaching explanation; verify using the linked source search",
    "quiz": [
     {
-     "q": "What is incremental housing?",
-     "a": "Houses built and expanded gradually over time by residents as they get more resources."
+     "q": "What does coupling coordination degree measure?",
+     "a": "The harmonious development and interaction level between two or more systems, like urbanization and ecology."
     },
     {
-     "q": "Why does incremental housing matter for environmental planning?",
-     "a": "It changes land cover and settlement patterns over time, affecting ecosystem services."
+     "q": "Why is this metric useful for environmental planning?",
+     "a": "It helps assess whether economic growth and environmental protection are progressing in a balanced, sustainable way."
     }
    ],
-   "search": "incremental housing urban environment"
+   "search": "coupling coordination degree urban ecosystem services"
   }
  ],
- "total_learned": 119,
+ "total_learned": 121,
  "path": {
   "stage": "Advanced",
   "next_topics": [
-   "Procedural justice in urban environmental governance",
    "Ecosystem service bundles in urban landscapes",
    "Panarchy and cross-scale urban resilience",
    "Land-change model validation and error matrices",
-   "Vegetation indices for urban cooling estimation"
+   "Vegetation indices for urban cooling estimation",
+   "Sponge city concepts in arid environments"
   ],
   "stages": [
    "Foundation: understand concepts",

@@ -125,6 +125,133 @@
   }
  },
  {
+  "id": "W7255775756",
+  "title": "From aggregate ecological evaluation to spatially differentiated optimization: A case study of the Baiyangdian Lake Basin",
+  "headline": "Spatially optimized ecological evaluation in Baiyangdian",
+  "bullets": [
+   "Shifted from overall ecological checks to detailed spatial optimization in Baiyangdian.",
+   "Not stated in the provided abstract text.",
+   "Helps improve regional ecological planning and resource allocation."
+  ],
+  "plain": {
+   "question": "How can we move from general ecological checks to detailed spatial planning?",
+   "method": "Not stated in the abstract text.",
+   "finding": "Not stated in the abstract text.",
+   "why": "It helps managers protect nature better using targeted local plans."
+  },
+  "full": {
+   "explainer": "This paper looks at the Baiyangdian Lake Basin and explores moving from general, overall ecological evaluations to detailed, spatially differentiated optimization. In simple terms, instead of just giving a broad score for a whole region, the study figures out how to pinpoint exact locations for ecological improvement. The title suggests a focus on spatial planning and targeted management, which is important for balancing environmental protection and regional development. However, because the provided text is only a title and an abstract, specific details about the exact methods used, the data analyzed, and the final numerical results are not included here. For a researcher studying urban and regional environmental planning, this represents an interesting shift from aggregate assessments to targeted spatial strategies, offering a potential methodological reference for mapping and optimizing ecosystem services across different landscapes.",
+   "caveats": [
+    "not stated",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Spatially differentiated optimization",
+     "definition": "Finding the best local actions tailored to specific geographic locations."
+    },
+    {
+     "term": "Aggregate ecological evaluation",
+     "definition": "A broad, single score or summary of the environment for an entire region."
+    }
+   ],
+   "fit": "Shows a shift from broad ecological checks to spatial optimization, useful for landscape configuration and environmental planning."
+  },
+  "thesis": {
+   "why": "It demonstrates a shift from broad ecological checks to detailed spatial optimization, which parallels spatial planning challenges in diverse settings.",
+   "action": "Check the full paper to see if the spatial optimization methods can be adapted for data-scarce settings.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "How transferable are these spatial optimization methods to data-scarce or conflict-affected regions?",
+   "evidence": "The abstract mentions moving to spatially differentiated optimization in a specific basin, but gives no methodological details.",
+   "limit": "We cannot establish what specific algorithms, data inputs, or validation steps were used from the abstract alone.",
+   "check": "Verify if the optimization framework relies on data inputs that are unavailable in the student's study areas."
+  },
+  "relevance": 3,
+  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+  "source": {
+   "url": "https://doi.org/10.1016/j.ecolind.2026.116139",
+   "doi": "https://doi.org/10.1016/j.ecolind.2026.116139",
+   "venue": "Ecological Indicators",
+   "date": "2027-01-01",
+   "authors": [
+    "Gachen Zhang",
+    "Aibo Jin",
+    "Ziwei Yang",
+    "Song Chen",
+    "Jingjing Li",
+    "Peihao Wang"
+   ],
+   "n_authors": 7,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7255852700",
+  "title": "AI-Driven Multi-Objective Optimization of Green Infrastructure for Urban Energy Efficiency and Economic Sustainability: A Case Study of Karbala, Iraq",
+  "headline": "AI optimizes green infrastructure for energy and cost",
+  "bullets": [
+   "Used AI and scenario models to test green infrastructure options in Karbala.",
+   "Found balanced portfolios cut total electricity use by 6.89% and cooling by 23.79%.",
+   "Helps plan water-conscious green spaces to reduce heat without wasting water."
+  ],
+  "plain": {
+   "question": "How can cities use plants to lower heat and energy use while saving water and money?",
+   "method": "Built computer scenarios using weather data, satellite images, and energy models.",
+   "finding": "Strategic green plants cut cooling energy by nearly 24% while managing costs and water.",
+   "why": "It shows planners how to pick the best plant setups instead of just adding random greenery."
+  },
+  "full": {
+   "explainer": "This paper looks at how green infrastructure—like green roofs, trees, green walls, and vegetated open spaces—can help hot and dry cities deal with high temperatures and save energy. Because adding plants also requires water and money, the researchers built an artificial intelligence planning tool for Karbala, Iraq. They combined local weather records, satellite maps showing city growth and rising land temperatures, and building energy data. They tested four types of green setups using a computer program to see how well they saved electricity, managed life-cycle costs, and used water for irrigation. The results show that a balanced plan can cut total electricity use by nearly seven percent and cooling electricity by almost twenty-four percent, while keeping costs and water use reasonable. A more aggressive energy-focused plan saves more electricity but costs much more and needs more water. The authors stress that these numbers are estimates from models, not direct field measurements, and point out the need for careful, water-smart planning in hot regions.",
+   "caveats": [
+    "All numerical outcomes are scenario-model estimates and should not be interpreted as field-validated citywide measurements.",
+    "not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Green infrastructure",
+     "definition": "Network of natural and semi-natural areas like trees and green roofs designed to deliver ecosystem services."
+    },
+    {
+     "term": "Pareto portfolio",
+     "definition": "A set of optimal choices where no single goal can be improved without worsening another."
+    },
+    {
+     "term": "XGBoost surrogate models",
+     "definition": "Fast computer models trained to mimic complex simulations for testing many scenarios."
+    }
+   ],
+   "fit": "Connects via hot-arid urban greening, cooling ecosystem services, and AI-driven spatial scenario planning for the Global South."
+  },
+  "thesis": {
+   "why": "It demonstrates a transferable AI and scenario-response method for evaluating urban cooling services and trade-offs in a hot-arid Global South context.",
+   "action": "Check how the study handles irrigation demand versus water yield constraints.",
+   "relationship": "method"
+  },
+  "critical": {
+   "question": "Are the modeled cooling benefits and water demands truly realistic without field validation?",
+   "evidence": "The abstract notes that all numerical outcomes are scenario-model estimates and not field-validated citywide measurements.",
+   "limit": "We cannot know the exact local microclimate variations or actual plant survival rates on the ground.",
+   "check": "Verify how the local calibration of the building-energy baseline was performed in the full paper."
+  },
+  "relevance": 5,
+  "watch": null,
+  "source": {
+   "url": "https://jese.srp-center-services.com/index.php/jese/article/view/46",
+   "doi": null,
+   "venue": "Journal of Energy Sustainability and Economics",
+   "date": "2027-01-01",
+   "authors": [
+    "muntadher al sharafi"
+   ],
+   "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
   "id": "W7166468536",
   "title": "Forests and ecosystem services: Nature's invisible economy",
   "headline": "Forests provide vital services without market prices",
@@ -441,6 +568,78 @@
     "Sanim Sarsenbek"
    ],
    "n_authors": 1,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7255368359",
+  "title": "Hydraulic and carbon allocation trade-offs drive aridity adaptation in Four Caragana species",
+  "headline": "Shrub water and carbon trade-offs drive drought survival",
+  "bullets": [
+   "Compared xylem anatomy, hydraulics, and leaf traits in four Caragana species.",
+   "Found that arid species built safe, dense vessels and shifted carbon to defense.",
+   "Shows how linked water and carbon traits help shrubs survive extreme drought."
+  ],
+  "plain": {
+   "question": "How do desert shrubs adjust their water transport and carbon use to survive severe droughts?",
+   "method": "Studied four types of Caragana shrubs across dry regions in Inner Mongolia from east to west.",
+   "finding": "Drier region shrubs built safer, denser water tubes and shifted carbon use to chemical defense.",
+   "why": "It explains how plants balance water safety and growth to survive extreme dry conditions."
+  },
+  "full": {
+   "explainer": "As climate change causes more droughts, plants face serious risks of drying out or starving. While much research focuses on trees, shrubs are crucial parts of dry areas. This study looked at four shrub species from the Caragana genus growing across different dry regions in Inner Mongolia. The researchers wanted to see how these plants coordinate their internal water-transport plumbing with how they use and store carbon during long dry periods. They found that drought forces these shrubs to make major changes. Shrubs from less dry, semi-arid areas built wider, fewer tubes for fast water transport and invested heavily in quick growth and basic energy storage. In contrast, shrubs from very dry, arid areas built narrow, tightly packed tubes to prevent water failure. To maintain this safe structure, they shifted their carbon away from simple storage toward chemical defenses, while keeping enough energy reserves to avoid starvation. Because their water plumbing and carbon use are tightly linked, these arid plants managed to stay safe and efficient during extreme drought.",
+   "caveats": [
+    "The study focuses only on four Caragana species in Inner Mongolia.",
+    "Not stated if these physiological findings apply to urban environments or green-blue infrastructure."
+   ],
+   "jargon": [
+    {
+     "term": "Xylem anatomy",
+     "definition": "The physical structure of plant tissues that transport water and dissolved minerals."
+    },
+    {
+     "term": "Hydraulic failure",
+     "definition": "The collapse of a plant's water-transport system due to extreme drought stress."
+    },
+    {
+     "term": "Carbon starvation",
+     "definition": "When a plant runs out of stored sugars and energy because drought stops photosynthesis."
+    },
+    {
+     "term": "Non-structural carbon reserves",
+     "definition": "Stored sugars and starches that a plant can use later for energy and growth."
+    }
+   ],
+   "fit": "Provides comparative insights into plant drought adaptation strategies relevant to semi-arid urban green infrastructure planning."
+  },
+  "thesis": {
+   "why": "It offers insight into plant physiological traits under water stress, which relates to understanding vegetation resilience in semi-arid cities.",
+   "action": "Check if similar physiological trade-offs affect urban shrub survival in water-scarce settings like Kabul.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How do these wild shrub physiological adaptations translate to urban or managed green spaces?",
+   "evidence": "The abstract examines wild Caragana species across natural aridity gradients in Inner Mongolia without testing urban settings.",
+   "limit": "The abstract cannot establish how these trade-offs function under urban stressors like pollution or artificial watering.",
+   "check": "Verify if the full paper discusses applications for urban greening or arid land restoration."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.indcrop.2026.125095",
+   "doi": "https://doi.org/10.1016/j.indcrop.2026.125095",
+   "venue": "Industrial Crops and Products",
+   "date": "2026-12-31",
+   "authors": [
+    "Haifeng Song",
+    "Liang Hao",
+    "Jialu Sun",
+    "Lian Hai",
+    "Liuhan Yuan",
+    "Jiaming Li"
+   ],
+   "n_authors": 7,
    "open_access": true,
    "basis": "abstract"
   }
@@ -899,6 +1098,116 @@
     "Editorial Committee (IIAEC) International Institutional Academic"
    ],
    "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7255191506",
+  "title": "Écologies en paysages, ou comment la prise en compte du paysage peut être un accélérateur des transitions ? Quel projet spatial pour l’agriculture ?",
+  "headline": "Not stated",
+  "bullets": [
+   "Not stated",
+   "Not stated",
+   "Not stated"
+  ],
+  "plain": {
+   "question": "Not stated",
+   "method": "Not stated",
+   "finding": "Not stated",
+   "why": "Not stated"
+  },
+  "full": {
+   "explainer": "Not stated",
+   "caveats": [
+    "Not stated"
+   ],
+   "jargon": [],
+   "fit": "Not stated"
+  },
+  "thesis": {
+   "why": "Not stated",
+   "action": "Not stated",
+   "relationship": "unclear"
+  },
+  "critical": {
+   "question": "Not stated",
+   "evidence": "Not stated",
+   "limit": "Not stated",
+   "check": "Not stated"
+  },
+  "relevance": 1,
+  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+  "source": {
+   "url": "https://doi.org/10.3917/pour.255.0042",
+   "doi": "https://doi.org/10.3917/pour.255.0042",
+   "venue": "Pour",
+   "date": "2026-12-30",
+   "authors": [
+    "Lamia Latiri"
+   ],
+   "n_authors": 1,
+   "open_access": false,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7255226293",
+  "title": "Navigating art worlds: The work/life strategies of South African visual artists",
+  "headline": "South African artists use digital and mobility strategies",
+  "bullets": [
+   "Interviewed 30 professional visual artists in South Africa using an intersectional approach.",
+   "Found artists use digital tech and networks to manage work, life, and sell at a distance.",
+   "Extends understanding of creative work and technology from a Global South perspective."
+  ],
+  "plain": {
+   "question": "How do visual artists in South Africa manage their work and living while dealing with local and global art markets?",
+   "method": "The researchers did in-depth interviews with 30 professional visual artists in South Africa.",
+   "finding": "Artists use digital tools and travel to connect with markets far away and balance their work and life.",
+   "why": "It shows how creative workers in the Global South handle space and technology differently than the Global North."
+  },
+  "full": {
+   "explainer": "Most research about creative workers focuses on wealthier countries in the Global North. This paper looks at the understudied context of South Africa to see how professional visual artists manage their jobs and everyday lives. The researchers interviewed 30 artists using an approach that looks at how different social identities cross over. They found that artists constantly adjust their plans to support both their art and their livelihoods. To do this, they use digital technologies to choose where to live, find support, and sell their work from a distance. They also move around and build strategic networks to connect with global and local art markets. Overall, this study gives us a better view of creative labor, technology, and space from a Global South perspective.",
+   "caveats": [
+    "Not stated",
+    "Not stated"
+   ],
+   "jargon": [
+    {
+     "term": "Intersectional approach",
+     "definition": "A way of studying how different parts of a person's social identity overlap and affect their experiences."
+    },
+    {
+     "term": "Global South",
+     "definition": "Regions often including countries in Africa, Latin America, and developing parts of Asia."
+    }
+   ],
+   "fit": "Offers a Global South perspective on livelihoods, space, and technology, though not focused on urban ecosystem services or Kabul."
+  },
+  "thesis": {
+   "why": "It provides a Global South perspective on how people navigate space, technology, and local-global connections, which parallels urban planning challenges.",
+   "action": "Check if the paper discusses spatial clustering of artists which might relate to urban land-use patterns.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Does this study on visual artists provide any transferable methods for analyzing spatial distribution in urban environments?",
+   "evidence": "The abstract mentions exploring the geography of creative work and how artists use digital technologies to support their locational choices.",
+   "limit": "The abstract does not provide spatial data, mapping methods, or quantitative geographic analysis that can be directly applied to urban ecosystem modeling.",
+   "check": "Verify if the full text uses specific spatial mapping methods or just qualitative interview data for locational choices."
+  },
+  "relevance": 1,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.1016/j.geoforum.2026.104967",
+   "doi": "https://doi.org/10.1016/j.geoforum.2026.104967",
+   "venue": "Geoforum",
+   "date": "2026-12-30",
+   "authors": [
+    "Irma Booyens",
+    "Brian J. Hracs",
+    "Roberta Comunian"
+   ],
+   "n_authors": 3,
    "open_access": true,
    "basis": "abstract"
   }
@@ -1571,6 +1880,147 @@
     "Malkiat Chand Sidhu"
    ],
    "n_authors": 2,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7255067539",
+  "title": "Soil N, Growing Degree Days, and Plant C:N Ratios Predict Cover Crop Mixture Services More Than Diversity Across Farms",
+  "headline": "Environment and soil predict farm cover crop services",
+  "bullets": [
+   "Grew five-species cover crop mixtures across multiple farms and tested eight ecosystem services",
+   "Soil nitrogen and temperature predicted ecosystem services more than species diversity",
+   "Helps growers choose cover crops by focusing on environment and soil instead of diversity alone"
+  ],
+  "plain": {
+   "question": "Do diversity, environment, or management drive ecosystem benefits across farms?",
+   "method": "Grew five-species cover crop mixes at one research station and eight organic farms.",
+   "finding": "Soil nutrients and temperature predicted benefits better than plant diversity.",
+   "why": "It helps farmers pick better cover crops based on local soil and weather."
+  },
+  "full": {
+   "explainer": "At a local scale, having more plant variety often increases the benefits provided by an ecosystem, which is known as multifunctionality. In farming, people use cover crops during the off-season to gain benefits like healthy soil and insect health. However, researchers wondered if plant variety is still the main driver of these benefits when looking across a larger area, such as multiple farms with different environments and management styles. To find out, researchers grew five-species cover crop mixtures at one research station and eight organic farms across two states for two growing seasons, measuring eight different ecosystem services. Surprisingly, traditional measures of plant diversity were poor predictors of overall multifunctionality across sites. Instead, path analyses revealed that initial soil nitrogen, fall growing degree days, and spring growing degree days were much better predictors. These environmental factors altered the carbon-to-nitrogen ratios of the plant biomass, which in turn drove the ecosystem services. This suggests that when designing cover crop plans across a region, environment and soil play a bigger role than diversity alone.",
+   "caveats": [
+    "Tested across a specific geographic range in New York and Pennsylvania states",
+    "Limited to five-species cover crop mixtures over two growing seasons",
+    "Not stated how results apply to non-agricultural or urban ecosystems"
+   ],
+   "jargon": [
+    {
+     "term": "Multifunctionality",
+     "definition": "The ability of an ecosystem to provide multiple benefits or services at the same time."
+    },
+    {
+     "term": "Growing Degree Days",
+     "definition": "A measure of heat accumulation used to predict plant growth stages."
+    },
+    {
+     "term": "Path Analyses",
+     "definition": "A statistical method used to test causal relationships among multiple variables."
+    }
+   ],
+   "fit": "Shows how environmental factors override simple diversity metrics in predicting ecosystem services across space, relevant to spatial modeling."
+  },
+  "thesis": {
+   "why": "Demonstrates the challenge of scaling local ecosystem service relationships to wider geographic ranges, noting how environmental factors interact with biotic composition.",
+   "action": "Check how the study handles spatial variance and environmental variables across different geographic sites.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "Can models relying on simple species diversity metrics accurately predict ecosystem services across broad geographic areas?",
+   "evidence": "The abstract states that traditional diversity metrics are poor predictors of multifunctionality across a wider geographic range compared to environmental factors.",
+   "limit": "The abstract does not establish how these specific farm-level agricultural findings translate to urban ecosystem service delivery or urban planning.",
+   "check": "Verify how spatial variation and environmental conditions were controlled for across the different farm sites in the full text."
+  },
+  "relevance": 2,
+  "watch": "Cites your reference doi:10.1073/pnas.0907284107",
+  "source": {
+   "url": "https://doi.org/10.1002/eap.70409",
+   "doi": "https://doi.org/10.1002/eap.70409",
+   "venue": "Ecological Applications",
+   "date": "2026-12-28",
+   "authors": [
+    "Ebony G. Murrell",
+    "Bàrbara Baraibar",
+    "Denise M. Finney",
+    "Brosi A. Bradley",
+    "Zachary P. Sanders",
+    "Nervah E Chérémond"
+   ],
+   "n_authors": 11,
+   "open_access": true,
+   "basis": "abstract"
+  }
+ },
+ {
+  "id": "W7255369264",
+  "title": "Perceived Availability of Ecosystem Services in Communities Surrounding Omo Forest Reserve and Queen’s Plot Strict Nature Reserve, Southwest Nigeria",
+  "headline": "Perceptions of ecosystem services near two Nigerian reserves",
+  "bullets": [
+   "Surveyed residents near two protected areas about environmental changes.",
+   "Found widespread reports of deforestation, decline, and climate impacts.",
+   "Highlights the value and psychometric limits of perception surveys."
+  ],
+  "plain": {
+   "question": "How do people living near protected forests perceive changes in nature benefits?",
+   "method": "They asked local residents near two forest reserves in Nigeria identical survey questions.",
+   "finding": "People noticed declines in things like fuelwood and water, but cultural values stayed stable.",
+   "why": "It shows how local people track environmental changes before formal tools do."
+  },
+  "full": {
+   "explainer": "Researchers looked at how rural households living near two protected forests in southwest Nigeria view changes in nature's benefits over the past ten to twenty years. They asked identical questions to residents around the large Omo Forest Reserve and the much smaller Queen’s Plot Strict Nature Reserve. Most people reported land cover changes, mostly deforestation, driven by commercial farming, population growth, and logging. Residents noticed declines in resources like fuelwood, water quality, and rainfall reliability, alongside more frequent floods or droughts. Interestingly, cultural benefits like landscape beauty and ecotourism were seen as stable or improving. When checking how reliable the survey questions were as a group, the researchers found they worked well at one site but failed at the other, meaning they had to analyze each question individually. Despite differences in the size and legal status of the two forests, the average scores given by residents were very similar across both sites.",
+   "caveats": [
+    "Internal consistency of the survey tool was near zero or negative around Queen's Plot, requiring item-level analysis.",
+    "Not stated whether findings apply outside southwest Nigeria."
+   ],
+   "jargon": [
+    {
+     "term": "Psychometric assumptions",
+     "definition": "The underlying statistical rules and tests that check if a survey actually measures what it intends to."
+    },
+    {
+     "term": "Internal consistency",
+     "definition": "A measure of whether different questions in a survey all reliably measure the same overall concept."
+    },
+    {
+     "term": "Provisioning services",
+     "definition": "Products obtained from ecosystems, such as food, fresh water, wood, and fiber."
+    },
+    {
+     "term": "Regulating services",
+     "definition": "Benefits obtained from the regulation of ecosystem processes, like climate or flood regulation."
+    }
+   ],
+   "fit": "It connects by examining local perceptions of ecosystem service supply and land-cover change in a Global South tropical context."
+  },
+  "thesis": {
+   "why": "It explores local perceptions of ecosystem services and land cover change in the Global South, testing survey instruments and household observations.",
+   "action": "Check how the study handles survey reliability issues and item-level analysis for your own questionnaires.",
+   "relationship": "context"
+  },
+  "critical": {
+   "question": "How can you trust survey findings when the internal consistency of the tool fails?",
+   "evidence": "The abstract states that internal consistency was acceptable around Omo, but near zero or negative around Queen’s Plot.",
+   "limit": "You cannot establish whether the survey questions reliably measured a single overarching concept across both sites.",
+   "check": "Verify how the full paper justifies drawing conclusions from individual items when group reliability failed."
+  },
+  "relevance": 2,
+  "watch": null,
+  "source": {
+   "url": "https://doi.org/10.51459/ata.2026.31.2.471",
+   "doi": "https://doi.org/10.51459/ata.2026.31.2.471",
+   "venue": "Applied Tropical Agrculture",
+   "date": "2026-12-28",
+   "authors": [
+    "Adekunle Anthony Ogunjinmi",
+    "Matthew Banji Oyun",
+    "S.O. Lawal",
+    "Felicia Itunnu Wole‐Alo",
+    "Zara Musa",
+    "Halima Sallawu"
+   ],
+   "n_authors": 10,
    "open_access": true,
    "basis": "abstract"
   }
@@ -3492,487 +3942,6 @@
     "Nada Ewida"
    ],
    "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253981330",
-  "title": "Does Natura 2000 protection enhance forest ecosystem services? An ecoregional assessment in Spain",
-  "headline": "Protected areas boost carbon and biomass in mountains",
-  "bullets": [
-   "Compared forest services inside and outside protected areas across five ecoregions.",
-   "Found protected areas had higher carbon and biomass in mountains but varied elsewhere.",
-   "Shows conservation rules must account for local ecological settings and unprotected areas."
-  ],
-  "plain": {
-   "question": "Do protected forests provide better benefits than unprotected ones?",
-   "method": "Compared four forest benefits inside and outside protected areas across five different ecological zones in Spain.",
-   "finding": "Protected areas showed higher carbon and biomass only in mountain zones, while other benefits were higher outside.",
-   "why": "It shows that nature protection works differently depending on the local environment and surrounding lands."
-  },
-  "full": {
-   "explainer": "Forests are a key part of Europe's protected network, meaning we need to understand how well these areas supply nature's benefits to people. This study looked at whether protected forests in Spain actually provide more benefits than unprotected forests. The researchers examined four specific benefits: biomass, carbon storage, soil erosion protection, and recreational or aesthetic value. They compared protected sites and unprotected surroundings across five distinct ecological regions. Their analysis revealed that the success of protection depends heavily on the specific region and the type of benefit. For example, protected mountain forests had higher biomass and carbon stocks, but soil erosion protection was sometimes lower inside protected areas. Furthermore, hotspots for certain benefits often appeared outside protected boundaries. The findings highlight that conservation planning cannot use a one-size-fits-all approach. Instead, managers must consider regional differences, average service levels, and the important role played by nearby unprotected forests when making decisions.",
-   "caveats": [
-    "Study is limited to the Castile and León region in Spain",
-    "Only examines four specific forest ecosystem services",
-    "Not stated how long the areas have been protected"
-   ],
-   "jargon": [
-    {
-     "term": "Natura 2000 Network",
-     "definition": "An ecological network of protected areas across the European Union to safeguard rare species and habitats."
-    },
-    {
-     "term": "Ecoregion",
-     "definition": "A large area where ecosystems and environmental conditions are generally similar."
-    },
-    {
-     "term": "Ecosystem services",
-     "definition": "The direct and indirect contributions of ecosystems to human survival and quality of life."
-    },
-    {
-     "term": "Linear mixed-effects models",
-     "definition": "A statistical method used to analyze data with both fixed and random groupings."
-    }
-   ],
-   "fit": "Connects via ecoregional comparisons, service hotspots, and evaluating protected versus unprotected areas for spatial environmental planning."
-  },
-  "thesis": {
-   "why": "It offers comparative methods for assessing protected versus unprotected areas and service hotspots, which relates to evaluating spatial designations.",
-   "action": "Check how they modeled soil erosion protection and handled ecoregional variability in their statistical models.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Does protected status actually cause higher carbon stock, or are protected areas just placed in dense mountain forests?",
-   "evidence": "The abstract states that linear mixed-effects models showed higher carbon stocks within protected areas in mountain ecoregions, but hotspot patterns differed.",
-   "limit": "The abstract does not prove a causal relationship between protection status and the observed service levels, as it is a spatial comparison.",
-   "check": "Verify if the study controls for baseline environmental differences like elevation or slope before attributing differences to protection."
-  },
-  "relevance": 3,
-  "watch": null,
-  "source": {
-   "url": "https://doi.org/10.1016/j.tfp.2026.101630",
-   "doi": "https://doi.org/10.1016/j.tfp.2026.101630",
-   "venue": "Trees, Forests and People",
-   "date": "2026-12-23",
-   "authors": [
-    "Paula García-Llamas",
-    "Guerra-Hernández Juan",
-    "Susete Marques",
-    "Acácio Vanda"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7254211661",
-  "title": "Evaluation of Flood Risk Management Practices in Ward 10 of Kanyama Compound, Lusaka District, Zambia: Towards Improved Strategies",
-  "headline": "Evaluating flood management in a Lusaka settlement",
-  "bullets": [
-   "Evaluated flood risk practices using mixed methods in Kanyama Compound.",
-   "Data came from 68 households, 5 key informants, and field observations.",
-   "Provides a baseline to improve future flood risk management strategies."
-  ],
-  "plain": {
-   "question": "How are flood risks managed in Ward 10 of Kanyama Compound in Lusaka?",
-   "method": "The study used a mix of surveys, key interviews, and field observations.",
-   "finding": "It gathered household data and key insights to evaluate current practices.",
-   "why": "This helps create better strategies to manage floods in the area."
-  },
-  "full": {
-   "explainer": "This paper looks at how flood risks are managed in Ward 10 of Kanyama Compound, located in the Lusaka District of Zambia, to help build better strategies for the future. To guide the research, the study used several major academic theories including General Systems Theory, Institutional Theory, and Resilience Theory, along with an Input-Process-Output model. The authors used a pragmatic convergent parallel mixed-methods design, meaning they gathered and combined both numbers and words. Data collection happened between January and March of 2026. The researchers gathered information from 68 households chosen through stratified cluster sampling, five key informants chosen for specific purposes, and added to this with field observations. For the analysis, they used basic descriptive statistics to summarize the quantitative data and inductive thematic analysis to find patterns in the qualitative text. Ultimately, the work aims to offer a clear evaluation of current flood practices to support improved planning and management strategies in the settlement.",
-   "caveats": [
-    "Sample size is limited to 68 households and five key informants in a specific ward.",
-    "Not stated whether findings apply outside of Kanyama Compound."
-   ],
-   "jargon": [
-    {
-     "term": "General Systems Theory",
-     "definition": "An interdisciplinary study of systems as a whole rather than in single parts."
-    },
-    {
-     "term": "Stratified cluster sampling",
-     "definition": "A sampling method dividing a population into subgroups before randomly choosing samples."
-    },
-    {
-     "term": "Inductive thematic analysis",
-     "definition": "A qualitative method for identifying patterns or themes within textual data."
-    }
-   ],
-   "fit": "Connects to Global South urban planning, informal settlements, and environmental risk management strategies."
-  },
-  "thesis": {
-   "why": "It offers insight into flood management in a Global South informal settlement context, which relates broadly to environmental planning and settlement vulnerability.",
-   "action": "Check the full paper for specific evaluation metrics and community-level flood strategies.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do household survey responses and key informant views directly measure the effectiveness of flood risk management practices?",
-   "evidence": "The abstract mentions data were collected from 68 households and five key informants, and analyzed via descriptive statistics and thematic analysis.",
-   "limit": "The abstract does not specify the actual performance metrics or outcomes of current flood risk management practices.",
-   "check": "Verify how the study links qualitative perceptions and descriptive household stats to actual flood risk reduction."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1016/j.oneear.2020.02.002",
-  "source": {
-   "url": "https://doi.org/10.38124/ijisrt/26dec1046",
-   "doi": "https://doi.org/10.38124/ijisrt/26dec1046",
-   "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
-   "date": "2026-12-23",
-   "authors": [
-    "Kashokela Chibanje",
-    "Kalapula Shepande",
-    "Moyo Steven",
-    "Kasonde Mundende",
-    "Getrude Siachiyako",
-    "Mikala Sikaaze Bwalya"
-   ],
-   "n_authors": 6,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7254343213",
-  "title": "From Local Knowledge to Historical Records: An Integrated Assessment of Ecosystem Services and Pressures in the Ribnica Gorge, Serbia",
-  "headline": "Local views and history reveal ecosystem services",
-  "bullets": [
-   "Combined interviews, publications, and archival documents using the Ecosystem Services Toolkit.",
-   "Found that local interviews covered all 28 service types, while historical records showed…",
-   "Helps improve management of a protected area by increasing local community participation."
-  ],
-  "plain": {
-   "question": "How do local knowledge and historical records show ecosystem services and pressures in a gorge?",
-   "method": "The researchers used interviews with 31 residents, 42 past publications, and 81 old documents.",
-   "finding": "Interviews covered all 28 service types, while old records focused mostly on food provision.",
-   "why": "This helps people manage protected areas better by listening to the local community."
-  },
-  "full": {
-   "explainer": "This study looks at how nature benefits people, which are called ecosystem services, in a rural gorge in Serbia. The researchers wanted to see how different sources of information match up when studying these benefits and environmental pressures. They gathered information from three main places: interviews with 31 local residents done in 2024, 42 scientific publications, and 81 historical documents. To sort this information, they used a system called the Ecosystem Services Toolkit. When they looked at the results, they found that the local residents talked about all 28 types of services, with food being the most common topic. In contrast, historical documents mostly talked about food provision from 1883 to 1955, while newer publications focused more on education and knowledge systems from 1971 to 2023. The residents also reported that benefits like food, climate regulation, and fresh water have decreased over time. The authors suggest that these findings can help improve the management of protected areas by involving the local community more.",
-   "caveats": [
-    "Not stated whether findings apply outside this specific gorge.",
-    "Not stated how citizen scientists' exact participation was measured."
-   ],
-   "jargon": [
-    {
-     "term": "Ecosystem services",
-     "definition": "The benefits that people freely get from the natural environment and healthy ecosystems."
-    },
-    {
-     "term": "Ecosystem Services Toolkit",
-     "definition": "A classification system used to organize and categorize different types of ecosystem services."
-    },
-    {
-     "term": "Citizen scientists",
-     "definition": "Members of the general public who help scientists collect data and do research."
-    }
-   ],
-   "fit": "Shows how local knowledge and historical records can assess ecosystem services, supporting participatory planning methods."
-  },
-  "thesis": {
-   "why": "It shows methods for integrating local knowledge and historical records to assess ecosystem service changes and pressures, relevant for community-based environmental planning.",
-   "action": "Check how the study codes qualitative interview data into standard ecosystem service categories.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "How reliable are resident recollections of past ecosystem services compared to physical measurements?",
-   "evidence": "The study relies heavily on interviews where residents reported decreases in food and climate regulation.",
-   "limit": "The abstract does not establish physical measurements or ecological data to back up the residents' reported decreases.",
-   "check": "Verify if the full paper links local perceptions to actual ecological or environmental data."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.3390/ecologies0004751169",
-   "doi": "https://doi.org/10.3390/ecologies0004751169",
-   "venue": "Ecologies",
-   "date": "2026-12-23",
-   "authors": [
-    "Jelica Obradović Novaković",
-    "Aleksandar Đukić",
-    "Bogdan Jovanovic",
-    "Milica Miletić",
-    "Smiljana Janković",
-    "A. Radović"
-   ],
-   "n_authors": 7,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7254865686",
-  "title": "Methodological framework for community-based forest enterprises in the Amazonian andiroba value chain",
-  "headline": "Method framework for Amazon forest enterprises",
-  "bullets": [
-   "Reviewed literature and designed a case study protocol for the andiroba value chain.",
-   "Found a research gap for tropical non-timber products compared to temperate timber.",
-   "Guides fieldwork, fair tax policy, and cooperative strengthening."
-  ],
-  "plain": {
-   "question": "How do organizational capacities and rules shape local value capture in the Amazonian andiroba value chain?",
-   "method": "Used a scoping literature review followed by a qualitative multiple-case study protocol in specific regions.",
-   "finding": "Only one complete protocol existed for temperate timber, showing a clear gap for tropical non-timber products.",
-   "why": "It helps guide future fieldwork, fair tax policies, and the strengthening of cooperatives."
-  },
-  "full": {
-   "explainer": "This study creates a new method framework to see how organizational skills, upgrading mechanisms, and government rules affect local value capture for Community-Based Forest Enterprises in the Amazonian andiroba value chain. The researchers built their model using ideas like natural-resource-based views, common-pool resource governance, collective action, and bioeconomy perspectives. To do this, they carried out a scoping literature review across major databases and set up a qualitative multiple-case study protocol covering several locations, using Manaus as an urban market and governance node. They used careful sampling, data triangulation, and double-validated coding to ensure quality. Out of many initial records, very few full texts evaluated successfully, and they found only one complete protocol focusing on industrial timber in temperate forests. This proved there is a distinct research gap for tropical non-timber products. Ultimately, this framework helps guide future fieldwork, supports fair tax policies, and strengthens cooperatives while avoiding common biases.",
-   "caveats": [
-    "Only one complete protocol emerged from the literature review targeting temperate forests.",
-    "Not stated whether final field results or causal impacts on local livelihoods were measured."
-   ],
-   "jargon": [
-    {
-     "term": "Value chain",
-     "definition": "The full range of activities needed to bring a product from conception to its end use."
-    },
-    {
-     "term": "Scoping review",
-     "definition": "A type of literature review that maps out existing research activity on a specific topic."
-    },
-    {
-     "term": "Triangulation",
-     "definition": "Using multiple methods or data sources to check and strengthen research findings."
-    },
-    {
-     "term": "Bioeconomy",
-     "definition": "An economy centered on the sustainable production and conversion of biological resources."
-    }
-   ],
-   "fit": "Connects via value chains, resource governance, and qualitative multi-case methods, though its focus is Amazonian forests, not Kabul urban systems."
-  },
-  "thesis": {
-   "why": "It offers methodological parallels in resource governance and qualitative protocols, but deals with rural Amazonian forestry rather than urban ecosystem services in Kabul.",
-   "action": "Check if their scoping review or coding validation methods can inspire your own literature mapping or data quality checks.",
-   "relationship": "method"
-  },
-  "critical": {
-   "question": "Can a framework built for rural Amazonian forest enterprises genuinely inform urban environmental planning in semi-arid Kabul?",
-   "evidence": "The abstract focuses entirely on Amazonian andiroba value chains, community-based forest enterprises, and tropical non-timber forest products.",
-   "limit": "The abstract does not show how this forestry framework transfers to urban ecosystem services, formal/informal settlements, or arid environments.",
-   "check": "Verify if the paper discusses the transferability of its governance framework to non-forestry or urban settings before adopting its methods."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.54899/iij.v20i4.3215",
-   "doi": "https://doi.org/10.54899/iij.v20i4.3215",
-   "venue": "Interpersona An International Journal on Personal Relationships",
-   "date": "2026-12-23",
-   "authors": [
-    "Mydiane Monteiro e Silva",
-    "Sandro Breval Santiago",
-    "Karina Medeiros Pirangy de Souza",
-    "Alexandre Pirangy De Souza"
-   ],
-   "n_authors": 4,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253978013",
-  "title": "Exploring the research landscape of forest policy and economics via a citation network",
-  "headline": "Mapping the forest policy and economics research field",
-  "bullets": [
-   "Analyzed a citation network of 77,001 papers centered on Forest Policy and Economics.",
-   "Found 12 communities split between Global North theory and Global South empirical data.",
-   "Connects forest policy to broader fields like ecosystem services and sustainability."
-  ],
-  "plain": {
-   "question": "What topics and groups make up the research field of forest policy and economics?",
-   "method": "The researchers studied a large network of citations linking 77,001 papers published up to early 2026.",
-   "finding": "The field splits into Global North theory work and Global South empirical work on forest loss.",
-   "why": "It shows how forest research connects to bigger global challenges like climate change."
-  },
-  "full": {
-   "explainer": "This paper looks at what the research field of forest policy and economics actually covers by examining a massive citation network. Centered around a specific journal, the study analyzed 77,001 papers and over 891,000 citations collected between October 2025 and March 2026. The researchers found that the field is made up of 12 smaller communities. Geographically, the top contributors include China, the US, the EU, Germany, Brazil, and Finland, alongside leading organizations like Wageningen University and the Chinese Academy of Sciences. Interestingly, the study discovered that many of these smaller groups actually belong to larger external fields, such as sustainability transition, climate change, development studies, and ecosystem services. Furthermore, a clear divide emerged: research originating in the Global North tends to focus on theoretical concepts like resilience and governance, while Global South research is more empirical, focusing on forest loss, conservation, and conflicts. This highlights different ways knowledge is built across regions.",
-   "caveats": [
-    "Data collection was limited to the period between October 2025 and March 2026.",
-    "The analysis is centered primarily on the journal Forest Policy and Economics."
-   ],
-   "jargon": [
-    {
-     "term": "citation network",
-     "definition": "A map showing how academic papers connect to each other through their reference lists."
-    },
-    {
-     "term": "epistemic authority",
-     "definition": "The social standing or power that decides what counts as valid knowledge."
-    },
-    {
-     "term": "socio-ecological systems",
-     "definition": "Integrated systems linking human societies and natural ecological environments together."
-    }
-   ],
-   "fit": "Connects to Global South environmental planning, ecosystem services, and the structural split between North and South research approaches."
-  },
-  "thesis": {
-   "why": "It provides context on how ecosystem services and Global South research are framed and separated from Global North theory in academic literature.",
-   "action": "Check how the Global South community in this map addresses urban or peri-urban issues.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does the citation network accurately represent the actual on-the-ground realities of the Global South?",
-   "evidence": "The abstract notes that the Global South community is structured around empirical data on forest loss, conservation, and conflicts.",
-   "limit": "The abstract does not show whether these citation patterns reflect actual environmental outcomes or just publication biases.",
-   "check": "Verify if the study's definition of Global South research includes local journals or only internationally indexed papers."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1111/j.1461-0248.2009.01387.x",
-  "source": {
-   "url": "https://doi.org/10.1016/j.forpol.2026.103985",
-   "doi": "https://doi.org/10.1016/j.forpol.2026.103985",
-   "venue": "Forest Policy and Economics",
-   "date": "2026-12-22",
-   "authors": [
-    "Marko Lovrić",
-    "Ivana Živojinović",
-    "Blas Mola",
-    "Dijana Vuletić",
-    "Radek Rinn",
-    "Sabaheta Ramcilovic‐Suominen"
-   ],
-   "n_authors": 12,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253958035",
-  "title": "Converging climatic and anthropogenic drivers of oasis ecosystem degradation and nature-based solutions in the Aïr Massif, Agadez, Niger",
-  "headline": "Oasis ecosystems show varied changes and solutions in Niger",
-  "bullets": [
-   "Combined satellite analysis and community interviews to study oasis changes in Niger.",
-   "Found different landscape changes, with some areas improving and others degrading.",
-   "Identified community-based nature approaches to protect and restore dryland ecosystems."
-  ],
-  "plain": {
-   "question": "How are climate and human actions changing mountain oases in the Sahara, and how can people respond?",
-   "method": "Used satellite images, maps, and group interviews with local people in Niger from 2017 to 2024.",
-   "finding": "Oasis areas changed differently; some lost plants and moisture while others gained them.",
-   "why": "Helps communities and planners protect vital water, food, and nature in dry regions."
-  },
-  "full": {
-   "explainer": "This paper looks at how mountain oases in the Sahara Desert of Niger are changing due to both weather shifts and human activities. The researchers studied the Agadez region from 2017 to 2024 by combining satellite images with interviews and discussions involving local people. They found that different oases experienced very different changes. For example, one site showed declines in plant health and moisture with more bare soil, while another site actually showed increases in vegetation and moisture. Overall, changes were not uniform everywhere. Through group discussions, the local people also pointed out ways to manage and protect these areas. These community-based ideas include protecting ecosystems, restoring them, managing them sustainably, and improving local governance and knowledge. The authors suggest that combining ecological monitoring and local knowledge into planning can help make dryland communities more resilient.",
-   "caveats": [
-    "The study only looks at specific oasis landscapes in northern Niger.",
-    "Not stated whether these exact findings apply to urban environments like Kabul."
-   ],
-   "jargon": [
-    {
-     "term": "Ecotones",
-     "definition": "Transition areas between different ecological communities or landscapes."
-    },
-    {
-     "term": "Satellite embeddings",
-     "definition": "Advanced numerical representations of satellite data used for machine learning and analysis."
-    },
-    {
-     "term": "Spectral indices",
-     "definition": "Mathematical combinations of light wavelengths from satellite images to measure plant health or soil."
-    },
-    {
-     "term": "Nature-based solutions",
-     "definition": "Actions to protect, sustainably manage, and restore natural ecosystems to address societal challenges."
-    }
-   ],
-   "fit": "Shows land-cover change, remote sensing, and community management in a dryland Global South setting, aligning with environmental planning."
-  },
-  "thesis": {
-   "why": "It uses remote sensing and landscape change analysis in a dryland setting, which relates to land-cover change methods.",
-   "action": "Check how they integrated satellite probabilities with community interviews for multi-source data use.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "How do local participatory responses translate into measurable improvements in ecosystem services?",
-   "evidence": "The abstract lists community-based nature approaches like restoration and governance, but does not measure their actual ecological outcomes.",
-   "limit": "It is not established whether the proposed community management strategies successfully reversed ecosystem degradation.",
-   "check": "Verify how the study linked qualitative community interviews with quantitative remote sensing trends."
-  },
-  "relevance": 3,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1016/j.heliyon.2026.e45927",
-   "doi": "https://doi.org/10.1016/j.heliyon.2026.e45927",
-   "venue": "Heliyon",
-   "date": "2026-12-22",
-   "authors": [
-    "Hassane Yacoudima Abba Oumarou",
-    "Isimemen Osemwegie",
-    "Itohan‐Osa Abu",
-    "Inza Koné",
-    "Tidjani Adamou Didier"
-   ],
-   "n_authors": 5,
-   "open_access": true,
-   "basis": "abstract"
-  }
- },
- {
-  "id": "W7253961166",
-  "title": "Agricultural productivity augmented by market access can conserve Amazonian tropical forests",
-  "headline": "Market access helps farm productivity conserve Amazon forests",
-  "bullets": [
-   "Analyzed floodplain farming among communities in the Amazon landscape.",
-   "Found productive farming can conserve forests without harming welfare.",
-   "Challenges the view that market access conflicts with forest protection."
-  ],
-  "plain": {
-   "question": "Can better market access and farming help protect tropical forests?",
-   "method": "Studied floodplain farming by local communities in the Amazon landscape.",
-   "finding": "Yes, better farming in flooded areas with markets protected forests without harm.",
-   "why": "It shows farming and conservation can work together using market access."
-  },
-  "full": {
-   "explainer": "People usually think that better market access for farmers leads to more destruction of tropical forests. However, this study suggests a different story. By looking at floodplain farming among Indigenous peoples and local communities in the Amazon, the researchers found that productive farming can actually help conserve forests. When farmers have good market access, they can shift away from using larger areas of non-floodable uplands for shifting cultivation. Instead, they use seasonally flooded lowlands where they get higher crop yields. This creates a win-no-lose situation because it protects forests while keeping human welfare, equity, and wild species safe. The study notes that this positive effect of markets on conservation grew stronger after the COVID-19 pandemic. These insights suggest that policymakers should reconsider how market access interacts with tropical conservation, opening doors for mutual benefits that support traditional conservation rules.",
-   "caveats": [
-    "Focuses specifically on floodplain farming by Indigenous peoples and local communities in the Amazon.",
-    "Not stated: details of specific quantitative thresholds or exact causal mechanisms beyond market-driven substitution."
-   ],
-   "jargon": [
-    {
-     "term": "Market integration",
-     "definition": "The degree to which local producers connect to broader regional or global economic markets."
-    },
-    {
-     "term": "Shifting cultivation",
-     "definition": "An agricultural system where plots of land are farmed temporarily and then allowed to recover."
-    },
-    {
-     "term": "Floodplain farming",
-     "definition": "Agriculture practiced along river plains that flood seasonally and provide high crop yields."
-    }
-   ],
-   "fit": "Explores how land-cover change, food production, and human benefits interact, offering lessons on managing land-use trade-offs."
-  },
-  "thesis": {
-   "why": "Provides a landscape-scale causal analysis of land-cover change and human benefits, relevant to weighing trade-offs in land use.",
-   "action": "Check how landscape-scale causal analysis was achieved and if methods apply to urban fringe agriculture.",
-   "relationship": "context"
-  },
-  "critical": {
-   "question": "Does shifting farming locations genuinely lower overall environmental impact?",
-   "evidence": "The abstract claims farmers substitute upland areas with seasonally flooded lowlands for higher yields when market access is good.",
-   "limit": "It cannot be established from the abstract whether the total ecological footprint decreased permanently or caused displacement elsewhere.",
-   "check": "Examine how the causal analysis was performed and how substitution effects were measured across the landscape."
-  },
-  "relevance": 2,
-  "watch": "Cites your reference doi:10.1126/science.aap8826",
-  "source": {
-   "url": "https://doi.org/10.1038/s41467-026-79952-1",
-   "doi": "https://doi.org/10.1038/s41467-026-79952-1",
-   "venue": "Nature Communications",
-   "date": "2026-12-22",
-   "authors": [
-    "Yoshito Takasaki",
-    "Oliver T. Coomes",
-    "Christian Abizaid"
-   ],
-   "n_authors": 3,
    "open_access": true,
    "basis": "abstract"
   }
